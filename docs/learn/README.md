@@ -1,7 +1,7 @@
 # Learn Hokma
 
 Hokma is an installable harness: a team of AI agents that works for
-the personal investment fund of the owner. It builds and tests strategies, indicators and robots, keeps a journal and a task list,
+the personal investment fund of DAVID VIVAS. It builds and tests strategies, indicators and robots, keeps a journal and a task list,
 and never trades real money on its own.
 
 ## The agents
