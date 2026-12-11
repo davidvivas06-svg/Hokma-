@@ -1,0 +1,390 @@
+# CLASE 30 YOSE
+# archivo: CLASE 30 YOSE.mp4
+# duracion: 00:16:23
+
+[00:00:00] te lo de, 9.30, a ver si 9.30, esta es la de acá, entra de acá, de aquí, esta es la de aquí, esto es lo de acá,
+[00:00:14] puede hacer que nos haga sacado, pero si vuelve a salir, volvemos y entramos, casi casi el 2 a 1,
+[00:00:19] o sea, recuperamos la pérdida de lo que se dio, súper sencillo, no hay que complicar,
+[00:00:24] centradas súper sencilla súper simple pero esa entrada ya tú puedes pasar y si la salud
+[00:00:34] esta 930 ok aquí fue este movimiento de acá
+[00:00:45] entraste en compra se puso si la quieres poner
+[00:00:52] lo puedes hacer
+[00:00:54] digamos que no
+[00:00:56] arreglaste 54 dólares
+[00:00:58] en el mercado ya te regresó, lo perdiste
+[00:01:00] perfecto, pero luego entonces
+[00:01:02] estás en venta
+[00:01:03] aquí ya hubieses recuperado tus 54 dólares
+[00:01:09] entonces, el detalle
+[00:01:13] mira aquí, 9.30
+[00:01:15] lo que es esta vela de acá
+[00:01:17] lo hubiese atrapado
+[00:01:20] esa subida hacia arriba
+[00:01:20] la idea aquí es
+[00:01:23] lo mismo
+[00:01:24] el 2 a 1
+[00:01:26] el 2
+[00:01:28] a 1
+[00:01:30] 2 a 1
+[00:01:32] entonces, entrada súper sencilla
+[00:01:37] súper fácil
+[00:01:38] súper, súper
+[00:01:40] fácil de hacer, pero créame
+[00:01:43] está funcionando muy bien
+[00:01:45] muy bien
+[00:01:47] la entrada, ok, vamos entonces
+[00:01:49] con, tenemos 4 entradas que hemos
+[00:01:51] aprendido
+[00:01:51] 4 entradas que hemos aprendido
+[00:01:54] más sencillas
+[00:01:55] Vamos a ponerla por donde es más simple
+[00:01:59] Contra tendencia, una más simple
+[00:02:01] No, primero, la más simple
+[00:02:03] Es la wind 10, que es la de los 10 minutos
+[00:02:05] Se llama wind 10
+[00:02:07] El contra tendencia es súper simple
+[00:02:10] Y fácil de entender
+[00:02:11] El segundo golpe
+[00:02:15] Y la más difícil yo diría que es la de los 5 parámetros
+[00:02:22] Por lo general yo uso
+[00:02:24] Esta solamente
+[00:02:26] para sumarle posición
+[00:02:28] pero esto no toma el mínimo
+[00:02:32] y máximo del rectángulo de la última vela
+[00:02:34] si
+[00:02:34] en qué temporalidad
+[00:02:37] la temporalidad que quieras, pero tienes que tomar
+[00:02:39] en cuenta el mínimo y máximo
+[00:02:42] de la primera vez
+[00:02:43] si quieres por un gráfico de 10 para más simple
+[00:02:45] ya
+[00:02:46] entonces
+[00:02:48] pueden comenzar
+[00:02:53] a agarrar una cuenta, yo tengo una cuenta
+[00:02:55] especialmente
+[00:02:56] una cuenta
+[00:02:58] especialmente para esta entrada
+[00:03:01] donde lo único que hago
+[00:03:03] es esa entrada
+[00:03:04] lo único que hago es
+[00:03:07] cada vez a esa cuenta yo le voy a aumentar
+[00:03:09] el riesgo, estoy comenzando
+[00:03:11] estoy arreglando 2000 dólares en apertura
+[00:03:13] si arreglo 2000 le puedo buscar 4000
+[00:03:15] por entrada
+[00:03:17] a medida que eso vaya creciendo luego voy a arreglar
+[00:03:19] 4000
+[00:03:20] y así voy a ir subiendo
+[00:03:22] a medida que se vaya dando
+[00:03:25] voy subiendo el riesgo
+[00:03:26] porque el detalle señores no es dinero
+[00:03:29] es tener una entrada que te funcione
+[00:03:31] cuando tú tienes una entrada que te funcione
+[00:03:33] lo demás es aumentar la cantidad de lotadas
+[00:03:35] pero ya después que la entrada te ha funcionado
+[00:03:37] entonces a mí esa entrada me sirvió para practicar
+[00:03:41] trabajar sistemáticamente sin pensar
+[00:03:42] solo ejecutar excelente
+[00:03:44] algo brutal esa entrada
+[00:03:46] es que te enseña que ejecutes como una máquina de un casino
+[00:03:49] no pienses, dispara, punto, ya, se acabó
+[00:03:51] dispara, listo
+[00:03:53] ok
+[00:03:54] entonces sólo sirve para mi mercado para este mercado que la estadística donde mejora la
+[00:04:05] cualquiera yo te recomiendo que le haga una estadística yo soy yo usar eso en el oro así
+[00:04:13] una estadística al es siempre al 33 y ve que porcentaje de actividad de edad ahora bien donde
+[00:04:22] yo le he visto bien la estadística la vista en el rus el lente estoy está brutal y he visto en el
+[00:04:29] nasdaq ahora que lo que me está gustando de lo bien que está dando en el rus el que sentada al
+[00:04:34] ser tan simple no tienes que complicar donde hay que analizar mil cosas no haga caso si dice
+[00:04:44] alejandro sólo hay que hacer caso sólo hay que hacer es caso en estrategia sólo acá si es verdad
+[00:04:51] Alejandro, yo uno se mata
+[00:04:53] uno hace la estadística, uno hace el estudio
+[00:04:55] y le dice al alumno, mira, en este mercado
+[00:04:57] donde me ha parecido mejor
+[00:04:58] y dice
+[00:05:01] en el euro dólar
+[00:05:02] te estoy diciendo
+[00:05:04] que de lo diferente
+[00:05:07] en mercado, con lo cual me maté horas
+[00:05:09] analizando, en este dio mejor
+[00:05:11] si tú puedes hacerlo en lo que tú quieras, adelante
+[00:05:13] en lo que tú quieras, pero primero haz caso
+[00:05:15] haz caso
+[00:05:18] porque por algo te estoy diciendo
+[00:05:19] en este, porque ya le he hecho
+[00:05:20] un montón de operaciones en los demás mercados
+[00:05:23] y dicen, no, me gusta más eso, me gusta
+[00:05:25] cómo se está comportando acá, me está dando
+[00:05:27] vello
+[00:05:27] entonces es una entrada para ejecutar sin análisis
+[00:05:30] nada, y listo
+[00:05:33] entonces tú le haces el trabajo
+[00:05:35] y quieren ir a otro lugar
+[00:05:36] sí, pasa
+[00:05:38] pasa mucho
+[00:05:40] entonces, algo que me gusta
+[00:05:43] también de esta entrada es que cuando el mercado
+[00:05:45] va a caer duro, por ejemplo casos como este
+[00:05:47] en el Russell
+[00:05:48] atrapas
+[00:05:50] la movida completa
+[00:05:52] por ejemplo
+[00:05:54] acá, cuando rompió aquí hacia abajo
+[00:05:56] ahí
+[00:05:59] ¡dum! atrapas todo eso
+[00:06:02] entrada
+[00:06:04] stop, 2 a 1
+[00:06:06] no necesitas más
+[00:06:08] la gente no tiene idea del poder
+[00:06:10] del 2 a 1
+[00:06:11] no tienes idea del poder del 2 a 1
+[00:06:14] si yo hago 20 operaciones
+[00:06:16] arriesgando 2000 dólares
+[00:06:18] 2000
+[00:06:20] Bueno, un ejemplo
+[00:06:22] 20 operaciones
+[00:06:24] Y de esas 20 operaciones
+[00:06:26] Vamos a poner que
+[00:06:28] La mitad me sale bien
+[00:06:30] Que con esta entrada
+[00:06:32] Más de la mitad va a salir bien
+[00:06:34] La mitad, estamos hablando
+[00:06:36] 10 por 2000
+[00:06:37] No, perdón
+[00:06:40] Arriego 2000 pero busco 4000
+[00:06:42] Y 10 me sale
+[00:06:48] 10 me sale buena y 10 me sale mala
+[00:06:51] Entonces 10 multiplicamos
+[00:06:53] 10
+[00:06:53] por 4 mil, estamos calculando
+[00:06:56] la que salen buenas, serían
+[00:06:58] 40 mil
+[00:06:59] 10 por 2 mil serían
+[00:07:05] 20 mil, estamos hablando
+[00:07:08] ganancia neta, 20 mil dólares
+[00:07:10] 20 mil dólares
+[00:07:14] si la mitad me sale bien
+[00:07:16] si la mitad me sale bien
+[00:07:20] aunque es probable que, porque recuerda
+[00:07:24] que hay muchos días donde va a salir
+[00:07:25] break even, hay días donde me va
+[00:07:28] a dar un stop loss y luego lo voy a recuperar
+[00:07:30] el poder del 2 a 1 es una cosa
+[00:07:32] increíble
+[00:07:34] si la sabes, porque lo que luego voy a hacer es
+[00:07:37] si esto se me da así, si me da
+[00:07:39] lo que luego voy a comenzar a hacer
+[00:07:41] es comenzar a arriesgar
+[00:07:43] entonces 4 mil
+[00:07:45] y así es como la cosa
+[00:07:48] se va, o sea una entrada, no necesitas
+[00:07:50] una super estrategia, necesitas una
+[00:07:52] entrada que te explote como una máquina
+[00:07:54] de casino, y ya casi vamos
+[00:07:56] para ahí, ya casi vamos para esa parte
+[00:07:58] psicológica que es la parte más importante, pero bien
+[00:08:00] vamos con cómo dejamos correr la central y voy a usar este ejemplo me gusta usarlo
+[00:08:08] con usarlo la compra digamos aquí tenemos dos días bueno vamos a ver bien tenemos vamos a
+[00:08:20] hablar de las salidas ok tenemos cuatro ventajas estadísticas pero vamos a hablar de cómo sacamos
+[00:08:27] las operaciones tenemos dos formas de sacar las operaciones 2 una por target usando target
+[00:08:40] y la forma 2 haciendo tres líneas tablas usando target y haciendo trailing stop loss
+[00:08:50] entonces tenemos dos formas
+[00:08:53] de hacer el
+[00:08:55] trailing stop loss
+[00:08:56] dos formas
+[00:08:58] dos formas
+[00:09:14] de sacar la operación
+[00:09:16] dentro de lo que es
+[00:09:19] por target tenemos
+[00:09:20] salida
+[00:09:22] por contexto, es decir, poner el target
+[00:09:25] en un precio que ha sido importante
+[00:09:29] en el pasado, eso sería salida por
+[00:09:30] contexto
+[00:09:31] Target por contexto
+[00:09:34] Target por contexto
+[00:09:39] Y el otro que es un 2 a 1
+[00:09:43] Entonces tenemos
+[00:09:51] Vuelvo y repito, 4 entradas
+[00:09:53] Pero de esas 4 ventajas estadísticas
+[00:09:54] Tenemos 2 formas de salir
+[00:09:56] 2 estilos de salir
+[00:09:58] Una por target
+[00:09:59] Dentro de lo que es por target
+[00:10:01] Una manera es poniendo el target
+[00:10:05] Por contexto
+[00:10:06] ¿Qué quiere decir por contexto?
+[00:10:08] En un precio que ha sido importante en el pasado
+[00:10:10] Y la otra forma es 2 a 1
+[00:10:13] Por ejemplo, si yo entré en compra aquí
+[00:10:15] Y esto lo saca
+[00:10:18] Una salida por target buena
+[00:10:21] Hubiera sido ahí
+[00:10:22] Eso es un nivel importante
+[00:10:24] Usar los niveles importantes para poner target es bueno
+[00:10:28] O poner un target aquí, hubiera sido bueno también
+[00:10:30] Esa salida por target
+[00:10:33] Es decir, usar un precio importante
+[00:10:35] Puede ser una zona de sobrecompra
+[00:10:38] Una zona de sobreventa
+[00:10:40] un nivel
+[00:10:42] donde el mercado ha rebotado
+[00:10:44] como tú quieras
+[00:10:45] porque el mercado de una zona
+[00:10:48] la respetó en el pasado
+[00:10:49] por ejemplo, vendes aquí
+[00:10:52] y tú ves que este nivel
+[00:10:54] es importante
+[00:10:55] bueno, entras y tu targa aquí
+[00:10:58] bien, lo importante señores
+[00:11:00] es que no saquen las operaciones por emoción
+[00:11:02] y por sentimiento, ay que está corriendo
+[00:11:04] ay que tengo tanto, ay que está corriendo
+[00:11:05] no, no, no, a partir de hoy no vamos a operar
+[00:11:08] así por sentimiento
+[00:11:09] vamos a entrar
+[00:11:11] con ventajas estadísticas claras
+[00:11:13] y vamos a salir
+[00:11:15] por parámetros claros
+[00:11:17] no vamos a salir porque
+[00:11:18] ya tengo tantos mil, no, no, no, como a veces
+[00:11:21] en Instagram, yo tú tienes 30 mil, saca eso
+[00:11:23] es que yo no saco la operación así
+[00:11:24] no se sale porque tengo 10
+[00:11:27] no se sale porque me faltan 15
+[00:11:29] para pasar a la prueba de fondeo, no, no, no
+[00:11:31] lo importante no es pasar a la prueba de fondeo, lo importante es ser
+[00:11:33] un buen trader
+[00:11:33] entonces
+[00:11:36] ratio 2 a 1, súper simple
+[00:11:39] Compramos, 2 a 1, listo
+[00:11:42] Ah, yo sé que el mercado siguió subiendo
+[00:11:44] No importa
+[00:11:45] Lo que haga el mercado
+[00:11:47] Y aquí voy a poner una frase
+[00:11:49] Voy a decir, el mercado
+[00:11:53] El mercado
+[00:11:55] Es un loco
+[00:11:57] Que hace
+[00:11:59] Que hace lo que sea
+[00:12:01] Ahora bien
+[00:12:04] Yo sí
+[00:12:06] Soy el que tengo
+[00:12:08] que tener reglas
+[00:12:10] claras
+[00:12:12] un loco
+[00:12:15] que hace lo que sea, un día corre, un día no corre
+[00:12:17] voy a asegurar
+[00:12:19] 30 puntos y perdí toda la bajada
+[00:12:21] quiero eliminar eso de mi cabeza
+[00:12:22] vas a aprender reglas para hacer eso
+[00:12:24] el mercado puede hacer lo que sea
+[00:12:26] un día corre, un día no corre
+[00:12:28] ahora tú si tienes que tener reglas claras
+[00:12:30] si tú dijiste que vas a sacar el trade
+[00:12:32] con 2 a 1 y sacaste con 2 a 1
+[00:12:34] y el mercado subió 100 puntos, ya no importa
+[00:12:37] usted hizo un buen trabajo
+[00:12:39] no importa que haya corrido
+[00:12:41] mil puntos después de eso
+[00:12:42] usted se planificó, aquí va a ser un 2 a 1
+[00:12:45] ¿salió con un 2 a 1?
+[00:12:47] bien
+[00:12:47] porque la mayoría de la gente ve esto
+[00:12:51] el mercado le da
+[00:12:53] un 2 a 1
+[00:12:53] y el mercado corre
+[00:12:56] ok, se fijan mucho en eso
+[00:12:58] sí, pero también ese mismo día pudo pasar esto
+[00:13:01] entraste en compra
+[00:13:02] te da
+[00:13:04] te cruza el 2 a 1
+[00:13:06] y se te regresa todo
+[00:13:07] también pudo pasar eso
+[00:13:10] también pudo pasar que acabando
+[00:13:12] de darte tu 2 a 1, se te regresara
+[00:13:14] entonces tienes que
+[00:13:16] pensar en un rango de operaciones
+[00:13:18] ni todas van a correr
+[00:13:19] ni todas se te van a regresar
+[00:13:22] ok
+[00:13:23] yo sé cómo sé que va a seguir
+[00:13:26] corriendo, no hay forma
+[00:13:28] de saber eso
+[00:13:29] no hay forma
+[00:13:32] porque esto puede estar saliendo muy bien
+[00:13:34] Muy bien, comenzar la tercera guerra mundial
+[00:13:36] Y regresar desde el mercado
+[00:13:37] Basta un solo trader que te puede cambiar todo
+[00:13:39] Entonces, ¿qué es lo que hago yo?
+[00:13:41] Combino una salida por target
+[00:13:44] Y una salida por trailing stop loss
+[00:13:46] Vamos a tener cuatro formas
+[00:13:47] De hacer trailing stop loss
+[00:13:50] Yo siempre, siempre
+[00:13:52] Casi siempre
+[00:13:53] ¿Por qué muchas de mis entradas corren?
+[00:13:56] No es que mis entradas todas corren
+[00:13:58] Es que siempre que va a correr
+[00:14:00] Yo voy a estar en ella
+[00:14:02] Yo tengo mi mente
+[00:14:04] y preparada a, no me importa
+[00:14:06] que se me regresen 7
+[00:14:07] si me corren 3
+[00:14:09] yo voy, yo apuesto
+[00:14:12] todos los días a que el mercado va a correr
+[00:14:14] todos los días, todos los días
+[00:14:16] mira, yo puedo sacar ese trade hoy con 2 a 1
+[00:14:18] es más, a mí me cuesta el 2 a 1
+[00:14:20] porque por lo general yo trato
+[00:14:22] de darle más chance
+[00:14:23] entonces, ¿qué uso para darle chance? el trading
+[00:14:26] en estos blogs, trading en estos blogs es decirle al mercado
+[00:14:28] mira, yo no te voy a sacar, yo voy a dejar
+[00:14:30] que seas tú el que me saca a mí
+[00:14:31] yo voy a dejar que seas tú
+[00:14:34] el que decida
+[00:14:37] cuándo sacar la operación
+[00:14:38] entonces
+[00:14:38] dentro de esta forma tenemos varias
+[00:14:42] vamos a enumerarlas
+[00:14:45] tenemos cuatro formas
+[00:14:46] la primera por EMA20
+[00:14:49] la primera por EMA20
+[00:14:53] la primera forma
+[00:14:58] de hacerte el Instant Loss es por EMA20
+[00:15:00] ¿qué quiere decir esto?
+[00:15:02] sacar la operación
+[00:15:03] cuando el precio nos atraviese la EMA20
+[00:15:06] así de sencillo
+[00:15:08] aquí no hay que pensarlo mucho
+[00:15:09] no hay que calcularlo mucho
+[00:15:11] listo
+[00:15:13] entraste aquí
+[00:15:15] entraste acá, ok, cuando el precio
+[00:15:19] te cierre una vela por debajo de la
+[00:15:21] moventa, en este caso
+[00:15:23] sería
+[00:15:24] miren donde sería esa entrada, sería
+[00:15:27] por aquí, ahí
+[00:15:29] si vendiste aquí, donde sería eso
+[00:15:34] acá
+[00:15:36] cuando el precio
+[00:15:38] cierre, porque la mayoría de la gente
+[00:15:40] no pasa las pruebas de fondeo
+[00:15:42] porque no dejan correr
+[00:15:44] la ganancia
+[00:15:45] en micro son 100 dólares
+[00:15:48] en mini serían 1000 dólares
+[00:15:50] eso
+[00:15:51] si fuera 3 contratos serían 3000
+[00:15:54] el target de las 50k
+[00:15:57] conectarle a estos blogs
+[00:16:00] al indicador
+[00:16:00] no, conectarle a estos blogs al indicador no
+[00:16:03] yo dejo mis blogs tranquilos
+[00:16:06] entre
+[00:16:07] dejo mi operación tranquila ahí
+[00:16:09] Y voy observando, no subo mientras lo voy observando, voy observando, me cierra la vela por debajo de la M20, ok, ahí entonces que cierro.
+
+[FIN]

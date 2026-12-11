@@ -1,5 +1,53 @@
 {
-  "enabledPlugins": {},
-  "extraKnownMarketplaces": {},
-  "mcpServers": {}
+  "enabledPlugins": {
+    "caveman@caveman": true,
+    "claude-mem@thedotmack": true,
+    "context7@context7-marketplace": true,
+    "data@knowledge-work-plugins": true,
+    "watch@claude-video": true
+  },
+  "extraKnownMarketplaces": {
+    "caveman": {
+      "source": {
+        "repo": "juliusbrussee/caveman",
+        "source": "github"
+      }
+    },
+    "claude-code-plugins": {
+      "source": {
+        "repo": "anthropics/claude-code",
+        "source": "github"
+      }
+    },
+    "claude-video": {
+      "source": {
+        "repo": "bradautomates/claude-video",
+        "source": "github"
+      }
+    },
+    "context7-marketplace": {
+      "source": {
+        "repo": "upstash/context7",
+        "source": "github"
+      }
+    },
+    "knowledge-work-plugins": {
+      "source": {
+        "repo": "anthropics/knowledge-work-plugins",
+        "source": "github"
+      }
+    },
+    "thedotmack": {
+      "source": {
+        "repo": "thedotmack/claude-mem",
+        "source": "github"
+      }
+    }
+  },
+  "mcpServers": {
+    "ninja-trader": {
+      "type": "http",
+      "url": "https://mcp-demo.tradovateapi.com/mcp"
+    }
+  }
 }

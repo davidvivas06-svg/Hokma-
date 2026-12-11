@@ -1,0 +1,443 @@
+# CLASE 22 YOSE
+# archivo: CLASE 22 YOSE .mp4
+# duracion: 00:19:00
+
+[00:00:00] Lo que viene ahora, no lo repito tanto, porque la gente hace unos mangús, entonces tengo que ser claro.
+[00:00:06] Todo lo que viene ahora ya no es del segundo vuelo.
+[00:00:11] Ahora vamos a estar conociendo otras ventajas estadísticas.
+[00:00:15] Vamos a estar conociendo la ventaja estadística que se llama el contratendencia.
+[00:00:23] Ventaja estadística de contratendencia.
+[00:00:26] Así que hace una anotación, ese ventaja estadística de contratendencia.
+[00:00:32] Ventaja estadística de contratendencia.
+[00:00:37] Y vamos a estar conociendo la ventaja estadística de los cinco parámetros.
+[00:00:43] Son dos entradas diferentes, son dos entradas diferentes,
+[00:00:49] que luego hablamos de que se pueden complementar, sí se pueden complementar.
+[00:00:52] entonces, para estas dos entradas
+[00:00:55] si vamos a usar el gráfico
+[00:00:57] de los minutos, yo sé pero no
+[00:01:01] dijimos 120, 120
+[00:01:03] pertenece a la
+[00:01:05] entrada del segundo golpe
+[00:01:08] ya no estoy
+[00:01:09] hablando del segundo golpe, vuelvo y lo repito
+[00:01:12] por si están bebiendo café
+[00:01:13] por si se pararon de la computadora
+[00:01:16] por si no están ahí
+[00:01:17] ya estamos en
+[00:01:19] otra entrada, ok
+[00:01:21] en otro timing, se puede decir
+[00:01:23] Este es un timing diferente.
+[00:01:26] Ok.
+[00:01:27] En este caso, tenemos dos entradas.
+[00:01:30] El contra tendencia y el de los cinco, la entrada de los cinco parámetros.
+[00:01:35] Pero antes de yo hablar de esta entrada, tengo que hablar de contexto.
+[00:01:40] Ok.
+[00:01:41] Todo esto que voy a explicar ahora, todo lo que voy a explicar ahora,
+[00:01:46] pertenece al gráfico para ver el contexto en el gráfico de dos minutos.
+[00:01:52] Ok.
+[00:01:53] para ver el contexto en el gráfico
+[00:01:56] de dos minutos
+[00:01:57] vamos a aprender a ver
+[00:02:00] el institucional en un gráfico
+[00:02:02] también de dos minutos
+[00:02:03] ok, entonces
+[00:02:05] entonces, yo no puedo hablarte
+[00:02:13] de entradas sin primero hablarte de contexto
+[00:02:16] no puedo hablarte de entradas
+[00:02:17] vamos a hablar de contexto
+[00:02:20] en el gráfico de dos minutos
+[00:02:23] Vamos a aprender a detectar el institucional en el gráfico de los minutos
+[00:02:26] ¿Ok?
+[00:02:28] Que en vez de en las zonas de sobrecumplir y sobreventar
+[00:02:31] Nos marcan donde están
+[00:02:32] Sí, pero vamos a aprender a verlo con el gráfico de los minutos también
+[00:02:35] Entonces lo primero que vamos a aprender es
+[00:02:37] Un ciclo institucional alcista
+[00:02:39] Gráfica de los minutos
+[00:02:42] Ciclo institucional alcista
+[00:02:44] Vamos a ver acá
+[00:02:47] Ciclo institucional alcista
+[00:02:49] Lo vamos a explicar ahora
+[00:02:50] Y para ayudarle a entender
+[00:02:51] Cómo piensan esta gente
+[00:02:53] Cómo trabajan esta gente
+[00:02:54] Olvídate de tu cuenta
+[00:02:57] De 200 dólares
+[00:02:59] Ahora te necesito pensando
+[00:03:02] En que tú eres
+[00:03:03] Ese tipo que tiene
+[00:03:04] Que tiene que meter 10.000 contratos
+[00:03:07] Cómo lo hace
+[00:03:08] Cómo lo hace el que tiene ese
+[00:03:10] El que tiene que hacer ese trabajo
+[00:03:12] Porque tiene que meter tantas posiciones
+[00:03:15] Entonces, la agenda de este trader
+[00:03:17] La agenda que ha traído
+[00:03:23] Es entrar
+[00:03:25] 10.000 contratos
+[00:03:27] Él tiene que comprar 10.000 contratos
+[00:03:30] A uno
+[00:03:32] A dos
+[00:03:33] Máximo entre uno y dos
+[00:03:36] Este es el precio
+[00:03:38] Uno, dos, tres, cuatro
+[00:03:39] Cinco
+[00:03:41] Seis, siete
+[00:03:43] Ocho, nueve
+[00:03:46] Diez
+[00:03:47] él tiene que comprar
+[00:03:50] ¿cuántos? 10.000 contratos
+[00:03:52] recuerda que su problema
+[00:03:54] no es dinero, o sea no es
+[00:03:56] falta de dinero
+[00:03:57] el problema que él tiene
+[00:04:00] es que tiene demasiado dinero
+[00:04:02] el precio ahora mismo
+[00:04:04] está entre 5 y 4
+[00:04:06] un ejemplo, entre 5 y 4
+[00:04:08] entonces él tiene el siguiente problema
+[00:04:10] aquí presten atención
+[00:04:12] presten mucha atención
+[00:04:14] porque aun tú no uses
+[00:04:16] estas entradas te va a servir para entender
+[00:04:18] al institucional
+[00:04:19] la mayoría de la gente está volviéndose loco por entradas
+[00:04:22] no tienes que volverte loco por entradas
+[00:04:24] lo que tienes que entender es un gráfico
+[00:04:26] poder ver un gráfico
+[00:04:28] ver el contenido y decir ¿qué está haciendo el profesional?
+[00:04:30] ah bueno, parece que el profesional está haciendo tal cosa
+[00:04:32] parece que el profesional está haciendo
+[00:04:34] lo otro, y después que tienes eso
+[00:04:36] claro, entonces
+[00:04:38] puedes buscar una entrada
+[00:04:39] o sea al revés, la gente quiere ¿dónde está la entrada?
+[00:04:42] ¿cuál es el truquito? no, no funciona así
+[00:04:44] entonces él tiene 10.000 contratos
+[00:04:46] que entrar y el precio no está en la zona que él quiere. Entonces él tiene dos problemas.
+[00:04:53] Número uno, el precio no está en la zona que él quiere. Número dos, si él mete 10.000
+[00:04:58] contratos acá y aquí no hay 10.000 contratos, vamos a suponer que aquí hay 4, que aquí
+[00:05:03] hay 10, que aquí hay 100, que aquí hay 200. ¿Qué va a pasar? Si él mete 10.000 contratos
+[00:05:09] ahí, el precio se va a disparar. Su misma orden sube el precio. Ese es el problema
+[00:05:15] tu y yo llegamos y podemos meter una orden
+[00:05:18] a la hora que queramos
+[00:05:19] ellos no
+[00:05:22] ellos no pueden llegar y comprar donde quiera
+[00:05:24] esa es la debilidad que ellos tienen
+[00:05:26] ellos no pueden entrar donde ellos le den
+[00:05:28] o sea, ellos tienen que hacer un trabajo previo
+[00:05:31] por eso estoy tratando
+[00:05:33] de sacarlos de esa mente
+[00:05:34] nomás tengo de un mil dólares, yo entiendo
+[00:05:36] tu realidad, pero si tú quieres entender el mercado
+[00:05:38] vas a tener que sacar tu mente
+[00:05:39] de esa realidad escasa
+[00:05:41] la bolsa, donde está el dinero del mundo
+[00:05:45] el dinero del mundo
+[00:05:47] yo sé, tú preocupado por
+[00:05:49] algún 200 dólares, sí, pero cuando
+[00:05:51] vienes al mercado tienes que entender que
+[00:05:53] quienes están moviendo este mercado no tienen
+[00:05:55] las deudas que tú tienes
+[00:05:56] no tienen los compromisos, no tienen las presiones que tú tienes
+[00:06:00] ellos están en otro mundo, eso es otro mundo
+[00:06:02] otro nivel, otra área
+[00:06:03] y para tú poder entender ese nivel
+[00:06:05] tienes que sacar tu mente un poco de la escasez
+[00:06:08] para poder entender lo que
+[00:06:09] él trabaja, entonces, él tiene tanto
+[00:06:11] dinero que él solo puede mover el mercado
+[00:06:13] y él no quiere eso
+[00:06:14] Eso es lo que menos él quiere
+[00:06:16] Que cuando él entre
+[00:06:18] Se note tanto que sube el precio
+[00:06:20] Entonces, ¿qué es lo que hace?
+[00:06:23] Motiva en el precio
+[00:06:24] A ir hacia abajo
+[00:06:25] Él mismo, vamos a suponer
+[00:06:28] Que mete 500 mil dólares acá
+[00:06:30] Motiva al mercado
+[00:06:33] A ir en la dirección opuesta
+[00:06:35] A que baje el mercado
+[00:06:36] Desde que viene una vela roja
+[00:06:38] ¿Qué hace todo el mundo?
+[00:06:39] A vender
+[00:06:39] Pam, pam, pam
+[00:06:40] De que la mayoría de las personas
+[00:06:43] ven una vela roja grande, ¿qué hace todo el mundo?
+[00:06:46] comienza a vender
+[00:06:46] y mientras van vendiendo
+[00:06:50] el mío provoca que el mercado caiga
+[00:06:51] y ubica sus órdenes por acá
+[00:06:53] el mercado
+[00:06:57] se está acercando, viene cayendo, viene cayendo
+[00:06:59] ¿qué está haciendo la gente?
+[00:07:02] cuando las personas
+[00:07:03] se están vendiendo, ¿qué órdenes
+[00:07:06] van dejando arriba? ¿quién me dice?
+[00:07:07] ejemplo, si yo vendo
+[00:07:09] aquí, ¿qué orden dejo acá?
+[00:07:16] un stop, ok, pero
+[00:07:17] el stop de alguien que está vendiendo
+[00:07:19] es una orden de que perfecto es una orden de compra exactamente el mercado va a llenar va
+[00:07:30] dejando órdenes de compra se llama liquidez y liquidez porque muchas veces el mercado nos
+[00:07:37] sube porque profesional inyecta mucho dinero a veces sencillamente él se posiciona y es la
+[00:07:43] liquidez del mercado que genera que la zona se dispara hacia arriba nosotros somos de compras
+[00:07:49] el mercado ahora está llegando al precio que él quiere van pero él no entra a los 10.000
+[00:07:56] contratos ahí porque pasa si él entra los 10.000 contratos ahí el mercado va a acelerarse más la
+[00:08:04] liquidez que tiene acá se va a disparar todo eso y él no le va a dar chance de meter sus 10.000
+[00:08:12] contratos quizás logren tras 2000 se llena 2000 lo que hace el precio que va buscando por ejemplo
+[00:08:19] Si él le mete una orden de 4.000 contratos al precio 1
+[00:08:22] Y en el precio 1 no hay 4.000 contratos
+[00:08:24] ¿Qué hace el mercado?
+[00:08:25] El mercado busca llenar esa orden
+[00:08:28] Y va a buscar llenar todas las órdenes que están hacia arriba
+[00:08:30] Vamos a suponer que aquí completó 50
+[00:08:32] Aquí completó 50 más o 100
+[00:08:34] Aquí completó 100, ya tiene 200
+[00:08:36] Pero él quiere 1.000
+[00:08:38] Entonces el mercado va a seguir buscando hasta que complete
+[00:08:41] Tú y yo metemos una orden al mercado como si nada
+[00:08:45] Ellos no pueden
+[00:08:46] Porque el mercado
+[00:08:48] O sea, si él mete 10.000 contratos acá, una pequeña parte de las posiciones se va a llenar aquí y vamos a suponer que se le llenen 3.000 contratos en estas zonas. Pero los otros 7.000 contratos se le van a llenar por acá y él no quiere ese precio. Ese precio es malo para él, él no quiere ese precio.
+[00:09:07] entonces como lo va haciendo
+[00:09:10] va metiendo pequeños bloques
+[00:09:12] 2000 dólares
+[00:09:13] digo perdón 2000 contratos
+[00:09:15] voy a poner un ejemplo
+[00:09:17] no es que tiene que ser necesariamente así
+[00:09:19] 2000 contratos
+[00:09:24] que estaba aquí esperando
+[00:09:25] gráfica de 2 minutos
+[00:09:27] pam, el mercado salta
+[00:09:29] salta algunos stop loss
+[00:09:31] vuelve el mercado y baja
+[00:09:33] 2000 contratos más
+[00:09:36] pam
+[00:09:37] el mercado sube
+[00:09:38] muchas veces rompe esta zona de acá están estos blogs vuelve y cae dos mil más tan 246 ya lleva
+[00:09:49] seis está haciendo un proceso haga que esto se toma tiempo y ese proceso que está haciendo hay
+[00:09:55] mucho ya lo algunos de ustedes ya lo conocerán y es lo que yo le llamo el año del mercado el
+[00:10:00] audio del mercado esto que está haciendo aquí es un proceso de acumulación bueno aquí acumulación
+[00:10:05] Soy la IOU del mercado. Está acumulando. ¿Qué viene siendo la acumulación? Es el proceso en que el institucional introduce sus órdenes de compra sin mover el mercado en su contra.
+[00:10:32] eso es el proceso de acumulación
+[00:10:35] está tomando
+[00:10:38] órdenes parcial
+[00:10:39] por parte, se toma su tiempo
+[00:10:41] por eso son los rangos
+[00:10:43] va acumulando
+[00:10:45] luego el mercado
+[00:10:48] puede ser que rompa
+[00:10:49] muchos creen que ya vino la tendencia
+[00:10:51] muchos creen que ya hay que nombrar
+[00:10:53] entonces aquí él hace un movimiento muy típico
+[00:10:55] que confunde a muchos, que es la finta
+[00:10:58] wow
+[00:10:59] movimiento rápido
+[00:11:02] que viene casi al centro de la zona
+[00:11:04] estopea a muchos
+[00:11:06] que estaban en compra
+[00:11:07] y que se vean detectar el movimiento
+[00:11:10] y entonces aquí
+[00:11:12] teníamos 2, 4, 6
+[00:11:14] le faltan
+[00:11:15] 2, 4, 6, le faltan 4
+[00:11:18] para completar los 10
+[00:11:19] ¡BAM!
+[00:11:22] ya si tenemos 10
+[00:11:23] cuando él termina su trabajo
+[00:11:26] es que inicia
+[00:11:27] la tendencia, esto no era una tendencia
+[00:11:30] esto era un movimiento seductor
+[00:11:33] ¿no?
+[00:11:35] es un movimiento que inspira al mercado
+[00:11:37] inspira al público a ir en la dirección
+[00:11:39] opuesta
+[00:11:40] Whitehall habla de eso, pero yo lo trato de hacer más simple
+[00:11:43] Whitehall le pone mucha vaina, hay que sprint
+[00:11:45] qué sé yo qué, yo lo simplifico
+[00:11:47] si ustedes van a notar, todo lo que yo voy enseñando
+[00:11:49] es la estrategia que yo voy usando
+[00:11:51] son estrategias simples
+[00:11:53] mientras más disparate tú le agregas las cosas
+[00:11:55] más te lo complica a tú mismo
+[00:11:56] entonces
+[00:11:58] acumulación, acumular
+[00:12:00] comienza lo que es el primer impulso
+[00:12:03] o sea
+[00:12:05] una cosa es
+[00:12:07] una vela roja, otra cosa es
+[00:12:09] un impulso retroceso
+[00:12:11] este movimiento sector que motiva al público
+[00:12:13] a ir en la dirección equivocada
+[00:12:15] eso lo han visto mucho en la apertura
+[00:12:16] el Nasdaq hace esto a cada rato
+[00:12:19] Russell, todos los futuros asesinos a cada rato
+[00:12:20] bajar
+[00:12:21] retomar y de las 11 en adelante
+[00:12:25] comenzar a subir
+[00:12:26] muchos inocentes
+[00:12:27] Entonces, tenemos primer impulso, luego el mercado descansa, segundo impulso, descansa, tercer impulso.
+[00:12:42] Impulso 1, impulso 2, impulso 3. Esto es lo que es la real tendencia.
+[00:12:50] Esto que está acá es lo que es la real tendencia. Esto no fue una tendencia.
+[00:12:55] esta es la real tendencia
+[00:12:58] entonces
+[00:13:00] dentro
+[00:13:01] de la tendencia original
+[00:13:04] la mayoría de las tendencias
+[00:13:06] tienden a tener un promedio de 3
+[00:13:08] impulsos, pueden llegar a tener más
+[00:13:10] pero un promedio
+[00:13:12] de 3 impulsos
+[00:13:14] y esto es clave para conocer
+[00:13:16] donde es nuestra entrada
+[00:13:17] dando el contexto antes de darte la entrada
+[00:13:19] primero impulso, segundo y tercero
+[00:13:22] la mayoría de las tendencias también
+[00:13:23] estadísticamente
+[00:13:24] duran dos horas
+[00:13:27] duran más, duran menos
+[00:13:29] por eso me encanta el gráfico de 120
+[00:13:33] la mayoría de las tendencias
+[00:13:35] tienden a durar dos horas
+[00:13:37] muchas de las tendencias
+[00:13:39] tienden a durar dos horas, puede durar más, cinco, siete
+[00:13:41] pero en promedio
+[00:13:42] esto es probabilidad, esto no es una ciencia perfecta
+[00:13:45] ¿no? bien
+[00:13:47] que muchas veces
+[00:13:49] hace la sensación aquí, cuando ya le toca
+[00:13:51] acelera el mercado
+[00:13:53] por eso
+[00:13:55] es que yo les hablo mucho a ustedes
+[00:13:57] de que una entrada
+[00:13:59] igual que onda elio
+[00:14:01] no, esto no es onda elio
+[00:14:02] y una entrada
+[00:14:04] no es nada
+[00:14:07] es más, una entrada es una trampa
+[00:14:09] escúchame bien
+[00:14:10] una entrada es una trampa
+[00:14:13] si no entiendes el contexto
+[00:14:16] porque eso es lo que
+[00:14:17] motiva al público a ir hacia arriba
+[00:14:20] pero cuál es la diferencia
+[00:14:23] entre una vela verde grande
+[00:14:25] aquí y una vela verde
+[00:14:27] grande aquí
+[00:14:28] hay una enorme diferencia
+[00:14:31] es la misma vela, estamos hablando de dos
+[00:14:33] minutos, es la misma
+[00:14:35] ¿qué es lo que es manipulación? yo sé, manipulación
+[00:14:37] es cuando el ciudadano te manda una vela
+[00:14:39] verde grande aquí, no
+[00:14:41] compraste aquí porque tenías miedo
+[00:14:42] no compraste aquí porque no estabas seguro
+[00:14:45] te querías, ibas a comprar acá
+[00:14:47] y se te fue, ah bueno, aquí sí voy a
+[00:14:49] comprar, porque ya el magni está
+[00:14:51] hacia arriba, porque ya las demás están
+[00:14:53] hacia arriba, ahora aquí
+[00:14:55] sí voy a comprar, bien
+[00:14:56] bien
+[00:14:58] allá al final vas a comprar, y ahí es donde te agarran
+[00:15:01] guáquete
+[00:15:02] ¿por qué? porque esto es motivando al público
+[00:15:05] a comprar, cuando
+[00:15:07] él va a comenzar a liquidar sus
+[00:15:09] posiciones
+[00:15:09] él necesita
+[00:15:12] que el público esté de aquel lado para sostener
+[00:15:15] las posiciones, así como él entró
+[00:15:17] él necesita
+[00:15:18] soltar culpados, o sea, aquí es donde
+[00:15:20] comienza a liquidar. Fíjate cómo acumuló
+[00:15:22] en esta zona de precios de 1
+[00:15:24] para soltar allá arriba.
+[00:15:26] Entonces, cuando tuvo una aceleración
+[00:15:28] al final de una tendencia, esto que te acabo
+[00:15:30] de decir es cómo tú medir una tendencia.
+[00:15:32] ¿Cómo puedo medir la fiesta?
+[00:15:34] Yo si llegué a un mercado,
+[00:15:35] ¿cómo puedo saber
+[00:15:38] si me queda tiempo? Bueno, si ya tiene más de
+[00:15:40] 3 minutos, la tendencia ya ha salido, ya está llegando
+[00:15:42] tarde. Pero tienen que verlo
+[00:15:44] esto como si fuera el precio del iPhone.
+[00:15:47] Este iPhone a 900
+[00:15:48] dólares, este
+[00:15:50] el iphone a mil dólares y estallar a 1.900 yo soy proceso está claro para comprar una
+[00:16:01] con 5 eso es lo que tú haces cuando tú vas a comprar en un mercado que ya tiene maestra impulso
+[00:16:08] porque está subiendo mucho si tú eres el tonto que va a comparar ya última hora pero si yo digo
+[00:16:12] o llegamos temprano la fiesta o no llegamos en este caso dejarlo ir entonces porque estoy
+[00:16:20] explicando eso. Así que
+[00:16:22] es una cifra. Movimiento selector,
+[00:16:24] fase de acumulación y tendencia.
+[00:16:27] Porque en las
+[00:16:28] entradas que vamos a manejar,
+[00:16:31] todavía no he dado los
+[00:16:32] parámetros, pero para que vayan viendo
+[00:16:33] dónde va ubicada la entrada,
+[00:16:36] vamos a enseñar el
+[00:16:37] contratendencia, que es entrar aquí
+[00:16:40] en esta zona.
+[00:16:42] Contratendencia, por aquí va a ser el contratendencia.
+[00:16:45] Y las entradas
+[00:16:46] de los cinco parámetros, va a ser
+[00:16:47] por aquí, puede ser por esta zona, 5 parámetros, puede ser por esta zona, 5 parámetros y puede
+[00:16:56] ser por esta zona, 5 parámetros. Esa entrada se repite varias veces. Esta es la entrada
+[00:17:02] que usamos para promediar, pero ahora no le estoy dando los parámetros, solamente le
+[00:17:07] estoy marcando el contexto. El contexto. Desde cuando empiezo a calcular el tiempo
+[00:17:16] de la tendencia, de la apertura americana
+[00:17:18] o de la apertura asiática, ninguno de los dos
+[00:17:19] olvídense
+[00:17:22] de excepciones, esto puede suceder
+[00:17:24] en la sesión asiática
+[00:17:26] esto puede suceder en la sesión europea
+[00:17:27] y esto puede suceder en la americana
+[00:17:28] todo eso, o todo eso te lo puede hacer
+[00:17:31] solamente en la sesión americana, o sea no piensa
+[00:17:33] en sesiones ahora mismo, piensa en
+[00:17:35] contexto, el mercado entero es tu contexto
+[00:17:37] no importa la hora, el mercado entero
+[00:17:39] es tu contexto, ahora bien
+[00:17:41] la tendencia la comenzamos a medir a partir
+[00:17:43] de aquí, o sea a partir del golpe
+[00:17:46] que saca el mercado
+[00:17:47] de la fase de acumulación.
+[00:17:49] A partir de aquí que se comienza a contar.
+[00:17:51] O sea, el último golpe, pum,
+[00:17:53] que recibió el mercado
+[00:17:54] para entonces, a partir de aquí
+[00:17:58] es que comenzamos a medir
+[00:17:59] la tendencia.
+[00:18:01] ¿No? Entonces,
+[00:18:03] eso es importante, lo pueden dibujar,
+[00:18:05] la fase de acumulación, para que tengan
+[00:18:07] una idea de dónde va la entrada
+[00:18:09] contra tendencia. Va aquí al inicio
+[00:18:11] del movimiento. Los cinco parámetros
+[00:18:13] a medida que el trade se va desarrollando.
+[00:18:15] ¿Ok?
+[00:18:16] entonces, esto es sumamente
+[00:18:18] interesante porque te ayuda a pensar
+[00:18:20] como piensa el institucional
+[00:18:21] a pensar como
+[00:18:24] él piensa, él tiene muchas órdenes
+[00:18:26] y no puede llegar seguido
+[00:18:28] a comprar o a vender
+[00:18:30] entonces
+[00:18:31] es decir, yo no quiero comprar
+[00:18:35] yo sé cómo identifico con medios institucionales que están a la venta
+[00:18:38] es decir, uno quiere comprar, otro quiere vender
+[00:18:40] en este caso
+[00:18:43] lo que tienes que enfocarte, por ejemplo
+[00:18:45] ya que yo mencioné
+[00:18:47] es el contexto que está dando el mercado
+[00:18:49] porque si
+[00:18:52] si hay uno o dos
+[00:18:54] por lo general
+[00:18:55] lo que ellos hacen es que trabajan en equipo
+
+[FIN]

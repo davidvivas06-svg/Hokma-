@@ -1,0 +1,379 @@
+# CLASE 14 YOSE
+# archivo: CLASE 14 YOSE primera Entrada Doble Golpe  .mp4
+# duracion: 00:16:54
+
+[00:00:00] En este caso, podemos usar combinaciones de 2.40 y 1.20.
+[00:00:09] Esas son las temporadas que me gustan, especialmente 1.20.
+[00:00:17] Yo sé, esta temporada es grande, ok, podemos, ya una temporada menor sería 60 minutos y 30 minutos.
+[00:00:29] Si quieres menor, ya sería 30 minutos y 15 minutos.
+[00:00:33] ¿Cuál es el conjunto de temporalidades que yo recomiendo?
+[00:00:41] Estas dos
+[00:00:41] 240 y 120
+[00:00:44] Eso ya es menor
+[00:00:47] ¿Por qué recomiendo esto?
+[00:00:49] Mientras más grandes son las temporalidades
+[00:00:52] Mejor es la probabilidad
+[00:00:54] Vamos a ponerlo de la siguiente manera
+[00:00:56] Tenemos probabilidad
+[00:01:00] Y tenemos la frecuencia
+[00:01:03] Es decir, cantidad de trades
+[00:01:04] ¿Qué tantas oportunidades aparecen?
+[00:01:07] Entonces, mientras más grande
+[00:01:09] el trato de probabilidad, mejor es la probabilidad.
+[00:01:11] Pero menor frecuencia
+[00:01:13] hay. O sea, hay menos trades
+[00:01:15] en estas zonas.
+[00:01:17] Cuando vamos bajando,
+[00:01:19] es menos la probabilidad,
+[00:01:21] pero mayor la frecuencia.
+[00:01:24] Igual aquí, mucho menos
+[00:01:25] la probabilidad,
+[00:01:27] pero mayor la frecuencia.
+[00:01:29] ¿Qué tantas oportunidades aparecen?
+[00:01:31] Van a aparecer mucho más
+[00:01:33] oportunidades. Es decir,
+[00:01:37] aquí cada uno tiene que elegir con lo que se sienta más
+[00:01:38] cómodo, en esa parte soy flexible.
+[00:01:41] Yo voy a hablarles
+[00:01:43] de con
+[00:01:45] la que yo me siento cómodo, la que
+[00:01:47] a mí me gusta.
+[00:01:49] Cuando hablas de frecuencia, ¿a qué te refieres? La cantidad
+[00:01:51] de veces que aparece una oportunidad.
+[00:01:53] O sea, ¿qué tantas veces
+[00:01:54] en una semana, por ejemplo? En una semana
+[00:01:56] posiblemente, aquí tengas
+[00:01:58] dos entradas.
+[00:02:01] Pero aquí posiblemente tengas
+[00:02:02] seis
+[00:02:04] entradas, para que posiblemente tengas
+[00:02:07] 8 entradas
+[00:02:08] entonces mientras más
+[00:02:11] baja la temporalidad, más oportunidades
+[00:02:13] aparecen, pero de
+[00:02:15] menor probabilidad, a mí no me
+[00:02:17] gusta operar disparadas, o sea a mí no
+[00:02:19] me gusta operar
+[00:02:20] yo cuando voy a entrar, es cuando voy a
+[00:02:23] entrar, pues bueno acá
+[00:02:24] voy a usar el ejemplo
+[00:02:26] con 240 y 120
+[00:02:29] ok
+[00:02:30] entonces una vez
+[00:02:32] Ya tengo clara la dirección
+[00:02:35] Que son los toros
+[00:02:36] Tercero
+[00:02:38] Segundo
+[00:02:41] La localización
+[00:02:42] Entonces voy a mi temporada 2.40
+[00:02:45] 120 a buscar
+[00:02:46] Un segundo golpe
+[00:02:48] Entonces voy a la temporada
+[00:02:53] 2.40 y 120 a buscar un segundo golpe
+[00:02:55] Tienen esto en la
+[00:02:57] Ya está perdiendo
+[00:02:59] Para cuando
+[00:03:02] Temporadas preferibles
+[00:03:05] se puede hacer en realidad, sí, se puede hacer en realidad, ok, vamos a borrar, en este caso tengo mi gráfica diaria, gráfico diario, y vamos a duplicar y new windows, duplicando, y ahora voy a poner mi temporalidad de 120, listo, gráfico diario y mi temporalidad de 120, entonces,
+[00:03:56] donde hubiera que sería un segundo golpe y aquí vamos a hablar de la estadística de entrada
+[00:04:03] acá fíjense que en este caso el mercado tiene sale el segundo vamos a definir bien el segundo
+[00:04:15] golpe el segundo golpe es cuando el mercado regresa retestea una zona de demanda cuando
+[00:04:25] el mercado regresa por segunda vez a una zona de 120. Es decir, ahora mismo si se fijan
+[00:04:32] el indicador nos está diciendo que esta zona es... ¿Por qué hay zonas que son verde
+[00:04:38] oscura, verde oscura, verde clara? Las verdes oscuras son las zonas que el mercado no las
+[00:04:46] ha repesteado. Mira, ahora mismo cambió de color esa zona. ¿Por qué? Porque el mercado
+[00:04:51] la acaba de chocar.
+[00:04:53] Esta zona era oscura,
+[00:04:56] verde oscuro, y cuando vino
+[00:04:57] este movimiento acá,
+[00:04:59] cambió de colores.
+[00:05:02] Si hubiésemos estado
+[00:05:03] en un mercado bajista,
+[00:05:05] ahí hubiera sido la entrada y de todos los aquí.
+[00:05:09] Pero vamos a ir
+[00:05:09] el ejemplo de
+[00:05:10] este ejemplo acá.
+[00:05:14] Tu trabajo no es detectar
+[00:05:15] la zona antes de que la marques.
+[00:05:17] No, tranquilo, te la vas a marcar.
+[00:05:21] Entonces,
+[00:05:21] La idea es así. Pongo mi entrada, file limit, y estos los aquí.
+[00:05:30] ¿Cuánto estoy arriesgando ahí?
+[00:05:32] Estamos arriesgando 1,800 por buscar el 2A1.
+[00:05:39] ¿Cuál es el detalle más brutal de esta operación?
+[00:05:44] El detalle más brutal de esta entrada es que cuando funciona,
+[00:05:49] oigan bien lo que les voy a decir ahora,
+[00:05:51] cuando funciona
+[00:05:53] mínimo
+[00:05:56] mínimo les va a dar
+[00:05:58] un 2 a 1
+[00:05:59] mínimo
+[00:06:02] ok, no estoy diciendo
+[00:06:05] no, no estoy diciendo máximo
+[00:06:07] cuando esta entrada funciona
+[00:06:09] mínimo
+[00:06:11] te va a dar un 2 a 1
+[00:06:13] yo he visto esta entrada dar 8 a 1
+[00:06:15] 5 a 1, 13 a 1
+[00:06:18] ok
+[00:06:19] en este caso
+[00:06:21] estamos pensando en la compra
+[00:06:22] Entraba aquí y el StoreLoss bajó
+[00:06:25] En este caso, 1865
+[00:06:27] Bueno, si es micro, sería 180 dólares
+[00:06:29] El StoreLoss
+[00:06:31] ¿Dónde va?
+[00:06:33] Entonces, hay dos formas de entrar
+[00:06:35] Forma 1
+[00:06:38] Que es la que a mí me gusta usar
+[00:06:40] Poner la orden y listo
+[00:06:42] Y psicológicamente
+[00:06:44] Uff, esto le va a costar psicológicamente
+[00:06:47] Tu ver un mercado
+[00:06:48] Que viene cayendo en picada
+[00:06:50] Cuando la mayoría de los cursos
+[00:06:52] de trade y te dicen, aquí lo que tú tienes que estar
+[00:06:54] haciendo es vendiendo.
+[00:06:56] Te va a costar comprar.
+[00:06:58] Te va a costar comprar.
+[00:07:01] Porque la mayoría de los cursos te dicen
+[00:07:02] que tienen que esperar una confirmación
+[00:07:04] al carajo la confirmación.
+[00:07:07] Bueno, al menos yo.
+[00:07:09] Estoy seguro
+[00:07:10] de que tengo mi contexto claro, tengo la dirección
+[00:07:12] clara, tengo la dirección clara. Lo que voy a poner
+[00:07:14] es la orden y listo.
+[00:07:16] Yo si no te da miedo que te estropee.
+[00:07:17] ¿Y qué es un trade
+[00:07:19] entre los próximos 20?
+[00:07:20] eso se llama mentalidad probabilística
+[00:07:22] si la entrada me da un 2 a 1
+[00:07:25] ¿qué quiere decir eso?
+[00:07:27] que yo puedo tener el 50%
+[00:07:29] de las operaciones negativas
+[00:07:31] y aún así salen positivos
+[00:07:32] con esta entrada
+[00:07:34] con un 40% que usted logre tener positivo
+[00:07:38] aún con un 40%
+[00:07:41] que logre tener positivo
+[00:07:42] vas a tener dinero
+[00:07:44] o sea, tener la razón o no
+[00:07:47] tener razón te debe dar igual
+[00:07:49] te debe dar igual
+[00:07:52] por eso no es lo importante aquí, tienes razón
+[00:07:53] lo importante es que tú explotes
+[00:07:56] sistemáticamente la ventaja estadística
+[00:07:57] porque se va a expresar, y ojo
+[00:07:59] que esta entrada, el segundo golpe
+[00:08:01] cuando estás bien ubicado
+[00:08:03] de acuerdo
+[00:08:05] de acuerdo a quien manda
+[00:08:07] tiene una efectividad de un 70%
+[00:08:09] si estás bien
+[00:08:11] de acuerdo a quien manda
+[00:08:13] la entrada es de una probabilidad altísima
+[00:08:15] y mínimo, te estoy diciendo
+[00:08:17] mínimo te da un 2 a 1
+[00:08:19] miren, el pasado
+[00:08:21] mañana yo voy a enseñar esta entrada, pero esta
+[00:08:23] entrada que le estoy enseñando hoy, el que logre
+[00:08:25] dominar esta entrada que estoy enseñando
+[00:08:27] hoy, no va a necesitar ninguna otra
+[00:08:29] entrada más, y él la logra dominar
+[00:08:31] porque se ve simple, pero no es
+[00:08:33] tan simple
+[00:08:34] psicológicamente esto te genera un shock
+[00:08:37] que mientras el mercado viene
+[00:08:39] cayendo, si nos vamos a una gráfica
+[00:08:41] de 2 minutos, eso es una super caída
+[00:08:43] que hay ahí, eso es una
+[00:08:45] mera de 2 horas, es un mercado
+[00:08:47] lleva 4 horas cayendo
+[00:08:48] el mercado cayendo
+[00:08:51] y tú di que con una orden de compra
+[00:08:52] psicológicamente te va a costar
+[00:08:55] hacer eso
+[00:08:56] te va a costar hacer eso, mentalmente
+[00:09:00] te va a costar
+[00:09:02] son 120 ticks a 2 horas
+[00:09:04] o sea, el numerito que te pone al final
+[00:09:07] este numerito que está acá
+[00:09:08] no, perdón, 380, esa es la cantidad de ticks
+[00:09:10] de la zona
+[00:09:11] te va a costar
+[00:09:14] meter esa operación
+[00:09:16] entonces hay dos formas
+[00:09:18] Pones la orden en estos dos enlaces y crees en tu rato, crees en tu probabilidad.
+[00:09:26] Mañana, en la última clase yo voy a hablar de lo que es la mentalidad probabilística.
+[00:09:31] ¿Cómo podemos meter una operación ahí sin miedo?
+[00:09:34] ¿Por qué yo opero sin miedo? ¿Qué tienen los tres que operan sin miedo?
+[00:09:37] Porque ahora estamos aprendiendo la ventaja estadística.
+[00:09:39] Luego vamos a aprender cuál es la mentalidad que hay que tener para ejecutar la ventaja estadística.
+[00:09:45] entonces
+[00:09:46] tienes que poner la orden donde dice el plan
+[00:09:49] que va, boom, metes la orden aquí
+[00:09:51] esa es una forma, pones tu orden
+[00:09:53] y listo, señores yo confío
+[00:09:55] tanto en esta ventaja estadística
+[00:09:56] que yo he hecho eso de noche
+[00:09:58] por ejemplo el mercado está por aquí, yo dejo mi orden
+[00:10:01] ahí, esto lo hago acá abajo
+[00:10:03] y me voy a dormir
+[00:10:06] y ha pasado que yo he llegado a las
+[00:10:09] no sé, muchas veces han visto que cuando ya
+[00:10:11] llega la hora el mercado ya está impulsionado
+[00:10:13] en el caso de Dios, en la noche
+[00:10:14] lo ha llenado, cuando viene a llegar la apertura
+[00:10:18] yo estoy aquí, está la apertura muchas veces
+[00:10:19] mira, bueno, de hecho, es por la mañana, es por la apertura
+[00:10:22] mira aquí donde el mercado dio
+[00:10:25] el 2 a 1
+[00:10:26] arriesgado, 1.800, 2.000, 3.600
+[00:10:34] nos dio esa entrada
+[00:10:35] esta entrada, si la dominan
+[00:10:38] yo sé que no es fácil
+[00:10:40] se ve sencilla, pero no va a ser
+[00:10:43] sencilla
+[00:10:44] no va a ser sencilla
+[00:10:47] pero el que la logra dominar le aseguro
+[00:10:51] porque esta entrada hoy, escúcheme bien
+[00:10:53] mínimo
+[00:10:55] da un 2 a 1
+[00:10:57] mínimo
+[00:11:00] va a ser un 2 a 1
+[00:11:02] el que va a ser correcto en practicar
+[00:11:05] es entrar el día real, yo prefiero
+[00:11:07] usted tome una cuenta de demo
+[00:11:08] y dura 20 días
+[00:11:11] o 30
+[00:11:13] haciendo ventaja
+[00:11:14] no me gusta tanto hacer backtesting día por día
+[00:11:17] día por día va practicando la entrada
+[00:11:18] porque en el backtesting tú controlas el mercado
+[00:11:20] por favor busque otro ejemplo
+[00:11:22] si vamos a buscar
+[00:11:23] la segunda temporada
+[00:11:24] en este caso 40
+[00:11:25] que hacemos en ella
+[00:11:26] espera
+[00:11:27] vamos a terminar
+[00:11:27] déjame terminar con esto
+[00:11:28] porque yo puedo usar
+[00:11:30] nada más 120
+[00:11:30] yo puedo hacer diario
+[00:11:31] 120
+[00:11:31] y ya
+[00:11:32] voy a usar eso
+[00:11:33] voy a colocar el gráfico diario
+[00:11:34] para ver el contexto de entrada
+[00:11:35] en largo
+[00:11:36] con 3 indicadores
+[00:11:38] voy a indicar
+[00:11:39] que muestra el segundo
+[00:11:40] cual indicador
+[00:11:42] es el que muestra
+[00:11:43] los colores
+[00:11:43] ese es el NK
+[00:11:45] yo lo voy a pasar
+[00:11:47] se lo voy a pasar
+[00:11:48] posiblemente mañana
+[00:11:51] le voy a pasar el indicador
+[00:11:53] como hace para dejar el orden limit
+[00:11:57] y si entra la orden en la noche
+[00:11:59] este es nuestro target
+[00:12:00] tú puedes activar un ATM
+[00:12:03] automáticamente entra y te pone un ATM
+[00:12:05] pero yo por lo general le dejo la orden
+[00:12:07] dejo nuestro load y lo dejo sin target
+[00:12:09] en la noche
+[00:12:11] dice el maestro donde visualizamos el segundo golpe
+[00:12:14] el segundo golpe es
+[00:12:16] cuando el mercado
+[00:12:17] golpea, este es el segundo golpe
+[00:12:20] ahí, cuando el mercado
+[00:12:22] regresa por segunda vez
+[00:12:24] a la zona
+[00:12:26] ahí
+[00:12:29] entonces
+[00:12:33] yo sé la entrada se coloca cuando empieza la zona
+[00:12:36] sí, por favor presten atención porque me están
+[00:12:38] haciendo preguntas que ya
+[00:12:39] las he dicho, se pone
+[00:12:42] la entrada donde comienza la zona, esta es
+[00:12:44] una manera, la sé la opción A
+[00:12:46] y es la que yo uso
+[00:12:47] la opción B
+[00:12:49] la opción B
+[00:12:52] es
+[00:12:54] que usted marca la zona
+[00:12:56] y espera una reacción
+[00:12:58] voy a ir a un gráfico de dos minutos
+[00:13:00] para esperar la reacción
+[00:13:02] esperar que el mercado
+[00:13:04] dé un movimiento, dé un giro
+[00:13:06] hacia arriba, en dos minutos
+[00:13:07] el mercado haga esto, venga cayendo
+[00:13:10] planta, venga una vela roja
+[00:13:13] y venga una vela verde
+[00:13:14] esperar eso
+[00:13:15] vamos, entrar
+[00:13:17] por ejemplo, déjame marcar la zona
+[00:13:21] vamos a marcar la zona
+[00:13:23] y luego eso
+[00:13:25] vamos a ver eso
+[00:13:28] en dos minutos
+[00:13:29] ok
+[00:13:54] vamos a borrar
+[00:14:02] entonces
+[00:14:07] este es el primer golpe
+[00:14:10] que lo crea el institucional
+[00:14:11] donde sería
+[00:14:13] el segundo golpe
+[00:14:15] ahí
+[00:14:15] ese es el segundo golpe
+[00:14:26] Usted puede esperar un giro y haber entrado ahí.
+[00:14:28] El detalle es que ya el stop-loss te va a costar más.
+[00:14:33] Otra forma de poner el stop-loss es entrar acá y poner el stop-loss.
+[00:14:36] A mí no me gusta esa forma.
+[00:14:39] Se arriesga menos, sí se arriesga menos, pero no me gusta esa forma.
+[00:14:42] Porque mira lo que pasa después.
+[00:14:47] Si pusiste el stop-loss, te llevo que no te traba.
+[00:14:51] Y psicológicamente va a ser difícil.
+[00:14:57] El mercado cayendo y tú dices que con una orden de compra ahí.
+[00:15:01] mentalmente
+[00:15:05] esos nuevos muchachos
+[00:15:07] mercado cayendo con una vela
+[00:15:09] de ese tamaño
+[00:15:10] y esto es la apertura, mercado en la apertura cayendo
+[00:15:15] como loco y tú dices que con una orden de compra
+[00:15:17] yo se lo he entrado a hacer en el primer testeo a la zona
+[00:15:21] exactamente
+[00:15:22] están, tu orden ahí y dejas todo
+[00:15:25] tranquilo
+[00:15:26] hasta que esto no
+[00:15:28] hasta que esto no te de mínimo un 1 a 1
+[00:15:30] o 2 te de 2 a 1
+[00:15:32] de esto es todo lo tranquilo lo que subió vuelve el mercado hacia abajo aquí vas a estar sufriendo
+[00:15:42] vas a estar sufriendo vas a estar llorando deseando haber tenido porque yo no pongo esto no hay
+[00:15:49] el esto los donde va casi casi casi casi
+[00:15:55] Y cuando veas esto, vas a comenzar a sonreír.
+[00:16:03] Si entramos aquí, el target va acá arriba.
+[00:16:08] Y lo aguantas y lo que tengas que aguantarlo.
+[00:16:12] Cuando funcione, te lo va a dar.
+[00:16:16] Tarde o temprano te lo va a dar el desagüe.
+[00:16:21] Pero no solamente que te lo va a dar.
+[00:16:26] Quiero que vean lo siguiente.
+[00:16:27] Mínimo
+[00:16:29] Mínimo te va a dar un 2 a 1
+[00:16:31] Si tú entraste ahí
+[00:16:34] ¿Sabes cuánto dinero tendría ahora mismo?
+[00:16:38] Mira, mira dónde está la entrada
+[00:16:39] Tendrías ahora mismo
+[00:16:41] Habiendo arriesgado 1.800 con un
+[00:16:43] 1.800 con un contrato
+[00:16:46] Mira cuánto tendría ahora mismo
+[00:16:47] 12.000 dólares
+[00:16:50] 12.000 dólares
+
+[FIN]

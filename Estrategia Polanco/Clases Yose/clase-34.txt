@@ -1,0 +1,435 @@
+# CLASE 34 YOSE
+# archivo: CLASE 34 YOSE.mp4
+# duracion: 00:17:16
+
+[00:00:00] Tiene sentido, exactamente
+[00:00:01] Ahora entiendo como se
+[00:00:02] Como se, donde colocar los
+[00:00:05] Para saber que estoy
+[00:00:07] Break even
+[00:00:08] Un tick por encima de tu entrada
+[00:00:12] Y ya estas break even
+[00:00:12] Y si honestamente nunca vi esto, impresionante
+[00:00:16] Porque la mayoría de la gente
+[00:00:17] Entra en A y sale en B
+[00:00:18] Eso es lo que hace la mayoría de la gente
+[00:00:21] Entrar en A y salir en B
+[00:00:23] Y ya
+[00:00:25] Y esta bien, no digo que
+[00:00:27] Que este mal
+[00:00:29] no digo que esté mal
+[00:00:32] que se haga así
+[00:00:33] no digo que esté mal
+[00:00:35] pero yo no lo hago así
+[00:00:37] la media también sube
+[00:00:40] cuando sacas contratos, sí
+[00:00:41] pero si sumaste más contratos
+[00:00:44] abajo, no te va a subir tanto
+[00:00:46] cuando uno va sacando
+[00:00:48] contratos también se va moviendo
+[00:00:49] a mí se mueve, sí
+[00:00:51] en Ninja Trader, sí, eso es lo diferente
+[00:00:54] con
+[00:00:56] Meta Trader, que te va poniendo las posiciones
+[00:00:58] separadas, ¿no?
+[00:01:01] Tengo un año más o menos viendo tus
+[00:01:02] lives, siempre tratando de ver tus gráficas, siempre
+[00:01:04] tratando de entender lo que haces. Creo que
+[00:01:06] ahora entiendes mucho mejor, ¿verdad, Juan?
+[00:01:09] Esto es para veteranos.
+[00:01:13] ¿Por qué yo estoy enseñando de todo esto?
+[00:01:14] Para que tú sepas cómo se hace.
+[00:01:16] ¿Que lo vas a hacer mañana? No lo vas a hacer mañana.
+[00:01:19] Pero ya tienes la idea.
+[00:01:21] Ese es ya
+[00:01:22] Ravelli, por ejemplo, es Ravelli.
+[00:01:24] Dice, eso es para veteranos. Ok, quizás ahora
+[00:01:26] tú no eres un veterano
+[00:01:28] o una veterana
+[00:01:29] pero ya tú ves
+[00:01:33] cómo se hace
+[00:01:34] entonces tú comienzas a hacer
+[00:01:37] tu 2 a 1, comienzas a dejar correr
+[00:01:38] y luego un día vas a decir, déjame sumar una posición
+[00:01:41] ya sabes dónde lo puedes hacer
+[00:01:43] tiene un mercado que de repente
+[00:01:45] está corriendo, se te va corriendo el rival
+[00:01:46] ok, déjame, por ejemplo
+[00:01:48] vamos a suponer que te estaba corriendo esto
+[00:01:50] entraste por aquí
+[00:01:51] entraste por acá
+[00:01:54] el trade va por aquí
+[00:01:56] y el trade, tú dices, oye, pero
+[00:01:57] déjame intentar hacer lo que hace Joseph
+[00:02:00] ya sabes que cuando te dé una eliminación
+[00:02:02] ahí, pam
+[00:02:03] ya sabes cómo se hace
+[00:02:06] y eso es lo importante, o sea
+[00:02:07] tu cerebro ve esta información
+[00:02:10] y genera ideas
+[00:02:11] eso mismo vi yo hoy en la mañana, claro
+[00:02:14] sin el promedio, lo vi simple, no me costó
+[00:02:16] el hecho, lo enviaba hasta perfecto
+[00:02:18] entonces mucha diferencia en la ganancia promedial
+[00:02:20] va a salir por target
+[00:02:21] o demás, la combinación de las dos
+[00:02:23] ¿Puedo hacer un pequeño ejemplo?
+[00:02:27] Uy, lo acabo de explicar ahora
+[00:02:29] Arturo dice impresionante
+[00:02:31] la verdad
+[00:02:32] impresionante hacer esto con dinero real
+[00:02:35] esto requiere
+[00:02:36] ¿Por qué casi nadie hace esto en real?
+[00:02:41] porque esto requiere un nivel
+[00:02:43] en el que tú te olvidas de dinero
+[00:02:45] esto requiere una concentración
+[00:02:47] tantal, señor, yo recuerdo
+[00:02:49] que las primeras veces que yo comencé a hacer esto
+[00:02:51] los ojos así se me achinaban
+[00:02:53] machinaban porque eso requería una concentración tan brutal ya yo lo voy haciendo más pam pam pam
+[00:03:01] pam pam pam pam pero son siete años operando en mt 5 no le pones todos los para que no saque las
+[00:03:10] posiciones gerardo lo que yo obviamente 35 es que yo voy viendo el balance general de la operación
+[00:03:16] eso es lo que yo hago
+[00:03:18] voy mirando el balance general de la operación
+[00:03:20] y voy supervisando
+[00:03:22] que nunca me baje de cero
+[00:03:24] si voy promediando
+[00:03:25] ¿se la mete también solo cuando saca un contrato?
+[00:03:27] sí
+[00:03:28] ¿tienes una hora exacta para tus lives?
+[00:03:31] no
+[00:03:31] para poder sacarlo a contrato
+[00:03:34] me puedes explicar porque yo uso ATM
+[00:03:35] para usar la orden manual
+[00:03:39] tienes que quitar la ATM
+[00:03:41] para usar la orden manual
+[00:03:44] tienes que quitar la ATM
+[00:03:45] por ejemplo
+[00:03:46] Si tienes algo acá
+[00:03:48] Entras acá
+[00:03:51] ¿Qué es esto? Ah, que está para acá abajo
+[00:03:54] Vamos a suponer que entraste acá
+[00:03:57] Si quieres usar la orden manual
+[00:03:58] Tienes que
+[00:03:59] Imponerte en manual
+[00:04:02] Y a partir de ahora
+[00:04:06] Entonces ubicar tu stop loss
+[00:04:08] Y ubicar tus targets
+[00:04:10] O yo lo que más hago
+[00:04:13] Es usar esto, orden al mercado
+[00:04:15] Entrarme aquí por ejemplo
+[00:04:18] entré con 5 contratos
+[00:04:20] boom
+[00:04:21] ok, está un loss
+[00:04:24] voy a sumar
+[00:04:26] contratos, 1
+[00:04:27] boom, 6
+[00:04:30] voy a sumar otra vez contratos
+[00:04:32] boom, 7
+[00:04:33] ok, voy a sumar
+[00:04:36] más contratos, boom, 8
+[00:04:37] ok, voy a sacar 4
+[00:04:40] contratos, por la razón
+[00:04:42] que sea
+[00:04:43] boom, 4
+[00:04:45] voy a sacar 1
+[00:04:47] Boom, 1
+[00:04:50] Voy a sacar todo
+[00:04:51] Close
+[00:04:52] Yo lo voy manejando más
+[00:04:55] Por aquí
+[00:04:57] Yo sé, si voy con solo contrato
+[00:05:00] Tengo que esperar sí o sí el 2 a 1
+[00:05:02] Para ponerme break even
+[00:05:03] Si tú quieres poner break even cuando tengas el 1 a 1
+[00:05:06] Lo puedes hacer
+[00:05:07] Me encanta lo aprendido por la Emma
+[00:05:09] Eso da más tranquilidad saber lo que estás esperando
+[00:05:11] Tremenda explicación
+[00:05:12] No me lo habían explicado así nunca
+[00:05:15] y te va a servir
+[00:05:18] ojo, hay tres que no corren
+[00:05:20] no corrió, perfecto
+[00:05:22] pero si corrió, eso es lo que se puede hacer
+[00:05:26] me refiero a respetar la media
+[00:05:28] eres un gante, eso sabe jugar
+[00:05:30] como el juego de básquet
+[00:05:31] yo lo he hecho en meta 3.5, pero a veces me saca la que agregué
+[00:05:34] porque el store loss es más corto
+[00:05:36] ¿cómo se hace esto en meta trader?
+[00:05:40] si, meta trader
+[00:05:41] me lo dice, te va quedando las órdenes abajo
+[00:05:44] siempre cuando vayas a promediar
+[00:05:46] agrega menos posiciones voy a comenzar a practicar eso con pocas posiciones en demo vayan los
+[00:05:52] practicando todo tiene sentido siempre si lo haces en 234 podemos seleccionarlo de la posición más
+[00:06:03] grande exacto no sé qué es por eso el estornudo más libre la posición más grande probado observando
+[00:06:07] total de la operación con este método hasta me encanta más el mercado miren muchos comentaron
+[00:06:19] yo si voy con solo contrato tengo que esperar si o si el 2 a 1 si ya por ser con 10 o te
+[00:06:24] viste que a veces cuando pones varios estos blogs de un contrato los juntas todo con un
+[00:06:28] comando cuál es ahora explique eso si tengo varios contratos si voy sumando para 1 2 3
+[00:06:36] 4 5 6 ok tengo aquí y cambio esto cuando tú cambias este número esto cambia ese
+[00:06:46] numerito de ahí te pones 7 ahí va a ponerse 7 aquí
+[00:06:52] y luego
+[00:06:57] muchas gracias entendí a tomar mucho
+[00:07:01] de la mayoría de académicos enseñan la ferretería
+[00:07:05] tú vas directo al grado
+[00:07:06] bien
+[00:07:12] dice así como haces para duplicar o triplicar una cuenta
+[00:07:17] según comentaste, esa es una forma
+[00:07:18] en la que hago para duplicar una cuenta
+[00:07:21] el promedial, cuando tú promedias
+[00:07:23] cuando tú promedias
+[00:07:25] cuando tú promedias
+[00:07:29] la cuenta sube rápido
+[00:07:30] la cuenta sube rápido
+[00:07:33] ahora bien
+[00:07:34] esto es loco por probar
+[00:07:36] esto es real
+[00:07:37] vayan adentro
+[00:07:38] vayan adentro
+[00:07:39] jueguen con esto
+[00:07:40] en demo
+[00:07:40] vayan a la sala en demo
+[00:07:42] vayan promediando en demo
+[00:07:43] para que lo vayan cogiendo
+[00:07:44] como el libro
+[00:07:45] entonces
+[00:07:46] cuál
+[00:07:52] es el
+[00:07:53] con
+[00:07:53] miren
+[00:07:54] les voy a enseñar algo
+[00:07:55] algo
+[00:07:58] lo que les decía
+[00:07:59] ahorita
+[00:07:59] de que
+[00:08:00] o hace tiempo
+[00:08:02] que cualquier
+[00:08:03] cualquier prueba de fondeo
+[00:08:05] se puede pasar
+[00:08:06] con un crédito
+[00:08:06] pero eso hay que hacerlo
+[00:08:09] eso hay que hacerlo
+[00:08:11] cuando ya dominas la ventaja estadística
+[00:08:14] cuando ya dominas
+[00:08:18] la ventaja estadística
+[00:08:20] pueden usar
+[00:08:21] pueden usar
+[00:08:23] o la entrada de 120
+[00:08:26] o la entrada en el
+[00:08:28] Russell de 10 minutos
+[00:08:31] cualquier prueba
+[00:08:36] de fondeo se puede pasar
+[00:08:38] en un trade
+[00:08:39] pero para eso
+[00:08:42] tienes que estar preparado para perderla
+[00:08:44] ojo con este truquito que voy a enseñar aquí
+[00:08:46] yo no estoy diciendo que vayan ahora
+[00:08:48] a arreglar toda la cuenta
+[00:08:50] no, no estoy diciendo que hagan eso
+[00:08:54] pero si tú tienes presupuesto
+[00:08:56] si tú tienes el balance
+[00:08:57] y quieres pasar una prueba de fondeo rápido
+[00:09:00] te voy a enseñar un truco para hacerlo
+[00:09:02] ok
+[00:09:03] pero para eso tienes que estar dispuesto
+[00:09:06] a quebrar la cuenta entera
+[00:09:08] ejemplo
+[00:09:10] ¿cuánto es
+[00:09:12] díganme la cuenta
+[00:09:14] de fondeo más grande
+[00:09:16] que haya
+[00:09:17] o de futuro
+[00:09:22] por ejemplo, la cuenta de futuro más grande que hay
+[00:09:24] 2000k
+[00:09:26] o sea, 200k
+[00:09:27] vamos con la de futuro
+[00:09:30] luego podemos pasar a esa
+[00:09:31] ¿cuánto es el drop down
+[00:09:33] de
+[00:09:34] la 200k
+[00:09:37] de un propio
+[00:09:39] 5000, creo que es
+[00:09:41] no, perdón, perdón, el límite de pérdida diario
+[00:09:44] ¿cuánto es el límite de pérdida diario?
+[00:09:46] de la 4500
+[00:09:48] creo que de 5000 es 4500
+[00:09:50] pues perfecto
+[00:09:51] miren lo que se hace, la entrada
+[00:09:54] es aquí, lo voy a usar
+[00:09:56] como ejemplo, es
+[00:09:57] la entrada es aquí, bueno, pues si yo
+[00:10:02] necesito
+[00:10:04] yo voy a arreglar 4500
+[00:10:07] creo que es el resultado
+[00:10:08] 150 acá, perdí
+[00:10:12] a 1.500
+[00:10:13] nos llegó a la 200k
+[00:10:16] ok
+[00:10:16] me han puesto varias acá
+[00:10:23] vamos a hablar
+[00:10:23] vamos a buscar
+[00:10:26] vamos a buscar
+[00:10:27] vamos a usar la
+[00:10:28] la 200k
+[00:10:42] lo que te dan de
+[00:10:44] delilos es 4000
+[00:10:46] perfecto
+[00:10:46] ya lo tengo
+[00:10:48] tú tienes que hacerle a esta cuenta
+[00:10:52] 10.000 dólares
+[00:10:54] te dan del límite de pérdida diario
+[00:10:58] 4.000.
+[00:11:02] Ok.
+[00:11:02] Aquí tú puedes poner la cuenta que tú te quieras.
+[00:11:04] Entonces, el truco es el siguiente.
+[00:11:06] En esta entrada
+[00:11:07] tú vas a arriesgar el límite de pérdida diario.
+[00:11:12] En este caso es 4.000.
+[00:11:18] ¿Cuántos contratos necesitas
+[00:11:20] para arriesgar 4.000?
+[00:11:21] Bueno, pues tú agarras y divides.
+[00:11:25] Vamos a dividir lo siguiente.
+[00:11:32] 4.000 dólares
+[00:11:33] que es el límite de pena diario
+[00:11:36] entre
+[00:11:37] 465
+[00:11:39] eso me va a dar
+[00:11:41] ¿cuánto contrato necesito?
+[00:11:43] vamos a ver
+[00:11:43] 4.000 dividido entre 465
+[00:11:49] el resultado es aproximado
+[00:11:53] 8.7
+[00:11:54] ok, vamos a meterle
+[00:11:56] 8 contratos
+[00:11:57] si quiero me puedo ir a micro, lo puedo hacer en micro
+[00:12:00] pero también, 8 contratos
+[00:12:02] 8 contratos
+[00:12:06] entonces, si yo tengo
+[00:12:09] el 2 a 1, si yo
+[00:12:13] tengo el 2 a 1
+[00:12:14] y estoy arreglando 4.000, el 2 a 1
+[00:12:17] es 8.000
+[00:12:18] solo me van a faltar 2.000 dólares más
+[00:12:21] para pasar la cuenta
+[00:12:23] que el mercado corre un poquito más, en este caso
+[00:12:25] vamos a ver
+[00:12:27] ahí
+[00:12:28] ya tienes
+[00:12:31] 8.000 de los 10.000, si corrió un poquito
+[00:12:33] más, creo que te llegó a dar
+[00:12:34] esa cantidad, vamos a ver
+[00:12:36] si llegó ahí, salto 8
+[00:12:39] por, sería 8.000, en este caso no siguió
+[00:12:41] corriendo, perfecto. Pero ya tienes
+[00:12:43] 8 mil dólares del target
+[00:12:45] de 10. Si tú quieres pasar
+[00:12:49] la cuenta
+[00:12:51] de 100 mil dólares
+[00:12:52] de SurgeTrader
+[00:12:55] cuenta como 700 dólares. En un
+[00:12:57] trade, aquí
+[00:12:58] nada más tenía que entrarle
+[00:13:01] tú calculas
+[00:13:02] para saber el lotaje
+[00:13:05] cuánto de riesgo
+[00:13:09] es eso de acá hasta acá. Yo tengo
+[00:13:13] una herramienta que uso para eso que se llama
+[00:13:14] Trade Assistance. Eso
+[00:13:16] a los dos para meter tres cinco
+[00:13:18] déjame
+[00:13:19] esto es micro
+[00:13:22] en este caso esto es
+[00:13:24] micro, pero lo pueden, no importa
+[00:13:27] si es micro o mini, vámonos a micro
+[00:13:29] no importa si es micro, vamos a hacerlo
+[00:13:31] más realista, vamos a hacerlo más realista, vamos a ver
+[00:13:32] la 50K, vamos a la 50K
+[00:13:34] M2K, cuánto
+[00:13:43] es el riesgo
+[00:13:45] de la
+[00:13:47] 50K, déjame ver aquí lo tengo
+[00:13:49] la 50K
+[00:13:51] el límite de pérdida diario es
+[00:13:53] 1,100
+[00:13:54] 1,100
+[00:13:58] ¿cuánto hay que hacerle
+[00:14:00] de profit?
+[00:14:01] 2,500
+[00:14:02] vamos a suponer que vamos a usar
+[00:14:06] esto aquí, la mina micro
+[00:14:09] mi límite de pérdida es
+[00:14:14] 1,100
+[00:14:15] pues agarro y calculo
+[00:14:18] ¿cuántos
+[00:14:20] contratos necesito?
+[00:14:24] aquí, pues decimos
+[00:14:25] 1100 dividido entre 109
+[00:14:29] serían 10
+[00:14:32] perfecto, entonces
+[00:14:34] 10, vengo acá
+[00:14:36] y pongo 10 contra 1000
+[00:14:40] dos cosas van a pasar
+[00:14:49] dos cosas van a pasar
+[00:14:53] dos cosas van a pasar
+[00:14:57] o el mercado te estopea
+[00:14:59] te viendas la cuenta
+[00:15:00] no, yo creo que por los dados te queda un chance
+[00:15:03] más, o vas a pasar
+[00:15:05] la cuenta
+[00:15:06] porque de que te dé el 2 a 1
+[00:15:09] si estás arriesgando
+[00:15:11] 1.100
+[00:15:12] con el 2 a 1 ya tienes
+[00:15:15] 2.200
+[00:15:16] aquí tienes 2.200
+[00:15:18] solo es que el mercado
+[00:15:21] corre un poquito más y ya tienes
+[00:15:23] los 2.500
+[00:15:24] pero eso se puede hacer después que tú dominas
+[00:15:28] una ventaja estadística
+[00:15:30] después que tú dominas
+[00:15:33] una ventaja estadística
+[00:15:35] es que puedes hacer eso
+[00:15:36] ¿cuánto es la cuenta
+[00:15:39] de un millón de surges? ¿cuánto es?
+[00:15:41] 50 mil dólares me permite perder
+[00:15:43] es lo mismo, arriesgo aquí
+[00:15:45] 50 mil dólares
+[00:15:47] entrada, stop loss
+[00:15:50] si me da el 2 a 1, ya tengo
+[00:15:53] los 100 mil dólares
+[00:15:54] en un solo trade
+[00:15:56] cualquier prueba de fondeo se puede pasar
+[00:15:59] con un solo trade, solo necesita
+[00:16:01] que usted domine una ventaja estadística
+[00:16:03] domine bien
+[00:16:05] una ventaja estadística
+[00:16:06] que esa empresa de fondeo no sea
+[00:16:08] no sea con lo del 30%
+[00:16:11] y esa porquería, por eso me gusta
+[00:16:13] suyo y muchas de ti traders que no te exigen nada de esa vaina
+[00:16:15] y tú tienes un presupuesto
+[00:16:17] porque tú tienes que estar preparado para
+[00:16:18] tienes que tener un presupuesto preparado
+[00:16:21] para que eso se pueda quebrar
+[00:16:22] ahora, cuando tú dominas la estrategia
+[00:16:25] tú preparas un presupuesto para
+[00:16:26] cuatro intentos
+[00:16:28] preparas un presupuesto para cuatro intentos
+[00:16:32] una vez ya esté
+[00:16:34] pasado
+[00:16:34] una vez ya pasaste
+[00:16:37] ahora nos vamos suavecito a uno y dos a arriesgar el 5% esto es lo que yo le llamo una yozada
+[00:16:45] una yozada es one good trade vamos a darle todo en un solo fuetazo
+[00:16:52] entonces que es lo que pasa alguien como yo que ya tengo experiencia que ya sé de mercado
+[00:16:58] no voy a durar ni que 30 días para pasar una prueba de fondeo
+[00:17:01] Tres psicópatas
+[00:17:05] Esto es una yozada
+[00:17:08] Yo espero una mejor oportunidad
+[00:17:10] Yo espero una oportunidad brutal
+[00:17:12] ¿Sabes qué temporada es buena
+[00:17:15] Para hacer eso?
+[00:17:16] Dos cuarenta
+
+[FIN]

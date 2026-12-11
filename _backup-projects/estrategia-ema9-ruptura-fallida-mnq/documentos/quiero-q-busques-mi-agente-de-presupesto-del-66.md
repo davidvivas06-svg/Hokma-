@@ -1,0 +1,1 @@
+[Hokma] Cargado: hoy trabajaste de 5:24 pm a 9:30 pm, o sea **4,1 horas** (4 h 6 min). Esta semana llevo 4,1 horas.

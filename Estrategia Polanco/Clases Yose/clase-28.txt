@@ -1,0 +1,504 @@
+# CLASE 28 YOSE
+# archivo: CLASE 28 YOSE.mp4
+# duracion: 00:33:34
+
+[00:00:00] no más el mercado viene rompe este pero no es que está significando aunque todo
+[00:00:06] esto es parte de una acumulación pero que aquí donde está la acumulación
+[00:00:11] la sube descanse esta área y comienza a subir en toda esta parte de acá
+[00:00:17] se considera tendencia en dos minutos lo que hizo bien la subida antes de abrir
+[00:00:23] Sí, vamos para el NASDAQ ahora.
+[00:00:26] ¿Se puede explicar a la PC si apagó, por favor?
+[00:00:34] Ok, estábamos hablando de acumulación.
+[00:00:36] Impulso 1, descansa.
+[00:00:38] Impulso 2 y luego impulso 3.
+[00:00:40] Eso es antes de abrir, ¿no?
+[00:00:42] Se puede abrir varias operaciones de contratendencia si vuelve a tocar la EMA 20.
+[00:00:46] Sí, se puede hacer.
+[00:00:50] Entonces, el mercado llega a la apertura.
+[00:00:55] Ah bueno, este es Nasdaq, perdón
+[00:00:57] Llame a Russell
+[00:00:57] El Russell está mucho más claro
+[00:01:00] Exacto
+[00:01:03] Acumulación, wow
+[00:01:06] Encontra tendencia, perfecto
+[00:01:09] El Russell lo hace mucho más claro
+[00:01:13] Mucho más claro
+[00:01:14] Boom, de hecho
+[00:01:16] Mira el descanso que se ve
+[00:01:18] Más alineado
+[00:01:19] Entradas, 5 parámetros
+[00:01:23] Entradas, 5 parámetros
+[00:01:24] este es el 3 de contratendencia
+[00:01:26] ¿cuáles son las reglas del 3 de contratendencia?
+[00:01:28] número 1, tenemos que tener claro
+[00:01:30] que mercado vamos a contradecir
+[00:01:33] en este caso tenemos la tendencia bajista
+[00:01:35] número 2
+[00:01:35] tenemos que esperar que el precio atraviese
+[00:01:38] la M20, no que la tope
+[00:01:40] que la atraviese, parámetro 3
+[00:01:42] esperar que el mercado haga un pullback
+[00:01:45] no tiene necesariamente que tocar
+[00:01:47] la M20, que haga un pullback
+[00:01:48] y se gire
+[00:01:49] en este caso
+[00:01:52] baja y se gira
+[00:01:53] lo que estábamos esperando
+[00:01:55] en este caso la entrada sería aquí o por aquí arriba
+[00:01:58] el stop loss ahí
+[00:01:59] vuelve a otra oportunidad aquí, ya a partir de acá
+[00:02:03] son entradas los 5 parámetros
+[00:02:05] ¿cuáles los parámetros
+[00:02:07] de la entrada?
+[00:02:10] por los 5 parámetros, parámetro número
+[00:02:11] 1, la fuerza de compra
+[00:02:14] tiene que eliminar la fuerza de venta
+[00:02:16] ahí tenemos
+[00:02:17] un movimiento hacia abajo
+[00:02:19] que es eliminado, una vela
+[00:02:21] que es eliminado
+[00:02:22] parámetro 2
+[00:02:24] por encima de las EMA, el precio tiene que estar
+[00:02:29] el precio en este momento, miren donde estaba, yo no sé pero la EMA 20 está ahí abajo
+[00:02:33] no me importa, no seguimos EMA, el precio
+[00:02:37] el precio tiene que estar por encima de las EMA
+[00:02:41] en este caso ya el precio estaba ahí, eso también es una entrada
+[00:02:44] unos 5 parámetros, ya estaba por encima de
+[00:02:48] igual acá, ahora acá, no, entonces parámetro 3
+[00:02:53] en la primera o la segunda vela, o sea, no podemos venir a comprar
+[00:02:56] tenemos 1, 2, 3, ya aquí estás comprando tarde
+[00:03:00] si esto fuera nada, ya aquí estuvieras retrocediendo
+[00:03:04] parámetro 4, en el primero o segundo impulso
+[00:03:08] tenemos 1, descanso, 2, en este caso
+[00:03:13] en el segundo impulso, parámetro 5, si tenemos la zona de acumulación de abajo
+[00:03:17] mucho mejor, bueno, esta es la zona de acumulación
+[00:03:20] Mientras más cerca compramos de la zona de acondición
+[00:03:24] Más probabilidad tiene nuestro trade de correr
+[00:03:27] No lo vamos a comprar por acá
+[00:03:29] Que se compra ya aquí
+[00:03:30] Entonces ahí tenemos parámetros de la entrada
+[00:03:34] En este caso antes de la apertura
+[00:03:36] Que eso fue ya como eso de las 6
+[00:03:37] Pero ok
+[00:03:38] Mercado luego baja
+[00:03:39] Miren la diferencia
+[00:03:41] Y es bueno que vean los detalles
+[00:03:44] El NARDA en este momento todavía estaba indeciso
+[00:03:50] porque estoy comparando en nada porque mucha gente está perdiendo cuentas y pierden cuentas
+[00:03:57] y pierden cuentas en las señores lo importante hace dinero importante no está la moda lo que
+[00:04:03] es lo que tuve a otra persona en internet ok importante de hecho cuando yo comencé a operar
+[00:05:10] es que
+[00:05:17] no
+[00:05:56] pero
+[00:06:12] importante
+[00:06:31] y
+[00:06:36] y
+[00:06:38] y
+[00:06:42] y
+[00:06:46] y
+[00:06:50] y
+[00:06:52] y
+[00:06:54] y
+[00:06:56] y
+[00:06:58] y
+[00:07:00] mire dónde está el russus
+[00:07:08] cerrada, aquí y aquí hay una condensación de claridad
+[00:07:12] ahí, ahí, ahí
+[00:07:14] mientras que aquí todavía no se ha acertado
+[00:07:16] se ve toda la condensación de claridad
+[00:07:18] aquí sí está super claro
+[00:07:20] super claro, ¿no?
+[00:07:22] el russus va a acertar donde la gente
+[00:07:24] en cuanto fuera la segunda vela
+[00:07:26] en cuanto fuera la primera vela no era nada
+[00:07:28] el mundo
+[00:07:46] hay una vela roja y se convirtió en verdés una lima de sian también una de
+[00:07:53] la roja que lo termina
+[00:07:57] todo el mundo
+[00:07:59] sin disparar
+[00:08:01] se ven bien, miren el reloj 3
+[00:08:03] esto es muy bueno, miren la lenda de veces
+[00:08:05] esto es detalle, no hay ni error
+[00:08:07] porque esto me hace creer que
+[00:08:09] han acabado de vacilar
+[00:08:11] no, yo hubiera llegado hablando aquí
+[00:08:13] hace un mes, hay un mes de ellos
+[00:08:15] entraron a comprar algo
+[00:08:17] ah
+[00:08:19] y no se que
+[00:08:22] entienden, es un por por mediaria
+[00:08:24] mediaria es lo que lo aclaran
+[00:08:26] cuando le sumas
+[00:08:27] cuando le sumas
+[00:08:29] traes la ganancia
+[00:08:30] si yo en nuestro
+[00:08:33] en la tendencia
+[00:08:35] es siempre bueno
+[00:08:37] sumar contratos
+[00:08:38] si tu bajas para mediar
+[00:08:40] y sumas al menos
+[00:08:41] si entras con 3
+[00:08:43] sumas un contrato
+[00:08:47] aquí sumas un contrato
+[00:08:49] es promedio
+[00:08:50] eso no es promedio
+[00:08:53] yo soy indicador
+[00:08:55] en la cara
+[00:09:06] el que dice
+[00:09:10] de la
+[00:09:26] el máximo y el mínimo
+[00:09:40] bien
+[00:09:43] y
+[00:09:46] de menos
+[00:10:01] la plática
+[00:10:03] entonces sería
+[00:10:05] rusa
+[00:10:06] menos volante
+[00:10:08] luego
+[00:10:10] el S-P-T-N
+[00:10:12] y luego
+[00:10:14] el N-A-S-A
+[00:10:19] el N-A-S-A
+[00:10:22] es el peor
+[00:10:24] de todos los
+[00:10:25] futuros
+[00:10:26] lo voy a repetir
+[00:10:28] el N-A-S-A
+[00:10:29] el peor
+[00:10:33] de todos los duros
+[00:10:35] porque
+[00:10:35] es el más volante
+[00:10:38] es el más volante
+[00:10:41] el único mercado
+[00:10:43] que abre con esa locura
+[00:10:44] de la temperatura
+[00:10:45] ni otro mercado
+[00:10:48] de los duros
+[00:10:50] abre con esa locura
+[00:10:51] pregunta
+[00:11:03] ¿dónde se lleva la cámara?
+[00:11:04] el peor
+[00:11:31] bien
+[00:11:33] yo sé que
+[00:11:34] son dos velas
+[00:11:36] con 10
+[00:11:38] yo lo recomiendo
+[00:11:48] con esto
+[00:11:49] para analizar
+[00:11:50] estas entradas
+[00:11:51] es
+[00:11:52] con
+[00:11:53] la velocidad
+[00:11:55] 120
+[00:11:55] entre
+[00:11:56] las
+[00:11:57] entradas
+[00:11:57] de
+[00:11:57] tomar
+[00:11:58] una
+[00:11:58] ruta
+[00:11:59] y comenzar
+[00:12:00] a hacer
+[00:12:01] de
+[00:12:01] abanico
+[00:12:01] y
+[00:12:02] y lo haciendo
+[00:12:08] y
+[00:12:17] yo recomiendo
+[00:12:24] la calidad
+[00:12:42] dominar
+[00:13:02] lo que
+[00:13:12] y en
+[00:13:24] 6 meses de juego para todo el día y ya aprendí un grano.
+[00:13:27] Eso lo he vivido yo.
+[00:13:29] Alumnos que se llevan a la casa,
+[00:13:31] todos los alumnos por el lado.
+[00:13:33] Ya que tengan más experiencia,
+[00:13:35] especialmente si tú eres nuevo,
+[00:13:36] especialmente si tú eres reciente,
+[00:13:38] si tú tienes menos de un año,
+[00:13:39] el Nata no es para ti.
+[00:13:41] Ya que tú tienes dos años,
+[00:13:42] el Nata no es para ti.
+[00:13:43] No, no, no.
+[00:13:48] No, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no.
+[00:13:54] saliendo
+[00:14:03] entre bien pero no lo es
+[00:14:05] en esta zona
+[00:14:07] en esta zona
+[00:14:13] por acá
+[00:14:15] y por aquí
+[00:14:17] aproveche la cara
+[00:14:19] yo sé que no podemos
+[00:14:22] matar si el micro
+[00:14:23] es M2M2
+[00:14:24] es el micro
+[00:14:32] el micro es un mercado
+[00:14:34] que hace que se le pase bien
+[00:14:35] y para lo que estamos
+[00:14:38] comenzando
+[00:14:39] lo que yo recomiendo es, comienza practicando una entrada, una entrada con la que tú te sientas más cómodo, bueno, bueno, yo voy a hacer con la de no aprender, porque aparece más veces, y voy a hacer, te recomiendo la idea de no aprender,
+[00:15:02] y no me siento más cómodo con 120, bueno, con las cuantas prácticas y 120
+[00:15:07] con las que siempre más cómodo domina el mercado
+[00:15:11] y además el más contando es que lo que promete en este caso
+[00:15:15] como le damos a estos bloggers, me van a explicar el carácter
+[00:15:20] si te veo, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok
+[00:15:32] voy a explicar rápido
+[00:15:34] la mayoría
+[00:15:38] no vaya a hacer esas entradas
+[00:15:45] ahora mismo la mundial
+[00:15:47] Iván tiene que ir a demo
+[00:15:49] a practicar las entradas
+[00:15:51] tiene que ir a demo
+[00:15:53] a hacer el mínimo
+[00:15:55] 3 operaciones
+[00:15:57] 30 operaciones
+[00:15:58] 30 operaciones
+[00:16:01] 30 operaciones
+[00:16:03] tienen que ir a crear estadística en la realidad para que tú mismo
+[00:16:10] aunque muchas veces van correlacionadas
+[00:16:22] pero no no no comienza a mirar una rata para que comience a subir y entonces puede confundir
+[00:16:34] en lo que me ha generado traducción de hecho hay un día que son más o menos
+[00:16:43] este día en la placa
+[00:16:55] mientras
+[00:17:00] y en caída
+[00:17:15] subió aquí
+[00:17:18] y aquí
+[00:17:29] definitivamente
+[00:17:35] en el futuro
+[00:17:54] micro y también me llega en el futuro
+[00:17:58] donde dice como para la marca o sea
+[00:18:08] que está viendo que la tendencia
+[00:18:10] asista eso fue prácticamente la
+[00:18:12] impresora importante no será que la
+[00:18:16] tendencia es asistir a pero si nunca
+[00:18:19] te ve porque no entendiste el diario
+[00:18:21] el diario ya estuvo claro
+[00:18:25] aquí este día tenemos que seguir o no ya tenemos 12 es más espero que el lunes
+[00:18:38] si vamos al nasdaq
+[00:18:43] 1 2 3 4
+[00:18:45] si es verdad
+[00:18:46] están mandando los loros
+[00:18:48] pero que va a subir toda la vida
+[00:18:50] no, 1
+[00:18:51] 2
+[00:18:54] que falta aquí
+[00:18:56] un tercer día
+[00:18:58] y si ese tercer día
+[00:19:00] es algo así como este
+[00:19:01] si viene un tercer día
+[00:19:04] y así como baja
+[00:19:05] luego sube y se queda por aquí
+[00:19:06] bueno pues podríamos volver hacia arriba no pero si al contrario si ya se va a opinar
+[00:19:15] la localización de la mente clave y localización es sumamente clave
+[00:19:29] pero rompió la demanda y yo no no les he hablado
+[00:19:35] nosotros miramos nuestras líneas de tendencias ayudando o no recordando que en semana tenemos
+[00:19:51] esto en semana tenemos este mercado todavía ya tengo de los compradores de cada uno de cancha
+[00:20:02] sería muy interesante ver cómo va a ser el lunes como termine el lunes que me gustaría
+[00:20:11] ver a mí el lunes un día como este me encantaría un día como este
+[00:20:17] de lo que significa entonces que pudiéramos seguir subiendo pero por el contrario lo que
+[00:20:24] cierra por aquí y cuidado cuidado si cierras por aquí esperaría el bien marca para ver si
+[00:20:32] va a subir o si va a romper y por comentar a cosas en cuanto a la localización de cómo
+[00:20:40] no vamos a brincar bien entonces en este caso vamos a agarrar el ruso
+[00:20:52] un mercado
+[00:21:00] el mercado que más claro
+[00:21:04] y por eso
+[00:21:07] unos minutos antes de operar
+[00:21:09] vas mirando, es más claro que el diario
+[00:21:11] es más claro que el diario
+[00:21:14] no me gusta mucho
+[00:21:16] no está más claro
+[00:21:16] ok, claro, déjame mirar
+[00:21:19] el SPC
+[00:21:20] la mirada del NASDAQ
+[00:21:23] va a haber momentos donde el NUS
+[00:21:25] no va a estar claro
+[00:21:26] va a estar muerto en una morguería
+[00:21:28] bueno, te va a salir nada y lo miras
+[00:21:31] el que tiene el diario
+[00:21:33] que lo dé más claro
+[00:21:34] es el que se opera. Entonces, vamos a ver el Bruxelles, que el Bruxelles está hermoso,
+[00:21:44] está dando unas oportunidades bestiales, demasiado buenas las oportunidades que está
+[00:21:50] dando. ¿Dónde está el 120? Ok, acá está el Bruxelles. Fíjate que el mercado está
+[00:22:00] en esta zona de 120 pero esta zona la han golpeado mucho
+[00:22:03] y hay una nueva zona
+[00:22:05] eso es oferta y demanda
+[00:22:07] es muy probable
+[00:22:09] que esta zona la van a romper
+[00:22:10] es muy probable
+[00:22:12] muy probable
+[00:22:16] porque
+[00:22:18] el mercado llega aquí
+[00:22:20] e intenta subir y aquí lo frenan
+[00:22:25] y aparece una nueva zona
+[00:22:26] ¿cuál zona es más fresca? esta
+[00:22:28] ¿cuál zona va a la cuarta del diario? esta
+[00:22:31] ¿cuál zona está menos golpeada?
+[00:22:34] esta
+[00:22:34] ¿Cuál zona ya está débil?
+[00:22:35] Esta.
+[00:22:37] Es muy probable que esa zona
+[00:22:39] se la lleven bien.
+[00:22:41] Muy probable.
+[00:22:42] Si nos vamos al Nasdaq,
+[00:22:45] dos zonas nuevecitas
+[00:22:46] se venden tanto.
+[00:22:48] Nuevecita, ¿qué quiere decir eso?
+[00:22:50] Que hay un profesional ahí
+[00:22:51] ahora mismo positivo
+[00:22:52] que tiene por contrato
+[00:22:54] 7 mil dólares por esta zona.
+[00:22:58] Una oportunidad.
+[00:22:59] Sería interesante,
+[00:23:00] aunque el mercado aquí
+[00:23:01] dio una oportunidad, ¿eh?
+[00:23:02] Yo la abrí esa oportunidad.
+[00:23:03] Ahí dio un 2 a 1
+[00:23:06] Creo que igual
+[00:23:07] Aquí volvió a dar
+[00:23:10] Y luego la rompió
+[00:23:12] Ahí un segundo golpe
+[00:23:14] Esta sería una buena entrada
+[00:23:17] Sí, realmente
+[00:23:17] Realmente
+[00:23:19] No sería una mala entrada
+[00:23:22] Independientemente si sale Salblot
+[00:23:23] O sonabona en morada
+[00:23:24] Y aquí tienen que recordar
+[00:23:30] No se preocupen por tener la razón
+[00:23:33] recuerden que lo importante es
+[00:23:35] el diario, digo perdón
+[00:23:38] el rápido, que importa si te estropea
+[00:23:40] tienes que pensar en
+[00:23:42] tres operaciones, hoy vamos a hablar de esa parte psicológica
+[00:23:44] tiene que pensar en tres operaciones
+[00:23:48] digamos que no se da, ok
+[00:23:51] pero cuando se te deje
+[00:23:53] vas a recuperar la pérdida que tengas ahí
+[00:23:56] entonces yo quiero
+[00:23:58] que traten de enfocarse, no en tener la razón
+[00:24:00] sino en el
+[00:24:02] rápido, dentro de un rango
+[00:24:04] de operaciones que compré la apertura bien
+[00:24:12] entonces vamos con cómo dejamos correr las entradas
+[00:24:20] antes de ir a esta nueva entrada
+[00:24:24] esta entrada que voy a enseñar ahora, normalmente yo no la enseño en esta clase, pero vamos a compartirla
+[00:24:29] vamos a hacer chévere con ustedes
+[00:24:32] esta entrada que voy a enseñar ahora, por lo general, yo la enseño en el part time
+[00:24:38] mi cuarta ventaja estadística
+[00:24:40] normalmente no la enseño en la teoría, pero vamos a darle
+[00:24:44] en preparador y para una mucho
+[00:24:47] esta entrada es la entrada más sencilla que yo he visto en mi vida
+[00:24:52] algunos conocidos
+[00:25:02] sin silla que la más simple que analizar aquí no hay que calcular nada y lo único que tienes
+[00:25:13] que hacer es esperar los 10 minutos de la apertura es lo único que tienes que hacer
+[00:25:21] esta entrada es especial para gente que no tiene el tiempo está en la computadora analizando
+[00:25:26] mil cosas esta entrada es para gente que opere con una máquina aquí no hay que analizar mucho
+[00:25:31] el diario nada aquí no importa nada de eso aquí lo único que tienes que hacer es esperar que pasen
+[00:25:37] los primeros 10 minutos del mercado y a eso le pones un rectángulo si rompes hacia arriba entras
+[00:25:46] Si rompes hacia abajo
+[00:25:49] Entras hacia abajo
+[00:25:50] Y buscas un 2 y 1 y se acabó
+[00:25:53] Si rompes hacia abajo
+[00:25:55] Entra de aquí
+[00:25:56] Si rompes hacia arriba
+[00:26:00] Entra de aquí
+[00:26:03] Más nada
+[00:26:06] 2 a 1 y esperas
+[00:26:08] Y ya, no hay ni nada
+[00:26:09] Esperas y listo
+[00:26:12] Más nada
+[00:26:13] Mira aquí
+[00:26:15] Y aguantas, aguantas
+[00:26:17] especialmente en el ruso
+[00:26:25] pero por qué es tan especial
+[00:26:31] casi casi 300 entradas
+[00:26:43] en serio y una de las cosas que notamos es que es muy difícil es casi este tipo de cada
+[00:26:54] venta días posiblemente dos que haga que tenga dos estos bloques de entrada actualmente cómo
+[00:27:02] se está comportando el ruso puede cambiar especialmente cómo se está comportando el
+[00:27:10] ruso es muy difícil que te haga los siguientes a que te rompa hacia abajo y después que te rompa
+[00:27:19] y tú entras en compra entonces es muy difícil
+[00:27:26] es muy muy muy difícil
+[00:27:30] esperar que terminen los primeros 10 minutos del mercado
+[00:27:40] Si rompe el mínimo de los primeros 10 minutos, entras en ventas.
+[00:27:45] Si rompe el máximo, entras en compras.
+[00:27:48] Mira aquí esta entrada, están los primeros 10 minutos.
+[00:27:50] Estos son los primeros 10 minutos.
+[00:27:53] Los primeros 10 minutos de la entrada.
+[00:27:57] Pues rompió hacia abajo.
+[00:28:00] Perfecto.
+[00:28:00] En este caso, si rompe hacia abajo, no está muy hacia abajo.
+[00:28:05] Sí, parecía un saludo enorme.
+[00:28:08] En este caso, fue muy grande.
+[00:28:09] sin embargo, digo el 2 a 1
+[00:28:12] lo que es difícil
+[00:28:15] déjame explicarte, a ver si yo no sé si te he entendido
+[00:28:17] lo poderoso de lo que yo acabo de decir
+[00:28:19] o sea, es
+[00:28:21] muy difícil que tú tengas
+[00:28:23] dos autoplocks en esta entrada, mínimo
+[00:28:25] yo les recomiendo dos operaciones
+[00:28:27] es decir, vienen los primeros
+[00:28:29] 10 minutos, máximo
+[00:28:31] y mínimo de los primeros 10 minutos
+[00:28:33] este es el máximo, el mínimo
+[00:28:38] y este es el máximo de los primeros 10 minutos
+[00:28:40] si rompió hacia arriba, te toca
+[00:28:42] entradas en compra y esto lo aquí.
+[00:28:44] Lo que es muy difícil que Russell te haga es lo siguiente.
+[00:28:47] Entras en compra, ¿verdad?
+[00:28:49] Viene, se te gira
+[00:28:50] y te estope eso. Puede ser que te pase.
+[00:28:52] Es verdad.
+[00:28:54] Se supone que ahí te sacó
+[00:28:55] la compra, pero está rompiendo
+[00:28:58] el nivel de abajo. Entonces entras en
+[00:29:00] venta con el stop loss
+[00:29:02] aquí arriba. Es muy
+[00:29:04] difícil que Russell te haga esto
+[00:29:05] y te estope
+[00:29:08] en ese caso. Es
+[00:29:11] por lo general si te estropea la primera la primera ruptura cuando viene la segunda recupera
+[00:29:22] y eso es increíblemente brutal y lo pueden testear lo pueden probar letra más sencilla
+[00:29:29] más sencilla pero pero que deja dinero si tienes una mentalidad sistema de 30
+[00:29:41] los primeros 10 minutos rompe hacia arriba y pasa arriba
+[00:29:50] esto lo haga un poquito perfecto no hay problema
+[00:29:56] vamos a tener los blogs es parte de él pero entonces viene si entras en venta y
+[00:30:03] 2 a 1 cuánto perdiste 36 cuánto ganaste 73 recuperaste la pérdida vamos a ver 9 30
+[00:30:20] qué belleza y en esta entrada no hay que analizar nada no tienes que pensar nada más
+[00:30:28] máximo y mínimo y se acabó de hecho yo sé que yo sé que hoy le arriesgue cuatro mil dólares a esa
+[00:30:44] cuatro mil dólares me dio mil dólares y estaba tan bonito
+[00:30:52] 10 minutos en la primera vela puede ser con la temporada que tú quieras pero lo importante es
+[00:31:03] los primeros 10 minutos la peste ahora ese pequeño esto no me gusta ese pequeño porque
+[00:31:09] ese pequeño baila mucho se te sale un ching arriba donde mejor ya viste estadística es
+[00:31:14] russell y nada russell y nasdaq es donde el mejor visto y lo pueden testear está
+[00:31:21] es fácil de testear y van a ver que este mes una vez y al andar como se ha comportado central
+[00:31:29] yo no estaba prestando atención una luna mira esto cuando yo mires está bien madre mía que
+[00:31:37] bien se está comportando la entrada yo creo que esta es la primera en la primera vela de acá
+[00:31:43] rompes abajo y en lo siguiente está máximo y mínimo de la primera vela
+[00:31:56] damos a los siguientes para no es que uso volumen pero una forma fácil de
+[00:32:04] intentar la apertura y metiéndole un volumen para la obra
+[00:32:10] no es que uso volumen
+[00:32:12] ok, entonces fue la noticia
+[00:32:14] ocho y media
+[00:32:15] nueve, nueve treinta
+[00:32:18] ok, creo que es esta vela
+[00:32:21] pasa que es un volumen
+[00:32:23] que detecta rápido la apertura
+[00:32:25] nueve cuarenta
+[00:32:27] esta vela rompe hacia abajo
+[00:32:28] y aquí como dice terminó el día
+[00:32:31] nos quedó
+[00:32:33] podemos contar como negativa
+[00:32:35] rompe hacia abajo, vamos a decir que te tope hacia arriba
+[00:32:37] pero luego, pam, atrapas
+[00:32:39] toda la subida
+[00:32:40] es una entrada sencilla, es una entrada simple
+[00:33:05] no requiere que pienses mucho
+[00:33:07] no requiere que analices mucho
+[00:33:08] van 2 a 1 entonces lo brutal de 2 a 1
+[00:33:17] está fallando la conexión debe ser a ti
+[00:33:23] la conexión
+[00:33:28] si va a haber día donde va a dar
+
+[FIN]

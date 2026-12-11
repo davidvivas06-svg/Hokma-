@@ -1,0 +1,158 @@
+{
+ "package_version": "1.0.0",
+ "schema_version": 1,
+ "skills": {
+  "account-reconciliation": {
+   "digest": "7dccd1fc315d765bfdf779578000c2c5d2afecbb3ab5ac63b426c6377d36acd9",
+   "version": "1.0.0"
+  },
+  "account-report": {
+   "digest": "b99b52cc3f77917551d3cf4de3d65ff72a4ee43337d71b056315208b283716d6",
+   "version": "1.0.0"
+  },
+  "accrual-schedule": {
+   "digest": "d3ae754ec76689f185fcf50b5dc8fa03ff90f8679fa2b08d5a8db151331b12db",
+   "version": "1.0.0"
+  },
+  "alpha-research": {
+   "digest": "eb18fa1fcb5c7fce4beb01fc91be4957ae68a6c69d914d85cc0c9bc9c3cac3c9",
+   "version": "1.0.0"
+  },
+  "backend-quality": {
+   "digest": "06e7ddf8c11b39838a8da850545bcc86fca78e6c5a1a3813501263e158d462de",
+   "version": "1.0.0"
+  },
+  "backtest-audit": {
+   "digest": "b7bfd8a0afbaf7d5d1bfc31f0231db0a5331c66d889a87f23460a8498f27bf16",
+   "version": "1.0.1"
+  },
+  "backtest-debugging": {
+   "digest": "edca7cc302684fc0faecb73397053a9fdb7ecea8f9b7b918544a3248c27de8a8",
+   "version": "1.0.1"
+  },
+  "big-move-study": {
+   "digest": "081cfef632495b90bf59e205c9a9456252e575eeeffd2ac38efd23ba21597663",
+   "version": "1.0.0"
+  },
+  "break-trace": {
+   "digest": "7171a0566addee83a898f29bbfbc1bbbd852ae203b7f8380aff56ae7a23d0d9f",
+   "version": "1.0.0"
+  },
+  "code-done-check": {
+   "digest": "19b035518331a8c4f66b570dde6232a347a3750c55d7fb56a47e67fd7a0b4cf1",
+   "version": "1.0.0"
+  },
+  "code-root-cause": {
+   "digest": "4ca623bc5d0c3579bb320ead88d8d367541a4e65757100896b52b08d31288173",
+   "version": "1.0.0"
+  },
+  "code-test-first": {
+   "digest": "243d221afbd0edd3732ca6a08fa1b1892a5f29371a1434698df24a9c4d75ad06",
+   "version": "1.0.0"
+  },
+  "doc-writing": {
+   "digest": "6bea497646d1dfc5e80533f5c959542377f36f549d4867e73325586afeaeb983",
+   "version": "1.0.0"
+  },
+  "done-check": {
+   "digest": "1329a0f5c22091f7273495b7661d4b007f40e9b0b92f68297f2bcc486dccabef",
+   "version": "1.0.0"
+  },
+  "feature-engineering": {
+   "digest": "7a29132c514a2c79d156de72e8b5f0ad2193487ee254a6bbe745c4c9bf5af699",
+   "version": "1.0.1"
+  },
+  "idea-gate": {
+   "digest": "43286f352bddb0d16d47a8390a4c2da8e2caf023216fe18f6d804293cf3d934b",
+   "version": "1.0.0"
+  },
+  "paper-search": {
+   "digest": "37ab234a8989efcf8d38ef25b3cbd347350166b45330620b208836ac4ea08830",
+   "version": "1.0.0"
+  },
+  "performance-attribution": {
+   "digest": "8fef3aa57c8bbb2e90e646a1dcd542c9f105b92fc64a5f98c7f65c9fe9b091ed",
+   "version": "1.0.0"
+  },
+  "plan-writing": {
+   "digest": "438daeb63521b6547a34e7c000439e8663f8a00bcbda038ece638f3e9c5eb971",
+   "version": "1.0.0"
+  },
+  "research-loop": {
+   "digest": "4622d384c5af30f9f689c7af7c104d10cc5f796f8fe4da36de7bdf6c7267aec0",
+   "version": "1.0.0"
+  },
+  "review-evidence": {
+   "digest": "15b5193e5d7e176f897d8947002a538e710ce1e863a0fa339f338af69539065d",
+   "version": "1.0.0"
+  },
+  "review-reply": {
+   "digest": "34631a9accccfb4588a0610fa0ca02def95f92ecf8ecc037790bd1a776285d28",
+   "version": "1.0.0"
+  },
+  "roll-forward": {
+   "digest": "41c0e8ea2df6e587890393d1a2653ad252de17f6af4953b60ae6178ce197a25b",
+   "version": "1.0.0"
+  },
+  "setup-practice": {
+   "digest": "c588dfb2ea12830fd8e73953e85f28d9b5196f1b0786134508d23144f940fb7e",
+   "version": "1.0.0"
+  },
+  "source-to-strategy": {
+   "digest": "8dca6440ee8f5e9d827da5c2bd997163390a61152e60d8771816556953a7fdbf",
+   "version": "1.0.1"
+  },
+  "spec-four-phases": {
+   "digest": "b05ddb8dbe2b04dd1bbe9b004d55680d2d74bc30bc5f015b300cae8d2012119b",
+   "version": "1.0.0"
+  },
+  "spec-method": {
+   "digest": "b8841f27f829c14018855877432d08809cdc8331c496d2a238e6be5c0dfcc46d",
+   "version": "1.0.0"
+  },
+  "spec-templates": {
+   "digest": "5ed9a328a4912569f8b6eb327ada60122f5461737128310ddd83b3206de2da19",
+   "version": "1.0.1"
+  },
+  "spreadsheet-export": {
+   "digest": "7038ccd24577b165c8d48f3d290ad4b5d4512f4c49971936cc2078b7abf2b22c",
+   "version": "1.0.0"
+  },
+  "statement-pdf": {
+   "digest": "e90c499b612f16981559bc568a62ccbbff5399266ea3b81d7f9e727eb1f9f826",
+   "version": "1.0.0"
+  },
+  "strategy-code-contract": {
+   "digest": "4ec517e6eb1c8cdb7e25f793f6a2b67db65611108442207a2c9b975e2a0f230c",
+   "version": "1.0.0"
+  },
+  "strategy-code-review": {
+   "digest": "36a346557aa61bef070df136397c151d6fd0edf5c611b2f220e85dc9fddcd0ac",
+   "version": "1.0.0"
+  },
+  "strategy-pivot": {
+   "digest": "b385fa87cac02f05000a51154d9b1009d574d71ce224d9ae0980770abfc17cb6",
+   "version": "1.0.0"
+  },
+  "strategy-requirement": {
+   "digest": "42c6e6df267a9402823673cd4f688a771b47ed00ac597c66a224e356d288303f",
+   "version": "1.0.1"
+  },
+  "tdd-coach": {
+   "digest": "2af805f0a8ac6ac9c973a8a0b3a1c5e2995424c8753a6cef5e7ae9b8673eec53",
+   "version": "1.0.0"
+  },
+  "test-first-strategy": {
+   "digest": "0892205d52e51934acda4c1d35c5c1d19c4a0e4df3e793b9589f8aa2143ced3a",
+   "version": "1.0.0"
+  },
+  "verify-before-claiming": {
+   "digest": "3a03e433fc592e93eeae371f3b828c8b1eb23220e6d0a504e7abacdd238885c7",
+   "version": "1.0.0"
+  },
+  "weekly-digest": {
+   "digest": "dfe137f72572db0dc6b7878271e61e5d63c385f5cc9433cc35d90a1d9927e8c9",
+   "version": "1.0.0"
+  }
+ }
+}

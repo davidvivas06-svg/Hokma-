@@ -1,0 +1,481 @@
+# CLASE 25 YOSE
+# archivo: CLASE 25 YOSE .mp4
+# duracion: 00:19:12
+
+[00:00:00] esperar que el mercado atraviese la EMA 20, esperar que el mercado atraviese, si ya te venía y la rompió, aquí la topa, la topa y cae, la topa y cae, la topa y cae, no, que el mercado la termine de romper, que la atraviese, aquí pudo habernos salido un stop loss, es parte de, tenemos que esperar que el mercado atraviese la EMA 20, es decir, este es el mercado, la EMA 20 viene ahí,
+[00:00:28] Y hay que esperar que el precio atraviese la EMA 20.
+[00:00:33] ¿Qué quiere decir atraviese?
+[00:00:34] Que las velas me comiencen a cerrar por encima de la EMA.
+[00:00:37] No que me tope que el precio atraviese la EMA 20.
+[00:00:43] ¿Sí?
+[00:00:43] Ese es el parámetro 2.
+[00:00:44] Tenemos que esperar que el precio atraviese la EMA 20.
+[00:00:48] ¿Sí?
+[00:00:51] Parámetro número 3.
+[00:00:54] Parámetro número 3.
+[00:00:55] Hay que esperar que el precio atraviese la EMA 20.
+[00:00:58] esperamos el número 3
+[00:01:00] después que el precio atravesa la EMA 20
+[00:01:02] que es el parámetro 2
+[00:01:03] esperar el pullback
+[00:01:07] a la EMA 20
+[00:01:09] y entrar
+[00:01:11] en el giro
+[00:01:12] el pullback
+[00:01:15] y el giro, ¿qué quiere decir el giro?
+[00:01:17] una vela roja
+[00:01:19] que es anulada por una vela verde
+[00:01:24] eso se llama el giro
+[00:01:25] o sea, un movimiento
+[00:01:31] bajista, porque yo no veo el mercado por vela
+[00:01:34] yo veo el mercado por movimientos
+[00:01:35] yo no me grabo tampoco
+[00:01:37] el patrón de vela, uso 180
+[00:01:40] que el patrón de vela, que el mercado
+[00:01:42] no son velas, son movimientos
+[00:01:44] eso es dinero, entonces en este caso
+[00:01:45] dinero que viene bajando
+[00:01:47] y dinero
+[00:01:50] a la alza, entonces desde que me elimina
+[00:01:51] el cuerpo, no la
+[00:01:53] mecha, el cuerpo de la vela
+[00:01:56] esa vela cuando se va
+[00:01:57] creando, que me elimina
+[00:01:59] ese cuerpo rojo, ahí pum
+[00:02:01] va la entrada
+[00:02:02] que sería el tercer parámetro, o sea
+[00:02:05] tenemos que esperar, aquí sería
+[00:02:07] parámetro 1
+[00:02:09] la tendencia, parámetro 2
+[00:02:12] me atraviesa la tendencia
+[00:02:13] parámetro 3
+[00:02:14] el pullback, el EMA 20
+[00:02:17] y el giro
+[00:02:18] entonces la entrada va
+[00:02:21] cuando el precio elimina
+[00:02:24] ahí
+[00:02:26] voy a ponerlo como la mayoría de la gente opera
+[00:02:28] así
+[00:02:29] Ahí
+[00:02:31] El stop loss
+[00:02:34] Debajo del giro
+[00:02:36] Stop loss
+[00:02:39] Debajo del giro
+[00:02:41] ¿Ok?
+[00:02:43] Cuando la vela absorbe
+[00:02:44] Cuando una vela absorbe la otra
+[00:02:45] Sea como sea
+[00:02:46] Que nos lo presente eso
+[00:02:48] Sea como sea
+[00:02:50] Tiene que aprenderse
+[00:02:50] El mercado
+[00:02:51] Por movimientos
+[00:02:52] Un movimiento que viene bajando
+[00:02:54] Y un movimiento que anula
+[00:02:56] El siguiente
+[00:02:56] No de que por velas
+[00:02:59] Y aquí tenemos una estrella
+[00:03:01] Aquí tenemos una vela elefante
+[00:03:03] No, no, no
+[00:03:03] El mercado no es un solo grupo
+[00:03:04] movimiento es dinero la baja
+[00:03:10] el detalle es donde está ocurriendo eso
+[00:03:13] cuando usted comprime eso
+[00:03:14] se da cuenta que eso está ocurriendo en una zona de acumulación
+[00:03:17] solamente esto es como el timing
+[00:03:20] esto solamente es el timing, el contexto
+[00:03:26] la localización
+[00:03:29] en la zona de acumulación
+[00:03:32] eso sería para la compra
+[00:03:36] para la venta
+[00:03:40] vamos a hacerlo ahora por la venta
+[00:03:44] ¿qué le está pasando? parece que el hermano está
+[00:03:46] está cargando la batería
+[00:03:48] ¿esta estrategia sirve para
+[00:03:50] contra tendencia y para la tendencia normal
+[00:03:52] de contexto? no
+[00:03:53] tienen que ser pacientes chicos
+[00:03:56] ¿esta estrategia sirve para contra tendencia y para la tendencia
+[00:03:58] normal de contexto? no, tienen que ser pacientes
+[00:04:00] que yo termine las demás entradas
+[00:04:02] estamos en la contra tendencia
+[00:04:04] luego hablaremos de los 5 parámetros
+[00:04:06] si viste el contexto ahorita
+[00:04:08] te vas a dar cuenta que la 5
+[00:04:10] la entrada de los 5 parámetros
+[00:04:12] es la que va a favor de la tendencia
+[00:04:15] ok
+[00:04:16] bien
+[00:04:17] entonces vamos a ver
+[00:04:19] vamos a buscar una entrada a la baja
+[00:04:21] y vamos a ver los parámetros a la baja
+[00:04:23] vamos a ver los parámetros
+[00:04:30] para la baja
+[00:04:33] que sería lo opuesto
+[00:04:34] Mira que bella
+[00:04:39] Contratendencia
+[00:04:40] Mercado bajando
+[00:04:42] Llega a la zona de acumulación
+[00:04:44] Sale de la EMA 20
+[00:04:47] Pullback
+[00:04:48] Y nos fuimos
+[00:04:49] En esta entrada se busca un 2 a 1
+[00:04:51] Ojo, estas entradas
+[00:04:53] Tanto la de los 5 parámetros
+[00:04:55] Como la del segundo golpe
+[00:04:57] Son entradas de scalping
+[00:05:00] Quiero aclarar algo
+[00:05:01] Son entradas de scalping
+[00:05:03] La entrada de los muchos puntos
+[00:05:05] en la entrada del 120
+[00:05:06] en el segundo golpe
+[00:05:08] yo sé si se le puede dejar correr
+[00:05:11] hablaremos de esa parte
+[00:05:13] dejar correr, pero es una entrada
+[00:05:15] que si te dio el 2 a 1
+[00:05:16] cumplió con su trabajo
+[00:05:18] entonces vamos a hablar del
+[00:05:21] parámetro de la venta
+[00:05:24] número 1
+[00:05:25] tenemos que tener claro la tendencia
+[00:05:27] que vamos a contradecir, en este caso tenemos una tendencia
+[00:05:29] alcista
+[00:05:30] una tendencia alcista
+[00:05:34] una vela que elimina la otra
+[00:05:37] fue lo que quise decir ahorita.
+[00:05:39] ¿Puedo repetir el último?
+[00:05:41] Ok.
+[00:05:42] Repito los parámetros de la compra.
+[00:05:44] Uno, tenemos que tener claro la tendencia que vamos a contradecir.
+[00:05:48] En el caso de que es una tendencia bajista,
+[00:05:50] ya estamos claros con la tendencia bajista.
+[00:05:52] Parámetro dos, esperar que el precio atraviese la EMA 20.
+[00:05:58] Parámetro tres, esperar el pullback a la EMA 20
+[00:06:05] Y cuando el mercado se gire, es decir, una vela roja se ha eliminado por una vela verde en este contexto, la entrada va en la eliminación y esto es lo que va abajo. Eso es lo que se llama el giro.
+[00:06:23] Entonces
+[00:06:31] Vamos con
+[00:06:35] Vamos con
+[00:06:38] Este caso de acá
+[00:06:40] Sería
+[00:06:42] La entrada sería ahí o aquí
+[00:06:44] Vamos a ponerlo más claro
+[00:06:47] Voy con la venta
+[00:06:50] Parámetro uno
+[00:06:51] Tenemos que tener clara la tendencia
+[00:06:54] En este caso tenemos una tendencia alcista
+[00:06:55] Parámetro dos
+[00:06:59] Esperar que el precio atraviese la demanda
+[00:07:02] Aquí la topa, aquí la topa, aquí la atraviesas.
+[00:07:06] Si no cogimos esto porque fue muy rápido,
+[00:07:09] no, mantenemos con calma.
+[00:07:10] El mercado viene y hace un pullback a la EMA 20.
+[00:07:15] Ya tenemos el parámetro 2.
+[00:07:18] Pullback a la EMA 20.
+[00:07:21] Y después, ¿qué hace el pullback?
+[00:07:23] ¿Verdad? O sea, perdón.
+[00:07:24] El parámetro 2 es que atraviese la EMA.
+[00:07:26] Ya aquí atravesó la EMA.
+[00:07:29] En este caso, ya tenemos el precio por debajo de la EMA.
+[00:07:32] Bien.
+[00:07:32] Ya se cumplió el parámetro 2, que es atravesar la EMA.
+[00:07:36] El parámetro 3 es despegar un pullback, es decir, un retroceso a la EMA.
+[00:07:41] Y entonces el mercado vuelve a caer.
+[00:07:44] Ahí es la entrada.
+[00:07:47] Vamos a ponerlo más adelante.
+[00:07:51] Como les gusta a la gente tener el gráfico así.
+[00:07:53] Esa es la entrada desde que elimina este movimiento.
+[00:07:58] Lo pudo hacer también aquí.
+[00:08:00] Y el store 2, acá arriba.
+[00:08:04] Desde que elimina, de que el precio elimina el movimiento.
+[00:08:07] Y casi dio un 2 a 1.
+[00:08:08] La idea es que esta entrada, si nos da un 2 a 1, bien.
+[00:08:13] Es lo que buscamos, que nos dé un 2 a 1.
+[00:08:17] Ok.
+[00:08:26] Bien.
+[00:08:28] ¿Tienes anotado los dos parámetros?
+[00:08:33] Pero eran cinco parámetros.
+[00:08:34] Oscar.
+[00:08:38] Estoy en la entrada contra tendencia.
+[00:08:40] Luego explicamos la de los cinco parámetros.
+[00:08:42] Esa es otra entrada.
+[00:08:46] Ok.
+[00:08:50] ¿Tiene anotado esto?
+[00:08:51] Debe eliminar la vela completa
+[00:08:53] Incluyendo la mecha
+[00:08:54] El cuerpo de la vela, Carlos, dije
+[00:08:56] El cuerpo de la vela
+[00:08:58] Tienen que prestar mucha atención ahora
+[00:08:59] En estos detalles que estamos dando ahora
+[00:09:02] ¿Entra es cuando la vela cierra y borra el giro?
+[00:09:05] No, no tiene que cerrarme la vela
+[00:09:07] Desde que me elimina
+[00:09:09] Desde que me elimina esa vela verde
+[00:09:11] Vámonos
+[00:09:12] ¿En serio te crees que el institucional está?
+[00:09:14] Déjame esperar que esta vela cierre
+[00:09:17] No, él está entrando ya ahí
+[00:09:19] El Nacional está vendiendo ahí
+[00:09:21] Presionando el mercado
+[00:09:24] Esta es la reacción del mercado
+[00:09:26] Tú crees que él está esperando
+[00:09:29] Que esta vela
+[00:09:30] No, ahí, pum
+[00:09:31] Vámonos
+[00:09:33] La gente se llena con tantos disparates
+[00:09:36] Que tienen que esperar los últimos segundos de la vela
+[00:09:38] What?
+[00:09:40] What?
+[00:09:43] Entre ellas es más simple
+[00:09:44] Yo me voy a dar cuenta que es la gente que se va complicando
+[00:09:46] Con tantas reglas, tantas vainas
+[00:09:48] porque el mercado no es vela, es dinero
+[00:09:51] señor, tienen que ver esto como dinero
+[00:09:53] eso es dinero
+[00:09:53] dinero entran en compra y dinero salen
+[00:09:56] en venta, tú crees que el dinero está pensando en
+[00:09:58] este rabito
+[00:10:00] no, es dinero que está cayendo
+[00:10:02] bien
+[00:10:04] super entendido, bien
+[00:10:06] ok, estamos claros
+[00:10:08] con, o sea, tienen anotados los parámetros
+[00:10:11] me interesa que lo tengan anotados
+[00:10:12] si sí te da clase y no anotaste los parámetros
+[00:10:15] no vamos a hacer nada
+[00:10:16] mira lo bello que está aquí
+[00:10:20] lo claro, con esta entrada
+[00:10:22] y aquí voy a dar algo con esta entrada, tiene que
+[00:10:24] estar clara la entrada, si la entrada
+[00:10:26] no está clara, no la tomes
+[00:10:27] si está confuso, si no
+[00:10:29] no tomes el trade, míralo claro
+[00:10:31] cuando aparece, mira que clara es cuando
+[00:10:33] aparece
+[00:10:34] cuando aparece se ve una cosa tan
+[00:10:37] evidente, tan, tan, si no
+[00:10:39] está clara, no la tomes
+[00:10:42] ya, no la tomes, mira aquí
+[00:10:43] llegó, cruzó a través
+[00:10:45] Pero después se volvió a poner arriba
+[00:10:47] Pudo haberse, pudo haber entrado ahí
+[00:10:48] Vamos a ver en Nasdaq
+[00:10:50] Nasdaq más, más jodón
+[00:10:52] Aquí hubo
+[00:10:54] Un contratendente, ahí
+[00:10:56] Bello, aquí
+[00:10:58] La idea de esta entrada es que no estés haciendo lo siguiente
+[00:11:02] Mira cuál es la idea de esta entrada
+[00:11:03] Que no te la pases el día entero
+[00:11:06] Comprando aquí y te estope
+[00:11:07] Comprando aquí y te estope
+[00:11:10] Comprando aquí y te estope
+[00:11:11] Comprando aquí y te estope, no, no, no, tú te calmas
+[00:11:14] Llegó el movimiento para abajo, ya se te fue
+[00:11:16] Te calmas, te tranquilo
+[00:11:18] Vamos a esperar
+[00:11:20] Con paciencia, te tomas un café
+[00:11:22] Te relajas
+[00:11:24] Y el mercado solo venga
+[00:11:26] Y pum, vámonos
+[00:11:29] Ahí tienes tu 2 a 1
+[00:11:32] 2 a 1
+[00:11:33] Significa que el mercado ha cumplido el trabajo
+[00:11:36] Si nos dio el 2 a 1
+[00:11:40] Significa que el mercado ha cumplido el trabajo
+[00:11:42] está en rango
+[00:11:46] ahí no es para aplicar
+[00:11:48] está en rango
+[00:11:49] dijimos que tenemos que venir
+[00:11:52] de una tendencia, mira aquí, mercado hacia arriba
+[00:11:54] rompe hacia abajo, pull back
+[00:11:56] ahí va la entrada
+[00:12:00] desde que elimina esta vela
+[00:12:02] el stop loss allá arriba
+[00:12:03] a mí, yo lo pondría
+[00:12:06] en este caso, acá arriba
+[00:12:08] pero ok, para menos riesgo
+[00:12:11] ahí
+[00:12:11] y ahí tienes el resultado
+[00:12:13] vuelvo y digo, si no
+[00:12:16] está clara
+[00:12:18] no la tomes
+[00:12:20] cuando aparece, yo
+[00:12:24] entré aquí y me estupeó, es parte
+[00:12:26] bueno, si el movimiento
+[00:12:28] no llegó a ser eliminado, pero también
+[00:12:30] eso es parte de la estadística
+[00:12:32] va a haber
+[00:12:34] tres que van a salir mal, va a haber operaciones que van a salir
+[00:12:36] mal, pero si tú vas buscando
+[00:12:38] siempre ese 2 a 1, puedes tener el
+[00:12:40] 50% de las operaciones y aún
+[00:12:42] estar positivo
+[00:12:43] aquí no aplica contratendencia
+[00:12:47] ahí no
+[00:12:49] ¿por qué? porque no venimos de la condesa
+[00:12:52] es un enorme trabajo
+[00:12:56] de acumulación
+[00:12:57] enorme
+[00:12:58] todo eso fue un trabajo enorme
+[00:13:06] de acumulación
+[00:13:07] nada está haciendo Nasdaq
+[00:13:13] a veces entras
+[00:13:16] con pocos contratos
+[00:13:17] puedes entrar con la cantidad de contras que tú quieras
+[00:13:20] esta entrada tampoco tiene su
+[00:13:22] horario específico, esta entrada
+[00:13:24] la puedes buscar mucho entre las 9 y media
+[00:13:26] y las 12 del día
+[00:13:27] esta es de las
+[00:13:30] entradas que tú la puedes buscar
+[00:13:32] regularmente, se da en la hora
+[00:13:34] de la mañana, en cualquier hora la puedes
+[00:13:36] encontrar, aún de noche operando
+[00:13:38] la puedes ver
+[00:13:39] ahora mismo
+[00:13:40] a ver, me queda hasta ahí
+[00:13:43] en ese tapo
+[00:13:46] o cualquiera no se puede dar
+[00:13:48] pero es una entrada que se da mucho
+[00:13:49] en las sesiones
+[00:13:52] de la mañana la puedes encontrar un montón
+[00:13:54] o sea
+[00:13:55] es de las entradas que tú puedes buscar
+[00:13:57] la fijo entre 9 y 12 del día
+[00:13:59] o 2 de la tarde la puedes encontrar
+[00:14:01] no es como 120
+[00:14:03] que 120 es
+[00:14:04] a la hora que sea
+[00:14:07] o sea a la hora que llegue a la zona
+[00:14:09] bueno yo si voy a buscar la entrada
+[00:14:13] de las 10 de la mañana
+[00:14:16] en adelante, perfecto
+[00:14:17] que cuando nos referimos
+[00:14:19] al Nasdaq, chicos, especialmente
+[00:14:21] al Nasdaq, con los primeros
+[00:14:23] 10 minutos del Nasdaq, tienen que tener cuidado.
+[00:14:26] Los primeros 10 minutos del Nasdaq
+[00:14:27] son tramposos. Yo les recomiendo,
+[00:14:29] ¿te gusta operar apertura? Vete al Russell.
+[00:14:34] Vete al Russell. Mira la
+[00:14:35] apertura del Russell el día de hoy.
+[00:14:38] Esa es la apertura del Russell el día de hoy.
+[00:14:40] Una apertura bellísima.
+[00:14:43] No todos
+[00:14:43] los mercados, no todos
+[00:14:45] los mercados
+[00:14:46] abren con una locura
+[00:14:49] como lo hacen
+[00:14:50] no todos los mercados abren
+[00:14:53] con esa
+[00:14:54] furia
+[00:14:56] podemos llamarle
+[00:14:59] esa no quiera
+[00:15:02] yo creo que lo que era sería buena
+[00:15:04] la pregunta
+[00:15:07] entonces mucha gente reventándose
+[00:15:09] en la apertura
+[00:15:11] esa maldad
+[00:15:14] exacta
+[00:15:14] mucha gente
+[00:15:17] perdiendo todo en la apertura
+[00:15:19] no, tranquilo, hay que dejarle su tiempo
+[00:15:21] es la tóxica
+[00:15:22] denle un chance, denle un respiro
+[00:15:26] ahí
+[00:15:26] denle un respiro ahí
+[00:15:29] ¿no?
+[00:15:32] entonces
+[00:15:33] vamos a
+[00:15:36] vamos entonces
+[00:15:39] a la
+[00:15:41] entrada de los cinco parámetros
+[00:15:42] vamos entonces a la entrada de los cinco parámetros
+[00:15:50] recordando siempre
+[00:15:54] el contexto
+[00:15:55] el contexto que nosotros hablamos
+[00:15:59] de que esta entrada
+[00:16:01] por lo general
+[00:16:03] de esta entrada por lo general
+[00:16:09] si vamos en compra
+[00:16:11] sería algo así, en la acumulación
+[00:16:13] cuando el mercado
+[00:16:18] comienza a subir, primer impulso
+[00:16:20] segundo
+[00:16:21] más o menos en esta área
+[00:16:22] entonces en la tendencia, esta es la zona buena
+[00:16:26] para buscar la
+[00:16:26] entrada de los 5 parámetros, esta es la entrada
+[00:16:29] que a favor de la tendencia
+[00:16:31] esta es
+[00:16:32] esta es la entrada
+[00:16:34] la que es a favor de la tendencia
+[00:16:36] entonces, fíjense lo siguiente
+[00:16:38] la EMA 20 viene
+[00:16:40] y comienza a subir hacia acá
+[00:16:42] la EMA 200
+[00:16:45] por acá
+[00:16:48] entonces, ¿cuál es el detalle de esta entrada?
+[00:16:50] que esta entrada la hacemos
+[00:16:52] es cuando ya el mercado
+[00:16:53] ha confirmado
+[00:16:55] vamos a agregar una EMA 200
+[00:16:57] que está bajo presión alcista
+[00:17:00] vamos a poner una EMA 200
+[00:17:02] mire, aunque estamos poniendo
+[00:17:04] EMA, yo quiero que usted se acerque a algo
+[00:17:06] no nos enfocamos en la EMA
+[00:17:08] nos enfocamos en
+[00:17:10] dónde está el precio
+[00:17:11] respecto a la EMA
+[00:17:14] eso es lo importante
+[00:17:16] dónde está el precio
+[00:17:17] respecto a la EMA
+[00:17:20] entonces vamos a usar este caso
+[00:17:22] como ejemplo
+[00:17:23] vamos a usar este ejemplo para compra
+[00:17:27] lo lindo de estas entradas es que
+[00:17:34] todas se pueden ir dominando
+[00:17:35] dónde sería
+[00:17:39] esta es la tercera ventaja estadística
+[00:17:42] exacta
+[00:17:43] ¿dónde serían las entradas
+[00:17:45] con los 5 parámetros?
+[00:17:48] las luces buenas
+[00:17:48] miren, aquí tenemos la entrada
+[00:17:51] a la contratendencia, estamos claros que
+[00:17:53] esa es la entrada a la contratendencia
+[00:17:55] ¿dónde serían las entradas con los 5 parámetros?
+[00:17:58] ahí
+[00:17:58] ahí
+[00:18:01] acá
+[00:18:03] acá, por aquí
+[00:18:09] se podría dar
+[00:18:11] ya después, este sería
+[00:18:15] el último chance
+[00:18:16] el último chance
+[00:18:18] ¿por qué? porque tenemos
+[00:18:20] todo esto acá
+[00:18:24] impulso, descansa
+[00:18:26] segundo impulso
+[00:18:29] fue bastante profundo, descansa aquí
+[00:18:31] tercer impulso
+[00:18:32] ya, ya por aquí no hay que buscar
+[00:18:35] yo sé que siguió subiendo
+[00:18:37] no importa, en primero
+[00:18:40] segundo impulso
+[00:18:42] La tendencia es que vamos a buscar la entrada
+[00:18:44] Entonces quiero que se fijen
+[00:18:46] Cuáles serían los parámetros
+[00:18:48] Entonces el parámetro número uno
+[00:18:52] Cuando la fuerza de compra elimina la fuerza de venta
+[00:18:55] Que es lo que nosotros le llamamos el giro
+[00:18:57] ¿Qué quiere decir cuando la fuerza de compra elimina la fuerza de venta?
+[00:19:01] Esto
+[00:19:01] Una vela roja
+[00:19:03] Que es anulada por una vela verde
+[00:19:06] No importa como te lo hagas
+[00:19:08] Una vela roja
+[00:19:10] Que es anulada por una vela verde
+
+[FIN]

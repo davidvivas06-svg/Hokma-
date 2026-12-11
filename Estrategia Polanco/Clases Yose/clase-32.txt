@@ -1,0 +1,473 @@
+# CLASE 32 YOSE
+# archivo: CLASE 32 YOSE.mp4
+# duracion: 00:22:38
+
+[00:00:00] por ejemplo
+[00:00:02] entraste por aquí
+[00:00:04] y pones un gráfico de 30 minutos
+[00:00:07] y te está gustando
+[00:00:10] como lo está haciendo en 30 o en 10
+[00:00:12] o sea, ahí la variación ya va a aprender
+[00:00:14] de cada uno de ustedes
+[00:00:15] mira, a ver, lo he hecho ver a ver aquí
+[00:00:18] en 10 minutos
+[00:00:19] ah bueno, ahí lo he sacado
+[00:00:22] mira, por ejemplo aquí
+[00:00:25] si yo entro por esta área
+[00:00:27] pam, pam, pam
+[00:00:29] pam, pam
+[00:00:31] por lo general
+[00:00:34] yo casi no uso eso
+[00:00:36] yo casi no tomo ganancia tan rápido
+[00:00:38] pero lo digo por si en un momento
+[00:00:41] hay instantes
+[00:00:43] por ejemplo, entraste en una noticia
+[00:00:44] boom, el mercado explotó, duro, boom
+[00:00:46] yo creo que esto fue una noticia
+[00:00:49] ¿dónde fue? ¿qué día fue una noticia?
+[00:00:54] ¿qué día fue?
+[00:00:55] necesito un día de noticia
+[00:00:56] ok
+[00:00:58] ok, aquí tenemos un día
+[00:01:02] vamos a decir que tú tenías una venta por ahí
+[00:01:05] el mercado te llena la orden
+[00:01:06] boom, movimiento rápido
+[00:01:09] y tú sabes que cuando viene noticia
+[00:01:13] así el mercado tendría también a regresarse
+[00:01:15] rápido
+[00:01:16] entonces tú dices, bueno, vamos a suponer
+[00:01:19] que entraste con tres contratos micro
+[00:01:20] boom, te rompió el mínimo
+[00:01:22] me quedo de lo que hay en Duque y pues déjame
+[00:01:24] automáticamente termine esta vela
+[00:01:27] ok, espero la siguiente
+[00:01:29] termine esa vela
+[00:01:31] rápido, porque eso es una noticia
+[00:01:34] hay que ser rápido
+[00:01:35] da rabia
+[00:01:39] porque te digo, es muy incómodo
+[00:01:41] atrapar un movimiento tan grande
+[00:01:42] y luego ven y te hagas eso
+[00:01:44] realmente es un sabor
+[00:01:47] muy agrio
+[00:01:49] entonces, atrapaste un movimiento
+[00:01:52] rápido, quieres tener algo, asegurar
+[00:01:53] algo, por si se regresa
+[00:01:56] rápido, ok, dame asegurar una ganancia
+[00:01:57] ¿cuáles son?
+[00:01:59] las que más yo uso
+[00:02:01] las que más yo uso son
+[00:02:05] EVA 20
+[00:02:07] en 2 minutos
+[00:02:09] y el 2 a 1
+[00:02:11] 2 a 1
+[00:02:13] EVA 20 2 a 1
+[00:02:14] y también la salida por contexto
+[00:02:17] pero por lo general
+[00:02:19] esta combinación
+[00:02:22] vamos a hacer 2 a 1
+[00:02:23] y
+[00:02:25] o sea las que más prenden
+[00:02:27] yo les recomiendo que comiencen a trabajar esto
+[00:02:29] comiencen a trabajar
+[00:02:31] a practicar el 2 a 1
+[00:02:32] yo por lo general salgo
+[00:02:35] por contexto, salida por contexto
+[00:02:36] y con EMA 20
+[00:02:38] en 2 minutos
+[00:02:40] o EMA 20 en 15 minutos
+[00:02:43] esto es lo que más yo uso
+[00:02:47] salida por contexto
+[00:02:50] y EMA 20 en 2 minutos
+[00:02:52] y EMA 20 en 15 minutos, ahora les recomiendo
+[00:02:54] para practicar comienza con
+[00:02:56] un 2 a 1 y EMA 20 en 2 minutos
+[00:02:58] y que pase lo que
+[00:03:00] tenga que pasar
+[00:03:01] que pase lo que tenga que pasar
+[00:03:05] la extensión del indicador
+[00:03:07] puede usarse como salida también, si Félix
+[00:03:09] la extensión del indicador
+[00:03:11] son salidas, pueden ser salidas por contexto
+[00:03:13] exacto, por ejemplo
+[00:03:15] un target
+[00:03:17] si entraste por aquí
+[00:03:18] una gráfica de dos minutos
+[00:03:22] entraste por acá, esta es una buena
+[00:03:31] salida por un target, esta es una buena salida
+[00:03:33] por target, es el prior low también
+[00:03:35] es una buena salida
+[00:03:36] por target, lo ideal
+[00:03:42] sería sacar parciales en 2 a 1 y luego dejar correr
+[00:03:45] exactamente exactamente la combinación de 2 a 1 porque si el 30 del 2 a 1 te está diciendo mira
+[00:03:53] el 3 funcionó el 3 funcionó ya el 3 funcionó ahora te quiero dar más del 2 a 1 para eso nos
+[00:04:06] usamos no el trading stop loss cuánto éxito se tenía que tener para pasar una cuenta real pero
+[00:04:13] mira, mi recomendación es
+[00:04:15] hasta que tú no has
+[00:04:17] hecho un periodo, ojalá
+[00:04:19] sean sin entradas, pero todavía vamos a ponerle menos
+[00:04:21] vamos a ponerle que tú hiciste 50 operaciones
+[00:04:24] 50 operaciones
+[00:04:27] y eso te dio un porcentaje
+[00:04:28] de efectividad por encima de 40
+[00:04:31] con un 2 a 1
+[00:04:32] si tú logras eso
+[00:04:35] 50 operaciones, pero
+[00:04:37] con un máximo de 3 por día
+[00:04:39] máximo de 3 por día
+[00:04:40] si tú logras eso
+[00:04:43] dice que estás manejando bien
+[00:04:45] una estadística, te puedes ir a
+[00:04:47] a una prueba de fondeo
+[00:04:48] para tu poder pasar
+[00:04:54] a real o a una prueba de fondeo
+[00:04:56] tienes que tener una ventaja estadística que realmente
+[00:04:58] te sirva
+[00:04:59] bien
+[00:05:01] bien, entonces
+[00:05:05] el día de hoy por ejemplo
+[00:05:12] ok
+[00:05:12] el rusel, vamos a hablar del rusel
+[00:05:15] la entrada de los 10 minutos
+[00:05:20] mira que bien
+[00:05:22] entra 10 minutos acá
+[00:05:25] aquí abajo
+[00:05:26] si fue esta
+[00:05:28] la entrada de 10 minutos aquí
+[00:05:30] 2 a 1, ¿dónde está el 2 a 1?
+[00:05:39] ahí está el 2 a 1
+[00:05:40] si es por EMA 20
+[00:05:44] todavía está abierta la operación
+[00:05:46] yo todavía la tengo abierta
+[00:05:47] la operación, pues ahí usted en este caso
+[00:05:52] la EMA 20
+[00:05:53] en 10 minutos, también se puede usar en 15 minutos
+[00:05:56] la temporada
+[00:05:57] en 15 minutos todavía estará ahí abierta
+[00:06:00] porque esa es la idea
+[00:06:02] miren esta es la idea de la ema 20 en temporada mayor que si tú agarras un movimiento tú lo
+[00:06:08] puedas atrapar completito el día entero el movimiento es muy incómodo cuando tú entras
+[00:06:15] aquí sacas la operación ahí y luego ves que al final del día luego aquí abajo es muy incómodo
+[00:06:21] eso realmente bien vamos a ver en forma yo no retiré nunca y llevo tres años bueno Néstor
+[00:06:30] posiblemente es que no están dejando correr la ganancia vamos a hacer un ejemplo vamos a hacer
+[00:06:37] un ejemplo vamos a hacer un ejemplo de varias entradas con varias salidas como cerraba observa
+[00:06:53] ok bien vamos a poner que entró aquí a tres contra tendencia y entró acá dentro aquí con
+[00:07:10] cuatro contratos micro
+[00:07:14] vamos a por un ejemplo
+[00:07:15] a ver necesito
+[00:07:19] texto
+[00:07:21] no
+[00:07:29] ok cuatro
+[00:07:32] cuando usted va a promediar
+[00:07:35] es importante que siempre
+[00:07:38] ingreses con más
+[00:07:39] siempre ingreses con más
+[00:07:42] contratos
+[00:07:45] en el inicio para que pueda
+[00:07:48] promediar más
+[00:07:49] como la entrada de promedio rápido bueno porque entras con un contrato que luego
+[00:07:56] quiere venir a agregar dos contratos aquí no si vas a entrar acá y estás
+[00:08:04] pensando dejar correr pues entra con más contratos que arriba
+[00:08:09] el mercado comienza a caer en este caso vamos a hacer dos ejemplos
+[00:08:16] tengo acá me da menos a uno
+[00:08:23] Decido sacar una posición por el 2 a 1, que sería aquí.
+[00:08:34] Un contrato se va aquí.
+[00:08:35] Pero decido agregar otro contrato cuando va acá.
+[00:08:41] Ya tengo una ganancia.
+[00:08:42] De aquí a aquí ya tengo un contrato que cerró con una ganancia.
+[00:08:45] Ya tengo en el bolsillo 100 dólares.
+[00:08:48] Estamos hablando que es micro.
+[00:08:51] Tengo 100 dólares ya en el bolsillo.
+[00:08:57] Se me quedan 3 contratos aquí.
+[00:08:59] Presten atención a lo que estoy haciendo
+[00:09:03] Porque ahora vamos a
+[00:09:04] A combinar un montón de cosas
+[00:09:07] El mercado sigue cayendo
+[00:09:11] Presten atención, dejen de estar escribiendo
+[00:09:14] Y presten atención
+[00:09:16] ¿No?
+[00:09:17] El selector de las operaciones
+[00:09:20] Que va agregando, ¿Van donde está el selector
+[00:09:21] De la entrada original? No, Carlos
+[00:09:24] Presten atención
+[00:09:25] Agrego
+[00:09:27] Un nuevo contrato aquí
+[00:09:29] Ojo, ojo, esto que voy a explicar ahora
+[00:09:31] ninguno de ustedes lo va a hacer mañana
+[00:09:34] el lunes
+[00:09:35] ninguno lo va a hacer el lunes
+[00:09:37] esto requiere
+[00:09:39] mucho
+[00:09:41] o sea, todo lo que voy a explicar ahora
+[00:09:44] lo vamos a hacer
+[00:09:45] todos juntos
+[00:09:46] todo lo que voy a explicar ahora
+[00:09:48] yo quiero buscar un sitio
+[00:09:50] vamos al
+[00:09:52] a esta zona de aquí
+[00:09:55] quiero buscar un sitio donde se pueda
+[00:09:57] donde pueda practicar
+[00:09:59] todo
+[00:10:00] ya tenemos cuatro ventas estadísticas y varias formas y seis formas de dar correr los tres vamos
+[00:10:09] vamos a intentar aplicar todo ok si estaba ahí presten atención lo que vamos a hacer ahora
+[00:10:23] mercado llega a la zona vamos a hacer ahora si esto va a ser un punto voy a agarrar la
+[00:10:31] autoría completa y la autoría completa le vamos a aplicar voy a usar voy a usar tres formas de
+[00:10:40] entrar al mercado y voy a tratar de usar cuatro formas de salida nadie ninguno de ustedes ninguno
+[00:10:51] por mi experiencia que tenga va a hacer esto la semana que viene esto requiere práctica esto
+[00:10:56] requiere tiempo nadie que haga mi tutoría la va a aplicarse a la siguiente semana porque esto
+[00:11:00] requiere un nivel, y mucho menos en cuenta
+[00:11:02] real, esto requiere un nivel
+[00:11:04] psicológico, una
+[00:11:06] mentalidad fría
+[00:11:08] porque primero usted tiene que ya dominar
+[00:11:10] las entradas
+[00:11:11] hacer todo lo que voy a hacer ahora
+[00:11:14] requiere un nivel de
+[00:11:16] psicotraining en el que tú estás tan
+[00:11:18] enfocado en el mercado y conoces
+[00:11:20] lo que estás haciendo así
+[00:11:22] así, entonces en este
+[00:11:24] caso, pam, venimos
+[00:11:26] y metemos unas entradas acá
+[00:11:28] con el 2 a 1
+[00:11:29] entras ahí
+[00:11:33] no, perdón
+[00:11:34] estoy comprando acá
+[00:11:36] órdenes de compra aquí
+[00:11:38] a ver si me lo deja
+[00:11:39] el mercado está cerrado
+[00:11:43] a ver si me deja
+[00:11:45] conectarme
+[00:11:46] a ver si me da mantenimiento
+[00:11:53] ok, se conectó
+[00:11:59] vamos para atrás
+[00:12:00] entonces, tengo aquí
+[00:12:02] vamos a decir que tengo aquí
+[00:12:07] cuatro contratos
+[00:12:08] y aquí el truco para esto es
+[00:12:14] este numerito clave acá
+[00:12:16] ok
+[00:12:17] 4 contrato acá
+[00:12:19] el stop loss va aquí
+[00:12:24] 4 contrato acá
+[00:12:29] se llena la orden y esta es la entrada
+[00:12:33] de el segundo
+[00:12:35] golpe, pero lo estoy haciendo
+[00:12:37] porque estoy mirando
+[00:12:38] que en 120 me está
+[00:12:41] chocando la zona
+[00:12:42] perfecto, mercado comienza a correr
+[00:12:45] que tenemos aquí
+[00:12:48] ahí
+[00:12:50] ahí tenemos la entrada
+[00:12:52] contra tendencia
+[00:12:54] sumo una posición aquí
+[00:13:00] yo lo hago mercado pero ok
+[00:13:04] pam
+[00:13:04] entonces ya tenemos, cuando eso se llene ahí
+[00:13:07] va a ser 5 contratos, entonces que pasa
+[00:13:09] la media que estaba aquí
+[00:13:11] la media
+[00:13:13] déjame hacer la media
+[00:13:15] vamos a hacer esta línea
+[00:13:17] que es la media, la media es a partir
+[00:13:19] de que punto estás positivo o negativo
+[00:13:21] que comenzó aquí, automáticamente
+[00:13:23] yo subo un contrato, subo un poquito
+[00:13:26] ojo con esto
+[00:13:28] si tú subes
+[00:13:30] si tú le entras aquí
+[00:13:32] cuatro contratos, pues la media
+[00:13:34] se te va a poner la mitad
+[00:13:35] si sumas seis
+[00:13:37] la media te va a subir aquí
+[00:13:39] pero si sumas uno solo
+[00:13:41] la media no va a subir tanto
+[00:13:43] yo cuando soy agresivo
+[00:13:45] entraría con cuatro acá
+[00:13:47] y luego con cuatro aquí y la media va a estar ahí
+[00:13:50] ok
+[00:13:52] La primera novedad era hacer buy
+[00:13:54] Si esto es un out, ah, perdón
+[00:13:56] No es un buy
+[00:14:00] No es un buy
+[00:14:03] Entonces, cuando soy agresivo
+[00:14:07] Le pongo
+[00:14:11] Cuando soy agresivo, le entro un cuadro aquí
+[00:14:13] Porque no vamos a hacer agresivo, vamos a hacer suave
+[00:14:15] Pam, la media
+[00:14:17] Va a subir ahí
+[00:14:19] Ojo, desde que yo comienzo a promediar
+[00:14:22] Yo me pongo requiro
+[00:14:23] Todo requiro
+[00:14:26] Desde que comienzo
+[00:14:28] A promediar
+[00:14:28] yo no voy a permitir que el mercado
+[00:14:31] se me regrese con 5 contratos
+[00:14:33] entonces vengo aquí, 5
+[00:14:35] y pongo
+[00:14:37] mi stop loss acá arriba, por encima
+[00:14:39] de la media, no voy a promediar
+[00:14:43] con el riesgo de que se me regrese el trade
+[00:14:47] no, no, o sea, lo primero para
+[00:14:48] para promediar, lo primero
+[00:14:50] que tienes que aprender es a dejar correr
+[00:14:52] por eso le digo, primero practiquen el 2 a 1
+[00:14:54] si tú eres alguien que no deja correr
+[00:14:57] olvídate, tú nunca vas a promediar
+[00:14:58] primero aprende a dejar correr
+[00:14:59] primero aprendes a dejar correr
+[00:15:02] cuando hablas de 4 contratos
+[00:15:07] el porcentaje de la cuenta, no, no, no
+[00:15:08] el porcentaje de la cuenta
+[00:15:10] es que lo que yo vaya a arriesgar de ahí a ahí
+[00:15:12] tiene que estar
+[00:15:14] dentro del 5% de mi cuenta
+[00:15:16] es lo correcto
+[00:15:19] es lo correcto, o sea que el riesgo que tú
+[00:15:20] vayas a tomar de ahí a ahí
+[00:15:21] el riesgo que tú vayas a tomar de ahí a ahí
+[00:15:24] por ejemplo, si tú puedes perder
+[00:15:26] 1000 dólares en un día
+[00:15:28] ¿Cuántos contratos supone que tú entres acá?
+[00:15:31] Si esto es micro
+[00:15:31] Puedes entrar a 10 contratos
+[00:15:35] Si es micro
+[00:15:36] Si tú puedes perder 1000 dólares un día
+[00:15:37] 10 contratos puedes entrar
+[00:15:39] El riesgo va adecuado
+[00:15:43] Va adecuado
+[00:15:45] Al porcentaje de la cuenta
+[00:15:46] Que vamos a arreglar
+[00:15:47] Pero ok, no estamos ahora en esa parte del riesgo
+[00:15:49] ¿Cómo vamos a entrar?
+[00:15:52] De varias formas distintas
+[00:15:54] Ya estoy break even
+[00:15:55] Y con la posición dentro
+[00:15:59] El mercado sigue corriendo
+[00:16:00] no me sacó
+[00:16:03] este es el stop loss
+[00:16:07] este que está aquí
+[00:16:08] no me saca
+[00:16:09] vuelve y sube
+[00:16:11] cuando rompe ahí
+[00:16:14] puedo sumar otro
+[00:16:17] cuando se llene ese contrato, la media va a subir
+[00:16:24] ahí
+[00:16:25] pues agarro mi stop loss
+[00:16:27] y lo subo aquí
+[00:16:28] esto que estoy explicando es avanzado
+[00:16:31] presta atención
+[00:16:34] no haga preguntas
+[00:16:35] presta atención
+[00:16:36] no hagan preguntas, presten atención
+[00:16:38] luego hablamos de esa parte del día
+[00:16:40] presten mucha atención
+[00:16:42] el mercado
+[00:16:44] sigue desarrollándose
+[00:16:45] y baja
+[00:16:47] no me saca, recuerden que el
+[00:16:50] store loss está acá, está en la media
+[00:16:52] voy a ponerle un color
+[00:16:54] más llamativo
+[00:16:55] la media quiere decir que
+[00:16:58] a partir de aquí
+[00:16:59] es que yo estoy, es que estaría negativo
+[00:17:02] el mercado sigue subiendo, viene acá
+[00:17:06] baja, no me ha sacado
+[00:17:08] es aquí que está nuestro bloque
+[00:17:09] y vuelve y sube
+[00:17:12] no me ha sacado
+[00:17:13] estoy en la posición
+[00:17:16] ¿qué entrada se me está dando aquí?
+[00:17:21] la entrada
+[00:17:21] de los 5 parámetros
+[00:17:23] ahí, es en la entrada
+[00:17:28] de los 5 parámetros que se está dando ahí
+[00:17:29] entonces ya tenemos
+[00:17:32] se suma
+[00:17:33] otra orden, teníamos
+[00:17:35] empezamos con 4, 5, 6
+[00:17:38] 7
+[00:17:39] Pues automáticamente
+[00:17:42] Esto va a subir como aquí
+[00:17:44] Pues agarro
+[00:17:46] Quito estos 2 de 5
+[00:17:48] Y me voy a 7
+[00:17:49] Y pongo estos 2 de 7
+[00:17:52] Recuerden que la media
+[00:17:55] Es esta
+[00:17:55] Fíjense que mi operación está break even
+[00:17:58] Porque el mercado está aquí arriba
+[00:18:00] Si se regresa yo
+[00:18:02] Yo se trae que me saque break even
+[00:18:03] Pero no voy a permitir que una operación
+[00:18:06] Que ya yo lo he promediado
+[00:18:08] Me saque negativa
+[00:18:09] No, sigue el mercado comportándose
+[00:18:12] Otro, aquí
+[00:18:13] Cuando elimina eso
+[00:18:14] Otro
+[00:18:16] Otra entrada
+[00:18:18] Con los cinco
+[00:18:21] Parámetros
+[00:18:22] La media sube
+[00:18:27] Sube más, mira que voy metiendo
+[00:18:31] Entonces, ocho contratos
+[00:18:33] Tengo ocho contratos
+[00:18:35] Perfecto
+[00:18:39] Tengo ocho contratos, vamos a quitar esto
+[00:18:41] Porque ya se ha llenado
+[00:18:42] 8 contratos
+[00:18:44] vamos a ver
+[00:18:45] 8 contratos
+[00:18:48] ok, el mercado sigue subiendo
+[00:18:50] y ya aquí yo diciendo
+[00:18:53] vamos a planificar salidas
+[00:18:54] vamos a planificar salidas
+[00:18:57] pero quiero que vayan viendo como entré
+[00:18:59] usando segundo golpe
+[00:19:01] contra tendencia
+[00:19:03] 5 parámetros
+[00:19:05] 5 parámetros
+[00:19:07] a partir de ahora cuando usted vea
+[00:19:10] los like, lo vas a entender
+[00:19:12] mucho mejor
+[00:19:13] entonces porque ya vas viendo todo lo que yo voy calculando yo no todo lo que yo voy viendo
+[00:19:20] en el mercado como más esto se ha marcado se ha llevado bien si el mercado se acaba
+[00:19:24] si el mercado si el mercado me hace que me hace contra tendencia sumo si el mercado me hace los
+[00:19:29] cinco parados sumo yo voy viendo todo eso entre la gente lo que está se regresa se regresa yo
+[00:19:37] sé que va a salir de operación pues ya el mercado que está subiendo en unos niveles arriba ya yo
+[00:19:43] puedo comenzar a doy break y ven aquí con mucho contrato estoy positivo ya yo puedo comenzar a
+[00:19:51] decir ok vamos a salir tengo 8 contratos de esos 8 contratos vamos a sacar 1 por target vamos a
+[00:20:04] a sacar 4 por la mente 4 por la mente me quedan tres más y los otros tres lo voy a sacar o por
+[00:20:22] target aquí o si no estaría aquí o voy a hacerle vivos entonces dónde estarían los estos blogs
+[00:20:29] vamos a quitar todo
+[00:20:32] vamos a buscar los estos
+[00:20:34] mi entrada
+[00:20:40] está aquí, la media
+[00:20:43] está aquí, tengo 8 contratos, bueno pues
+[00:20:45] 4 contratos
+[00:20:47] vamos a sacar
+[00:20:48] el detalle más delicado de hacer esto
+[00:20:53] es este detallito de aquí
+[00:20:55] que tú tienes que a veces olvidarte de lo que estás
+[00:20:57] haciendo en el mercado, enfocarte en lo que estás
+[00:20:59] haciendo aquí, entonces 4 contratos que voy a ir
+[00:21:01] sacando acá
+[00:21:01] dije que hay una operación
+[00:21:05] que lo voy a sacar por target yo estoy marcando así para ponerse lo llevan a dar lo que hago que
+[00:21:11] lo voy haciendo a mercado pam pam tengo que sacar cuatro porque vamos a 24 y voy jugando con esto
+[00:21:16] aquí pero para que vean bien bien se sabe no se saca una operación ahí sale esa pero miran de
+[00:21:24] balas otra 4 me quedan ya me quedan siete entradas me quedan siete contratos que salió uno voy a
+[00:21:33] sacar cuatro nuevamente y tres lo voy a sacar por los vivos entonces tengo que subir este acá
+[00:21:41] son vivos yo estoy pudiendo así para que vayan viendo cómo se va a un cuidado que para ahí me
+[00:21:50] saca todo si hubiera puesto algo ahí también ahí me saca toda mi operación entonces lo que
+[00:21:58] hemos hecho es promediar entramos sumamos en esta zona sumamos en esta zona más cerca
+[00:22:08] Entramos aquí, sumamos en esta zona, sumamos en esta zona, sumamos en esta zona, sumamos en esta zona, sacamos ganancia aquí y esta zona de acá por pivots y ponemos 20.
+[00:22:24] Nadie va a hacer esto la semana que viene.
+[00:22:29] Nadie va a hacer esto la semana que viene.
+[00:22:32] Veo un montón de preguntas cuando les dije presten atención.
+[00:22:35] Ahora pueden hacer la pregunta.
+
+[FIN]

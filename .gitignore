@@ -3,4 +3,25 @@
 *.sqlite-wal
 *.sqlite-shm
 .env
+.env.*
+*.pem
+*.key
+*credentials*
+settings.local.json
+
+# projects/ tiene repos git anidados: el script de respaldo los copia a _backup-projects/
 projects/
+*.log
+
+# entornos y temporales pesados (se recrean)
+venv/
+.venv/
+__pycache__/
+node_modules/
+tmp-watch/
+tmp_watch/
+.watch-out/
+*.mp3
+*.mp4
+*.mkv
+*.wav

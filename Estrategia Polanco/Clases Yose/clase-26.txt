@@ -1,0 +1,323 @@
+# CLASE 26 YOSE
+# archivo: CLASE 26 YOSE REPETIR .mp4
+# duracion: 00:16:43
+
+[00:00:00] vamos a hacerlo de cierta manera
+[00:00:03] el giro es esto
+[00:00:06] este es el giro
+[00:00:11] ajá, y cuando el mercado te lo mande así
+[00:00:15] vamos a decir que el mercado te lo mande de esta manera
+[00:00:17] el mercado te lo mande
+[00:00:19] de otra forma distinta
+[00:00:22] acá
+[00:00:24] el mercado te lo mande así
+[00:00:30] luego así
+[00:00:33] y luego así
+[00:00:39] boom
+[00:00:45] no, no entré
+[00:00:52] es que no, yo no te estoy dando aquí parámetros
+[00:00:54] patrones de vela
+[00:00:56] que ese es el patrón de vela
+[00:00:58] 280, este es el patrón de vela
+[00:01:00] el camello con la que se yo que
+[00:01:02] no, yo no te estoy dando el patrón de vela
+[00:01:03] si el mercado me manda un movimiento
+[00:01:08] hacia abajo, dinero
+[00:01:10] hacia abajo y luego yo veo
+[00:01:12] que llega dinero en compra
+[00:01:13] y sube y elimina
+[00:01:15] esto, vámonos, eso es dinero
+[00:01:17] hacia abajo, que llega
+[00:01:19] dinero en compra ahí
+[00:01:20] y vámonos
+[00:01:23] aquí llegó dinero en compra
+[00:01:25] vámonos
+[00:01:27] llegó dinero en compra
+[00:01:28] vámonos, con esta
+[00:01:31] entrada que se promedia
+[00:01:32] pero entendiendo el contexto donde vamos
+[00:01:36] eliminar el cuerpo de la vela
+[00:01:38] o también la mecha, Félix
+[00:01:39] lo he dicho ya varias veces el día de hoy
+[00:01:42] Meli, cuando hablé ahorita
+[00:01:44] que me elimine el cuerpo
+[00:01:46] punto, cuerpo
+[00:01:48] cuerpo, que me elimine el cuerpo
+[00:01:50] lo mismo que con la entrada
+[00:01:52] del contra tendencia, eliminó el cuerpo
+[00:01:54] vámonos, boom
+[00:01:55] vámonos, lo que usted se pone a esperar
+[00:01:58] es que elimine la mecha, ya yo estoy en la jugada
+[00:02:00] ya yo estoy en la entrada
+[00:02:02] porque yo no estoy, y aquí tienen que entender
+[00:02:04] por qué yo no me fijo en esa porquería
+[00:02:06] que le falta
+[00:02:08] 30 segundos para terminar la verdad
+[00:02:10] que se elimina la mecha
+[00:02:12] operando dos velas yo estoy operando un contexto yo estoy operando que el mercado
+[00:02:22] y el mercado está saliendo una tendencia eso lo que estoy haciendo operando es el
+[00:02:34] trading que yo estoy haciendo que me importa si tiene una velita 7 la estrella de mar si
+[00:02:39] este aquí es la última por lo que importa es el contexto que me está haciendo el mercado
+[00:02:48] la gente está muy enfocada en la vela en que me está haciendo el rabito agrande en la visión y
+[00:02:57] yo ni siquiera ese gráfico lo pondría así yo tenía mi gráfico más o menos ahora si se está viendo de
+[00:03:02] verdad lo que pasa en el mercado no que importa el rabito ahí en serio lo que importa es todo
+[00:03:10] esto bello hermoso entonces estructura hermosa que está chévere créanme que les va a cambiar
+[00:03:15] la forma del trading cuando comienza en el tren como un todo en uno es un trabajo en equipo
+[00:03:20] institucional americano que se posicionó el asiático que se posicionó el europeo que se
+[00:03:28] posicionó. Y luego
+[00:03:30] entonces vino el americano y se posicionó
+[00:03:32] también. Todos juntos
+[00:03:34] ahora se va al mercado.
+[00:03:36] Eso es un trabajo
+[00:03:37] tan bello, tan bien hecho.
+[00:03:42] Tal vez tan
+[00:03:42] bien hecho, tan bien hecho que a veces cuesta.
+[00:03:44] Para que vean un movimiento así,
+[00:03:46] tiene que venir un periodo
+[00:03:48] de acumulación.
+[00:03:53] Díganme si no lo ven
+[00:03:55] diferente cuando lo ven así al mercado.
+[00:03:57] Cuando se alejan
+[00:03:58] y decimos ok. Aunque estamos
+[00:04:00] usando una gráfica de 2 minutos
+[00:04:02] pero estamos viendo los detalles
+[00:04:04] es muy posible
+[00:04:06] que en una zona de 120
+[00:04:08] esto es una zona de sobrecompra
+[00:04:10] es muy posible
+[00:04:11] y luego vamos a combinar todo
+[00:04:14] eso es lo chulo, vamos luego a combinar
+[00:04:16] todo, miren lo que se llama
+[00:04:18] combinar todo
+[00:04:19] esto en una
+[00:04:22] gráfica grande de 120
+[00:04:24] posiblemente es un segundo golpe
+[00:04:26] una entrada ahí, esto es lo que
+[00:04:27] un contrato, no, dos contratos
+[00:04:30] aquí un contrato no 122 aquí con la entrada del segundo doble entonces luego
+[00:04:44] no entonces dos entradas más los contratos más aquí porque es el entrada contra tendencia
+[00:04:55] tenemos cuatro contratos luego entonces una entrada aquí con la entrada de los cinco
+[00:05:00] parámetros llevamos cinco contratos otro mundo aquí llevamos seis otros cuando aquí llevamos
+[00:05:06] siete otros dos aquí llevamos ocho otros no digamos nueve por aquí ya podemos sacar nueve
+[00:05:17] contratos y nuevamente eso yo me entiendo siendo siendo menos agresivo si quiero ser agresivo sería
+[00:05:24] 4 aquí, 4 aquí
+[00:05:29] Llamamos por 8
+[00:05:32] 2 aquí
+[00:05:33] Llamamos por 10
+[00:05:35] 5 aquí
+[00:05:38] Llamamos por 15
+[00:05:39] 15, 5 más acá
+[00:05:43] Llamamos por 20
+[00:05:44] Vamos
+[00:05:44] Eso es cuando
+[00:05:48] Toda la tutoría se conecta
+[00:05:50] Lo que pasa es que estoy enseñándote por partes
+[00:05:52] La segunda golpe
+[00:05:53] Contra tendencia
+[00:05:54] 5 parámetros
+[00:05:56] después viene todo junto
+[00:05:58] ¿cierto?
+[00:06:00] toda la clase entera
+[00:06:02] se puede combinar
+[00:06:03] por eso es en CFD
+[00:06:06] por eso es en CFD
+[00:06:07] exacto Wally
+[00:06:09] Wally dice, por eso es CFD
+[00:06:12] porque en futuro usted promedia la entrada y tiene ese riesgo
+[00:06:14] de que te saque la IVA si sigues
+[00:06:16] promediando
+[00:06:17] por eso es mucho mejor en CFD
+[00:06:20] hacer todo eso, por eso le sacas
+[00:06:22] un dineral al mercado
+[00:06:23] exacto Luis, porque la mayoría de la gente
+[00:06:26] lo que va a hacer es que entrar aquí y salir aquí
+[00:06:28] ya, no, yo
+[00:06:30] un movimiento así, tanque, tanque, tanque
+[00:06:32] y eso en el caso que yo puedo estar
+[00:06:34] siendo más agresivo todavía, que se va a entrar
+[00:06:36] con muchas posiciones aquí y luego ir
+[00:06:38] dando bien duro hacia arriba
+[00:06:39] pero
+[00:06:42] ok
+[00:06:45] ok
+[00:06:49] hay un indicador que no
+[00:06:52] que nos va a ayudar también
+[00:06:54] con unos precios importantes que fue
+[00:06:56] este un ppdn dentro de la carpeta un ppdn solamente vamos a importar dos
+[00:07:04] esto no hay que hacerle ninguna configuración déjame notárselo acá dentro dentro de la carpeta
+[00:07:18] un pp dnm vamos a importar solamente estos que dice prior day o hl 6 y el que dice curren de
+[00:07:36] hl 6 y quiere decir o hdc open high low close las fonderas permiten cfd si hay empresas de
+[00:07:47] fondo subió traders de cfd pero también se puede yo lo he hecho este yo hago este niño lo he hecho
+[00:07:52] en ninja también es claro me siento más cómodo puede ser para las posiciones pero también y ya
+[00:07:57] se puede hacer ok quiero marcar este indicador el prior de indicador nos va a dar una lista de
+[00:08:09] precios que son importantes solamente son precios que pueden servir como soporte y resistencia no hay
+[00:08:14] que volverse loco acá, eh.
+[00:08:16] Indicado sencillo, pero que nos marca unos precios
+[00:08:18] que son importantes.
+[00:08:20] El precio de apertura del día anterior, máximo
+[00:08:22] del día anterior, mínimo del día anterior y precio de cierre
+[00:08:25] del día anterior. Y nos da
+[00:08:26] unas extensiones hacia arriba,
+[00:08:28] upper station y lower
+[00:08:30] station, extensiones hacia abajo. Vamos a verlo.
+[00:08:34] Aquí tenemos el indicado.
+[00:08:37] Este es el prioridad. Nos da una lista
+[00:08:39] de precios que son importantes.
+[00:08:41] Quiere decir que son importantes.
+[00:08:43] Que cuando el mercado llega ahí,
+[00:08:46] dos cosas pueden pasar con su soporte y resistencia super sencillo es esto es un
+[00:08:53] precio importante que quiere decir donde el mercado llegue ahí el mercado lo va a respetar
+[00:09:00] o el mercado lo rompe resiste a y sigue son precios que hay que vigilar sencillamente
+[00:09:07] se fijan en el mercado rompió el crujall del crujall buscó en la extensión 38 de la
+[00:09:14] extensión 38 la rompió y siguió a la extensión 31 y partir de ahí se regresó a la 38 otra vez
+[00:09:22] sirven como soporte y resistencia pero se quedó ya de hoy y ya de hoy llegó hasta la extensión
+[00:09:34] 5 y aquí voy con cuáles son los los niveles más importantes de este indicador mire desde
+[00:09:41] queda a las seis de la tarde miren los indicadores que yo uso es
+[00:09:46] porque si o si marcan algo que es muy difíciles de tu ver si no lo tienes
+[00:09:55] desde las seis de la tarde ayer el indicador me está diciendo Jose mira yo no sé yo no
+[00:10:03] veo el futuro lástima que ese indicador no está para
+[00:10:05] meta trader solamente está para ninja ninguna otra
+[00:10:11] plataforma lo he encontrado.
+[00:10:15] El indicador me dice, mira,
+[00:10:16] yo no veo el futuro.
+[00:10:20] No veo el futuro.
+[00:10:22] Pero, o sea,
+[00:10:23] la extensión, porque aparece,
+[00:10:25] hay un indicador que te marca,
+[00:10:26] pero estas extensiones,
+[00:10:28] me refiero a estas extensiones,
+[00:10:30] eso no te lo marcan, no he encontrado
+[00:10:32] ningún indicador que me marque esas
+[00:10:34] extensiones específicas.
+[00:10:36] Esa es la expresión de la presión.
+[00:10:39] El indicador me dice,
+[00:10:42] Y yo sé, mira, si subimos, estos son los precios que podemos visitar.
+[00:10:45] Si caemos, estos son los precios que podemos visitar.
+[00:10:50] Entonces, bueno, imagino que cuando inicie el día,
+[00:10:52] ustedes se preguntan, ¿qué tanto pudiera subir al mercado?
+[00:10:55] ¿Qué tanto pudiera caer?
+[00:10:56] Yo nunca tengo esa duda.
+[00:10:59] Yo llego, ya yo tengo una idea de qué tanto pudiera subir o qué tanto pudiera caer.
+[00:11:03] Esto yo le llamo la caja del mercado.
+[00:11:06] Esta es la caja del mercado.
+[00:11:10] O sea, del día siguiente.
+[00:11:12] Perdón.
+[00:11:13] Esa no.
+[00:11:17] el mercado sería por las dos extensiones de 100 extensión sin hacia arriba extensión sin
+[00:11:29] hacia abajo lo que me dice el indicador el indicador no ve el futuro mis dioses si
+[00:11:34] comenzamos a subir duro podríamos buscar estos niveles no te sorprenda si llegamos a 18 con 32
+[00:11:42] cuando sorprendo
+[00:11:43] pero si comenzamos a caer
+[00:11:46] no te sorprendas si llegamos a
+[00:11:48] 17.43, yo siempre tengo
+[00:11:50] una idea de la caja del mercado
+[00:11:51] no me dice si voy para arriba o para abajo, lo que me dice
+[00:11:55] es hasta donde pudiera darse
+[00:11:57] alguna fiesta, si comenzara a darse
+[00:11:59] alguna, que se puede quedar
+[00:12:01] el día entero en Mercado Rango, se puede quedar el día entero
+[00:12:03] pero si comienza a correr
+[00:12:05] ya me dicen, no te sorprendas
+[00:12:07] si venimos aquí
+[00:12:08] eso fue a las 6 de ayer
+[00:12:11] miércoles
+[00:12:13] El mercado comienza a darse, comienza a correr, del prior low viene al prior high, luego viene al prior low, a la extensión 38, a la extensión 61 y la extensión 100.
+[00:12:31] Y a partir de ahí se regresa. Muy pocas veces el mercado se mantiene por debajo de la extensión 100.
+[00:12:38] En el Nasdaq, aquí lo puede hacer más veces, pero en el Nasdaq de cada 10 días solamente uno.
+[00:12:48] Cuando se tendría que mover por encima de la tensión de 100.
+[00:12:54] Este día no visitó ninguno de los tres niveles.
+[00:12:58] Vamos a buscar, mire esta reacción en ese nivel de ahí.
+[00:13:03] Ok, esto es lo que está buscando, un día donde lo haya casi visitado.
+[00:13:06] miren este día
+[00:13:06] si el mercado
+[00:13:10] desde temprano
+[00:13:11] me decía
+[00:13:12] Joseph
+[00:13:12] si el mercado
+[00:13:13] comienza a subir
+[00:13:14] desde aquí
+[00:13:15] me da los niveles
+[00:13:16] mira donde llega el mercado
+[00:13:17] bajo a prior low
+[00:13:19] y en prior low
+[00:13:20] se disparó
+[00:13:22] entonces la extensión de 100
+[00:13:25] nos sirve
+[00:13:26] para tener una idea
+[00:13:27] por ejemplo
+[00:13:29] mañana
+[00:13:29] dice Joseph
+[00:13:30] mira
+[00:13:30] no te sorprendas
+[00:13:34] si mañana
+[00:13:37] llegamos aquí
+[00:13:40] no te sorprendas, puede darse
+[00:13:43] puede ser que no se dé
+[00:13:44] pero si llegamos, no te lo hagas de sorpresa
+[00:13:47] ahora, para llegar aquí
+[00:13:49] primero tiene que llegarme a prior low
+[00:13:51] y de prior low a la extensión 38
+[00:13:53] y de la extensión 38 a la 61
+[00:13:54] o sea, yo no voy a decir, el mercado va para la extensión 100
+[00:13:58] si ni siquiera ha cruzado prior low
+[00:14:00] esto no ve el futuro
+[00:14:01] esto no ve el futuro
+[00:14:03] esto no me dice
+[00:14:04] pudiéramos también buscar niveles hacia arriba
+[00:14:07] pero en caso de, ya tú sabes
+[00:14:09] cuáles son los niveles en los que pudiéramos movernos esta extensión de 100 es una herramienta
+[00:14:19] muy buena muy bueno a los niveles que más respeta son frío blog pero hay y la extensión es decir
+[00:14:29] aunque algún día de eso se mueve duro este día digo casi a la extensión mira mira cómo estuvo
+[00:14:38] entre la extensión 38
+[00:14:40] y la ascensiva.
+[00:14:44] Ah, ok. Miren este día.
+[00:14:46] Desde las 6
+[00:14:48] nos decía. No te
+[00:14:50] sorprendas si venimos aquí abajo.
+[00:14:53] Aquí.
+[00:14:55] Qué belleza. No te sorprendas.
+[00:14:59] Eso es lo que
+[00:14:59] hace.
+[00:15:02] Yo sé que no se hace un
+[00:15:03] trailer.
+[00:15:05] En cualquier gráfico. Sí, este
+[00:15:07] indicador lo puede poner en cualquier gráfico, pero yo se lo pongo
+[00:15:09] al gráfico de 2 minutos.
+[00:15:11] El indicador es este
+[00:15:16] Dentro de la carpeta
+[00:15:19] Bueno, ya yo no se lo escribí ahí
+[00:15:20] Dentro de la carpeta UPPDN
+[00:15:22] Prior day
+[00:15:24] Prior day
+[00:15:26] También podemos agregar current day
+[00:15:28] ¿Qué nos marca current day?
+[00:15:29] El máximo y mínimo del día actual
+[00:15:32] Eso es lo que nos marca current day
+[00:15:35] Ya, no hay que hacer ninguna comparación
+[00:15:36] Y esto es todo lo que necesitamos
+[00:15:39] Me da cuenta que el mercado reacciona
+[00:15:45] En los high lows de Londres
+[00:15:46] bueno, tienes que hacer una estadística
+[00:15:48] a eso, José
+[00:15:49] bien
+[00:15:55] voy a explicar otra cosa, solo
+[00:15:58] bien, ya para irnos
+[00:16:02] ya para irnos
+[00:16:03] vamos a dar, a dictar los parámetros
+[00:16:05] de la entrada, que me queden los parámetros
+[00:16:07] ya para irnos
+[00:16:11] mañana continuamos con los parámetros
+[00:16:13] de la tercera entrada
+[00:16:15] anote
+[00:16:17] vamos a hablar de la compra, verdad
+[00:16:19] los 5 parámetros de compra
+[00:16:21] El parámetro número uno, se lo voy a dictar y luego lo explico.
+[00:16:26] Parámetro número uno.
+[00:16:29] Cuando la fuerza de compra elimina la fuerza de venta.
+[00:16:34] Es el primer parámetro.
+[00:16:35] La fuerza de compra tiene que eliminar la fuerza de venta.
+[00:16:38] Lo que pasó aquí es lo que pasó aquí.
+[00:16:39] El giro se llama eso.
+[00:16:42] Cuando la fuerza de compra...
+
+[FIN]

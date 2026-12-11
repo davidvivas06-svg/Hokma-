@@ -1,0 +1,395 @@
+# CLASE 10 YOSE
+# archivo: CLASE 10 YOSE .mp4
+# duracion: 00:15:51
+
+[00:00:00] como se basa en indicadores
+[00:00:01] la clave no es el indicador, la clave es entender
+[00:00:04] el por qué
+[00:00:05] qué es lo que hace que el precio
+[00:00:08] esté por encima de la presión de compra
+[00:00:09] entonces más te vale
+[00:00:11] que en un contexto como este, donde el precio está
+[00:00:13] por encima de nosotros, tú no te la pasas
+[00:00:15] viendo, que es uno de los
+[00:00:18] errores que puede pasar, yo si estoy teniendo
+[00:00:19] muchos autoblocks con esta estrategia
+[00:00:21] qué puede hacer que tenga muchos autoblocks
+[00:00:24] con esta estrategia
+[00:00:25] lo voy a hacer ahora mismo
+[00:00:27] bien, si comienzas a comprar por acá
+[00:00:29] te va bien comprando, te va súper chévere
+[00:00:31] yo sé que es bien estrategia
+[00:00:33] perfecto, el mercado viene
+[00:00:35] y comienza a moverse por debajo de la venta
+[00:00:36] y tú sigues comprando, y tú sigues comprando
+[00:00:39] y tú sigues comprando, y tú sigues comprando
+[00:00:41] que la persona
+[00:00:43] ignore quién está
+[00:00:45] mandando, que la persona ignore el diario
+[00:00:47] te va a llevar a tener
+[00:00:49] mucho control, porque yo luego cuando
+[00:00:51] bajemos ahora a las temporadas menores
+[00:00:53] y yo les paso el indicador
+[00:00:54] y le hablemos, comenzamos a hablar
+[00:00:56] te vamos a hablar del indicador
+[00:00:58] vamos a manejar
+[00:01:00] y las temporalidades que puedo manejar
+[00:01:02] desde que yo le hable de esas temporalidades
+[00:01:03] ya muy inconscientemente
+[00:01:06] porque ya lo he visto en otros alumnos
+[00:01:09] inconscientemente
+[00:01:10] y yo, señor, ok, ahora vamos a bajar
+[00:01:12] a la parte de las entradas
+[00:01:13] vamos a usar esta temporalidad y esta temporalidad
+[00:01:16] desde que mencionas esas temporalidades
+[00:01:18] es como si borran todo lo que hable del diario
+[00:01:20] o sea, de nada te va a servir
+[00:01:24] de nada te va a servir
+[00:01:26] ir a temporalidades 60 minutos
+[00:01:28] y la temporalidad de 2.40
+[00:01:30] de 4 horas y la temporalidad de 120
+[00:01:32] si olvidas
+[00:01:34] lo que hablé del diario
+[00:01:36] el grial
+[00:01:38] el
+[00:01:39] el master de todos los gráficos
+[00:01:42] es el diario
+[00:01:43] ah que te va a hacer un indicador que te va a comer
+[00:01:46] si, déjame marcarle toda esta zona
+[00:01:48] acá
+[00:01:49] voy a marcar toda esta zona para que quede
+[00:01:52] porque vamos a hablar
+[00:01:55] de este indicador
+[00:01:57] la reacción de hoy
+[00:02:25] pero que también
+[00:02:33] luego la zona
+[00:02:42] Ok.
+[00:02:46] Toda esta área de acá.
+[00:02:48] Podemos operar zonas de demanda.
+[00:02:52] Toda esa área es una zona de demanda.
+[00:02:54] Toda esta área es una zona de demanda.
+[00:02:58] Toda esta área es una zona de demanda.
+[00:03:04] Toda esta área también es una zona de demanda.
+[00:03:11] Vamos a quitarle esa línea.
+[00:03:16] Podemos presionar más.
+[00:03:17] ok, aquí está
+[00:03:23] perfecto
+[00:03:29] todos esos son áreas de demanda
+[00:03:34] entonces, la demanda de exponencial
+[00:03:36] o simple, una demanda de exponencial
+[00:03:37] la configuración que tiene acá
+[00:03:40] es una demanda normal
+[00:03:42] la demanda que trae por normal
+[00:03:44] pasa que aquí lo que dice es exponencial
+[00:03:46] o simple, una demanda
+[00:03:47] ahora, yo le pongo que se calcule inistig
+[00:03:50] configuración, inistig
+[00:03:52] entonces
+[00:03:53] vamos a usar zona de demanda
+[00:03:57] ahora mismo tengo un gráfico de 10
+[00:03:58] ok, vienes y compras aquí
+[00:04:01] y te estopea
+[00:04:02] compras aquí
+[00:04:04] y te estopea
+[00:04:06] compras aquí y te estopea
+[00:04:09] compras aquí
+[00:04:10] y te estopea, yo sé
+[00:04:12] estoy reventando la cuenta, ¿qué me está pasando?
+[00:04:17] yo sé, no estoy viendo la entrada clara
+[00:04:19] claro
+[00:04:20] porque te estás enfocando solamente
+[00:04:23] en el gráfico de 60 minutos y el indicador
+[00:04:25] que te va a marcar zona. Lo que pasa es que
+[00:04:27] ahora las zonas no se ven porque ya fueron eliminadas.
+[00:04:30] Pero todo eso tenía zonas
+[00:04:31] de compra
+[00:04:32] institucional. Pero ¿por qué
+[00:04:35] ahora?
+[00:04:37] Ejemplo. Unas zonas
+[00:04:39] de compra. Aquí funcionó. ¡Bum!
+[00:04:42] Aquí funcionó.
+[00:04:44] ¡Bum! Pero aquí
+[00:04:45] te está llevando detrás.
+[00:04:48] Simple y sencillamente porque no estás
+[00:04:50] mirando el gráfico diario.
+[00:04:52] No estás entendiendo que el gráfico diario
+[00:04:54] en el diario está diciendo ya mandan los vendedores
+[00:04:56] los vendedores se apresionaron
+[00:04:58] en toda esta área
+[00:05:00] en el diario
+[00:05:01] y cogieron el control
+[00:05:04] de la zona
+[00:05:05] en el diario
+[00:05:07] no marco la independencia acá
+[00:05:10] pero en el diario mandaron
+[00:05:11] y tú sigues comprando
+[00:05:14] tú sigues comprando
+[00:05:15] te vas a rellevar
+[00:05:17] esto para que se lleve
+[00:05:20] del dictador
+[00:05:21] y olvide la clase de ayer
+[00:05:24] en el diario no vale
+[00:05:32] si el mercado comenzará a caer podría reventar esta zona puede hacerlo
+[00:06:03] no es lo mismo
+[00:06:05] un segundo golpe por acá
+[00:06:07] un segundo golpe por aquí
+[00:06:08] un segundo golpe acá
+[00:06:10] en el diario
+[00:06:12] este es el cuidado
+[00:06:14] estamos un poco alto
+[00:06:15] ser prudente, estamos un poco alto
+[00:06:18] entonces
+[00:06:21] aunque vamos a bajar a temporadas menores
+[00:06:24] y vamos a ver temporadas menores
+[00:06:25] a temporadas de 30
+[00:06:27] yo quiero que
+[00:06:30] resaltarles
+[00:06:32] que si el diario no está
+[00:06:35] apoyando tu entrada, wow, grande relación
+[00:06:37] en el mercado, justamente
+[00:06:38] si el diario no está
+[00:06:41] apoyando tu entrada
+[00:06:42] si el diario no está
+[00:06:45] apoyando tu entrada
+[00:06:46] tu entrada carece de contexto
+[00:06:49] el diario tiene que estar respaldando
+[00:06:51] tu entrada
+[00:06:53] sí o sí
+[00:06:54] ok, entonces os recuento rápido
+[00:06:57] lo que estuvimos hablando ayer, estuvimos hablando de dirección
+[00:06:59] ¿cómo detectamos la dirección? hablamos de dos cosas
+[00:07:01] dirección que responde la primera parte que es dirección responde a la pregunta quién manda
+[00:07:09] quién manda quién está en control bueno como determinamos quién manda con el control
+[00:07:20] vimos que determinamos quién manda todo resumen lo de ayer dijimos que determinamos quién manda
+[00:07:25] por medio del gráfico semanal y el gráfico diario que tengo que buscar el gráfico semanal
+[00:07:32] la línea de tendencia tengo que buscar cuenta que manda buscando los últimos dos giros
+[00:07:43] ya tengo menos giros así que tengo mis dos y los tengo mis dos y los vayas perfecto ya tengo
+[00:07:52] la línea tendencia se está mandando los toros voy a tratar de buscar oportunidades de compra
+[00:07:59] Entendiendo que las caídas son descuentos cuando el gráfico diario está siendo controlado por compradores.
+[00:08:09] Las caídas son descuentos.
+[00:08:11] Y cuando el gráfico está siendo controlado por vendedores, las subidas son los descuentos.
+[00:08:15] Ahora mismo estamos totalmente bajo el control de un gráfico de los compradores.
+[00:08:21] Donde las caídas pueden ser descuentos.
+[00:08:24] Las caídas pueden ser descuentos.
+[00:08:27] entonces gráfico diario
+[00:08:29] o gráfico semanal
+[00:08:31] yo estoy un poco confuso aquí
+[00:08:33] con esto, ok
+[00:08:35] pues vamonos al gráfico semanal
+[00:08:37] mientras más grande es la
+[00:08:41] temporalidad, mayor
+[00:08:43] valor tienen las zonas y la línea
+[00:08:45] de tendencia
+[00:08:46] este es el mercado en el que
+[00:08:51] estamos actualmente
+[00:08:52] miren la EMA 20
+[00:08:55] y el semanal lo marca muy lindo
+[00:08:57] pero no quiero
+[00:08:59] Que se me siguen con la EMA
+[00:09:01] Marquen la bendita línea
+[00:09:02] Porque se ciegan luego con la EMA
+[00:09:04] Marquen la línea
+[00:09:06] Usamos la EMA
+[00:09:07] Nos puede ayudar
+[00:09:07] Marquen la línea
+[00:09:09] El mercado pudiera buscar ese nivel
+[00:09:11] A nivel de semana
+[00:09:12] Pudiéramos estar buscando ese nivel
+[00:09:14] Pudiéramos estar buscando eso
+[00:09:17] Y puede ser que en un futuro
+[00:09:19] Esto aparezca aquí
+[00:09:21] ¿Cuál es la ventaja que tiene el indicador?
+[00:09:24] Que es que
+[00:09:25] Quien no te marca las cosas de una vez
+[00:09:27] Se tarda, se toma un tiempo
+[00:09:29] no se toma un tiempo en marcarte eso
+[00:09:32] si lo marcaron una vez fue un santo grial
+[00:09:33] no, posiblemente cuando esa vela termine
+[00:09:36] el viernes
+[00:09:37] entonces te va a aparecer esto acá
+[00:09:40] pero desde ya
+[00:09:41] ya yo voy viendo
+[00:09:44] me voy anticipando que aquí va a aparecer una zona
+[00:09:46] ¿por qué lo digo?
+[00:09:48] porque cuando bajo al diario
+[00:09:49] ya en el diario está la zona
+[00:09:51] el diario hay una zona
+[00:09:54] es muy probable que cuando
+[00:09:57] termine la semana
+[00:09:59] en el gráfico
+[00:10:02] en el gráfico
+[00:10:05] termina la semana
+[00:10:06] en el gráfico semanal
+[00:10:09] aparezca entonces la zona
+[00:10:10] por eso no quiero, aunque estamos usando indicadores
+[00:10:13] estoy mostrando indicadores, quiero que los puedan ver
+[00:10:15] sencillamente
+[00:10:17] con el mejor indicador que es
+[00:10:19] una línea de tendencia
+[00:10:21] semanal y diario, ese es el mejor
+[00:10:23] indicador, el mejor
+[00:10:25] indicador es una línea de tendencia en semanal
+[00:10:27] y diario, listo
+[00:10:28] yo sé que probablemente hay muchas vainas
+[00:10:31] que hay orden flow, que hay indicadores
+[00:10:33] muchísimos indicadores en el mundo
+[00:10:34] o sea, yo digo de corazón
+[00:10:37] el mejor indicador del mundo
+[00:10:39] es una línea de tendencia diaria
+[00:10:41] bien marcada
+[00:10:42] no, no es
+[00:10:44] entonces, cualquier mercado lo puede
+[00:10:46] entonces
+[00:10:48] también una parte
+[00:10:51] ayer
+[00:10:51] hablamos, ah, de qué hablamos
+[00:10:54] también, la segunda parte, hablamos ayer
+[00:10:56] de
+[00:10:57] dice, ¿por qué en la semana no se marca
+[00:11:02] la tendencia bajista, marcada por
+[00:11:04] dos descuentos altos?
+[00:11:06] si la podemos marcar
+[00:11:07] si la podemos marcar, para tener
+[00:11:10] una idea de que el mercado
+[00:11:12] podemos marcar
+[00:11:14] como para decir, ok
+[00:11:15] hay una batalla entre compradores
+[00:11:18] y vendedores, pero en el momento que rompa esto acá
+[00:11:20] ya está indicando que los compradores están
+[00:11:22] dominando, bastante bien
+[00:11:24] la podemos marcar
+[00:11:25] es un trabajo muy bien hecho
+[00:11:30] si no hay quien me diga
+[00:11:31] quien carajo me diga que eso es algo loco
+[00:11:34] o sea, tiene que ser muy
+[00:11:36] muy ignorante para no saber
+[00:11:37] quien está mandando, quien te contesta
+[00:11:40] alcista, bajista
+[00:11:43] alcista
+[00:11:44] hay que ser muy ignorante para no ver
+[00:11:47] o no mirar eso
+[00:11:48] porque muchos de los alumnos
+[00:11:51] hoy y ayer atraparon
+[00:11:53] entradas buenísimas, yo tampoco las subí
+[00:11:55] pero un montón de alumnos
+[00:11:56] Quienes no atraparon entrada
+[00:11:58] Quienes estaban en el limbo y no miraron
+[00:12:00] Y no miraron donde está el mercado
+[00:12:02] Muchas veces pasa
+[00:12:03] Gente que
+[00:12:05] Me paso dos horas
+[00:12:08] Casi tres, y por hoy también vamos a ir hablando
+[00:12:10] Hablando de contexto, hablando de establecimiento
+[00:12:12] Hablando del gráfico semanal, hablando del gráfico diario
+[00:12:15] Hablando de dirección, hablando de localización
+[00:12:17] Y al momento de operar
+[00:12:19] Solamente van a fijarse
+[00:12:21] En la entrada
+[00:12:22] Pero yo estuve en venta
+[00:12:24] por ejemplo
+[00:12:27] un alumno me contaba, yo sé que estuve en venta
+[00:12:29] este día, ok
+[00:12:30] porque tiene que tener algo
+[00:12:32] una entrada
+[00:12:34] sin un
+[00:12:37] contexto, si la entrada no tiene
+[00:12:39] contexto, es una trampa
+[00:12:41] voy a marcar si es donde fue
+[00:12:43] una entrada
+[00:12:45] sin contexto, es una trampa
+[00:12:47] aquí, esto es una zona
+[00:12:54] de sobrecompra
+[00:12:55] y en la gráfica de 2 minutos
+[00:12:59] en la gráfica de dos minutos
+[00:13:03] ahí dio una oportunidad en venta
+[00:13:05] en la gráfica de dos minutos
+[00:13:07] en la gráfica de dos minutos
+[00:13:10] ahí hay una entrada en venta
+[00:13:13] que más adelante la vamos a ver
+[00:13:14] ahí hay una entrada en venta
+[00:13:17] en la gráfica de dos minutos
+[00:13:18] lo que él no vio
+[00:13:22] es dónde estamos en el gráfico semanal
+[00:13:25] dónde estamos en el gráfico diario
+[00:13:27] entonces ¿qué hizo?
+[00:13:28] cuando el mercado le hizo la manga de sábado
+[00:13:29] se metió en venta
+[00:13:30] y se lo llevaron con todo
+[00:13:31] yo sé por qué
+[00:13:33] la mayoría entraron a la acción tremenda
+[00:13:35] porque no miraste un gráfico diario
+[00:13:37] no miraste un gráfico semanal
+[00:13:38] entonces yo sé que la mayoría están acostumbrados
+[00:13:42] la mayoría están acostumbrados
+[00:13:43] a la entrada es esta
+[00:13:45] el truco es este
+[00:13:46] sí, sí, sí
+[00:13:47] yo le digo desde el día uno
+[00:13:49] contesto, contesto, contesto
+[00:13:51] y contesto, y contesto
+[00:13:53] la entrada es lo de menos
+[00:13:56] cuando tienes claro
+[00:13:58] cuál es el contexto
+[00:14:00] en el que está el mercado
+[00:14:01] ¿no?
+[00:14:03] la entrada es lo de menos
+[00:14:04] además cuando tienes
+[00:14:04] una cuenta grande
+[00:14:05] cuando tienes una cuenta grande
+[00:14:06] la entrada es lo de menos
+[00:14:07] les voy a mostrar
+[00:14:09] la entrada es lo de menos
+[00:14:10] cuando tienes una cuenta grande
+[00:14:11] por ejemplo
+[00:14:12] una cuenta grande
+[00:14:13] vamos a ver
+[00:14:15] en un mercado que está
+[00:14:17] mandando lo mismo los ojos
+[00:14:18] les voy a mostrar
+[00:14:18] la entrada es lo de menos
+[00:14:19] ¿dónde está el indicador?
+[00:14:24] lo pasaron
+[00:14:24] si yo fuera a entrar
+[00:14:27] rápido
+[00:14:28] loco
+[00:14:28] sencillo
+[00:14:29] mercado
+[00:14:31] mercado semanal
+[00:14:32] mandando los compradores
+[00:14:34] perfecto, mercado
+[00:14:36] gráfico diario, están mandando los
+[00:14:39] compradores, pero el mercado está un poco
+[00:14:41] arriba, está bastante arriba ya
+[00:14:43] tengo que tener cuidado con las ventas, ok
+[00:14:45] vamos a comprar, perfecto
+[00:14:47] meto una compra acá
+[00:14:48] con una posición pequeña y esto lo pongo
+[00:14:53] ahí, de entrada no de menos
+[00:14:57] puedes ir a CFB
+[00:15:00] poner una posición de 0.50
+[00:15:02] de un lote
+[00:15:04] un contrato micro
+[00:15:05] y le traemos ahí
+[00:15:07] y le dan los de menos
+[00:15:08] cuando sabes con texto
+[00:15:10] yo se pone en la zona grande de venta ahí
+[00:15:12] y
+[00:15:15] no manda el indicador
+[00:15:17] ojo acá
+[00:15:19] no manda el indicador
+[00:15:22] es en el diario
+[00:15:24] el ciudadano que determinamos
+[00:15:26] quien manda
+[00:15:27] que sería bueno tener cuidado
+[00:15:30] claro, pero no tener cuidado
+[00:15:31] el diario está mandando los compradores
+[00:15:34] el mercado puede hacer esto
+[00:15:35] wow, hay probablemente una zona grande
+[00:15:40] de venta ahí
+[00:15:40] bueno, síguete llevando el indicador
+[00:15:43] el indicador es quien manda
+[00:15:46] está bien claro quien manda
+[00:15:48] obviamente, sería muy cuidadoso
+[00:15:50] meterme en contra acá
+
+[FIN]

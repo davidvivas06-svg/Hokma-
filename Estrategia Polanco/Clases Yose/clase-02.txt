@@ -1,0 +1,340 @@
+# CLASE 2 YOSE
+# archivo: CLASE 2 YOSE .mp4
+# duracion: 00:15:21
+
+[00:00:00] Viendo la respuesta a esa pregunta, viene todo lo que tiene que ver con la localización.
+[00:00:06] Es decir, en un mercado en el que están dominando los toros, las caídas son descuentos.
+[00:00:15] Pero en un mercado en el que están dominando los osos, las subidas son los descuentos.
+[00:00:22] Entonces, yo tengo que estar claro en qué contexto estoy operando.
+[00:00:25] fíjate que el indicador más sencillo
+[00:00:29] si entiendes esto
+[00:00:30] yo sé que no solamente estuve en una clase
+[00:00:33] y ya
+[00:00:34] si de verdad entiendes esto
+[00:00:37] te vas a dar cuenta
+[00:00:38] que con RSI, MACD
+[00:00:40] con cualquier indicador por sencillo
+[00:00:43] que sea se puede hacer dinero
+[00:00:44] que el problema no son los indicadores
+[00:00:47] el problema es cuando el trader
+[00:00:48] no tiene contexto
+[00:00:51] cuando entiendes
+[00:00:53] el contexto con cualquier herramienta
+[00:00:55] De cuando te refería a los retrocesos
+[00:01:00] Si
+[00:01:00] Entonces cuando tengo
+[00:01:03] La dirección
+[00:01:04] Si están mandando los todos
+[00:01:07] Pues cada caída
+[00:01:08] Son descuentos
+[00:01:11] O retrocesos
+[00:01:12] Pero yo quiero que tú lo veas en un idioma sencillo
+[00:01:15] Descuentos
+[00:01:16] Para el institucional
+[00:01:18] Está subiendo el mercado
+[00:01:20] La caída
+[00:01:22] No son retrocesos
+[00:01:24] No, esto es un descuento para yo comprar más barato.
+[00:01:28] Si tú tienes que comprar, y vamos a verlo de manera sencilla,
+[00:01:31] si tú tienes que comprar 80.000 acciones de Apple,
+[00:01:35] ¿dónde es mejor?
+[00:01:36] ¿En esta parte o en esta parte?
+[00:01:39] Obviamente va a ser mejor en esta parte.
+[00:01:42] Si tienes que comprar, si tienes que vender 20.000 acciones de Nivea,
+[00:01:48] ¿dónde es mejor venderlo?
+[00:01:49] ¿Aquí o aquí?
+[00:01:53] ¿No?
+[00:01:54] Entonces, por eso digo, mi trabajo acá es tratar de pensar la necesidad, cómo lo haría el que tiene el dinero, cómo lo haría el que tiene el dinero.
+[00:02:08] entonces, ok, miren
+[00:02:09] déjenme ponerles ese pequeñito porque quiero mostrarles algo
+[00:02:12] porque lo que voy a hablar
+[00:02:14] ahora parece sencillo
+[00:02:16] yo sé que parece simple
+[00:02:17] pero es que
+[00:02:20] la gente se llena la cabeza
+[00:02:21] con tantos disparates
+[00:02:24] con tantos
+[00:02:26] estudios, señores
+[00:02:27] cuando yo entendí esto
+[00:02:29] yo dije, no, pero no puede ser posible
+[00:02:32] no puede ser posible
+[00:02:34] que eso sea así
+[00:02:35] créanme
+[00:02:37] yo tenía un tiempo y yo tenía eso de esperar
+[00:02:40] y pam, pam, pam
+[00:02:41] cuando yo le entendí que me agarró
+[00:02:43] alguien que me ayudó a entender, le dije no, pero no puede ser
+[00:02:46] que esto sea así
+[00:02:47] pero
+[00:02:48] la persona que me ayudó a entenderlo
+[00:02:52] había hecho
+[00:02:53] medio millón de dólares
+[00:02:54] con 19
+[00:02:57] operaciones en un año
+[00:02:59] en el SP500
+[00:03:02] yo quedé
+[00:03:03] loco, le dije no
+[00:03:05] jejeje
+[00:03:07] no puede ser
+[00:03:09] de esas 19
+[00:03:12] 17 eran positivos
+[00:03:14] y lo que te voy a mostrar
+[00:03:17] para ser tan simple
+[00:03:18] tan sencillo, mientras un montón de gente
+[00:03:20] están preocupando que orden
+[00:03:22] cartón, que que si yo quemé
+[00:03:24] el tipo entraba con 10 contratos
+[00:03:25] ah no, el tipo tiene una cuenta de dinero
+[00:03:27] el tipo entraba con 10 contratos
+[00:03:29] 10 contratos
+[00:03:31] pero les voy a enseñar
+[00:03:34] el mejor indicador
+[00:03:36] del mundo
+[00:03:37] El mejor indicador del mundo
+[00:03:40] Se los voy a enseñar a vos
+[00:03:41] Se los voy a enseñar a vos
+[00:03:44] Una línea
+[00:03:47] De tendencia
+[00:03:48] En el diario
+[00:03:50] Yo sé que esto parece sencillo
+[00:03:53] Yo sé que esto parece básico
+[00:03:55] Yo lo sé
+[00:03:57] Chicos, yo lo sé
+[00:03:59] ¿Qué hacía el tipo?
+[00:04:03] Compraba ahí, compraba aquí
+[00:04:04] Compraba aquí, compraba aquí
+[00:04:06] compraba aquí, compraba aquí, compraba aquí
+[00:04:09] compraba aquí, compraba aquí
+[00:04:10] compraba aquí, compraba aquí
+[00:04:12] un año entero
+[00:04:14] desde mayo
+[00:04:16] hasta casi octubre haciendo eso
+[00:04:18] y la mayoría de los
+[00:04:20] traders aquí, que no, que orden
+[00:04:22] bloque, que si yo, que el primo, que la abuela
+[00:04:24] que la que si yo, que
+[00:04:25] una línea de tendencia
+[00:04:28] pero en el diario, ojo
+[00:04:30] ojo, ojo, no dije en 30 minutos
+[00:04:33] no dije en 60 minutos
+[00:04:34] no dije en 4 horas
+[00:04:36] en el diario.
+[00:04:40] Una línea de tendencia.
+[00:04:41] ¿Qué nos va a ayudar la línea de tendencia?
+[00:04:42] Nos va a ayudar a determinar quién manda,
+[00:04:45] quién está en control.
+[00:04:46] ¿Cómo es un mercado que está en control de los compradores?
+[00:04:49] Así se ve un mercado que está en control de los compradores.
+[00:04:53] De esta manera se ve un mercado que está en control de los compradores.
+[00:04:56] Yo pregunto, ¿hay recursos para entender eso?
+[00:04:59] No, no hay recursos para entender eso.
+[00:05:02] sin embargo, la mayoría de los tres
+[00:05:05] no estuvieron reventando cuentas
+[00:05:06] durante todo ese paso
+[00:05:07] ¿sí? ¿quieres que te enseñe la caída
+[00:05:11] reciente? que se fue al fin del mundo
+[00:05:13] que se está acabando, ¿en serio tú crees
+[00:05:15] que eso fue algo tan complicado?
+[00:05:18] no, no fue algo tan complicado
+[00:05:19] una línea
+[00:05:22] de tendencia
+[00:05:23] ¿ya?
+[00:05:29] una línea de tendencia
+[00:05:30] y lo que está pasando ahora
+[00:05:32] sí, lo vamos a ir viendo
+[00:05:34] mira, toda la caída del mercado
+[00:05:37] me lo hay
+[00:05:38] una
+[00:05:40] dice, es tan simple a veces que hace dudar
+[00:05:43] si reaccionar cuando toca la línea, al final reacciona
+[00:05:45] exacto, exactamente Andrés, me ha pasado eso
+[00:05:47] uno se llena la cabeza
+[00:05:49] de tantos disparates
+[00:05:50] que cuando ve lo simple
+[00:05:53] uno le cuesta creerlo
+[00:05:54] y luego la oportunidad se te da y la deja pasar
+[00:05:57] dice, siempre he tenido problemas
+[00:05:59] con las tendencias
+[00:06:00] y no sé dibujarlas bien, vamos a enseñar sobre eso
+[00:06:02] ok, vamos a enseñar sobre esto
+[00:06:04] entonces bien
+[00:06:05] vamos a ver acá
+[00:06:07] yo sé, no estoy entendiendo
+[00:06:10] bien el
+[00:06:11] diario, ok
+[00:06:13] también un gráfico que nos puede ayudar es el gráfico
+[00:06:16] semanal
+[00:06:17] yo sé, no lo veo
+[00:06:22] claro, con un gráfico semanal
+[00:06:24] vamos a ver si es verdad que no lo va a ver
+[00:06:26] claro, que bello
+[00:06:30] eso fue hermoso
+[00:06:39] el mercado se está regresando, si en cualquier
+[00:06:41] lugar porque ellos está en compra porque tengo una posición ahora mismo hay 40 mil dólares corriendo
+[00:06:49] porque estoy en compra no por cualquier cosa hay un trabajo que se está haciendo y eso no lo hace
+[00:06:56] la gente normal eso lo hace el trader profesional lo va a crear y no lo creo que con todo lo que yo
+[00:07:06] solamente solamente mira estamos hablando aquí mira esto es esto del 2019 es tan difícil de
+[00:07:20] ver lo que estaba pasando ahí mira acá podemos marcarlo estas tres que están aquí si me voy
+[00:07:28] a diario los de los marcos mejor cuando rompe ahí para lo que está haciendo el mercado parece algo
+[00:07:34] del otro mundo. No, no es tan algo del otro mundo.
+[00:07:36] Es un trabajo muy
+[00:07:37] bien hecho. Un trabajo
+[00:07:41] muy bien. Eso no lo
+[00:07:43] crea el Retail Trade, señores.
+[00:07:47] 13.500.
+[00:07:50] ¿Tú crees que es algo
+[00:07:51] tan loco? Caída, retroceso,
+[00:07:53] descuento, caída, descuento, caída,
+[00:07:56] rompe, repestea,
+[00:07:57] no vamos.
+[00:07:59] El problema es que la mayor de la gente
+[00:08:01] está tan metida en la gráfica de 2 minutos,
+[00:08:03] está tan metida en la gráfica de 5 minutos,
+[00:08:05] está tan metida en la gráfica pequeña
+[00:08:07] que no está viendo lo que tiene que ver
+[00:08:09] no está viendo
+[00:08:11] lo que tiene que notar
+[00:08:13] entonces la confirmación de la tendencia sería con el tercer toque
+[00:08:15] no
+[00:08:15] yo tengo 120 mil indicadores y nada
+[00:08:19] vas a ver
+[00:08:20] suelta el mando un poco y comienza a enfocarte
+[00:08:23] en entender esto
+[00:08:24] porque para tú entender esto tienes que verlo con un
+[00:08:27] profesional, con un institucional
+[00:08:29] si el institucional está subiendo el mercado
+[00:08:31] descuento
+[00:08:33] descuento, descuento
+[00:08:35] descuento, descuento
+[00:08:37] descuento, descuento, descuento,
+[00:08:39] descuento. Termina la fiesta.
+[00:08:41] Ok, ahora vamos en venta. Vamos en venta.
+[00:08:44] Descuento, descuento,
+[00:08:45] descuento. Estamos en compra.
+[00:08:47] Bueno, pues las caídas son
+[00:08:49] descuentos.
+[00:08:51] Descuento, descuento,
+[00:08:53] descuento, descuento
+[00:08:55] por acá, un descuento por acá.
+[00:09:00] Entonces, ahora mismo
+[00:09:01] está mandando, están mandando
+[00:09:03] los compradores que el mercado ha hecho
+[00:09:05] un movimiento profundo en venta. Sí,
+[00:09:07] ha hecho un movimiento profundo en venta.
+[00:09:08] Pero eso no quiere decir que los vendedores
+[00:09:10] Están en control todavía
+[00:09:11] Yo sé que tiene que pasar para entender que los vendedores están en control
+[00:09:14] Tienen que romperme esa línea
+[00:09:15] Si eso no es lo que sucede ahí
+[00:09:17] No se sorprendan si llegamos acá
+[00:09:20] No se sorprendan si ven
+[00:09:22] Si en esta semana ven ese mercado por ahí
+[00:09:24] Por eso yo tengo
+[00:09:26] Una posición al alza
+[00:09:27] Y la estoy sosteniendo
+[00:09:28] Y no importa que explotó la guerra
+[00:09:30] No me importa
+[00:09:31] Cuando digo que el contexto es real
+[00:09:33] Si la institucional está subiendo este mercado
+[00:09:35] Y explotó la guerra
+[00:09:36] por acá como detectaron se termina la tendencia si vamos a ir mayor ahora cuando yo empecé eso
+[00:09:53] era lo que sabe me dieron que no servía es que la línea de tendencia muchas veces dejamos de
+[00:10:00] usarla porque la usamos en gráficas incorrectas o mejor dicho comenzamos a la gráfica dominante
+[00:10:05] en gráfica de 5, en gráfica de 10
+[00:10:07] y claro que te va a romper la línea de tendencia
+[00:10:09] en gráfica de 5 minutos
+[00:10:11] claro que te la va a romper en una gráfica media hora
+[00:10:13] pero yo estoy siendo muy claro
+[00:10:15] la línea de tendencia
+[00:10:17] yo no la pongo en ninguno de esos otros lados
+[00:10:19] el diario
+[00:10:20] entonces, vamos a ir viendo
+[00:10:23] cómo se va armando la historia
+[00:10:24] porque como hemos dicho, la pregunta es
+[00:10:29] cómo
+[00:10:30] cómo determinamos la dirección
+[00:10:33] qué nos va a servir para determinar la dirección
+[00:10:35] Nos va a servir, lo primero que hemos mencionado, el gráfico diario y el gráfico semanal.
+[00:10:42] Gráfico diario y gráfico semanal.
+[00:10:45] Esos son los dos gráficos que nos van a ayudar a determinar la dirección.
+[00:10:50] ¿Qué me puede ayudar a determinar la dirección?
+[00:10:51] Aparte del gráfico diario y aparte del gráfico semanal.
+[00:10:54] Una línea de tendencia, tanto en el gráfico diario como en el gráfico semanal.
+[00:10:59] voy al diario
+[00:11:02] porque el mercado va a quedar aún dentro
+[00:11:06] va creando ciertas líneas dentro del diario
+[00:11:08] toda esa subida
+[00:11:11] parece algo normal
+[00:11:12] fue un trabajo muy bien
+[00:11:14] hecho
+[00:11:15] hasta que
+[00:11:20] terminó rompiendo
+[00:11:21] vamos a aprender a detectar eso
+[00:11:23] como detectamos que
+[00:11:24] a nivel intradía
+[00:11:26] es verdad
+[00:11:27] el mercado está respetando esta línea
+[00:11:30] ha caído acá y está buscando
+[00:11:33] esa línea
+[00:11:34] ¿no? pero ok
+[00:11:36] ¿cómo se va creando la fiesta? vamos a ir
+[00:11:39] haciendo de esta manera, vamos a suponer
+[00:11:40] que ponemos un mercado
+[00:11:42] que está cayendo
+[00:11:44] pan, pan, pan
+[00:11:46] pan, pan, pan
+[00:11:47] esto es diario, aquí tenemos la línea
+[00:11:50] de tendencia, vamos a hablar de cómo se crea
+[00:11:52] el movimiento hacia arriba
+[00:11:53] lo primero que tiene que pasar es que el mercado
+[00:11:56] rompa la línea de tendencia
+[00:11:57] mientras en 4 funcionan bien
+[00:12:01] no un diario diario diario ni cuatro horas diarios y semanal a las nada diaria semanal
+[00:12:14] cuando el diario rompe la dependencia es lo primero que tiene que pasar
+[00:12:18] está cambiando
+[00:12:22] cuando están mandando los osos es como si lo activan los algoritmos a que distribuyan
+[00:12:28] ven cuando están mandando los compradores como si los algoritmos se activan pero para el otro
+[00:12:33] lado que no es que no hay caídas hay caídas porque tienen que venir caídas pero de qué
+[00:12:37] lado está esta mala activación pues el mercado rompe la tendencia hace un pullback como esto
+[00:12:43] y entonces comienza la subida y aquí tenemos dos giros desde que yo tenga un gráfico diario dos
+[00:12:52] máximos ascendentes, ya puedo marcar una línea de tendencia. Que esa línea de tendencia la tengo
+[00:13:00] que ir ajustando, porque se puede ir modificando. No es dejar una línea de tendencia para toda la
+[00:13:05] vida. No, esa línea de tendencia se puede ir modificando. Pues comienza a mandar los compradores
+[00:13:10] descuentos, compras, descuentos, compras, descuentos. Entonces ya aquí tenemos un mercado en el que están
+[00:13:20] nominando los compradores no es tan difícil esa parte de la parte de saber quién manda si
+[00:13:26] compradores no es tan difícil detalle es que mucha gente subestima esto y piensa que algo
+[00:13:33] tan simple que no puede ser así pero te vas a sorprender cuando comienzas cumplas seis meses
+[00:13:40] y ahora en adelante viendo esto cuando te enfoques de verdad en prestarle atención lo
+[00:13:46] pasa que la gente está metida dentro de la vela que pasó aquí que el hombro cabeza a hombro que
+[00:13:53] que aquí rompió una que siguió que que la orden cartón que la que siguió que la gente está metida
+[00:14:01] dentro de eso y el dinero fuerte realmente no está ahí de los fuertes están quienes
+[00:14:09] dinero fuerte está ahí
+[00:14:18] ya venía estaba comprando
+[00:14:20] parece que rompió y para arriba
+[00:14:22] dinero fuerte está aquí
+[00:14:23] todo esto que está subiendo es una reacción
+[00:14:26] de un mercado que está respetando
+[00:14:29] es un falso rompimiento y boom para arriba
+[00:14:32] vamos a ver en el Nasdaq como se dio
+[00:14:34] como era un gráfico de la semana
+[00:14:36] no, mira aquí
+[00:14:40] es tan difícil
+[00:14:42] es más, vamos a hacer algo para ponerse
+[00:14:44] lo más sencillo
+[00:14:46] debe ser un movimiento con fuerza
+[00:14:48] no, no, me refiero a rompimiento
+[00:14:50] es esto, miren como yo supe
+[00:14:55] que en el mercado estaba pasando algo malo
+[00:14:57] cuando en el mercado, miren
+[00:14:58] muchas veces la información más importante
+[00:15:03] es, ya noten esto, muchas veces
+[00:15:05] la información más
+[00:15:07] importante es que fue
+[00:15:08] lo que no hizo el precio
+[00:15:10] repítese eso
+[00:15:13] ¿a qué parte te refieres?
+[00:15:15] ¿qué fue lo que no hizo el precio?
+[00:15:17] vamos a llegar a un punto, no se quieran notar las preguntas
+[00:15:19] vamos a llegar a un punto de las preguntas
+
+[FIN]

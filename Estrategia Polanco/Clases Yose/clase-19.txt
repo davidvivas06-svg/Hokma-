@@ -1,0 +1,447 @@
+# CLASE 19 YOSE
+# archivo: CLASE 19 YOSE .mp4
+# duracion: 00:18:16
+
+[00:00:00] Buenas tardes a todos, un segundito, hola a todos, hola Jorge, Carlos, Daniel,
+[00:00:06] Jorge dice, ¿cómo se ve el contexto en el Russell, los bajistas, pero dentro de un rango semanal y diario?
+[00:00:19] Jorge, el Russell está más, el Russell yo creo que es el mercado ahora mismo que es más claro,
+[00:00:24] eso está más claro que la porra, lo del Russell está más claro, si está confundido con el Russell,
+[00:00:32] de otro mercado el ruso está súper súper implemente claro bajista y respecto de
+[00:00:39] película o no de rusia fue perfecto una cosa perfecta lo del ruso en cuanto al diario
+[00:00:51] bien todos tengo acá gráfico diario de nasdaq hemos hablado de que el mercado
+[00:01:00] podía buscar esta zona de demanda
+[00:01:03] digamos 1, 2, 3, 4
+[00:01:06] cambio
+[00:01:08] ya era hora
+[00:01:10] ya era hora
+[00:01:11] ya era hora de que el mercado
+[00:01:13] tuviera que salir
+[00:01:15] yo le estaba esperando
+[00:01:16] la caída
+[00:01:19] y el que se tardó en darla
+[00:01:21] pero la dio
+[00:01:22] en cuanto al
+[00:01:24] al Nasdaq
+[00:01:26] el Russell estuvo mucho más hermoso
+[00:01:29] una belleza una belleza si el mercado está claro en el diario no hay que pasar semanal
+[00:01:40] no hay que pasar semana
+[00:01:45] para que todo pasa semanal si el diario está super claro
+[00:01:48] ya está aquí
+[00:01:50] de hecho, déjame agregarle la EMA
+[00:01:52] 20
+[00:01:53] mira, salió justamente
+[00:02:01] ahí en la EMA 20
+[00:02:02] dando un segundo golpe en la zona de 120
+[00:02:04] marcado ayer queda ahí
+[00:02:06] 1, 2, 3
+[00:02:10] tan
+[00:02:11] lo único que faltó ahí fue que yo fuera a la computadora
+[00:02:14] de cada uno de ustedes a darle vender ahí
+[00:02:16] fue lo único que faltó
+[00:02:18] fue lo único que faltó
+[00:02:20] ahí, ¡BAM!
+[00:02:22] duro
+[00:02:23] vamos a 120
+[00:02:27] mira esa belleza
+[00:02:30] mira esa belleza
+[00:02:33] miren esa belleza
+[00:02:35] 2 a 1
+[00:02:36] perfecto y siguió
+[00:02:39] cayendo, esto es lo que se llama
+[00:02:40] una entrada con
+[00:02:42] contexto, una entrada
+[00:02:44] primero, esta entrada tiene
+[00:02:46] todo, todo lo enseñado
+[00:02:48] número 1
+[00:02:50] Número uno, ¿quién manda?
+[00:02:53] Mandan los poros
+[00:02:54] Número dos, los osos
+[00:02:56] Número dos, ¿dónde estaba el mercado?
+[00:02:59] Estaba después de
+[00:03:01] Uno, dos, tres días
+[00:03:02] Salsista, no, perdón, uno, dos, tres
+[00:03:05] Días Salsista
+[00:03:05] En la línea de tendencia
+[00:03:08] Tres, ¿qué faltaba?
+[00:03:12] El timing, ah, que el mercado me dieron
+[00:03:14] Segundo golpe en una zona de 120
+[00:03:16] Y todo eso es un segundo golpe
+[00:03:19] sale, vuelve
+[00:03:21] lo único que sé, adentra a la zona
+[00:03:24] y ruá
+[00:03:25] para abajo, duro
+[00:03:27] duro, duro, duro
+[00:03:29] esto no siempre tendrá el tamaño de la zona
+[00:03:32] si
+[00:03:32] menos un retraso
+[00:03:35] yo soy un certificador, más un retraso
+[00:03:37] dos minutos en mi gráfica
+[00:03:39] me lo traigo de alguna manera, Jacobo, que yo dije que había que hacer
+[00:03:42] cuando el indicador
+[00:03:44] se ponía lento
+[00:03:45] se van a beber café
+[00:03:47] se van a beber café cuando hablo
+[00:03:50] se van a beber café
+[00:03:53] lamentando el caso
+[00:03:54] dije poner 10 días
+[00:03:59] y si no, entrar
+[00:04:01] acá
+[00:04:02] y ponerles en la configuración
+[00:04:05] ponerle
+[00:04:07] esto que dice acá
+[00:04:08] el cálculo en barclose
+[00:04:11] ponerle el cálculo
+[00:04:13] en barclose
+[00:04:14] para que ahí se arreglara
+[00:04:17] bien
+[00:04:18] exacto, la mayoría estaba en eso
+[00:04:21] la mayoría sí estaba aquí, ¿no?
+[00:04:23] todo estaba viendo café
+[00:04:24] bien, entonces como si fuera un ejemplo
+[00:04:30] en esa zona, tal vez arriesgue 100
+[00:04:31] micro y haga 4 a 1, pero en otro 3
+[00:04:33] arriesgue 400, llega 2 a 1
+[00:04:36] si pierde el segundo
+[00:04:38] 3, perdía todo, 2 a 1
+[00:04:39] no importa
+[00:04:42] el tamaño de la zona
+[00:04:43] tú tienes que pensar en un rango, Luis, de 100
+[00:04:45] en un rango de 100
+[00:04:48] si tú vas tomando un 2 a 1
+[00:04:50] no importa si el tamaño de la zona va aumentando
+[00:04:53] vas a estar positivo
+[00:04:55] porque en este caso, fíjate que esta zona era grande
+[00:04:56] y lo dio, entonces si la zona es grande
+[00:04:59] entonces aún no va a ser grande también
+[00:05:01] acá, en este caso
+[00:05:03] si hubiera sido un micro, arreglamos
+[00:05:05] ¿cuánto? 56 dólares
+[00:05:07] eso es mucho dinero, si tú no puedes arreglar
+[00:05:09] 50 dólares micro
+[00:05:11] en una cuenta, esa cuenta es demasiado pequeña
+[00:05:13] esa cuenta
+[00:05:15] por ejemplo, la cuenta de 25k, yo no recomiendo
+[00:05:17] esa porquería, mínimo
+[00:05:19] en fondeo, mínimo, mínimo en futuro
+[00:05:21] la cuenta de 50k, mínimo
+[00:05:23] pero ojalá sea de 100k para arriba, la de 100k
+[00:05:25] mínimo
+[00:05:27] no
+[00:05:27] pueden llevarse la zona en un día
+[00:05:31] en el ruso, en cualquier mercado se pueden llevar la zona
+[00:05:33] tengo un problema
+[00:05:35] con el indicador, cuando duplico la ventana
+[00:05:37] el indicador me borra la gráfica o me sale la gráfica
+[00:05:39] sin el indicador, vuelve y pónselo igual
+[00:05:41] a la siguiente gráfica
+[00:05:42] Yo le puse el indicador y probándolo en prueba
+[00:05:45] Hice 670, que bueno, 8 colones de tendencia
+[00:05:47] El descuento, el Nasdaq, buenas tardes
+[00:05:49] Que parece comer de
+[00:05:51] Forex
+[00:05:52] Recomiendo de Forex en el mercado de Londres
+[00:05:55] No he hecho tanto
+[00:05:57] En Forex, pero en los mercados que son más tendenciales
+[00:06:00] Hay unos mercados
+[00:06:01] Ahí, por ejemplo, Eurodólar
+[00:06:03] Es un mercado muy de rango
+[00:06:05] Muy de rango
+[00:06:06] Bien, entonces, rápidamente
+[00:06:10] Les envié
+[00:06:11] Si tengo zona fresca
+[00:06:15] Acerca de 120 o 100 caras
+[00:06:16] En cuanto infiero más
+[00:06:17] En la que vaya de acuerdo a quien manda
+[00:06:20] En esa zona
+[00:06:21] Yo estoy J.P.Y
+[00:06:24] Es bueno
+[00:06:25] Gracias
+[00:06:27] Ya estoy haciendo la prueba de la entrada
+[00:06:29] El segundo golpe me sacó por dos puntos
+[00:06:31] Pero se me dio el movimiento
+[00:06:32] Miren, en el Nasdaq
+[00:06:34] En el Nasdaq
+[00:06:37] Perdón, aquí tengo micro
+[00:06:38] Nasdaq
+[00:06:40] en el hashtag
+[00:06:42] aquí había una zona de 120
+[00:06:44] la rompe y se gira
+[00:06:47] de hecho
+[00:06:51] yo creo que también
+[00:06:54] si no recuerdo bien
+[00:06:55] había una zona pequeñita
+[00:06:56] había una zona pequeñita
+[00:07:00] por acá
+[00:07:01] de 120
+[00:07:04] que cuando chocó acá dio el 2 a 1
+[00:07:06] de esta zona
+[00:07:07] rompió eso de ahí
+[00:07:09] Y se giró
+[00:07:11] Por lo general
+[00:07:12] Se giran en la otra vela
+[00:07:14] Viene esa vela
+[00:07:15] Ra
+[00:07:15] Rompe esta
+[00:07:17] Y llega aquí
+[00:07:18] Yo a esa zona
+[00:07:20] Ni loco lo hubiese entrado
+[00:07:21] ¿Por qué?
+[00:07:21] Porque en el gráfico diario
+[00:07:22] Estamos muy arriba
+[00:07:23] Pero ya esta
+[00:07:25] Se le pudo haber entrado
+[00:07:27] Ya esto dio su 2 a 1
+[00:07:28] Pan
+[00:07:29] 2 a 1
+[00:07:30] En esa zona
+[00:07:32] De un 2 a 1
+[00:07:32] Perfecto
+[00:07:34] Obviamente el mercado
+[00:07:35] En el diario
+[00:07:35] Está muy alto
+[00:07:36] Está muy alto
+[00:07:38] quiere decir, mi expectativa sería
+[00:07:41] que el mercado tuviera
+[00:07:43] alguna que otra caída, por ejemplo
+[00:07:45] algo lindo sería ver que el mercado venga aquí
+[00:07:47] y de aquí baja hasta abajo
+[00:07:48] esta zona está buena
+[00:07:50] ya esa zona la retestió
+[00:07:52] ya ahí dio un segundo golpe
+[00:07:55] no, ah, ya se me dice
+[00:07:57] yo entré ahí, excelente
+[00:07:58] ah, no he podido entrar en el sector
+[00:08:00] ni entré, me puedes enviar un enlace
+[00:08:02] de descarga
+[00:08:03] en la página
+[00:08:07] de ellos, en la página de ellos
+[00:08:08] me pasó en la misma
+[00:08:10] primero tienes que registrarte y poner tu correo
+[00:08:13] y todo eso
+[00:08:14] esta zona es buena
+[00:08:17] esta zona es buena
+[00:08:19] esta zona es buena
+[00:08:22] es muy buena esta zona
+[00:08:24] no estoy diciendo que vaya a llegar allá al mercado
+[00:08:26] pero en caso de que llegue
+[00:08:28] pasado mañana, la otra semana, si llegara a llegar
+[00:08:30] porque
+[00:08:32] voy a marcar esta zona para verla
+[00:08:34] dentro de lo que es el gráfico diario
+[00:08:35] recuerden que analizamos el diario
+[00:08:38] el diario
+[00:08:40] si vamos al diario
+[00:08:42] miren de que esta zona
+[00:08:44] pueda dar retroceso y hubiera subido
+[00:08:46] en caso de que
+[00:08:48] quiera venir un retroceso tan grande
+[00:08:50] que me gusta a mí ahora mismo
+[00:08:52] que el mercado está encima de la EMA 20
+[00:08:54] y eso indica fuerza
+[00:08:56] esto puede
+[00:08:59] fíjense que eso dio un segundo golpe
+[00:09:01] dejan poner
+[00:09:02] el segundo golpe que no funcionó
+[00:09:04] como nosotros
+[00:09:05] Estar pendiente
+[00:09:08] Duplicar
+[00:09:09] Windows
+[00:09:11] También trae
+[00:09:13] Saqué 200
+[00:09:14] Bien
+[00:09:15] Por acá
+[00:09:18] Ok
+[00:09:20] Esta zona
+[00:09:23] Esta, perdón
+[00:09:25] Vamos a marcarla
+[00:09:27] Me gusta marcarla
+[00:09:28] Si usted se fía
+[00:09:30] El día se frenó
+[00:09:33] En esa zona
+[00:09:34] Vamos a quitar esta
+[00:09:35] Vamos a quitar esta ya
+[00:09:38] ya se frenó en esa zona
+[00:09:42] pues yo tengo entre mañana
+[00:09:46] entre ahora las 6 y mañana
+[00:09:49] para ver si el mercado
+[00:09:51] va a buscar niveles inferiores
+[00:09:52] o va a seguir cayendo
+[00:09:54] recuerden que ha llegado el cambio
+[00:09:57] podría tener uno o dos
+[00:09:59] días bajistas
+[00:10:00] entonces si vuelve a esta zona
+[00:10:03] ya yo no la vería
+[00:10:05] como una oportunidad, ahora si viene aquí
+[00:10:06] si, si viene aquí a esta zona de acá
+[00:10:09] ¿De qué yo espero? Que el mercado suba, retroceda más o menos a esta área y de esta área vuelva y suba. Esa es mi expectativa. Algo como eso. Uno, dos, un día de rango acá, rango así y entonces volvamos para arriba. Esa es mi expectativa. Eso es lo que me gustaría a mí ver.
+[00:10:29] ¿Por qué no ha hecho el segundo toque allí?
+[00:10:39] ¿Por qué? Porque ahí lo detuvieron
+[00:10:41] ¿Por qué no ha llegado aquí? ¿Te refieres?
+[00:10:45] Porque aquí lo detuvieron
+[00:10:46] No pude instalar
+[00:10:49] Indicador
+[00:10:49] Ni algún video que me colabore
+[00:10:52] Miren, voy con la parte
+[00:10:54] De los indicadores
+[00:10:56] Yo les mandé varios indicadores
+[00:11:01] ¿Vale?
+[00:11:03] En Valle
+[00:11:03] Un archivo que dice trading plan
+[00:11:06] Eso no es un indicador
+[00:11:07] es un powerpoint que usted lo va a abrir normalmente
+[00:11:10] como cualquier otra
+[00:11:11] configuración, ¿verdad? presten mucha
+[00:11:13] atención a lo que va a estar
+[00:11:15] hablando ahora, mucha atención
+[00:11:17] ¿ok? bien
+[00:11:19] le envié uno que dice
+[00:11:21] UPP
+[00:11:22] DNL, eso es un
+[00:11:26] pack que tiene varios indicadores
+[00:11:27] eso no es un indicador, eso es un pack
+[00:11:29] que tiene varios, es una carpeta
+[00:11:31] y le envié el que se llama
+[00:11:33] NCAT
+[00:11:34] RSD
+[00:11:38] este es el indicador
+[00:11:40] de sobrecompra y sobreventa
+[00:11:42] este es el indicador
+[00:11:43] entonces, usted lo tiene
+[00:11:46] ahora mismo en el whatsapp, ¿qué va a hacer?
+[00:11:48] del whatsapp lo va a pasar a la computadora
+[00:11:51] porque eso no se puede enviar por
+[00:11:52] email
+[00:11:53] son archivos zip y no lo aguanta
+[00:11:56] el email
+[00:11:57] entonces usted lo va a mandar del whatsapp a la computadora
+[00:12:00] ¿cómo? sencillamente tú abres la computadora y buscas
+[00:12:02] whatsapp web, tu computadora tiene que tener internet
+[00:12:04] enlaza y conecta tu celular
+[00:12:06] con el whatsapp web y desde ahí
+[00:12:08] lo descargas
+[00:12:09] después de una vez
+[00:12:11] usted termine eso, usted puede cerrar la sesión
+[00:12:14] de su celular para que no se le quede el whatsapp abierto en la computadora
+[00:12:16] entonces, del APC
+[00:12:18] usted lo tiene que importar
+[00:12:20] en el Ninja Trader 8
+[00:12:21] yo sé cómo se importa un indicador de Ninja Trader 8
+[00:12:24] súper sencillo
+[00:12:25] en Youtube hay como 300
+[00:12:28] videos de cómo importar un indicador
+[00:12:30] eso es algo básico, eso lo enseñamos
+[00:12:32] en la clase en la clase básica pero si usted no conoce eso porque usted maneja metatrader
+[00:12:38] otra plataforma súper sencillo no se complique youtube tiene 10.000 vídeos sobre cómo importar
+[00:12:44] indicadores a ninja trade entonces te voy a poner eso cómo importar indicadores en
+[00:12:48] yadred y lo va a ver claramente toda la instrucción una vez ya estén importados
+[00:12:53] en ninja trader entonces lo va a poner en el gráfico lo va a poner en el gráfico algunos
+[00:13:04] tienen metatrader 5 yo le yo les mandé él le mandé él le mandé él el enlace para
+[00:13:21] para el que para uno para un indicador parecido a este parecido es igual pero parecido a este
+[00:13:28] en el que pueden
+[00:13:30] tener un supply and demand para MetaTrader 5
+[00:13:33] déjame un segundito
+[00:13:35] si alguno, ah veo que alguien me está escribiendo
+[00:13:39] ahora mismo, si alguno no tiene los indicadores
+[00:13:41] porque no me escribió ayer
+[00:13:42] por ejemplo, que tengo a María
+[00:13:44] que no me escribió ayer
+[00:13:46] que no me escribió ayer, puede hacerlo ahora
+[00:13:51] ponerle su nombre, la palabra
+[00:13:52] indicadores, vamos a hacerlo ahora mismo
+[00:13:55] a María
+[00:13:56] Señores
+[00:13:58] Algo que dije en la primera clase
+[00:14:00] Que veo que algunos parece que no
+[00:14:01] Deja ver
+[00:14:03] Listo, en vez de amarillo
+[00:14:05] En la ventana que a usted le aparece
+[00:14:10] Hay una parte que dice QA
+[00:14:11] Ahí es donde se hacen las preguntas
+[00:14:13] Y ahí es donde se hacen los comentarios
+[00:14:14] No en la parte que dice Echarnos
+[00:14:15] En la parte que dice QA
+[00:14:17] Muchas gracias
+[00:14:20] Yo también entré en esa
+[00:14:21] Con 2 a 1, 100 puntos
+[00:14:24] Sobre todo con calma y paciencia
+[00:14:26] De un plan confiable, excelente
+[00:14:27] Voy a decirme cómo se llama el indicador
+[00:14:30] Porque el martes tuve que salir antes de concluir la clase
+[00:14:33] Bueno, ya dije eso
+[00:14:34] ¿Vendrías en la zona superior?
+[00:14:36] Ojalá vaya a la zona superior
+[00:14:37] Me encantaría que fuera
+[00:14:39] No puedo instalar, pero con poca posición
+[00:14:41] ¿Por qué? ¿Por qué con poca posición?
+[00:14:43] Porque están mandando los compradores
+[00:14:44] Alejandro, el indicador de los prios no me funciona
+[00:14:52] El indicador de los prios no me funciona
+[00:14:54] Yo no he enseñado todavía cómo ponerlo
+[00:14:56] eso es una carpeta, eso no es un indicador
+[00:14:58] lo que te mandé
+[00:15:00] me refiero a que si dices
+[00:15:09] que estaba en la zona y pregunto si es porque
+[00:15:11] no ha hecho segundo golpe exactamente
+[00:15:12] exactamente, las zonas que no ha hecho
+[00:15:15] segundo golpe son las mejores, es que eso
+[00:15:17] es lo que es el segundo golpe, segundo golpe
+[00:15:18] no es cuando vuelve por tercera vez, por cuarta, por quinta
+[00:15:20] veces, cuando va específicamente por
+[00:15:23] segunda vez
+[00:15:24] A
+[00:15:25] Durante la tarde
+[00:15:27] Yo se analizaba
+[00:15:28] El diario
+[00:15:28] Quien manda
+[00:15:28] La operación
+[00:15:29] Pero el segundo golpe
+[00:15:30] Se mira
+[00:15:31] Exacto
+[00:15:32] Dice
+[00:15:33] Analizamos el diario
+[00:15:34] Quien manda
+[00:15:35] La operación
+[00:15:35] Pero el segundo golpe
+[00:15:37] Se mira en 120
+[00:15:38] De 40
+[00:15:38] Exactamente
+[00:15:39] Cristian
+[00:15:40] Eso fue
+[00:15:40] Lo que nos pasamos
+[00:15:41] Casi dos horas
+[00:15:42] En la clase pasada
+[00:15:43] Explicando
+[00:15:43] A
+[00:15:45] A mí no me llegó
+[00:15:45] Por whatsapp
+[00:15:46] Si a alguien no le llegó
+[00:15:48] Vuelve a escribirme ahora mismo
+[00:15:50] Si a alguien no le llegó
+[00:15:54] Vuelve a escribirme ahora mismo
+[00:15:55] mayor y hay una parte que dice cuba que es que puedes poner los comentarios mayor y no
+[00:16:09] en la parte de la parte de chat tengo aquí tienes ángel
+[00:16:19] ok
+[00:16:21] no tienen que ponerme el nombre yo digo que te iba para indicado de niña
+[00:16:32] grasa ok y el nombre y luego yo voy a agregarlo y necesito el nombre para cuando yo no vaya a
+[00:16:38] agregar el celular así cuando usted me vuelve a escribir ya yo sé quién me está hablando
+[00:16:43] ya yo sé que es de esta tutoría yo me quiero muchísima gente pero yo respondo primero a los
+[00:16:49] que son
+[00:16:50] de la autoría
+[00:16:52] déjame ver
+[00:16:57] un momento
+[00:16:59] por favor, un ver indicadores
+[00:17:03] ok, aquí tengo a Daniel
+[00:17:06] no, no
+[00:17:14] un momentito
+[00:17:17] ah, los indicadores para mentir
+[00:17:23] un momentito, dos, uno
+[00:17:25] ok, los de
+[00:17:30] Sebastián
+[00:17:35] veo que me estás escribiendo, pero yo te escribí
+[00:17:37] te mandé todo, te mandé
+[00:17:38] el de parámetro 3 del 5 y te envié lo de
+[00:17:40] niña trader, no puedo escuchar la nota porque lo tengo en clase, 301, 301, ok, vamos a ver,
+[00:17:53] un momentito, 1.35, pero no mandaste el link, ok, voy a mandar ahora mismo, listo, para
+[00:18:09] meter el 4 no lo tengo, lo tendrán que buscar, ese mismo que te acabo de enviar,
+
+[FIN]

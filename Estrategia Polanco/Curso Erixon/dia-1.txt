@@ -1,0 +1,2334 @@
+# ERIXON dia-1
+# archivo: Mentoria Leader 2.0 - Primer dia.mp4
+# duracion: 02:01:52
+
+[00:00:00] Esta sección la vamos a dividir en tres.
+[00:00:05] Vamos a dividir estos tres días de la siguiente forma.
+[00:00:10] En los primeros días, o sea, el día de hoy,
+[00:00:13] vamos a conocer, a entrar un poquito en lo que son los temas de
+[00:00:15] qué mueve el mercado, quiénes mueven el mercado.
+[00:00:21] Vamos a ver por qué el mercado se mueve,
+[00:00:23] o sea, cómo nosotros vemos que el mercado se mueve,
+[00:00:27] cómo lo identificamos,
+[00:00:28] ¿Cómo podemos unir algunas herramientas fundamentales donde podemos encontrar quiénes están moviendo el mercado, que son lo que realmente importa a la hora de tú operar?
+[00:00:42] Tratar de identificar dónde el mercado está tomando posiciones.
+[00:00:48] Muchas personas lo hacemos de maneras diferentes.
+[00:00:51] Muchos traders lo hacen de maneras diferentes.
+[00:00:52] Hay una común y es a través de la liquidez y eso está bien. Todos podemos ver eso. La idea es tratar de conectarte tú con lo que el mercado hace. No hay forma alguna en la que ningún trader pueda desarrollar habilidades si no se conecta con el mercado.
+[00:01:16] Por ejemplo, para mí se me hace difícil operar un mercado con el cual yo no estoy conectado. ¿Por qué? Pues yo no sé con qué volatilidad se mueve. No sé cuáles son su forma de reaccionar ante zonas de oferta o demanda, o zonas de soportes y resistencias, o zonas importantes, como quiera. Al final es lo mismo.
+[00:01:38] No sé cómo el mercado se comporta en niveles cuantitativos, tampoco sé cómo el mercado, o sea, estoy hablando de otros mercados, no sé cómo esos mercados se comportan ante fundamentales, qué influye, qué impacta.
+[00:01:59] Entonces, la idea de tú tratar de operar un mercado, conocerlo, compenetrarte con él, es que tú puedas ver y anticipar lo que el mercado pueda hacer en un momento determinado porque ya lo has vivido.
+[00:02:16] O sea, como tú has vivido, como tú lo conoces, tú puedas anticipar cuando eso se repite.
+[00:02:24] Hasta ahí vamos, claro.
+[00:02:25] Bueno, este primer día vamos a tratar de agotar estas partes que tienen que ver con, en poca palabra, con el contexto del mercado a nivel macro, ¿sí? Y cómo nosotros enlazamos eso con las fundamentales. ¿Qué fundamentales nosotros vemos para enlazarla con el contexto?
+[00:02:46] Ya en la segunda parte vamos a tratar de agotar las partes de lo que tienen que ver con los tipos de entradas
+[00:02:55] Estos tipos de entradas que nosotros vamos a agotar van a ser tres
+[00:02:59] Lo que son del grupo del club la conocen o conocen dos de ellas
+[00:03:04] Conocen la parte de lo que es la intradía, la scalping
+[00:03:10] Y también vamos a conocer cómo nosotros entramos a modo swing
+[00:03:14] Cada una de ellas tiene reglas diferentes, gestión diferente y confirmaciones diferentes. Vamos a tratar de agotar eso. Vamos a agotar esos procesos en el segundo día.
+[00:03:27] Ya para el tercer día vamos a agotar los procesos
+[00:03:31] Entonces todo esto lo vamos a hacer en manual
+[00:03:33] Todo lo que vamos a ver
+[00:03:34] Lo vamos a ver de manera manual
+[00:03:36] Y ya para
+[00:03:38] La última etapa
+[00:03:40] Del día, del segundo día
+[00:03:42] Y el tercer día, entonces vamos a agotar lo que son
+[00:03:44] Los instrumentos
+[00:03:46] Nosotros utilizamos algunos indicadores
+[00:03:48] Que los vamos a facilitar a ustedes
+[00:03:50] Para que también lo utilicen
+[00:03:51] ¿Sí?
+[00:03:55] Deme un minuto que hay alguien que está esperando por entrada
+[00:03:58] Rafael Mateo
+[00:04:09] Listo. Bien. Entonces, de manera final, vamos a ver cómo nosotros tenemos algunas herramientas que nos ayudan visualmente a ver con estadísticas lo que nosotros estamos haciendo de manera manual.
+[00:04:30] ¿Por qué lo hacemos de esta forma? Porque queremos enseñarle a ustedes, queremos que ustedes vean que el operar no requiere de tantas cosas, no requiere de tanto ecosistema.
+[00:04:53] que si no no no créanme que es mucho más sencillo lo que es difícil es tú aplicar lo que tú aprendes
+[00:05:01] yo estoy seguro de que hay personas que han hecho mentoría con mucha gente y yo le digo ustedes ya
+[00:05:06] son rentables lo que pasa es que se le está costando trabajo o le ha costado trabajo aplicar
+[00:05:12] lo que ustedes han aprendido ninguna estrategia es mejor que otra cada una funciona de manera
+[00:05:17] diferente porque tiene parámetros diferentes.
+[00:05:20] Eso es todo.
+[00:05:22] ¿Sí? Entonces,
+[00:05:24] el tercer día vamos a agotar
+[00:05:25] lo que tiene que ver con los
+[00:05:27] indicadores, la
+[00:05:30] gestión de riesgo y la
+[00:05:32] parte psicológica
+[00:05:33] que afecta a los operadores.
+[00:05:36] Bien.
+[00:05:37] Sin más que hablar,
+[00:05:40] vamos entonces a iniciar
+[00:05:42] y vamos a compartir pantalla porque nosotros
+[00:05:43] venimos a trabajar.
+[00:05:46] Y arrancamos
+[00:05:57] aquí. Bien,
+[00:06:02] bien chicos.
+[00:06:04] Lo primero es nosotros tratar de identificar.
+[00:06:06] Identificamos primero
+[00:06:07] cómo se mueve el mercado.
+[00:06:10] El mercado no se mueve
+[00:06:12] primero de manera lineal.
+[00:06:14] Tampoco se mueve
+[00:06:16] porque usted compró o porque yo
+[00:06:18] compró. Tampoco se mueve
+[00:06:20] porque hay un soporte o hay una resistencia.
+[00:06:22] Tampoco se mueve porque
+[00:06:23] hay un order block.
+[00:06:26] Tampoco se mueve porque rechaza
+[00:06:27] un orden de cemento, de cartón.
+[00:06:29] No, no se mueve porque sacó una liquidez. Tampoco. El mercado se mueve. Y déjenme pongo el chat porque me gusta cuando van aquí. Ahora sí. Bien. El mercado se mueve a través de oferta y demanda. El mercado se mueve a través de inyección de capital o toma de ganancias.
+[00:07:03] Esas son las dos cosas que mueven el mercado. Ahora bien, se impulsa por diferentes factores. Lo impulsa el sentimiento del operador. El sentimiento del inversionista es el que hace que el mercado tenga una u otra dirección, posiblemente sin tener que haber sacado posiciones o posiblemente sin tener que haber inyectado capital.
+[00:07:29] ¿Me explico? A veces usted toma una posición en largo porque salió una fundamental positiva, pero sencillamente lo que hizo fue un sentimiento, lo que hubo fue un sentimiento, no una inyección de capital. Por ende, ese movimiento es falso.
+[00:07:47] igual cuando
+[00:07:50] vemos que el mercado
+[00:07:51] cae, cuando el mercado cae
+[00:07:53] soltaron las posiciones
+[00:07:54] no necesariamente tiene que ser que soltaron las posiciones
+[00:07:58] puede darse el caso
+[00:08:02] que simplemente sea una toma
+[00:08:04] de ganancia parcial
+[00:08:06] o un impulso para
+[00:08:08] recomprar
+[00:08:09] entonces todas esas cosas son lo que mueven el mercado
+[00:08:12] cuando te digo
+[00:08:14] que el mercado se mueve
+[00:08:16] porque alguien inyecta
+[00:08:18] o toma ganancias
+[00:08:19] se ve reflejado en las temporalidades que significan dirección.
+[00:08:28] ¿Cuáles temporalidades significan dirección?
+[00:08:31] Mensual, semanal y diario.
+[00:08:34] Cuatro horas nosotros lo utilizamos ya para buscar una confirmación del momento.
+[00:08:39] Cuando tú quieres buscar dirección, tú te vas a temporalidades mensual, semanal y diario.
+[00:08:49] Bien. Partiendo de eso, vamos a ver cómo nosotros graficamos lo que es el movimiento del mercado. Y quiero que veas esto. Esto es una gráfica mensual. Mira cómo el mercado desde estos mínimos o desde estos bajos, desde el 2011, el mercado ha venido de manera descendente.
+[00:09:21] Si tú trazas una línea horizontal, o sea, una línea, te vas a dar cuenta de que el mercado siempre va de manera ascendente. ¿Qué te digo con esto? Es lógico tú comprender de que a través de los tiempos es mejor ir a favor del mercado.
+[00:09:49] Por eso, cuando tú identificas en qué momento se inyecta capital, luego puedes identificar en qué momento se está haciendo esa salida de liquidez.
+[00:10:04] Bien, yo te pregunto, quiere decir que si yo compro aquí, el que compró aquí necesariamente vendió aquí o necesariamente vendió aquí?
+[00:10:18] Te pregunto. No, no significa eso. Significa que a través del tiempo se compra, se vende y se recompra, se vende y se recompra, se vende y se recompra, se vende y se recompra nuevamente.
+[00:10:41] Y así se mueve el mercado. Entonces, quiero que entiendas algo. ¿Por qué nosotros partimos de lo que es la vela mensual? Porque en la vela mensual tú vas a encontrar lo que es dónde está la mayor cantidad de liquidez y a partir de ahí tú vas a encontrar dónde tú vas a operar en esas cuatro semanas.
+[00:11:10] en esas cuatro semanas
+[00:11:12] entonces
+[00:11:13] la persona que inyectó por ejemplo
+[00:11:20] el texto aquí
+[00:11:24] la persona que inyectó
+[00:11:26] el movimiento que empezó aquí
+[00:11:28] y tiene
+[00:11:31] en sus manos
+[00:11:33] tiene
+[00:11:34] que te digo ponte un número
+[00:11:37] tiene 20 mil
+[00:11:40] contratos o sea tiene 20 mil
+[00:11:41] millones perdón
+[00:11:42] no puede
+[00:11:44] colocarlo por sí solo
+[00:11:45] él solo no puede colocarlo en esa posición
+[00:11:48] él solo no puede
+[00:11:50] colocarlo en esa posición, ¿por qué?
+[00:11:52] porque él solo va a mover el mercado
+[00:11:54] y no necesariamente va a tener
+[00:11:56] ese margen que él necesita, entonces
+[00:11:58] por eso nosotros vamos a ver que
+[00:12:00] en este momento el precio
+[00:12:02] tú colocas
+[00:12:03] es lo que normalmente pasa
+[00:12:05] colocas 5 mil
+[00:12:07] vamos a poner un ejemplo
+[00:12:11] 5 mil aquí
+[00:12:13] 5 mil aquí
+[00:12:15] 5 mil aquí
+[00:12:35] y que sucede
+[00:12:36] le quedan todavía 10 mil contratos
+[00:12:39] 10 mil millones
+[00:12:41] para tu poder
+[00:12:45] colocarlo nuevamente
+[00:12:46] es probable y aquí inicia
+[00:12:49] el principio de que no
+[00:12:50] todo retroceso
+[00:12:52] es una sacada
+[00:12:55] de posiciones
+[00:12:56] porque todavía tu necesitas
+[00:12:58] volver a colocar más
+[00:13:01] dinero
+[00:13:02] entonces ahí viene la parte
+[00:13:05] cuando te digo vamos a combinar
+[00:13:06] se combina la parte de
+[00:13:08] lo técnico con lo fundamental
+[00:13:11] cuando tú ves
+[00:13:13] ojo a nivel mensual
+[00:13:15] que el precio desde aquí
+[00:13:17] dispara, hace este retroceso
+[00:13:19] dispara
+[00:13:20] bien, durante
+[00:13:22] ese movimiento
+[00:13:24] tú tienes que ir mirando
+[00:13:26] y combinando
+[00:13:28] primero los niveles técnicos
+[00:13:30] donde empezó el movimiento, el movimiento empezó aquí
+[00:13:32] el fuerte, empezó aquí, la inyección
+[00:13:34] empezó aquí
+[00:13:35] a través
+[00:13:38] de las fundamentales
+[00:13:39] tú te vas dando cuenta
+[00:13:41] el cambio que están haciendo
+[00:13:44] los que mueven el mercado
+[00:13:46] que en este caso son los institucionales
+[00:13:48] nosotros vamos a rastrear
+[00:13:50] tres tipos de personas
+[00:13:52] los comerciantes
+[00:13:55] los no comercial
+[00:13:56] y los retail
+[00:13:57] Los retail somos nosotros. Realmente nosotros no nos rastreamos, ni lo miramos. Es más, no nos fijamos en eso. Los comerciantes y los no comerciales sí lo miramos. Los comerciales son los que te siguen, te crean y te siguen la tendencia.
+[00:14:13] que lo vamos a ver más adelante
+[00:14:17] y los
+[00:14:17] no comerciales son los que te siguen la tendencia
+[00:14:20] y los comerciales son los que
+[00:14:22] crean el
+[00:14:24] movimiento macro
+[00:14:26] general
+[00:14:27] nosotros normalmente identificamos
+[00:14:30] que están haciendo
+[00:14:31] los comerciales
+[00:14:34] para nosotros prepararnos
+[00:14:36] para el futuro
+[00:14:37] pero literalmente nos interesa saber
+[00:14:40] donde están posicionados
+[00:14:41] los que siguen y los que crean las tendencias
+[00:14:44] se entendió hasta ahí
+[00:14:46] hablé de muchas cosas
+[00:14:48] pero lo vamos a desglosar más despacio
+[00:14:50] continuamos con la gráfica mensual
+[00:14:53] cuando tú midas
+[00:14:55] que en una gráfica mensual
+[00:14:57] por ponerte un ejemplo aquí
+[00:14:59] tenemos 1, 2, 3, 4, 5 meses
+[00:15:02] de manera lineal
+[00:15:05] y aparte de eso
+[00:15:08] tú vas revisando
+[00:15:09] que se revisa cada semana
+[00:15:10] las posiciones netas de cada uno de los participantes,
+[00:15:17] tú te vas fijando, no es para tú tomar una posición,
+[00:15:21] y ahí quiero que entiendan, no es para tú tomar una posición,
+[00:15:23] sino para tú identificar si en verdad están sacando dinero del mercado.
+[00:15:32] Por ejemplo, estas posiciones, me acuerdo como ahora,
+[00:15:38] no, mentira, yo estas posiciones no las estaba mirando de esa forma,
+[00:15:40] perdón, ya ya estábamos por aquí, pero
+[00:15:44] mira algo, cuando si tú miras el pasado,
+[00:15:48] la estadística y buscas en las
+[00:15:51] plataformas que le voy a pasar, buscas
+[00:15:55] qué estaba pasando durante estos meses
+[00:15:58] y en ese retroceso te vas a dar cuenta
+[00:16:01] de que no hubo una venta, lo que hubo
+[00:16:06] fue un impulso a la baja que fue
+[00:16:09] provocado por los seguidores de tendencia y ellos simplemente lo aprovecharon para recomprar bien
+[00:16:16] entonces porque es importante tu saber a nivel mensual donde tú estás por lo siguiente vamos
+[00:16:30] a partir del ejemplo actual en el momento en el que nos encontramos y sigo con este ejemplo más
+[00:16:37] tarde para no volarlo miren lo importante de la vela mensual es que tú necesitas saber cuál
+[00:16:46] probabilidad tú tienes si es probable que este mes termine negativo o que termine positivo si
+[00:16:53] si tú entiendes a través de los de algo que te voy a mostrar ahora que es probable que este mes
+[00:17:00] termine negativo, entonces te va
+[00:17:02] a permitir a ti saber dos
+[00:17:04] cosas, uno
+[00:17:05] que es mejor tomar
+[00:17:08] si largos y cortos, no quiere decir
+[00:17:10] que porque el mes vaya a terminar rojo
+[00:17:12] yo voy a tomar solo cortos, no
+[00:17:14] te permite
+[00:17:16] saber que es más importante
+[00:17:18] a que tú le vas a dar más prioridad
+[00:17:20] a largos o cortos y también
+[00:17:22] te permite identificar
+[00:17:23] hasta donde tú puedes
+[00:17:26] mirar el precio
+[00:17:28] Cuando tú miras la gráfica mensual como una gráfica diaria o de cuatro horas, te permite identificar dónde tú estás, tú no estás en el aire, ¿sí? Ejemplo, las zonas que yo marco se parecen mucho a las zonas de oferta, perdón, a las zonas de, ¿cómo se llaman? Los order blocks, pero no son iguales.
+[00:17:57] ¿Por qué no son iguales? Porque un order block es simplemente un bloque de órdenes que deja un imbalance. Le estoy hablando de lo que se dice, como la gente lo ve y lo estudia.
+[00:18:13] Ahora, las zonas que yo marco, aunque van muy, muy, muy parecidas, tienen que ver con el efecto que causa. En este mes, mire aquí, en este mes, esta zona que teníamos marcada aquí, en este mes, este nivel que el precio tenía tres meses cayendo, ¿sí?
+[00:18:40] Aquí hubo una inyección de capital. Edison, ¿cómo tú sabes que fue una inyección de capital? ¿Cómo tú sabes que aquí hicieron este ejercicio? ¿Cómo tú sabes que hicieron este ejercicio? Este. ¿Cómo tú lo sabes? Por lo que causa.
+[00:18:59] ¿Qué causó este movimiento? ¿Qué causó este movimiento? Primero, a nivel mensual tenemos estructuralmente que teníamos esto aquí.
+[00:19:14] Y quiero que presten mucha atención a esta parte porque es importante, porque si lo aprendes a nivel mensual, cuando lo replicas en las temporalidades más bajitas, vas buscando una confluencia que te permite encontrarte, como dicen, en el paraíso, en el desierto, donde estoy.
+[00:19:34] el precio a nivel mensual había hecho
+[00:19:37] este
+[00:19:38] cayó
+[00:19:41] hizo este máximo, luego cae hasta acá
+[00:19:44] y toca con ese mismo
+[00:19:46] máximo, o sea, esta zona que está aquí
+[00:19:47] estaba bien viva
+[00:19:49] el precio no pudo romperla
+[00:19:52] y a nivel mensual
+[00:19:53] lo que hizo fue que provocó
+[00:19:55] tres meses negativos, confirmenme que me están
+[00:19:57] entendiendo, por favor, porque siento que estoy hablando solo
+[00:19:59] ¿tú me estás entendiendo?
+[00:20:01] ¿es con ellos que estoy hablando? porque los de aquí se durmieron
+[00:20:03] lo de aquí se durmieron
+[00:20:07] confíenme que me están
+[00:20:13] entendiendo porque están escuchando
+[00:20:15] yo tengo aquí
+[00:20:15] hable claro carajo
+[00:20:18] ellos me conocen
+[00:20:23] bien
+[00:20:23] presten atención entonces
+[00:20:28] esto a nivel
+[00:20:31] mensual
+[00:20:32] y lo que el precio provocó
+[00:20:35] aquí, que hizo cuando llegó, provocó
+[00:20:37] tres meses negativo
+[00:20:39] tres meses en bajada, en picada
+[00:20:41] pero yo no voy a hacer swing
+[00:20:45] para que tú me estés enseñando a mí lo que se hace
+[00:20:46] la vela mensual, te vas a dar cuenta ahora
+[00:20:48] porque cuando el precio
+[00:20:52] a nivel mensual
+[00:20:53] yo aquí no soy adivino para saber que ahí va a venir
+[00:20:56] ese largo, no soy adivino
+[00:20:57] pero me dejó, como digo yo
+[00:21:00] me enseñó
+[00:21:02] los panty al mercado
+[00:21:04] a eso yo le llamo
+[00:21:06] hey, le vi los panty al mercado
+[00:21:08] ¿por qué?
+[00:21:10] porque esto que sucedió
+[00:21:12] aquí, cuando ese
+[00:21:14] mercado vino
+[00:21:15] y recuperó, provocó
+[00:21:18] algo nuevo
+[00:21:19] no se rían carajo, estamos en serio
+[00:21:22] provocó algo nuevo
+[00:21:23] ¿qué fue lo que provocó? la ruptura
+[00:21:27] del precio
+[00:21:28] que primero
+[00:21:30] hace meses, aquí
+[00:21:32] intentaron darle para arriba pero no pudieron
+[00:21:35] o sea, había
+[00:21:36] un nivel ahí
+[00:21:37] alguien lo estaba sosteniendo
+[00:21:39] ¿Sí? Había alguien con posiciones en venta muy poderoso, que luego que aquí vino y aquí lo defendió nuevamente. Entonces, esa defensa provocó, y ahí sí yo entiendo que fue una sacada de liquidez, y yo no estoy en corto, porque aquí, ¿cuándo yo no estoy en corto?
+[00:22:00] Cuando aquí esto rompe ese nivel y provoca un cambio, un giro de la estructura, vuelvo y repito, primero ustedes se cenaron, se desayunaron, comieron bien, no se rían, miren, presten atención a los detalles,
+[00:22:21] Lo que el precio a nivel mensual aquí, ¿verdad? No pudo hacer, lo repitió aquí, aquí lo rompió. Entonces te cambia el panorama y tú entiendes entonces que lo que esto hizo fue una inyección de capital y un giro, un cambio.
+[00:22:39] O sea, que aquí abajo lo que pasó fue real. Quiere decir que aquí se soltaron las posiciones en corto que venían y se inyectó capital porque este páramo lo confirma. Entonces yo digo, aquí se inyectaron, aquí se inyectó capital. Aquí se volvió a meter más posiciones porque esto rompió este nivel, pero como aquí fue que lo defendieron, hay que esperar este.
+[00:23:10] cuando este movimiento rompe
+[00:23:12] y ya, entonces ahí tú sellas y dices
+[00:23:14] aquí hubo una defensa
+[00:23:16] aquí hubo una reinversión
+[00:23:18] o sea, se reinvirtió capital
+[00:23:19] aquí fue la inyección real
+[00:23:21] bien, entonces
+[00:23:23] luego de que esto rompe este nivel
+[00:23:26] entonces ya aquí yo creo
+[00:23:27] creo el muro
+[00:23:29] como digo yo, el muro de defensa
+[00:23:31] entonces ya esta zona
+[00:23:33] me queda claro que a nivel
+[00:23:36] mensual y hubo inyección
+[00:23:38] de capital, ¿cómo la identifica?
+[00:23:40] si quieres anota
+[00:23:41] causa y efecto
+[00:23:44] ¿qué causó
+[00:23:46] ese
+[00:23:48] movimiento?
+[00:23:50] ruptura de un nivel importante
+[00:23:52] ruptura de un nivel
+[00:23:54] importante, por ende
+[00:23:56] el efecto que me deja es
+[00:23:58] que aquí, una vez que el precio
+[00:24:00] llegue ahí, entiendo que
+[00:24:02] lo pueden defender, y ahí yo
+[00:24:04] puedo tomar, eso se convierte
+[00:24:06] en un punto de observación
+[00:24:08] para toma de decisión a nivel mensual.
+[00:24:11] Varón, pero volvemos a lo mismo.
+[00:24:13] Yo soy un tipo que opero scalping.
+[00:24:15] ¿Cómo usted me está hablando de eso mensual?
+[00:24:18] Te va a dar cuenta.
+[00:24:20] Bien.
+[00:24:22] ¿Entendieron causa, efecto
+[00:24:25] y lo que significa que el precio aquí
+[00:24:28] haga este movimiento?
+[00:24:31] Confirma las dos cosas,
+[00:24:33] que esto fue una inyección de capital,
+[00:24:35] aquí empezó el movimiento real
+[00:24:36] y que aquí la defendieron, entonces
+[00:24:38] ya ahí me dejan dos zonas
+[00:24:40] importantes, una, esta de arriba
+[00:24:43] y otra
+[00:24:44] que es esta de aquí abajo
+[00:24:46] ahora se van a dar cuenta que yo marco diferente
+[00:24:49] ¿por qué? porque aunque aquí
+[00:24:51] parece un
+[00:24:53] order block, aquí abajo ya no parece un order block
+[00:24:55] aquí abajo ya se ve así
+[00:25:01] ¿verdad que no?
+[00:25:05] entonces, observar
+[00:25:10] lo que el precio hace a nivel mensual
+[00:25:12] te va a permitir a ti poder ver
+[00:25:14] donde tú estás
+[00:25:15] hasta ahí vamos bien
+[00:25:17] ¿qué sucede?
+[00:25:20] con esta caída
+[00:25:22] y ahí presten atención lo importante de las zonas
+[00:25:24] con esta caída
+[00:25:26] si tú vienes montado
+[00:25:28] en un corto
+[00:25:29] por todo lo que
+[00:25:32] por las decisiones que sea
+[00:25:36] te lo pasaron un papelito
+[00:25:38] la abuelita
+[00:25:40] que se murió te dijo mira métete en corto ahí
+[00:25:42] viste un número al revés
+[00:25:45] y dijiste eso me gusta
+[00:25:47] viste a alguien que se metió en corto
+[00:25:50] y lo copiaste
+[00:25:50] aprendiste a entrar así
+[00:25:53] como tú quieras
+[00:25:54] pero si tú aprendes ahora
+[00:25:57] a tener identificado
+[00:25:59] donde tú estás a nivel mensual
+[00:26:00] que es la que manda
+[00:26:02] métanse eso en la cabeza
+[00:26:04] la mensual
+[00:26:06] manda siempre
+[00:26:08] siempre
+[00:26:10] La mensual manda siempre. Entonces, si tú tienes identificado que a nivel mensual tienes un nivel y tú vienes en un corto sabroso, gustoso, ¿verdad? Tú puedes decir, ese corto yo lo voy a sacar o lo voy a empezar a gestionar una vez llegue a un nivel importante. ¿Cuál? Este.
+[00:26:34] entonces fíjate como el precio llega inmediatamente ahí
+[00:26:38] y lo defiende
+[00:26:40] te voy a enseñar ahora lo del ancho de las zonas
+[00:26:50] deja que bajemos a temporalidad semanal y diaria
+[00:26:52] bien, en este caso
+[00:26:55] en este caso
+[00:26:57] te voy a enseñar que se toma en cuenta
+[00:27:01] entonces
+[00:27:03] fíjate algo importante
+[00:27:08] el precio apenas toca aquí
+[00:27:10] inicia el movimiento contrario
+[00:27:14] y eso te puede permitir
+[00:27:17] a ti que no se te devuelva
+[00:27:20] un trade, que tú
+[00:27:21] pierda lo más
+[00:27:22] o que aquí estés buscando
+[00:27:25] más cortos cuando el precio está en una zona
+[00:27:27] como dije yo
+[00:27:29] en la mentoría pasada
+[00:27:31] hay papá, hay abuelo
+[00:27:33] papá, hijo
+[00:27:35] abuelo, papá, hijos
+[00:27:37] ¿sí? la mensual siempre
+[00:27:39] va a ser el abuelo, siempre va a ser
+[00:27:41] el que sabe, o sea
+[00:27:42] en inglés se dice
+[00:27:45] gran padre
+[00:27:46] maldito, mi inglés mío está, anótame ese
+[00:27:49] por ahí, anótame ese por ahí
+[00:27:51] varón
+[00:27:51] no, no, porque
+[00:27:55] eso lo va todo el mundo lo dice
+[00:27:56] entonces chicos
+[00:27:59] no es lo mismo
+[00:28:05] tú tomar un trade
+[00:28:06] que lo tomes aquí
+[00:28:09] y ahí quiero que presten atención, no sé
+[00:28:11] el que me sigue, sabe
+[00:28:13] cuando yo digo ese trade puede correr
+[00:28:14] no es un día
+[00:28:17] para dejar correr
+[00:28:18] ¿por qué?
+[00:28:21] porque a nivel mensual yo veo
+[00:28:23] donde estoy, si estoy muy cerca
+[00:28:25] de esa zona, yo voy a sacar el trade
+[00:28:27] lo voy a ir como usted dice
+[00:28:29] entiendo si vale la pena
+[00:28:31] porque yo necesito que a nivel mensual
+[00:28:33] entonces rompa la estructura
+[00:28:35] y me confirme que
+[00:28:36] todo ese liquidez
+[00:28:39] ese capital que se
+[00:28:41] inyectó ahí
+[00:28:42] ya no está, que el que metió ahí sacó ganancias aquí
+[00:28:47] y no hay problema, porque de eso se trata el mercado
+[00:28:52] pero él tiene que decírmelo, el que se metió
+[00:28:55] en corto aquí, yo me di cuenta que sacó ganancias, no fue cuando esto se viró
+[00:28:58] fue cuando defendió aquí y rompió, ahí es donde yo dije, mierda, aquí que está el hombre
+[00:29:03] confíenme si están entendiendo, ¿verdad que sí?
+[00:29:07] bien, ¿cómo yo miro
+[00:29:10] ¿Y cómo mido, marco a nivel mensual? Hay un punto, dos puntos importantes a tomar en cuenta para marcar a nivel mensual. Cuando tú buscas, por ejemplo, hay una teoría que es la base de la estructura.
+[00:29:35] La base de la estructura es la vela, viene siendo una vela envolvente, ¿sí? Una vela envolvente, es la base de la estructura. Y por ende yo agarro y marco el cuerpo de la vela, apertura y cierre, apertura y cierre, ¿sí? Apertura y cierre.
+[00:30:01] pero no solo lo marco para decir
+[00:30:03] en esa zona es
+[00:30:05] que yo necesito tomar
+[00:30:07] posiciones, no, lo marco porque
+[00:30:09] dentro de esas zonas yo entonces
+[00:30:11] voy a refinar un poco
+[00:30:13] y voy a refinar porque es una zona muy amplia
+[00:30:15] entonces yo en esa zona no es para
+[00:30:17] tomar decisiones como tal de que
+[00:30:19] de que, por ejemplo
+[00:30:21] por poner un ejemplo, de que
+[00:30:23] ¿cuál es? aquí, de que
+[00:30:28] yo voy a entrar aquí con el electro de aquí
+[00:30:30] no, no es para eso, es para
+[00:30:32] observar porque la zona es amplia
+[00:30:34] lo que pase adentro de esa zona
+[00:30:36] en velas mensuales
+[00:30:39] no es para tomar esa posición así
+[00:30:40] a menos que no sea un swing grueso
+[00:30:42] es para tú observar
+[00:30:44] lo que va a pasar ahí adentro
+[00:30:46] y tú dentro
+[00:30:48] incluso me voy más lejos
+[00:30:49] dentro de ese nivel
+[00:30:52] hay
+[00:30:53] 683 puntos, ahí adentro
+[00:30:56] pueden pasar muchas cosas
+[00:30:58] a nivel diario, 4 horas, 1 hora
+[00:31:00] 2 horas, bien
+[00:31:02] Pero yo necesito saber dónde aperturó la vela mensual y dónde cerró esa misma vela, que es la que yo estoy mirando, porque ahí fue que se invalidó el movimiento contrario, o sea, el movimiento a la baja fue aquí.
+[00:31:19] Y anoten algo que yo lo comenté mucho en el club. Los puntos importantes de velas mensuales, semanales y diario se observan en sus puntos donde ellos se ponen de acuerdo.
+[00:31:43] ¿Dónde se ponen de acuerdo?
+[00:31:45] En la apertura
+[00:31:46] En la apertura
+[00:31:48] Los participantes se ponen de acuerdo
+[00:31:50] Y la vela abre ahí
+[00:31:53] ¿Sí?
+[00:31:54] Y cierra
+[00:31:56] Donde ellos se ponen de acuerdo
+[00:31:58] En esta mecha
+[00:32:01] Cuando los participantes llegaron aquí
+[00:32:03] La vela
+[00:32:05] Aperturó aquí
+[00:32:07] Vinieron muchos vendedores
+[00:32:09] Y entraron muchos compradores
+[00:32:12] Y al final se pusieron de acuerdo
+[00:32:13] Para subir el precio y cerró aquí
+[00:32:14] Y quiere decir que los vendedores y los compradores se pusieron de acuerdo para subir el precio.
+[00:32:22] ¿Entendieron esa parte?
+[00:32:23] Entonces, los dos puntos importantes a tomar en cuenta en velas semanales y mensuales y en diario son apertura y cierre de la vela.
+[00:32:34] Apertura y cierre de la vela.
+[00:32:38] Bien, entonces, seguimos con la vela mensual que es muy importante.
+[00:32:45] Si partimos de este momento aquí, donde nosotros nos encontramos, a nivel estadístico y a nivel cuantitativo, nosotros venimos de tener 6, 7 meses positivos generando máximos históricos tras máximos históricos.
+[00:33:11] ¿Sí? Lo más lógico del mercado es que lo que el mercado está haciendo sea un retroceso, no un cambio de tendencia. ¿Cómo nosotros confirmaríamos ese cambio de tendencia? Alguien que escriba ahí, ¿cómo confirmaríamos que es un cambio de tendencia? Escriban, hombre, no sean así. Ustedes saben aquí, el que está aquí sabe lo que está haciendo.
+[00:33:41] Para confirmar que hay un cambio de tendencia, debe de ocurrir algo diferente.
+[00:34:09] ¿Y qué es lo diferente? Que el precio a nivel mensual te haga un nuevo bajo, o sea, un nuevo mínimo.
+[00:34:18] El mínimo que a nivel mensual tenemos es este, pero este fue donde hubo una inyección de capital,
+[00:34:27] que lo vamos a ver en temporalidades ahora semanales y diarios.
+[00:34:32] Bien. No, no, no necesariamente tiene que hacer que no logre hacer un alto más alto. Ya él ahí hizo un high, la próxima vela, esta que aperturó, intentó hacer un high y no lo hizo, pero no significa que hay un cambio de tendencia. Todavía estamos alcista, full.
+[00:34:50] Para cambiar la tendencia necesitamos primero identificar dónde se generó ese movimiento, ese último movimiento. ¿Dónde se generó? Aquí. Aquí se generó ese movimiento. Mira la intención a la baja que hubo y luego aquí la inyección de capital duro que rompió este máximo y aquí hubo inyección de capital.
+[00:35:14] Entonces, este nivel, este bajo, es el que yo necesito que él cambie para entonces yo decir hay un cambio de tendencia a nivel mensual, ¿sí? A nivel mensual. Siempre hay que ubicar lo que está pasando y lo que provoca.
+[00:35:32] Aquí, ¿qué provocó este nivel de acá? Déjenme quitar esto de acá y lo pongo aquí
+[00:35:40] ¿Qué provocó este nivel de aquí arriba?
+[00:35:47] Este nivel de aquí arriba, ¿qué provocó?
+[00:35:49] Provocó la ruptura de este mínimo, que fue con esta vela, provocó la ruptura de este mínimo, ¿verdad?
+[00:35:56] Y por ende, esta zona se convertía en una zona de observación para ver qué precio hacía
+[00:36:03] O sea, si se fijan, el precio una vez llega, que es esta vela, llega a esta zona, llega y ahí usted tiene unos cuantos puntos, miren, de acá a acá, cuando la vela se recoge, tiene 578 puntos.
+[00:36:21] ¿Eso es una entrada diaria o sí o no? ¿Es una entrada de entradía, sí o no? Y lo vamos a ir viendo ahora poco a poco.
+[00:36:30] O sea, lo que le quiero dejar dicho es saber ubicar dónde usted está a nivel mensual le va a permitir a usted, por ejemplo, el que iba en largo aquí, el que iba en largo aquí y no se percató de esto cuando viene a ver fácilmente.
+[00:36:53] si no era un swing
+[00:36:54] vio devolverse de 600
+[00:36:57] puntos, si era un swing
+[00:36:59] no hay problema porque esto que pasó
+[00:37:01] aquí le da fuerza
+[00:37:03] aquí estamos a favor de la dirección
+[00:37:05] ¿sí? y lo que
+[00:37:07] pasó aquí anula eso
+[00:37:09] pero él no va a pasar
+[00:37:11] por ahí así porque sí
+[00:37:12] él lo va a
+[00:37:15] observar, lo va a respetar y lo va
+[00:37:17] y va a hacer una reacción, por eso yo le llamo
+[00:37:19] a las zonas que yo marco zonas
+[00:37:20] de reacción
+[00:37:22] ¿Sí? Correcto, correcto, correcto. ¿Cómo así? Inyectaron, no entendí la pregunta. Cuando digo que le inyectaron capital, ¿cuando hablo aquí abajo o aquí arriba o aquí?
+[00:37:43] Nelson, para aclararle esa pregunta de una vez
+[00:37:47] bueno
+[00:37:58] él, ok
+[00:38:08] en la primera zona que tiene
+[00:38:10] 7 meses verdes
+[00:38:12] 1, 2, 3, 4, 5, 6
+[00:38:17] 7, esta de aquí abajo
+[00:38:19] o esta de aquí arriba, déjame que te quito esta
+[00:38:21] ¿cuál?
+[00:38:23] esta, esta de aquí ¿verdad?
+[00:38:25] aunque esta
+[00:38:26] exacto, ¿por qué?
+[00:38:29] por lo siguiente, miren
+[00:38:30] Cuando a nivel mensual, ¿sí? A nivel mensual, nosotros, cuando vamos a refinar, y presten atención a esto que es muy importante. Cuando nosotros vamos a refinar a nivel mensual, nos importa la mecha dependiendo de dónde queda, nos importan las mechas cuando vamos a refinar a nivel mensual.
+[00:38:57] ejemplo
+[00:38:58] esto que pasó aquí, miren
+[00:39:01] esto que pasó aquí, ahí
+[00:39:02] fíjense que el precio
+[00:39:04] a nivel mensual quiso bajar, quiso bajar
+[00:39:07] dos meses, quiso bajar
+[00:39:09] hasta ese nivel y le dieron
+[00:39:11] duro para arriba, yo lo voy a observar
+[00:39:13] porque ahí hay inyección de capital
+[00:39:15] pero no quiere decir
+[00:39:16] que es la zona entera, yo voy a refinar
+[00:39:19] esas mechas y para eso
+[00:39:21] utilizamos semanal y diario y lo vamos a ver
+[00:39:23] ahora, mantente eso
+[00:39:25] ahí que te lo voy a responder cuando pasemos
+[00:39:27] a semanar y diario
+[00:39:29] lo que quiero es que queden
+[00:39:31] claro, este es
+[00:39:33] señores miren, esta es la parte
+[00:39:35] más importante de todo lo que ustedes van
+[00:39:37] a estudiar conmigo, sinmigo
+[00:39:38] con otro, sin otro, con quien ustedes quieran
+[00:39:41] el que aprende a
+[00:39:43] marcar y a identificar donde está
+[00:39:45] no necesita más
+[00:39:47] nada que aprender a respetar
+[00:39:49] qué hacer cuando
+[00:39:51] el precio llegue a una zona, eso es todo
+[00:39:53] entonces quiero que antes de pasar
+[00:39:56] a cualquier otro punto que quede claro
+[00:39:58] cuando vayamos refinando
+[00:39:59] la mensual no es para tomar
+[00:40:02] decisión, la mensual es para
+[00:40:04] tú saber
+[00:40:06] dónde estás, que tú no estás
+[00:40:08] en el aire, el mercado
+[00:40:10] tiene una data
+[00:40:11] y así como no
+[00:40:15] vemos estructuras en dos horas, en una hora
+[00:40:17] en quince minutos, en mensual también
+[00:40:19] lo viene haciendo y esas son las
+[00:40:21] más poderosas, en estos días
+[00:40:23] creo, me confirma
+[00:40:25] este nivel de aquí arriba
+[00:40:30] había un nivel aquí arriba
+[00:40:31] que hacía una confluencia
+[00:40:33] semanal, diario y cuatro horas
+[00:40:36] la semana del martes
+[00:40:40] y yo dije
+[00:40:41] mire, si ahí no lo defienden
+[00:40:43] olvídense del mundo
+[00:40:44] semanal, diario y cuatro horas
+[00:40:47] lo vamos a ir viendo
+[00:40:48] entonces
+[00:40:49] a nivel mensual
+[00:40:53] a nivel mensual, que tú estás viendo
+[00:40:55] y tú dices, ok, tengo 7 meses
+[00:40:58] al alza
+[00:40:58] donde se inyectó el capital, ¿dónde fue?
+[00:41:01] aquí abajo, atención aquí
+[00:41:04] fue aquí abajo que se inyectó el capital
+[00:41:06] si él va a hacer un retroceso
+[00:41:07] para seguir subiendo, para volver
+[00:41:09] a inyectar capital, ¿hasta
+[00:41:11] dónde debe de hacerlo?
+[00:41:19] responda, no me dejen solo, que si no me voy, apago esto
+[00:41:21] aquí hay un botón, hay un botón donde dice apagado
+[00:41:23] por lo mucho que tú bebes
+[00:41:26] debe de llegar
+[00:41:28] aquí porque ahí fue que se inyectó capital
+[00:41:29] y el que llegó, el que inyectó
+[00:41:32] ahí va, necesita
+[00:41:34] ese descuento para volver a
+[00:41:36] inyectar, para seguir subiendo
+[00:41:37] por eso, los
+[00:41:40] que están conmigo en el club, yo
+[00:41:41] tengo un swing abierto, yo saqué
+[00:41:44] posiciones, ganancias, pero no he
+[00:41:45] cancelado todas las posiciones, quiero ver esa
+[00:41:47] reacción ahí, quizás
+[00:41:50] muchos dicen, ¿cómo es que este loco
+[00:41:52] aguanta? ¿por qué? cuando hay
+[00:41:54] mucha gente que ya están comprando, yo todavía
+[00:41:55] no voy a comprar, todavía
+[00:41:57] yo no voy a comprar
+[00:41:58] la semana pasada
+[00:42:01] empezó el rally navideño
+[00:42:02] yo todavía
+[00:42:02] todavía
+[00:42:05] y no quiere decir
+[00:42:06] que yo voy a dejar
+[00:42:07] que el 13 me devuelva
+[00:42:08] no
+[00:42:08] pero yo sé
+[00:42:09] en qué nivel
+[00:42:10] lo vamos a ver
+[00:42:11] ahí yo quiero
+[00:42:13] que él lo defienda
+[00:42:14] no es que yo quiero
+[00:42:17] o sea
+[00:42:18] es algo lógico
+[00:42:19] por lo que está viendo
+[00:42:20] a nivel
+[00:42:20] cuantitativo
+[00:42:21] y estadístico
+[00:42:22] primero
+[00:42:23] estos son niveles
+[00:42:24] relevantes
+[00:42:25] estamos hablando
+[00:42:25] de los 24 mil
+[00:42:27] y los 23 mil
+[00:42:28] entre esos dos niveles
+[00:42:29] es un nivel cuantitativo
+[00:42:31] no es un cualquier lado
+[00:42:33] que él inyectó al capital
+[00:42:35] por ende
+[00:42:38] es un imán de atracción
+[00:42:41] porque él
+[00:42:42] que se metió aquí
+[00:42:44] defendió, o sea, inyectó aquí
+[00:42:47] aquí él se metió
+[00:42:49] ahí él no defendió
+[00:42:50] aquí él metió más dinero
+[00:42:52] aquí entonces sí lo defendió
+[00:42:54] inyectó duro
+[00:42:56] Aquí volvió y metió
+[00:42:58] Dinero duro
+[00:43:00] Entonces dos cosas
+[00:43:01] O lo defiende o nos vamos al abismo
+[00:43:05] Si
+[00:43:06] Porque entonces si no lo defiende
+[00:43:08] Fue porque sacó posiciones
+[00:43:10] Y eso solamente me lo confirma esa zona
+[00:43:12] De lo contrario
+[00:43:14] Vamos a comprar
+[00:43:15] Pero vamos a comprar cuando llegue aquí
+[00:43:17] Y si yo voy a comprar cuando llegue aquí
+[00:43:19] Y vendí aquí y me monté
+[00:43:20] Vamos a esperar a que llegue aquí
+[00:43:22] Están entendiendo esa teoría
+[00:43:24] ¿Por qué vendo a nivel, que lo vamos a ver ya, ese tipo de entrada?
+[00:43:32] Nos metimos aquí, pero si entró, esta es la zona, yo aguanto hasta ahí, ¿sí?
+[00:43:38] Y luego entonces ahí puedo comprar.
+[00:43:40] Entonces, vamos a ver cómo se ve eso en semanal.
+[00:43:46] Entonces, en semanal, cuando tú bajas a semanal, te das cuenta de dos cosas importantes.
+[00:43:54] Una, ¿dónde se ven los rechazos para refinarlo? Lo que antes veíamos algo extenso, ahora tú vienes y lo refinas porque tú puedes decir que este es el último mínimo, el último mínimo es este, sí, ese es el último mínimo.
+[00:44:12] El precio está aquí en la actualidad. Ahora miren lo importante de saber dónde nosotros estamos y marcar de manera correcta. ¿Qué les dije que tomábamos en cuenta en las velas semanal, mensual y diario?
+[00:44:34] que les dije
+[00:44:37] ay por favor pero de este grupo
+[00:44:41] que tímido
+[00:44:43] exacto, apertura y cierre
+[00:44:47] la usamos para dirección
+[00:44:49] perfecto, pero tomamos en cuenta
+[00:44:51] apertura y cierre
+[00:44:52] muy importante, apertura y cierre es muy
+[00:44:55] importante
+[00:44:55] entonces, luego de que
+[00:45:00] yo entre en una posición, que ya luego
+[00:45:02] vamos a ver porque tomamos la posición
+[00:45:03] en esto, y a nivel
+[00:45:06] semanal él crea este
+[00:45:08] movimiento, era lógico que se, déjenme ver porque se ve muy corto, voy a eliminar, limpiar, mañana tengo yo un trabajazo, pero bien, presten atención, a nivel semanal, primero a nivel mensual, vamos a volver a marcarla, solamente esas, solamente esas, vamos a marcar solamente esas,
+[00:45:56] Marcamos esto aquí, esto aquí, ¿sí?
+[00:46:06] Marcamos esto aquí y marcamos esto aquí.
+[00:46:28] Cuando yo voy a semanal, yo digo, hey, yo tengo esta zona para que el precio llegue.
+[00:46:35] O sea, quiero ver el precio llegar a esta zona para que me dé la continuación del movimiento macro.
+[00:46:41] El movimiento macro es alcista.
+[00:46:42] yo no tengo que enseñar a ustedes lo que es una línea de tendencia
+[00:46:52] porque entiendo que lo saben
+[00:46:53] pero cuando tú trazas
+[00:46:54] una línea de tendencia
+[00:46:56] a nivel
+[00:46:59] semanal te vas a topar con que
+[00:47:03] el precio está
+[00:47:04] cruzando, que ha cruzado
+[00:47:07] y si marcas
+[00:47:09] un canal desde aquí hasta aquí arriba
+[00:47:11] te vas a dar cuenta de que el rompió el canal
+[00:47:12] pero no significa, atención
+[00:47:14] no significa que estamos en una
+[00:47:17] en un cambio
+[00:47:18] de tendencia
+[00:47:21] no
+[00:47:22] que hay mucha gente que entienden que porque
+[00:47:24] rompió la línea de tendencia ya estamos
+[00:47:26] no, el nivel es el que te dice
+[00:47:29] la inyección es lo que te dice
+[00:47:31] el capital es lo que te dice
+[00:47:32] la liquidez
+[00:47:33] y ojo, no es liquidez
+[00:47:37] a lo que todo el mundo llama liquidez
+[00:47:39] liquidez la gente entiende, aquí arriba hay mucha liquidez
+[00:47:42] no, no, no, no hay ahí arriba que está la liquidez
+[00:47:43] la liquidez está ahí, ahí adentro
+[00:47:45] o sea, no es lo que está ahí arriba la liquidez
+[00:47:48] es lo que se inyectó ahí
+[00:47:49] liquidez es, ¿qué es liquidez?
+[00:47:54] ¿qué es liquidez?
+[00:47:55] cuando hay mucho, o sea, cuando un banco
+[00:47:58] dice, se inyectó liquidez al mercado, fue porque
+[00:48:01] inyectaron liquidez, o sea, porque estoy hablando
+[00:48:03] de, no, no, estoy hablando a nivel local
+[00:48:07] estoy hablando que el banco central
+[00:48:10] no estoy hablando de la bolsa, estoy hablando, por ejemplo
+[00:48:13] aquí en mi país, el banco de reserva
+[00:48:16] inyectó liquidez para nuevos préstamos
+[00:48:19] Quiere decir que metió dinero. No es que hay dinero ahí arriba por el que hay que ir a buscar. Son conceptos diferentes de liquidez. La liquidez no es lo que aquí arriba hay para ir a buscar ese stop. No. La liquidez es lo que aquí pasó que hizo una reacción. Eso es la liquidez. Entrar dinero al mercado. Eso es liquidez.
+[00:48:49] Ahora, ¿qué sucede? Lo que pasa es que todo el mundo le dice liquidez a los subtops de los demás. No es liquidez, simplemente es cancelación de posiciones. No, tú estás loco. Sáquense de la mente la diferencia entre como la gente ve la liquidez, como la gente habla de la liquidez y lo que es la liquidez.
+[00:49:17] Y díganme si estoy mintiendo. Cuando el Banco Central dice, cuando el presidente dice, se inyectó liquidez al sector eléctrico, eso quiere decir que le metieron dinero para que inviertan. Por ejemplo, exacto, para préstamos.
+[00:49:38] Por ejemplo, si usted pasa una de mis tarjetas ahora mismo en un banco, lo que lo van a coger preso, porque eso no tiene ni que caerse muerto. Yo tengo que meterle liquidez al banco para que usted esa tarjeta la pueda usar. Eso se llama liquidez.
+[00:49:56] Lo que pasa es que la gente entiende
+[00:49:59] Aquí hay liquidez
+[00:50:00] No, ahí hay stop
+[00:50:01] Ahí hay stop
+[00:50:03] Y esos stop que están ahí
+[00:50:06] Porque el que se metió aquí
+[00:50:07] Puso esos stop ahí
+[00:50:09] Cuando tú llegas
+[00:50:10] Y te comes ese stop
+[00:50:14] Te comes ese stop
+[00:50:15] El precio salta
+[00:50:16] ¿Por qué salta?
+[00:50:18] Porque tú estás cancelando posiciones a la baja
+[00:50:22] A ver
+[00:50:24] A ver, miren, atiendan aquí. Si yo tomo una posición ahí, vamos a graficarla. Si yo tomo una posición ahí, y estoy hablando a nivel institucional porque usted ni yo, nosotros no somos nadie. Estoy hablando a nivel institucional, que son miles de millones.
+[00:50:48] Cuando usted toma una posición ahí, su stop va aquí, ¿verdad? Eso es normal, ¿verdad? Eso es normal, ¿verdad? En el momento que otro tulpen, mucho más dinero, lo que sea, decide girar el mercado y meterse dinero ahí con todo, ¿verdad?
+[00:51:12] cuando inyecta capital aquí
+[00:51:15] que rompe
+[00:51:17] aquí
+[00:51:18] tú sabes que pasa
+[00:51:20] cuando se lleva los stop
+[00:51:23] mientras el stop
+[00:51:24] las órdenes que están ahí
+[00:51:26] hacen, mientras el que está ahí
+[00:51:28] no sale en stop
+[00:51:30] si es el mismo
+[00:51:32] miren, una cosa es que alguien
+[00:51:34] haga el movimiento y otra es que lo provoque
+[00:51:37] yo mismo, cuando yo provoco
+[00:51:38] yo que metí órdenes
+[00:51:40] en venta ahí
+[00:51:42] Pero no fueron todas las órdenes. Necesito incentivar el movimiento al alza para que la gente compre. Meto la cantidad de posiciones que me faltan y le doy para abajo.
+[00:51:58] Quien lo está defendiendo ahí es el mismo que empezó el movimiento y lo único que quiere es hacer que tú subas y te voy a explicar para qué. Cuando tú subes, tú colocas tus stops aquí abajo y él aquí, que fue el que te incentivó a que compres, coloca las posiciones que le faltan y se va a llevar tu stop y tu stop es la ganancia de él.
+[00:52:21] entonces
+[00:52:23] ese momento
+[00:52:26] en ese momento se van a generar
+[00:52:28] los stops de esta posición y los stops
+[00:52:30] de esa posición
+[00:52:31] están todas allá arriba
+[00:52:33] cuando se gira el mercado
+[00:52:37] o él saca posiciones como sea
+[00:52:38] como usted lo quiera ver
+[00:52:39] y el mercado viene, tú dices, ahí hay liquidez
+[00:52:42] ahí hay stop
+[00:52:43] si alguien lo saca
+[00:52:45] si alguien saca esas posiciones
+[00:52:47] como ya no hay esa barrera
+[00:52:50] que defiende el precio, cuando el precio atraviesa
+[00:52:54] y de verdad va a correr, por eso que ustedes ven
+[00:52:56] que cuando rompe, rompe duro
+[00:52:59] rompe con fuerza y lo sostiene
+[00:53:03] si lo sostiene
+[00:53:05] díganle adiós a esa zona para cortos
+[00:53:08] porque quiere decir que se llevaron los stops
+[00:53:11] que habían ahí arriba y esos stops
+[00:53:13] son gasolina para el mercado porque ya no tiene barrera
+[00:53:17] no es liquidez, es stop
+[00:53:20] la liquidez estaba a la baja
+[00:53:21] igual
+[00:53:24] cuando tú compras aquí
+[00:53:26] tus stops están aquí debajo
+[00:53:30] y tu movimiento
+[00:53:32] cuando viene que el
+[00:53:33] que el que te puso el
+[00:53:36] como que se llama el cacahito
+[00:53:37] para que tú compres
+[00:53:38] cuando viene que te da
+[00:53:40] cuando llega aquí el precio
+[00:53:42] por eso a veces
+[00:53:44] ustedes observan que yo digo si rompe
+[00:53:46] ese nivel va a caer
+[00:53:49] duro
+[00:53:50] porque si fue el tipo
+[00:53:53] que le metió
+[00:53:53] que incentivó ese movimiento
+[00:53:56] cuando vuelva a ir de para abajo fue porque
+[00:53:58] se va a llevar los stop
+[00:54:00] el que él mismo le dijo ven que para arriba
+[00:54:02] que vamos, para darle para abajo
+[00:54:04] y cuando se lo lleve
+[00:54:06] la parada
+[00:54:08] es esta
+[00:54:09] entonces
+[00:54:11] cambien el concepto de liquidez
+[00:54:14] liquidez es inyectar capital
+[00:54:16] seguimos
+[00:54:18] ¿por qué marcamos
+[00:54:21] esa no es la zona
+[00:54:22] ahora vamos aquí
+[00:54:23] eso era algo para explicar
+[00:54:26] ¿por qué es tan importante
+[00:54:29] marcar la apertura y el cierre
+[00:54:30] de una vela?
+[00:54:32] porque ahí les decía, se ponen de acuerdo
+[00:54:34] los participantes
+[00:54:35] cuando en un movimiento bajista
+[00:54:38] por ejemplo como ese que estamos viendo ahora
+[00:54:40] tú dices
+[00:54:42] ok, la apertura
+[00:54:44] de la vela
+[00:54:46] Fue esta y el cierre fue este.
+[00:54:55] Ahora yo quiero que ustedes vean algo.
+[00:54:56] Fíjense cómo yo tomo en cuenta esos niveles.
+[00:55:04] Uno, por ejemplo, en este caso, que es a la baja,
+[00:55:11] cuando el precio aquí lo frenan, que era lógico que lo frenaran,
+[00:55:16] si él rompe, yo observo ese nivel, esos dos niveles,
+[00:55:22] Porque entre esos dos niveles fue que ellos se pusieron de acuerdo. Y el que se puso de acuerdo ahí para aperturar el mercado, ahí hay una gran cantidad de inyección de liquidez, o sea, de capital. Por ende, tú observas esos dos puntos para tomar posibles posiciones en temporalidades más bajitas cuando se da el setup de entrada.
+[00:55:48] sirven y funcionan
+[00:55:51] esos niveles de apertura
+[00:55:53] y cierre de una vela
+[00:55:55] mensual, de una vela mensual, una vela
+[00:55:56] semanal, semanal hacia abajo
+[00:55:58] y diario
+[00:56:00] sirven y funcionan como
+[00:56:02] punto de atracción y punto
+[00:56:04] de reacción dependiendo
+[00:56:07] como se haga
+[00:56:08] ejemplo
+[00:56:09] en este caso
+[00:56:11] que vemos que la inyección de capital aquí
+[00:56:14] rompió ese mínimo
+[00:56:16] que usted pudiera, para que se le sea
+[00:56:18] más fácil decirlo
+[00:56:20] y se le sea menos complicado
+[00:56:23] usted dice, ok
+[00:56:24] la inyección de capital aquí
+[00:56:26] fue tan fuerte que provocó
+[00:56:28] una vela envolvente
+[00:56:30] cuando usted dice una vela envolvente es que
+[00:56:32] todo el movimiento
+[00:56:34] que había anterior fue
+[00:56:36] absorbido por un
+[00:56:38] movimiento contrario, en este caso
+[00:56:40] el movimiento alcista de esta
+[00:56:42] vela lo absorbió
+[00:56:44] fue disuelto
+[00:56:46] por un movimiento bajista de la próxima vela
+[00:56:48] entonces a eso
+[00:56:50] usted le puede llamar como
+[00:56:51] típicamente una vela envolvente
+[00:56:53] no se complica la vida, al final
+[00:56:56] lo que quiero que entiendan
+[00:56:58] es el concepto
+[00:57:00] fíjate como tú marcas
+[00:57:02] las dos
+[00:57:03] los dos niveles, apertura
+[00:57:07] y cierre de una vela mensual
+[00:57:09] en la que
+[00:57:10] fue invalidado
+[00:57:13] su movimiento
+[00:57:15] quiere decir, el movimiento alcista que ve aquí
+[00:57:18] fue invalidado por esta
+[00:57:19] en este nivel y en este nivel
+[00:57:22] yo voy a observar
+[00:57:23] y fíjate como el precio va
+[00:57:26] testea esos niveles
+[00:57:28] y baja, vamos a buscar más ejemplos
+[00:57:30] si gustan
+[00:57:31] vamos a buscar más ejemplos
+[00:57:33] de momentos
+[00:57:36] como esos
+[00:57:37] vamos a ver
+[00:57:38] mira aquí abajo
+[00:57:42] apertura
+[00:57:43] vamos a ponerlo aquí abajo
+[00:57:47] miren otro aquí abajo
+[00:57:50] para que ustedes lo vean nada más
+[00:57:51] aquí, esta fue la apertura
+[00:57:54] de esta vela mensual
+[00:57:56] y este fue el cierre
+[00:57:57] fíjate como
+[00:57:59] esta rompe
+[00:58:03] invalida
+[00:58:04] por completo el movimiento
+[00:58:06] anterior y la próxima vela
+[00:58:08] viene, testea ese nivel
+[00:58:10] de apertura y luego
+[00:58:12] para arriba, sigamos buscando ejemplos
+[00:58:14] ¿Cuál?
+[00:58:16] Esta
+[00:58:17] Ah mira esta
+[00:58:25] Mira esta
+[00:58:27] Mira esta
+[00:58:29] Esta vela
+[00:58:31] A pesar de que sube
+[00:58:33] Pero envuelve para comprar la invalida
+[00:58:35] Entonces aquí viene
+[00:58:36] El cierre
+[00:58:39] O sea tú observas esos dos niveles
+[00:58:40] Apertura
+[00:58:42] Y cierre y desde ahí
+[00:58:45] Reacciona
+[00:58:46] Otra más
+[00:58:47] ¿Cuál fuera que vi?
+[00:58:51] ¿Vio otra más por acá arriba?
+[00:58:53] ¿Cuál?
+[00:58:59] ¿Cuál?
+[00:59:00] Mira aquí
+[00:59:02] Apertura
+[00:59:04] Cierre
+[00:59:05] Cierre y apertura
+[00:59:08] Esta vela la invalida
+[00:59:09] Y viene esta justo
+[00:59:11] Y ahí mismo
+[00:59:13] ¿Sí?
+[00:59:14] Entonces
+[00:59:15] ¿Para qué usamos?
+[00:59:19] Fíjense que a nivel mensual
+[00:59:20] Ya sabemos que estamos
+[00:59:22] En una dirección posible bajista
+[00:59:24] si yo estoy a una dirección posible bajista
+[00:59:30] y ya yo sé que a nivel mensual este es mi punto de atracción
+[00:59:33] y yo aquí tomé una posición
+[00:59:35] y esta vela viene y me hace este patrón
+[00:59:38] yo aquí puedo tomar posiciones
+[00:59:41] sumar posiciones o esperar una confirmación y entrar ahí
+[00:59:44] y esperar
+[00:59:47] tranquilo, con paciencia
+[00:59:50] que el precio llegue aquí o que me haga un movimiento
+[00:59:54] contrario. ¿Cuál movimiento contrario? Esto
+[00:59:56] mismo, que aquí venga
+[00:59:58] una vela. Bueno, aquí
+[01:00:03] no hay que esperar que pase eso.
+[01:00:05] Aquí es sencillamente que el que está aquí
+[01:00:07] lo va a defender, ¿sí?
+[01:00:09] Y si lo defiende, puede
+[01:00:11] que ni siquiera haga ese patrón, simplemente haga
+[01:00:12] esto.
+[01:00:15] Esto y punto y ya.
+[01:00:17] Listo, arriba.
+[01:00:19] Pero lo va a hacer en algún momento.
+[01:00:22] Esto que le estoy
+[01:00:23] mostrando lo va a hacer en algún momento. Entonces,
+[01:00:24] nota
+[01:00:27] ¿por qué marcamos la vela semanal
+[01:00:31] cuerpo
+[01:00:31] y
+[01:00:33] apertura
+[01:00:35] y cierre?
+[01:00:38] en una vela mensual ¿cuántas semanas hay?
+[01:00:43] cuatro
+[01:00:43] si yo entiendo y asumo
+[01:00:46] que este mes va a ser
+[01:00:48] bajista
+[01:00:49] atiendan, eso es muy delicado
+[01:00:51] si este mes
+[01:00:54] va a ser
+[01:00:55] yo asumo que va a ser bajista
+[01:00:57] y todavía no ha llegado aquí
+[01:00:59] ¿verdad?
+[01:01:04] pero yo tengo tres semanas
+[01:01:06] tres semanas
+[01:01:07] este me tiene tres semanas
+[01:01:09] este me tiene
+[01:01:10] es lo que te digo
+[01:01:18] estamos en la tercera semana
+[01:01:22] atención
+[01:01:23] dos cosas
+[01:01:25] puede ser que esta semana
+[01:01:29] sea el cista
+[01:01:30] o puede ser que esta semana
+[01:01:33] sea full bajista
+[01:01:35] y la que viene entonces sea una semana
+[01:01:37] alcista, pero
+[01:01:39] atención, ¿cómo que dicen? ¡Atención
+[01:01:41] país!
+[01:01:43] Miren, cuando tú
+[01:01:51] marcas la
+[01:02:00] apertura o
+[01:02:02] donde una vela
+[01:02:04] mensual cambia
+[01:02:06] de dirección,
+[01:02:09] atiendan algo.
+[01:02:10] Si entendemos,
+[01:02:12] si asumimos
+[01:02:13] por el
+[01:02:15] movimiento, que el mes puede
+[01:02:17] terminar bajista, para que
+[01:02:21] cambie de bajista al cista, ¿qué debe de
+[01:02:23] pasar? Debe de llegar
+[01:02:25] a este nivel.
+[01:02:28] ¿No dice? Fijan que ahorita yo tenía
+[01:02:29] líneas de diferentes colores.
+[01:02:31] Naranja, morado.
+[01:02:33] La morada es la línea mensual.
+[01:02:36] En esa línea mensual,
+[01:02:37] si yo estoy tomando un tren y está llegando
+[01:02:39] esa línea mensual, yo le voy a la mensual
+[01:02:41] a ver qué línea es y
+[01:02:43] vengo a la semanal, vengo a diario y le presto
+[01:02:45] atención. ¿Por qué? Porque si
+[01:02:47] Yo entiendo que el precio puede terminar a la baja
+[01:02:50] y yo tomo un largo aquí.
+[01:02:55] Vamos a suponer que yo tomo un largo aquí.
+[01:02:57] Si yo tomo un largo aquí y está llegando aquí
+[01:02:59] y yo entiendo que el mes va a terminar bajista,
+[01:03:02] yo saco posiciones ahí.
+[01:03:03] Cierro las posiciones ahí.
+[01:03:04] Las cierro todas.
+[01:03:07] ¿Por qué?
+[01:03:08] Porque es muy probable que el precio llegue aquí
+[01:03:10] y dispare un solo día.
+[01:03:14] Puede significar mil puntos en el mercado,
+[01:03:17] 700 puntos en el mercado
+[01:03:19] un solo día
+[01:03:21] entonces
+[01:03:23] yo me protejo porque sé donde estoy
+[01:03:25] para que
+[01:03:27] este mes cambie
+[01:03:29] y termine alcista, el precio debe de llegar
+[01:03:31] aquí a los 26 mil
+[01:03:33] que coincidencia
+[01:03:35] a los 26, psicológico
+[01:03:37] bien
+[01:03:39] entonces
+[01:03:40] aquí, déjenme hacerlo
+[01:03:45] ya que ustedes me hicieron borrarlo
+[01:03:47] Ya que me hicieron borrarlo, sí, ahora. Bien, ya ahí yo tengo el nivel inicial del movimiento donde cambia. ¿Para qué lo tomo en cuenta? Para posible toma de ganancia o posible objetivo. No es para meter miedo.
+[01:04:17] Entonces, fíjense aquí
+[01:04:20] Cómo se combina
+[01:04:22] El cambio
+[01:04:24] De momento
+[01:04:25] De bajista
+[01:04:28] Al cista
+[01:04:28] Con el cierre y la apertura
+[01:04:31] De dos velas semanales
+[01:04:33] El cierre de una vela semanal
+[01:04:35] Que fue esta
+[01:04:36] Y la apertura de esta vela semanal
+[01:04:39] Coinciden con el movimiento
+[01:04:42] Donde el precio cambia
+[01:04:43] Entonces
+[01:04:47] está pasando aquí. Entonces, ojo con algo. Vamos a suponer que el precio aquí, esta
+[01:04:55] semana, para mí esta semana puede ser alcista, no puede ser. Todo va a depender. Si esta
+[01:05:01] semana va a ser alcista, debe de venir, tocar aquí. O sea, si yo tomo una posición alcista
+[01:05:07] y yo entiendo ya que el mes voy a terminar a la baja, cuando llegue aquí yo saco posiciones
+[01:05:14] y me posiciono en corto
+[01:05:16] y busco este objetivo
+[01:05:20] a eso se le llama tener
+[01:05:22] la ubicación de donde tú
+[01:05:24] estás a nivel semanal y mensual
+[01:05:25] la localización, que no
+[01:05:28] estás a lo loco, o sea, no estás
+[01:05:29] metí un trade porque metí un trade
+[01:05:31] ¿y por qué que están dejando correr ese trade?
+[01:05:33] o porque, por ejemplo, hoy le pasó a los chicos
+[01:05:36] en el club
+[01:05:37] cogimos un trade a favor
+[01:05:40] del movimiento y lo sacaron en el uno a uno
+[01:05:42] ¿no lo, si tú lo viste?
+[01:05:44] lo sacaron en el uno a uno
+[01:05:46] el scalping
+[01:05:47] y
+[01:05:49] y cuando estamos a favor de la dirección
+[01:05:52] que ustedes también lo van a aprender
+[01:05:53] déjelo rodar, déjelo correr
+[01:05:55] sáquele dos, tres a uno
+[01:05:57] el scalping, se gestiona de manera diferente
+[01:05:59] la intradía no
+[01:06:00] la intradía llegó sabrosa
+[01:06:03] pero para que
+[01:06:07] ustedes vean el porqué de las
+[01:06:09] líneas, como dice Rafael Mateo
+[01:06:11] ahora lo entiende, es que
+[01:06:13] de manera visual
+[01:06:14] visual, de manera visual
+[01:06:16] la mensual
+[01:06:19] tú no la revisas todos los días
+[01:06:20] tú revisas la mensual al inicio de la semana
+[01:06:22] y la semanal y ya
+[01:06:24] vamos a suponer que es miércoles
+[01:06:26] y yo voy en un
+[01:06:28] larguito sabroso hasta aquí
+[01:06:30] y veo esa morada
+[01:06:32] y digo
+[01:06:32] y voy y digo
+[01:06:41] porque si puede ser que creo un patrón diferente
+[01:06:44] bueno, está bien, pero le hago trailing stop, no se me va a devolver, ¿sí?
+[01:06:50] Lo que estaría buscando es un test a la línea morada para continuar.
+[01:06:54] Exactamente, exactamente, exactamente, exactamente.
+[01:06:59] Pero, ¿qué pasa? Yo no creo ya que él llegue hasta ahí,
+[01:07:02] porque ya él hizo este test, lo hizo aquí abajo.
+[01:07:05] Ya él, esta vez la semana me hizo el test aquí abajo,
+[01:07:09] ya es difícil que vaya a hacer un test a la línea superior,
+[01:07:12] a la parte superior de la zona para devolverse.
+[01:07:17] Y así él lo toca, si él lo toca nuevamente,
+[01:07:22] ya creo que va a ser para nuevo máximo.
+[01:07:23] Entonces, ¿qué yo esperaría?
+[01:07:25] Bueno, yo lo observo, pero no es que voy a tomar,
+[01:07:28] porque si toca, vuelvo y digo, la localización.
+[01:07:31] Ya él tocó aquí, ya esa zona no es fresca,
+[01:07:35] ya no es una zona nueva, como dicen.
+[01:07:38] Creo que aquí, no sé si hay damas.
+[01:07:40] no sé si hay damas
+[01:07:43] pero ya no es virgen la zona
+[01:07:44] ya la
+[01:07:47] respetaron, ya la
+[01:07:48] interceptaron
+[01:07:50] entonces
+[01:07:51] ya para una próxima
+[01:07:56] ya es simplemente para
+[01:07:58] posible toma de ganancia
+[01:08:00] observar, hacer el trailing stop
+[01:08:02] tener cuidado, siempre uno tiene esa zona con
+[01:08:04] respeto, estamos hablando del grandfather
+[01:08:06] estamos hablando del grandfather
+[01:08:11] entonces
+[01:08:11] Entonces, para eso marcamos. Ahora bien, miren lo importante. A nivel semanal, hablamos de la mensualidad, vamos ahora a la semanal y de ahí vamos entrando ya muy, muy, muy, muy delicado en materia. A nivel semanal tenemos esto, esto. ¿Qué hay ahí? Bueno, si tú te fijas, ahí han estado frenando el precio, frenando el precio, frenando el precio, frenando el precio.
+[01:08:47] Entonces, yo tengo dos opciones. Una es ver si me voy a meter en compra porque voy a favor del movimiento y la otra es analizar qué está pasando ahí.
+[01:09:03] Cuando tú marcas esto a nivel semanal, tú estás diciendo, ok, en tres semanas cada vez, oigan bien, no es lo mismo un día, dos días, una hora o dos horas. Tú estás diciendo, por tres semanas seguidas, cada vez que el precio llega ahí, lo frenan.
+[01:09:26] Estoy hablando a nivel semanal. Quiere decir que ese precio, cuando lo rompan, tiene que hacer un movimiento causa y efecto, que cuando lo rompan a nivel semanal, tú vas a buscar la próxima zona se-ma-nal.
+[01:09:46] dígame que me entendieron por favor
+[01:09:49] porque eso fue como muy profundo
+[01:09:50] porque no estamos hablando de una zona de una hora
+[01:09:55] ni de dos horas
+[01:09:56] estamos hablando de una temporalidad
+[01:10:00] que estamos hablando de que cuatro
+[01:10:01] semanas, en tres semanas, una
+[01:10:03] y no son tres
+[01:10:04] una, dos, tres
+[01:10:07] cuatro semanas seguido
+[01:10:09] cuatro semanas seguido
+[01:10:13] se está frenando
+[01:10:15] el precio y no es lo
+[01:10:17] mismo que se frene en una temporalidad
+[01:10:18] de una hora, de 15 minutos, a que tú te
+[01:10:20] topes con un monstruo como ese.
+[01:10:24] Quiero que
+[01:10:24] entiendan el
+[01:10:26] por qué venimos desde lo mensual
+[01:10:28] hasta que vamos a llegar a los puntos más bonitos, que
+[01:10:30] cuando todo el mundo quiera, te da a ti, mira.
+[01:10:36] Estoy mirando
+[01:10:37] el mercado está abierto.
+[01:10:40] Que todo el mundo quiera hacer así, así, así.
+[01:10:42] Pero yo quiero que ustedes
+[01:10:43] entiendan dónde es así.
+[01:10:46] Bien.
+[01:10:49] Entonces, conchale, loco.
+[01:10:54] Cuatro semanas
+[01:10:55] defendiendo el precio ahí, no quiere decir
+[01:10:58] que de ahí lo van a devolver, no
+[01:11:02] no lo vea desde ese punto de vista, acuérdate que a nivel mensual
+[01:11:06] estamos con probabilidad
+[01:11:10] de una caída, un poco más
+[01:11:13] lógica, ¿por qué lógica? déjeme
+[01:11:18] hacerle explicar esto, ¿por qué un poquito lógica
+[01:11:22] un poquito más lógica a nivel mensual
+[01:11:24] por esto
+[01:11:25] si tú
+[01:11:27] una herramienta sencilla fácil de usar
+[01:11:30] que no es para que tomen entrada
+[01:11:32] es simplemente para que calculen
+[01:11:34] si tú calculas desde aquí
+[01:11:36] el movimiento
+[01:11:39] que tiene el mercado
+[01:11:41] hasta aquí
+[01:11:41] bien, tú calculas hasta ahí
+[01:11:44] hasta ahí
+[01:11:45] lo mínimo de la zona
+[01:11:50] que tenemos marcado es el 23%
+[01:11:53] o sea el mercado no ha retrocedido
+[01:11:55] ni siquiera el 23% del movimiento
+[01:11:57] que tiene de 8 meses
+[01:11:59] 8 meses
+[01:12:02] tenemos el mercado
+[01:12:03] y no ha retrocedido ni el 23%
+[01:12:06] si
+[01:12:07] o sea
+[01:12:08] causa y efecto
+[01:12:10] si yo tengo 7 meses subiendo
+[01:12:12] y este mes que va a caer, no es verdad que va a bajar
+[01:12:15] de 200 puntos, 300 puntos, 400 puntos
+[01:12:16] no, él va a buscar una zona importante
+[01:12:19] por eso esa zona es tan importante
+[01:12:21] y usted lo rectifica
+[01:12:23] pero no es ni el 23%
+[01:12:25] ojo, no quiere decir que yo no tomo
+[01:12:28] esto de que porque es el 23%
+[01:12:29] para tomar posición, no
+[01:12:31] lo analizo para yo calcular
+[01:12:33] la causa y el efecto
+[01:12:35] si, bien
+[01:12:36] entonces
+[01:12:39] cuando tú estás aquí, tú dices, adivina
+[01:12:42] si el precio rompe
+[01:12:45] su nivel es este
+[01:12:46] si el precio rompe su nivel
+[01:12:49] es este, y te da seguridad
+[01:12:51] cuando tú tomas una posición
+[01:12:53] de que
+[01:12:54] si yo tengo
+[01:12:58] cuatro meses
+[01:12:59] defendiendo ese tulpen
+[01:13:01] cuando él
+[01:13:03] no va a ser para correr
+[01:13:07] 200 puntos
+[01:13:08] porque eso se corre
+[01:13:13] en una hora, en dos horas
+[01:13:14] va a correr sabroso
+[01:13:16] y si lograste
+[01:13:18] tomar la posición
+[01:13:20] entonces te vas a dar cuenta de que va a correr
+[01:13:22] como 500 puntos
+[01:13:23] 1.600 puntos.
+[01:13:27] Dígame si entendí en ese punto de saber la localización,
+[01:13:31] dónde tú estás, en qué zona estás,
+[01:13:34] qué tan importante es,
+[01:13:36] cómo te puedes defender,
+[01:13:38] qué hacer en esa zona y para qué te sirve.
+[01:13:42] Porque hay muchas personas que entienden
+[01:13:43] que las zonas son simplemente para tomar una posición.
+[01:13:45] Mentira del diablo, no.
+[01:13:48] Las posiciones son para varias cosas.
+[01:13:50] Una, para sacar posiciones.
+[01:13:52] dos, para tú hacer el trailing
+[01:13:55] stop, porque tú no sabes
+[01:13:57] si la vas a romper o no, hay gente que
+[01:13:58] eso lo va a romper, no, es posible que no
+[01:14:01] es posible que no
+[01:14:02] tiene cuatro semanas y no lo ha roto, yo sé que lo va a romper
+[01:14:05] yo tengo un swing de allá arriba
+[01:14:07] y sé que lo va a romper
+[01:14:08] pero no puede que no sea hoy
+[01:14:10] hay gente que se la ha devuelto, gente que está en intradía
+[01:14:15] se la han devuelto en posiciones sabrosas desde ahí
+[01:14:17] pensando que hoy sí
+[01:14:18] sin embargo
+[01:14:21] si tú dices, eso es una zona
+[01:14:23] super mega ultra poderosa
+[01:14:25] y yo lo que estoy es un intradía
+[01:14:27] cuando llegue ahí
+[01:14:28] la protejo, ahora bien
+[01:14:31] si la rompe
+[01:14:34] entonces yo sé para dónde va
+[01:14:35] si la rompe
+[01:14:37] entonces yo sé para dónde va y voy seguro
+[01:14:39] ¿entendieron?
+[01:14:41] entonces
+[01:14:42] a nivel semanal
+[01:14:44] vemos
+[01:14:46] un poquito como más
+[01:14:48] entrando más en calor
+[01:14:51] de lo que son las posibles tomas de posiciones
+[01:14:53] entramos más un poquito en calor
+[01:14:54] y vemos
+[01:14:56] que hay zonas que nos van a decir
+[01:14:59] que está haciendo el precio
+[01:15:01] aquí que el precio no está diciendo
+[01:15:03] lo está respetando
+[01:15:04] pero
+[01:15:05] atención país
+[01:15:08] viene una pregunta que hicieron
+[01:15:11] una respuesta que hicieron ahorita
+[01:15:12] que es importante
+[01:15:13] en esa parada
+[01:15:16] en esa parada
+[01:15:17] cada vez que frenan el precio
+[01:15:20] hace un alto más alto
+[01:15:22] lo frenan
+[01:15:31] pero no tiene una fuerza
+[01:15:33] que rompa la estructura
+[01:15:35] anterior, por ende
+[01:15:37] tú puedes decir
+[01:15:39] si a nivel semanal
+[01:15:40] no me están haciendo cambio de estructura
+[01:15:43] yo puedo mantener la posición swing
+[01:15:45] que tengo allá arriba, porque a nivel
+[01:15:47] semanal todavía no me han hecho ese cambio de estructura
+[01:15:49] dígame si me entendió
+[01:15:51] dígame que me entendieron
+[01:15:54] por favor, despierten de ese sueño
+[01:15:58] despierta, yo tengo una vaina por ahí
+[01:16:00] y se la pongo, despierta
+[01:16:02] perezoso
+[01:16:03] y estoy hablando
+[01:16:07] gracias manito, gracias, tú me quieres
+[01:16:10] yo sé que tú me amas, a nivel semanal
+[01:16:17] todavía no me ha hecho un cambio
+[01:16:19] de estructura
+[01:16:20] porque cada vez que lo frenan
+[01:16:23] miren una diferencia
+[01:16:25] miren una diferencia aquí
+[01:16:31] cuando lo frenaban
+[01:16:34] este por lo menos llegaba aquí
+[01:16:36] cuando frenó aquí, este hizo
+[01:16:37] un máximo más alto que este
+[01:16:39] y luego de aquí vino
+[01:16:40] aperturó esa semana y se fue
+[01:16:43] hay otro
+[01:16:45] hay otro
+[01:16:47] hay otro
+[01:16:48] por ejemplo aquí
+[01:16:52] frenaron el precio, este hizo un bajo pero después
+[01:16:55] hizo un alto, o sea hizo un cambio de estructura
+[01:16:57] todavía aquí no hemos visto
+[01:16:59] ese cambio de estructura, por eso le digo
+[01:17:01] ya yo no creo que lo vayas por ahí hasta que no vaya a ser máximo
+[01:17:03] es histórico, o sea como
+[01:17:04] llegar aquí para volver a meterme en corto, no
+[01:17:06] Si rompió este nivel que está aquí, ya yo cancelo mis posiciones en corto.
+[01:17:10] ¡Ay, mimito! ¡Ay, mimito la cancelo!
+[01:17:14] Y me preparo para esperar, porque puede ser que si este mes lo hace,
+[01:17:20] el otro mes, en el momento que lo atraviese, que lo vamos a ver más adelante.
+[01:17:26] Entonces, ya aquí yo estoy ubicado.
+[01:17:31] Primero, a nivel mensual, vimos cuál es la posible dirección y su posible llegada.
+[01:17:35] Vamos bien, tenemos dirección a nivel mensual, por estadística, por nivel cuantitativo, por niveles de reacción. Bien, a nivel semanal, ahora mismo estamos ubicados en un punto donde el precio, donde el precio, y quiero llegar al intradía, donde el precio te está diciendo, estoy acumulando, o sea, estoy concentrando.
+[01:18:05] pero no estoy inyectando.
+[01:18:08] O sea, estoy concentrando, pero no estoy inyectando,
+[01:18:11] porque el precio se está quedando a nivel de esa temporalidad
+[01:18:14] en un bajo más bajo.
+[01:18:19] Entonces, bien, vamos aquí a lo bonito.
+[01:18:26] Antes de pasar ahí, quiero cerrar con la parte semanal.
+[01:18:32] Tenemos cuatro semanas.
+[01:18:33] Esta es la última semana
+[01:18:36] ¿Por qué?
+[01:18:39] Esta semana
+[01:18:40] ¿Termina el 21?
+[01:18:44] Sí
+[01:18:44] A la próxima
+[01:18:46] Este mes tuvo 5 semanas
+[01:18:48] 1, 2, 3, 4
+[01:18:50] Ah, lo que pasa es que la otra semana
+[01:18:52] O sea, el mes empezó
+[01:18:54] En esta semana
+[01:18:55] Y por eso
+[01:18:58] Ok, bien
+[01:18:59] Ah, es que esto está empezando ahora, ¿verdad?
+[01:19:02] Que hoy es lunes
+[01:19:03] Que hoy es lunes, sí, mala mía
+[01:19:06] Estoy volado, estoy volado
+[01:19:09] Que era esta y la otra
+[01:19:10] Ahora sí
+[01:19:11] Entonces, aprendan algo
+[01:19:14] Cuando tú en un mes tienes
+[01:19:18] Una dirección
+[01:19:19] Tú tienes que saber que no las cuatro semanas
+[01:19:22] No van a ser corridas iguales
+[01:19:24] ¿Sí? No van a ser corridas iguales
+[01:19:26] Y te permite
+[01:19:27] Poder buscar
+[01:19:29] Si tú estás en un mes bajista
+[01:19:31] poder buscar días
+[01:19:33] alcistas, porque la semanal
+[01:19:35] te va guiando
+[01:19:37] por ejemplo
+[01:19:38] era fácil identificar
+[01:19:40] que cuando llegar aquí
+[01:19:43] si recuperaba el nivel
+[01:19:46] tu poder buscar posiciones
+[01:19:47] al alza y como
+[01:19:49] estamos hablando de nivel semanal
+[01:19:51] estamos hablando de que un intradía te iba a dar a ti
+[01:19:53] 300 puntos, acuérdense
+[01:19:55] que yo no sé cuánto buscas
+[01:19:56] en un intradía, pero un intradía
+[01:19:59] después que pasa de 100 puntos, está sabroso.
+[01:20:03] Dependiendo
+[01:20:04] de tu riesgo, claro.
+[01:20:06] Dependiendo de tu riesgo.
+[01:20:07] Entonces, como tú estás aquí
+[01:20:11] y tú tienes una, dos semanas,
+[01:20:13] por ejemplo, ya esta semana yo puedo
+[01:20:15] buscar largos. En esta semana,
+[01:20:17] dependiendo dónde estoy.
+[01:20:19] Estoy en el nivel, lo están defendiendo,
+[01:20:21] yo puedo buscar largo. Ahora,
+[01:20:23] ¿cuándo yo voy a dejar de buscar largo?
+[01:20:25] En la última semana.
+[01:20:27] Porque si esta semana termina verde,
+[01:20:28] la última semana yo sé que va a ser bajista full
+[01:20:31] o si esta semana termina roja full
+[01:20:34] al llegar el precio aquí yo puedo intentar
+[01:20:37] buscar largos porque no es verdad no creo
+[01:20:40] que las cuatro semanas van a terminar full
+[01:20:43] siendo bajista eso es a nivel
+[01:20:46] estadístico te permite saber dónde tú estás
+[01:20:49] nota
+[01:20:52] no siempre pasa es simplemente para tú observar
+[01:20:55] lo que te manda son las zonas
+[01:20:57] si esta zona se rompe, olvídese de buscar algo
+[01:21:00] hasta que no llegue allá abajo
+[01:21:01] no importa que estemos en la tercera semana
+[01:21:03] no importa
+[01:21:05] si hoy se rompió
+[01:21:07] mañana estoy buscando corto hasta que llegue allá abajo
+[01:21:09] no
+[01:21:12] no
+[01:21:15] bien, ahora vamos a la diario
+[01:21:17] y mira cuando
+[01:21:19] mira como se
+[01:21:21] como todo engrana
+[01:21:23] tenemos 1, 2, 3, 4, 5
+[01:21:28] días
+[01:21:29] bajistas, 5 días
+[01:21:31] bajistas, 5 días bajistas
+[01:21:33] que coincidencia
+[01:21:37] que aquí yo estoy diciendo
+[01:21:39] wey, me gustaría buscar largos
+[01:21:42] y que cuando tú
+[01:21:43] entras aquí, tú te encuentras con 5 días
+[01:21:46] bajistas
+[01:21:46] entonces tú ahí puedes decir ok
+[01:21:49] ok
+[01:21:50] dos opciones
+[01:21:53] una
+[01:21:54] si el precio rompe los niveles
+[01:21:57] con la vela
+[01:21:59] que
+[01:22:00] lo está sosteniendo
+[01:22:02] ojo, para tú buscar
+[01:22:06] cortos de gran calidad
+[01:22:07] tú debes esperar que esto se rompa
+[01:22:10] y que se sostenga
+[01:22:12] porque fíjate que cada vez que la hace
+[01:22:13] hace falsos rompimientos
+[01:22:16] Erickson, pues se me va ahí el movimiento
+[01:22:18] si tú no estás desde aquí arriba se te va ahí
+[01:22:20] si en ese mismo día que rompe
+[01:22:22] llega aquí abajo
+[01:22:23] pero si en el mismo día que rompe llega aquí abajo
+[01:22:26] ¿qué te habilita?
+[01:22:28] respóndeme, ¿qué te habilita si el mismo día
+[01:22:30] que rompe aquí, llega aquí
+[01:22:32] abajo, se te fue el corto, ¿qué te habilita?
+[01:22:36] ¿qué te habilita?
+[01:22:38] la compra, la compra
+[01:22:42] está en eso, este grupo
+[01:22:44] está en eso, está en eso
+[01:22:46] te habilita las compras
+[01:22:48] o sea, sáquense
+[01:22:50] eso de la mente, se me fue
+[01:22:52] un movimiento, estoy morido
+[01:22:54] perdí
+[01:22:56] todo, ya no lo vuelvo
+[01:22:58] a ver nunca, un movimiento cancela
+[01:23:00] el otro, ¿sí?
+[01:23:02] entonces
+[01:23:03] Entonces, a nivel diario, por ejemplo, esta semana apenas inicia hoy y ya fue un día bajista, pero lo defendieron. Y yo sé que lo va a romper, pero lo defendieron. Entonces, ¿qué yo puedo hacer? Esperar. Ya yo tengo estos niveles. Mientras más rápido entra a una zona, es que no sé a qué tú le llamas rápido. Rápido es cuando llega o cómo entra para saber a qué tú le llamas rápido.
+[01:24:00] Sí, sí, sí, por ejemplo, ok, dale, ah, no, no, ya, ok, está bien, por ejemplo, lo que digo es, si en un mismo día, él rompe y cae duro, si rompe y cae duro y llega a la zona en ese mismo día, ¿verdad?, porque yo necesito dos cosas,
+[01:24:34] Una es, esta zona, que me la están defendiendo en temporalidad diaria,
+[01:24:43] yo necesito que en temporalidad diaria ella me dé la confirmación.
+[01:24:47] Me dé la confirmación, pero vamos a verlo así.
+[01:24:51] Te lo puedes refinar y ver si te puedes montar en ese mismo día.
+[01:24:57] ¿Cómo? De la siguiente forma.
+[01:25:02] ¿Cómo sucede que en un mismo día llegue sin darte la entrada?
+[01:25:05] Si en velas de cuatro horas, que es donde se toman las entradas diarias, set-top diario, intradía semanal, si en cuatro horas, fíjense que siempre son mechas, si en cuatro horas esta vela termina aquí, ¿verdad?
+[01:25:25] pero no llega hasta aquí
+[01:25:27] es una buena señal
+[01:25:29] pero yo lo que necesito es el test
+[01:25:31] y eso ya ustedes lo van a ver, ustedes lo saben
+[01:25:33] entonces cuando él haga así
+[01:25:34] y venga
+[01:25:35] y me testee la zona
+[01:25:39] entonces yo ahí entro
+[01:25:41] para buscar esta posición hasta aquí abajo
+[01:25:43] ¿sí?
+[01:25:45] ¿por qué? porque el impulso
+[01:25:48] que se creó ahí
+[01:25:49] por ejemplo, esta vela que está pasando ahí
+[01:25:51] si esta que viene ahora es roja
+[01:25:54] quedaría así
+[01:25:56] miren, quedaría así, aquí.
+[01:25:59] Entonces, este impulso ha sido creado por esta,
+[01:26:04] o sea, ha sido inyectado, hay una liquidez ahí.
+[01:26:09] Causa esta ruptura de mínimos, pero no llega hasta la zona.
+[01:26:14] Entonces, el mismo que creó este movimiento va a crear
+[01:26:19] y va a impulsar el movimiento al alza,
+[01:26:21] que es una forma de entrada para tú irte a buscar
+[01:26:25] el movimiento a la baja. Y ahí sí.
+[01:26:27] Ahora, ¿cómo se invalida?
+[01:26:30] Si esta vela de cuatro horas termina así
+[01:26:33] y la otra que viene
+[01:26:34] le da con todo.
+[01:26:43] Entonces, aquí buscamos un setup
+[01:26:45] de entrada en compra. Aquí. Y eso es
+[01:26:47] sabroso. Aquí buscamos
+[01:26:49] un setup de entrada en compra. Invalidaste
+[01:26:51] la venta, no la pudiste tomar,
+[01:26:53] pero te activó la compra.
+[01:26:55] Siempre y cuando dé el setup
+[01:26:57] de entrada, que también lo vamos a ver poco a poco.
+[01:26:59] Yéndonos a la vela diaria señores
+[01:27:02] En la vela diaria buscamos
+[01:27:04] El momentum
+[01:27:06] Que buscábamos en vela semanal
+[01:27:08] Y mensual
+[01:27:09] Dirección
+[01:27:12] Y en velas diarias vamos a buscar el momentum
+[01:27:16] Combinado con vela
+[01:27:18] De cuatro horas
+[01:27:19] Con vela de cuatro horas
+[01:27:22] Entonces
+[01:27:23] Cuando nosotros tenemos
+[01:27:26] Graficado en vela diaria
+[01:27:30] Miren lo que ha estado pasando
+[01:27:32] desde este momento, miren
+[01:27:34] miren lo que ha estado pasando desde este momento
+[01:27:42] Máximo
+[01:27:46] perdón, estoy viendo mi pantalla
+[01:27:53] Máximo
+[01:27:57] Máximo
+[01:27:59] yo no vi tu pago
+[01:28:03] ¿dónde llegó?
+[01:28:06] el pago
+[01:28:06] ¿y el tuyo?
+[01:28:10] te deposité
+[01:28:10] yo deposité a mi cuenta
+[01:28:13] a tu cuenta
+[01:28:14] miren aquí
+[01:28:24] que ustedes ven
+[01:28:27] que está haciendo la gráfica diaria
+[01:28:29] está haciendo bajos más bajos
+[01:28:31] nunca ha hecho
+[01:28:33] un nuevo
+[01:28:35] máximo, o sea
+[01:28:36] él no ha hecho nunca un nuevo máximo
+[01:28:39] nunca rompe una ruptura
+[01:28:41] ay perdón
+[01:28:43] yo estoy en 4 horas
+[01:28:45] eso mismo por aquí
+[01:28:46] pero tenías que decírmelo duro
+[01:28:51] me hiciste el diablo
+[01:28:52] me hiciste hacer todo eso en 4 horas
+[01:28:56] miren aquí
+[01:29:00] aquí
+[01:29:02] yo no sé dibujar
+[01:29:08] ok
+[01:29:09] a nivel diario el precio lo que viene haciendo es
+[01:29:12] bajo, más bajo, bajo, más bajo
+[01:29:14] entonces
+[01:29:16] eso me indica que la
+[01:29:18] presión que trae es una presión bajista, ¿sí? Ahora bien, ¿dónde yo tomo posiciones? Cuando el
+[01:29:27] precio topa o toca con un máximo anterior, yo lo observo. En este caso, el máximo anterior, ¿cuál
+[01:29:35] sería? Este de acá. Entonces, ese máximo es el que yo voy a observar del día, porque el precio viene
+[01:29:43] haciéndolo de manera paulatina
+[01:29:44] te crea un bajo más bajo
+[01:29:47] un bajo más bajo
+[01:29:48] la famosa línea de tendencia
+[01:29:51] la famosa línea de tendencia
+[01:29:56] aquí
+[01:29:57] es algo muy bueno
+[01:29:59] te puede ayudar a ti a identificar
+[01:30:01] dos cosas, cuando eso
+[01:30:03] hace una unión entre
+[01:30:05] movimiento
+[01:30:08] de
+[01:30:10] movimiento de la tendencia o del impulso
+[01:30:13] Porque en este caso no es una tendencia, es un impulso
+[01:30:15] Movimiento del impulso
+[01:30:17] Con una
+[01:30:19] Con un nivel
+[01:30:25] Que viene siendo este
+[01:30:26] Entonces, ¿qué tú pudieras hacer? Dos cosas
+[01:30:29] Una es
+[01:30:30] Observar que aquí tú puedes tomar un largo
+[01:30:36] Por la zona en la que estamos
+[01:30:38] Partiendo de ahí
+[01:30:39] Y aquí tú observarías
+[01:30:42] Porque aquí el precio
+[01:30:44] Debe reaccionar
+[01:30:46] Y debe reaccionar de la misma
+[01:30:48] Forma que lo viene haciendo
+[01:30:51] Edison, ¿por qué?
+[01:30:52] Porque todos estos movimientos al alza,
+[01:30:56] todos estos movimientos al alza son impulsados por el mismo
+[01:30:59] que está trayendo el precio a la baja.
+[01:31:01] Y él necesita sacar esos stops para tener esa inyección de capital,
+[01:31:09] o sea, esa liquidez para inyectar capital al movimiento inicial,
+[01:31:12] que es el movimiento bajista.
+[01:31:15] Por eso, ustedes pueden notar que a veces yo digo,
+[01:31:18] este es el nivel que yo observo
+[01:31:20] si el precio lo atraviesa
+[01:31:22] y lo recupera
+[01:31:24] entonces nos vamos en el movimiento
+[01:31:26] bajista
+[01:31:27] ¿si? ¿entendieron esa parte?
+[01:31:34] ¿entendieron esa parte de la gráfica
+[01:31:36] diaria? pero
+[01:31:39] ojo con esto
+[01:31:41] no es que vamos a tomar la posición ahí
+[01:31:43] así a lo loco
+[01:31:45] a nivel diario tú dices
+[01:31:47] yo vengo de
+[01:31:49] mínimos en mínimos
+[01:31:50] de mínimos en mínimos
+[01:31:52] tengo este movimiento
+[01:31:54] tengo esta línea de tendencia
+[01:31:56] donde el precio viene respetando
+[01:31:58] pero realmente lo que a mí me interesa
+[01:32:00] lo que a mí me interesa
+[01:32:02] y lo que yo quiero que ustedes entiendan
+[01:32:03] no es tanto la línea de tendencia
+[01:32:05] son las zonas donde se está inyectando el capital
+[01:32:07] ahora, pongan atención con algo
+[01:32:09] ese último punto que yo marqué
+[01:32:12] hubo
+[01:32:13] se notó claro inyección del capital ahí
+[01:32:16] no
+[01:32:18] el último punto que yo marqué
+[01:32:21] el último
+[01:32:22] este último punto
+[01:32:24] o cállate
+[01:32:26] mira tú que estás diciendo que sí
+[01:32:30] no, ahí no hubo inyección de capital
+[01:32:31] no, ahí no hubo inyección de capital
+[01:32:34] recuérdense que a nivel semanal
+[01:32:37] venimos viendo de que el precio lo frenaron
+[01:32:40] pero no hay inyección de capital a la alza
+[01:32:41] pero tampoco hay inyección de capital a la baja
+[01:32:43] está frenado ahí
+[01:32:44] ¿cuál es la teoría para identificar
+[01:32:49] cuando se crea una inyección de capital?
+[01:32:52] ¿cuál es la teoría?
+[01:32:53] quiero leerlo, no se lo voy a decir
+[01:32:56] quiero leerlo
+[01:32:57] es la teoría de Belén Volvente
+[01:33:22] es lo que diríamos Belén Volvente
+[01:33:25] pero para que
+[01:33:27] adopten mi forma
+[01:33:29] de decirlo, lo que pasa es que se lo quiero
+[01:33:31] se lo dije con palabras llanas
+[01:33:32] pero para que adopten mi forma de decirlo
+[01:33:35] es la
+[01:33:36] causa, lo que
+[01:33:39] causa ese
+[01:33:40] momento, ese rechazo
+[01:33:42] Lo que causa debe ser mayor, o sea, el efecto debe ser mayor que cualquier otro último movimiento. O sea, si ahí se hubiese inyectado capital real, el precio debió haber roto este mínimo. Es lo que causa.
+[01:34:05] identifiquen la inyección
+[01:34:07] de capital cuando se
+[01:34:09] lo que causa
+[01:34:11] ese
+[01:34:12] eso que llegó aquí, ese precio que llegó
+[01:34:15] aquí, ¿qué causó? causó
+[01:34:17] movimiento a la baja, o sea causó un
+[01:34:19] fuerte movimiento a la baja, no, no hay inyección de capital
+[01:34:22] por ende
+[01:34:23] hay una lateralización pequeña ahí
+[01:34:25] o sea estamos ahora mismo en un nivel donde no se está
+[01:34:27] inyectando capital, hay que tener cuidado
+[01:34:29] por eso, mañana
+[01:34:31] es probable que nosotros podamos ver si podemos
+[01:34:33] encontrar algún larguito
+[01:34:34] ¿Por qué?
+[01:34:36] Porque te aseguro
+[01:34:37] Que se puede dar el caso
+[01:34:40] De que aquí el precio
+[01:34:42] Suba a la alza
+[01:34:43] Saque stop de por aquí abajo
+[01:34:46] Y aquí que si hubo
+[01:34:50] Aquí que si hubo
+[01:34:51] Inyección de capital
+[01:34:54] Porque fíjate que rompió este mínimo
+[01:34:56] Y rompió este mínimo
+[01:34:57] Olvídense de la mecha
+[01:34:57] Ah pero mira si espérate
+[01:35:01] No hubo
+[01:35:07] aquí que hubo un movimiento
+[01:35:11] que rompió mínimos aquí abajo
+[01:35:13] que fue este hasta aquí abajo
+[01:35:15] aquí el precio
+[01:35:17] lo defiendan
+[01:35:18] aquí el precio puede que lo defiendan
+[01:35:21] entonces se puede
+[01:35:23] si se presenta la oportunidad en temporada más bajita
+[01:35:25] que lo vamos a ver, buscar un largo
+[01:35:27] pero anoten lo importante
+[01:35:29] de la localización
+[01:35:30] me voy a meter en un largo aquí
+[01:35:33] hasta sacarlo por aquí arriba
+[01:35:35] no, porque
+[01:35:39] A nivel mensual estoy en un movimiento posible bajista, a nivel semanal estoy en un movimiento posible bajista, donde la zona está aquí abajo, ¿sí?
+[01:35:51] A nivel diario, dentro de todo ese movimiento, yo puedo buscar retrocesos, que es lo que probablemente puede que pase mañana, puede que pase mañana, un retroceso al alza, retroceso, movimiento retroceso al alza.
+[01:36:04] que tú lo que vas a hacer es tomar un intradía
+[01:36:07] llevándole, haciéndole trailing stop
+[01:36:10] haciéndole trailing stop
+[01:36:13] listo, bien
+[01:36:15] ¿qué es lo importante?
+[01:36:19] tenemos 1, 2, 3, 4, 5 días bajistas
+[01:36:24] es importante que este día de mañana
+[01:36:26] termine siendo un día alcista
+[01:36:28] aunque sea poco
+[01:36:29] porque el próximo movimiento
+[01:36:32] sería un movimiento pronunciado a la baja
+[01:36:34] que te va a crear una zona de liquidez
+[01:36:37] y esa zona de liquidez que va a provocar
+[01:36:40] la ruptura de este mínimo
+[01:36:42] por ende cuando tú tomes esa posición
+[01:36:45] este mínimo que está aquí
+[01:36:47] si llega aquí ese mínimo es tu zona de objetivo
+[01:36:52] tu primera zona de objetivo
+[01:36:54] si te montaste en un movimiento
+[01:36:57] vamos a suponer que el día de hoy fue por aquí
+[01:36:59] terminó aquí arriba
+[01:37:00] y te montaste en un movimiento
+[01:37:03] aquí arriba, bajista
+[01:37:04] y viene duro corriendo
+[01:37:07] este punto que está aquí
+[01:37:09] va a ser mínimamente
+[01:37:11] tu punto de llegada
+[01:37:12] mínimamente tu punto de llegada
+[01:37:15] ¿sí?
+[01:37:17] por eso yo le digo a veces
+[01:37:19] hey, yo estoy midiendo
+[01:37:21] de aquí a aquí
+[01:37:22] aunque me desmonten los 400, los 500 puntos
+[01:37:25] bien
+[01:37:27] hasta ahí están entendiendo
+[01:37:31] que ya tenemos dos horas y todavía falta
+[01:37:33] falta tema que eso no tiene madre
+[01:37:37] pero no quiero cerrar
+[01:37:46] sin
+[01:37:47] hacerle entender
+[01:37:48] qué pasa para tu
+[01:37:51] poder, cómo tú vas refinando
+[01:37:53] entonces ahora en zona diaria
+[01:37:55] y voy a borrar esto de nuevo para que
+[01:37:59] ustedes vean, esto ya es mensual
+[01:38:01] esto que está aquí es
+[01:38:03] diario y
+[01:38:05] quiero borrarlo
+[01:38:08] y hacerle entonces marcar
+[01:38:09] de manera diferente
+[01:38:11] para que ustedes vean algo
+[01:38:12] dice Diego si mañana es alcista
+[01:38:22] si mañana es alcista
+[01:38:26] y rompe
+[01:38:28] el alto anterior
+[01:38:30] aún no es razón
+[01:38:32] para invalidar la caída
+[01:38:33] no, no lo invalido
+[01:38:36] todavía no
+[01:38:37] vamos aquí a semanal
+[01:38:39] para invalidar
+[01:38:42] la caída
+[01:38:43] para invalidar la caída
+[01:38:46] el precio debe de
+[01:38:48] desde donde se
+[01:38:50] fue, el retroceso que él hizo
+[01:38:52] él hizo un retroceso
+[01:38:54] y de ahí lo impulsaron de nuevo
+[01:38:57] es como que te digan, te voy a hablar
+[01:38:59] hablen con el mercado señores, un consejo
+[01:39:02] hablen con el mercado
+[01:39:03] el mercado viene
+[01:39:05] cae duro, me genera
+[01:39:08] estas dos zonas, alguien
+[01:39:10] lo devuelve y el mercado aquí le dice
+[01:39:11] pa' acá no, es pa' allá que va
+[01:39:14] y ahí le da pa' abajo
+[01:39:16] donde se creó ese
+[01:39:18] pa' acá no, es el que él tiene
+[01:39:20] ese nivel que él tiene que romper
+[01:39:21] inválidame el movimiento bajista, eso es todo
+[01:39:23] ¿sí?
+[01:39:27] entonces
+[01:39:27] a nivel diario
+[01:39:30] quiero enseñarles algo
+[01:39:31] para que ustedes
+[01:39:34] aprendan cómo
+[01:39:35] poder en intradía
+[01:39:38] mensual, dirección
+[01:39:43] semanal, localización
+[01:39:44] y diario
+[01:39:46] diario, entonces vamos ubicándonos
+[01:39:49] en el momentum
+[01:39:49] en el momentum donde tomar posiciones
+[01:39:52] entonces
+[01:39:53] ahora vamos pasando a la zona de tomar posiciones
+[01:39:59] esto es una zona para tomar
+[01:40:01] posición, esto es una zona para tomar
+[01:40:08] posición, Erickson
+[01:40:10] porque aquí inyectaron
+[01:40:12] capital, presten atención
+[01:40:14] a esto, inyectaron capital
+[01:40:16] rompió mínimos, vino
+[01:40:18] lo defendieron, rompió mínimos
+[01:40:20] si es cierto
+[01:40:21] que el movimiento bajista
+[01:40:23] es correcto
+[01:40:26] y estamos en lo correcto
+[01:40:27] lo único que yo necesito es esto
+[01:40:29] que el precio suba
+[01:40:33] si quiere que saque stops
+[01:40:36] no hay problema
+[01:40:37] porque si él saca los stops
+[01:40:39] y no rompe duro
+[01:40:42] entonces que yo tengo que esperar
+[01:40:44] que él haga esto
+[01:40:45] rompa, saque los stops
+[01:40:50] y cuando reingrese
+[01:40:52] entonces viene el movimiento que se va a llevar
+[01:40:55] a todo el mundo, habido
+[01:40:57] y por haber
+[01:40:58] y esos son los movimientos que a mí me gusta cazar
+[01:41:01] ¿por qué?
+[01:41:03] porque toda esta parada que ha venido aquí
+[01:41:05] la gente entiende, se frenó el precio
+[01:41:07] va a seguir subiendo
+[01:41:08] pero lo que ha pasado aquí, cuando tú vienes
+[01:41:11] de una ubicación
+[01:41:12] mensual, semanal
+[01:41:15] que tú dices, yo necesito
+[01:41:17] ¿dónde se invalida el movimiento?
+[01:41:19] espérate
+[01:41:20] el movimiento se invalida
+[01:41:23] en esa zona
+[01:41:24] ahí es que se invalida
+[01:41:28] ahí, perdón, en la semanal
+[01:41:30] ahí es que se invalida ese movimiento
+[01:41:32] entonces
+[01:41:34] si el precio rompe al alza
+[01:41:36] pero no lo sostiene
+[01:41:38] llámese que él va a hacer algo como esto
+[01:41:40] miren, algo como esto
+[01:41:41] algo como esto
+[01:41:43] algo como eso
+[01:41:45] y no lo sostiene
+[01:41:47] y penetra la forma
+[01:41:49] a la posición, sacaron los stops de ahí
+[01:41:51] pero no hubo fuerza
+[01:41:54] para seguir subiendo, entonces ahí el precio
+[01:41:56] me habló, y ahí pasa
+[01:41:58] lo que yo le dije ahorita, que me enseñó
+[01:42:00] el qué, y ahí
+[01:42:04] entonces es donde yo le meto las cantidades
+[01:42:05] agresivas que ustedes pueden ver que yo hago
+[01:42:08] porque ahí
+[01:42:09] ya el precio me dijo
+[01:42:11] brother, engañé a todo el mundo
+[01:42:13] me voy
+[01:42:15] solamente
+[01:42:18] es esperar el movimiento aquí, ahora
+[01:42:19] ¿Qué pasa si termina con cuerpo de vela?
+[01:42:23] Entonces ahí me habló aquí abajo y me dijo, este es el hombre.
+[01:42:28] Ahora fue aquí que se metió el dinero.
+[01:42:30] Y ahí se toma para observarlo.
+[01:42:37] ¿Entendieron eso ahí?
+[01:42:39] Ya.
+[01:42:40] Yo creo que va a haber problemas hoy.
+[01:42:42] No van a dormir estos tigres.
+[01:42:48] Los quiero leer porque yo los quiero leer.
+[01:42:51] Digan algo que sea.
+[01:42:53] ¿Eh?
+[01:43:00] Él está cantando ahora
+[01:43:01] La está cogiendo
+[01:43:03] La está cogiendo
+[01:43:05] ¿Cómo así Jeffrey?
+[01:43:19] No, realmente yo tengo sueños
+[01:43:20] Miren lo que yo hice ahorita
+[01:43:24] Para hacer un paréntesis
+[01:43:26] Después que terminamos de operar
+[01:43:28] Yo hice una cuanta cosas y yo fui a meterme en el mueble
+[01:43:29] Y me acosté un rato
+[01:43:31] Para poder estar aquí
+[01:43:34] Que estaba
+[01:43:35] Tú has visto un mueble que hay
+[01:43:37] Estaba así, estoy así
+[01:43:39] De darme un trago
+[01:43:41] yo estaba así de decirle chicos
+[01:43:42] podemos hacer esto mañana porque estoy cansado
+[01:43:44] yo viajé hoy
+[01:43:45] y realmente los días que yo viajo
+[01:43:49] son catastróficos porque me levanto bien temprano
+[01:43:51] entonces
+[01:43:53] pero ya estamos aquí
+[01:43:54] y nos quedan 4 minutos del día de hoy
+[01:43:56] lo que no abarcamos fueron todos los temas
+[01:43:59] porque hay mucho sazón aquí
+[01:44:01] hay muchos temas
+[01:44:02] esto pica y se tiende
+[01:44:05] pero es la más importante
+[01:44:07] es la clase más importante
+[01:44:09] que ustedes pueden ver
+[01:44:09] De todo el mundo
+[01:44:11] La mía, la de Juan Pérez
+[01:44:14] Pepito
+[01:44:14] Este, el cubano, cualquiera
+[01:44:17] Presten la atención a cómo leen el mercado
+[01:44:20] Porque si el mercado
+[01:44:22] Lo leen de una manera correcta
+[01:44:24] Lo de la entrada es lo de menos
+[01:44:26] Literal señores
+[01:44:28] Lo de la entrada es lo de menos
+[01:44:29] Lean el mercado, identifiquen la liquidez
+[01:44:31] Identifiquen dónde está metiendo la plata
+[01:44:34] Y dónde la están sacando
+[01:44:36] El mercado te habla
+[01:44:37] ¿qué pasa si ese
+[01:44:40] si el mercado aquí rompe
+[01:44:42] duro al alza, lo sostiene
+[01:44:43] y sigue, quiere decir que
+[01:44:46] ese movimiento bajista que venía ahí
+[01:44:48] aquí soltaron las posiciones, o sea
+[01:44:49] sacaron posiciones ahí
+[01:44:51] quiere decir que sacaron
+[01:44:54] posiciones, inyectaron
+[01:44:56] capital
+[01:44:57] ¿me están entendiendo?
+[01:45:00] ¿me están entendiendo?
+[01:45:04] entonces
+[01:45:05] los movimientos
+[01:45:10] diarios
+[01:45:11] los movimientos diarios
+[01:45:13] no van alineados
+[01:45:16] a la
+[01:45:17] semanal y a la mensual
+[01:45:19] y eso le va a fundir la cabeza a cualquiera
+[01:45:22] ¿por qué no van alineados?
+[01:45:24] porque en un mes
+[01:45:26] tú tienes cuatro semanas
+[01:45:27] lo que pasa en esas cuatro semanas
+[01:45:29] puede ser que una sea alcista, otra sea bajista
+[01:45:32] una sea alcista y otra sea bajista
+[01:45:34] y termine siendo bajista
+[01:45:35] ¿me entendieron?
+[01:45:37] no van alineados una a una
+[01:45:40] Ahora, el resultado sí debe ir alineado a la mensual. Bien. En la diaria, tú debes de ver es dónde tú estás. Si yo en semanal digo, puede ser que esta semana, presten atención, puede ser que esta semana sea alcista. Puede ser que esta semana sea alcista. No estoy diciendo.
+[01:46:02] si esta semana puede ser que sea alcista
+[01:46:05] yo voy a ir a la diaria y voy a decir
+[01:46:08] donde yo entiendo
+[01:46:10] que puedo montarme para ser
+[01:46:12] alcista y hasta donde
+[01:46:14] entonces ahí es donde viene
+[01:46:15] y pasa lo que yo digo
+[01:46:17] a veces yo digo
+[01:46:18] yo sé que va a subir pero yo no voy a comprar
+[01:46:21] porque no me interesa
+[01:46:23] quiero que suba
+[01:46:26] para vender más duro
+[01:46:27] si el movimiento es
+[01:46:30] prolongado y yo encuentro
+[01:46:32] una zona, caramba, que sea buena,
+[01:46:35] yo digo, ok, me voy a meter aquí
+[01:46:36] porque el movimiento tiene 500 puntos.
+[01:46:38] Así sí.
+[01:46:40] Pero no es comprar por comprar,
+[01:46:42] vender por vender.
+[01:46:44] Es que tiene mayor
+[01:46:46] probabilidad y si vale la pena.
+[01:46:48] Por ejemplo, mañana puede ser un día que sea
+[01:46:50] el cita, pero yo no encuentro donde montarme. Literalmente.
+[01:46:52] Y mañana lo vamos a ver. O sea,
+[01:46:54] cuando ustedes vayan allá bajando un poquito de temporalidad,
+[01:46:56] van a entender, caramba, bueno, déjame ver.
+[01:46:58] Vamos a hacer ese preview ahora mismo.
+[01:47:04] La zona es esta.
+[01:47:05] En cuatro horas, carajo, en cuatro horas tenemos este nivel, ahí, este nivel. Ahora miramos, tiene 340 puntos, y yo te digo, y eso es una regla mía.
+[01:47:44] Si el movimiento que yo ando buscando
+[01:47:49] Para que se dé
+[01:47:51] Pasa de los 300 puntos
+[01:47:54] Ya yo lo suelto en banda
+[01:47:55] O sea, para yo tomar una posición
+[01:47:57] Ya el precio ha recorrido 300 puntos
+[01:48:00] Ya yo lo suelto en banda
+[01:48:01] ¿Por qué?
+[01:48:03] Porque a nivel promedio
+[01:48:05] Y hagan ese ejercicio, miren
+[01:48:07] Hagan ese ejercicio, háganlo
+[01:48:09] Es una tarea que tienen
+[01:48:10] Midan
+[01:48:12] De los últimos 30 días
+[01:48:17] para atrás, bueno
+[01:48:19] estos 30 días han sido difíciles porque la
+[01:48:21] volatilidad ha estado alta, pero los 30 días normales
+[01:48:23] miran 30 días normales de volatilidad
+[01:48:25] normal, cuánto mide
+[01:48:27] una vela diaria, el promedio
+[01:48:30] de movimiento
+[01:48:30] es de 500, 400
+[01:48:33] puntos, miren
+[01:48:35] de 350
+[01:48:36] de 350 puntos, 400
+[01:48:39] puntos, es el promedio
+[01:48:41] promedio
+[01:48:43] a nivel probabilístico
+[01:48:44] que usted se tope con un día
+[01:48:46] que le den mil puntos
+[01:48:47] se sacó la lotería
+[01:48:50] yo me sacé la lotería una vez
+[01:48:52] ¿cuál fue?
+[01:48:57] esta fue
+[01:48:57] esa fue
+[01:48:58] ah sí, sí, sí, esa misma
+[01:49:04] esa misma, yo estaba montado
+[01:49:06] ahí arriba, no dije que después
+[01:49:08] dije que rompió, no, no, no, ahí
+[01:49:10] incluso mi posición estuvo negativa
+[01:49:12] en un momento
+[01:49:13] porque el precio primero hizo así y después se dio
+[01:49:16] para abajo, y no
+[01:49:18] yo no andaba buscando ese movimiento, literal
+[01:49:20] no, pero me dio mil
+[01:49:21] él me sacó ahí, mira
+[01:49:24] él me sacó como por ahí
+[01:49:26] por ahí
+[01:49:27] 900 y pico puntos que me dio
+[01:49:29] en un intradía, pero no puedo
+[01:49:36] decirte que yo soy el gurú de los gurús
+[01:49:38] que andaba buscando eso
+[01:49:39] no, entonces calculen lo real
+[01:49:42] lo real es el movimiento de un día
+[01:49:44] del Nasdaq
+[01:49:46] ronda entre los 350, 450
+[01:49:48] puntos, de ahí para abajo, normal
+[01:49:50] entonces cuando yo
+[01:49:52] me encuentro en un día que ya el precio
+[01:49:54] está por 300 puntos, el intradía para mí
+[01:49:56] se murió
+[01:49:56] anoten eso, y yo soy así
+[01:50:00] y así opero, y así me da resultados, y así
+[01:50:01] y así resuelvo, si está
+[01:50:04] por encima de 300 puntos, yo suelto
+[01:50:06] el intradía, busco scalping, por eso tengo
+[01:50:08] diferentes entradas, ahora bien
+[01:50:10] ¿por qué para mañana yo veo difícil?
+[01:50:12] porque miren, por ejemplo
+[01:50:13] no, no está tan difícil
+[01:50:16] tendría esta vela que terminar roja
+[01:50:18] vamos a verlos, vamos a ver una hora
+[01:50:19] ah bueno, no está tan difícil, no está tan malo
+[01:50:22] miren
+[01:50:23] sería esto que va a hacer aquí
+[01:50:26] que cree un nivel
+[01:50:27] ¿cómo lo va a crear? rompiendo
+[01:50:30] esto acá, puede ser que lo haga
+[01:50:32] en la zona, como en hora
+[01:50:33] no, que lo, que empiece
+[01:50:37] a subir en jornada asiática
+[01:50:39] baje y rompa
+[01:50:41] en jornada Nueva York, pero que me cree
+[01:50:43] este nivel, entonces cuando él
+[01:50:45] rompa aquí, me va a crear este nivel
+[01:50:47] y entonces ahí, desde aquí hasta aquí, yo tengo 150 puntos.
+[01:50:53] Si él viene, testea y me cambia, entonces ahí sí, ahí sí, ojo,
+[01:50:56] ahí me monto para buscar estos niveles.
+[01:51:00] Y está bien, eso te lo van a ver más adelante.
+[01:51:04] Por eso le digo, probablemente mañana a nivel,
+[01:51:06] no creo que tenga algo que hacer a nivel de intradía.
+[01:51:09] Porque es que si rompe este nivel, estaría ya a 340 puntos que rompa aquí.
+[01:51:16] entonces imagínate, para llegar hasta aquí
+[01:51:18] 800 puntos
+[01:51:20] mañana no es un día de eso
+[01:51:23] el miércoles quizás sí
+[01:51:24] el miércoles quizás sí
+[01:51:27] porque reporta envidia
+[01:51:29] que eso también lo vamos a ver
+[01:51:30] la
+[01:51:31] la combinación de lo fundamental
+[01:51:35] vamos a darle 20 minutos más
+[01:51:37] para yo cerrar un tema, porque
+[01:51:38] iba a cerrar, pero lamentablemente es parte de lo que
+[01:51:41] es el primer día
+[01:51:41] y ya hablé de eso
+[01:51:45] ¿cómo yo sigo lo que van a
+[01:51:52] los institucionales semana tras semana, hay herramientas, porque ellos no lo pueden hacer, no lo pueden ocultar, hay herramientas que nosotros utilizamos, que utilizan los grandes fondos y así sucesivamente, y es ver las posiciones netas de los participantes que a nosotros nos interesan.
+[01:52:16] en ese caso nosotros buscamos
+[01:52:19] y vamos a hablar
+[01:52:21] de esta
+[01:52:22] de esta página
+[01:52:24] en esta página
+[01:52:27] que trae data que se reportan
+[01:52:29] los viernes
+[01:52:31] a las 3 de la tarde
+[01:52:32] todos los viernes
+[01:52:34] todos los viernes a las 3 de la tarde
+[01:52:37] se publican, eso es público
+[01:52:39] y nosotros nos
+[01:52:41] interesa ver los
+[01:52:43] del Nasdaq
+[01:52:45] Los mini del Nasdaq, los futuros.
+[01:52:48] Bien, entonces, ¿qué miramos?
+[01:52:51] Y aprendan aquí algo importante.
+[01:52:59] Aquí nosotros miramos cómo ellos están sumando y cómo están moviendo las posiciones.
+[01:53:04] Fíjate que este participante en largo, con relación a la semana anterior, en largo redujo menos 7.6.
+[01:53:20] O sea, 7,607 posiciones, pero en corto, o sea, él redujo posiciones en corto, pero no sumó posiciones en largo, atiendan por qué el precio se ha estado enrangando, porque no hace nada que tú quites posiciones, pero tampoco sumes, en corto quitaron 7,600 contratos, posiciones.
+[01:53:50] En los de largos.
+[01:53:52] Pero en cortos también restaron 14,723.
+[01:53:57] ¿Qué me da a entender eso a mí?
+[01:54:00] Que ellos están preparándose para la subida.
+[01:54:04] ¿Sí?
+[01:54:05] Entiendan esto.
+[01:54:06] Pero esos son los tigres que posicionan a tres meses,
+[01:54:10] a dos meses.
+[01:54:11] Ellos no están posicionándose para que pase mañana,
+[01:54:13] ni para que pase pasado mañana.
+[01:54:16] Se están preparando.
+[01:54:17] Y tú lo que haces es que lo vas monitoreando semana tras semana, si hay algún cambio. El gestor de activo institucional, el gestor, fíjate lo que hizo, restó, pero este sí sumó. Este sí sumó contratos. Este sí sumó posiciones al corto, sumó posiciones al corto.
+[01:54:38] ¿Qué quiere decir?
+[01:54:40] Ese es el que está creando el movimiento a la baja
+[01:54:42] El institucional
+[01:54:46] Está
+[01:54:48] Preparándose
+[01:54:49] Para comprar
+[01:54:51] Él no está metiendo posiciones
+[01:54:53] Él está preparándose para comprar
+[01:54:55] Fíjate que ha sacado
+[01:54:57] Posiciones en larga
+[01:54:58] Y también ha sacado posiciones en corto
+[01:55:01] ¿Sí?
+[01:55:02] Los fondos apalancados
+[01:55:04] Están sacando posiciones normales
+[01:55:06] Y los retail
+[01:55:08] que somos nosotros que estamos
+[01:55:10] metiendo en largo y sacando en corto
+[01:55:12] por eso los retail siempre van equivocados
+[01:55:14] el retail siempre va
+[01:55:15] si el gestor de fondos
+[01:55:18] apalancados y el gestor de activo
+[01:55:20] institucional van para un lado
+[01:55:22] el retail siempre va para el otro
+[01:55:23] eso es siempre
+[01:55:25] ahora, presten atención
+[01:55:28] a estos números
+[01:55:29] este crea las tendencias
+[01:55:32] y nosotros nos vamos detrás de ellos
+[01:55:34] porque nosotros vamos a esperar que el
+[01:55:35] institucional se termine de posicionar
+[01:55:37] a él le conviene que el precio siga cayendo
+[01:55:40] para el comprar más duro
+[01:55:42] entonces
+[01:55:43] este lo miramos para largo
+[01:55:46] plazo
+[01:55:47] y este lo miramos
+[01:55:50] para ir viendo
+[01:55:52] cómo él va creando el camino
+[01:55:54] entonces
+[01:55:55] si él resta
+[01:55:57] 3.530
+[01:56:01] posiciones en largo
+[01:56:02] que tenía y suma
+[01:56:04] 287 posiciones
+[01:56:06] al corto. ¿Qué usted cree que puedan
+[01:56:08] pasar en los próximos días?
+[01:56:12] Los leo.
+[01:56:27] Sí, fue lo concha
+[01:56:30] de mano. Entonces, chicos,
+[01:56:34] estos son solamente
+[01:56:35] números fundamentales. Con esto no se
+[01:56:36] opera solamente.
+[01:56:38] Con esto no se opera y hay más plataformas.
+[01:56:41] Hay más plataformas.
+[01:56:44] Tengo
+[01:56:45] esta.
+[01:56:45] vamos
+[01:56:49] tengo esta
+[01:56:53] índices
+[01:56:57] Nasdaq
+[01:56:59] ok, siempre lo paso, ¿te acuerdas?
+[01:57:08] ¿te acuerdas?
+[01:57:09] ok, no me vas a joder la vida
+[01:57:11] tengo esta, miren aquí
+[01:57:13] miren aquí
+[01:57:15] como los
+[01:57:18] comerciantes
+[01:57:19] ¿verdad?
+[01:57:23] están
+[01:57:23] restando posiciones
+[01:57:26] y los especuladores
+[01:57:29] están comprando
+[01:57:30] ¿entienden?
+[01:57:33] los especuladores
+[01:57:35] están
+[01:57:36] comprando posiciones
+[01:57:38] y los que crean las tendencias
+[01:57:41] están vendiendo, miren que están
+[01:57:43] por debajo, están menos 20 mil
+[01:57:44] ¿sí? y ya
+[01:57:46] este, que es el
+[01:57:48] el institucional, vamos a decir
+[01:57:50] está, miren, está creando
+[01:57:52] ya empezando a crear el movimiento
+[01:57:54] alcista, perdón
+[01:57:56] Él está empezando a posicionarse, pero necesita que el precio siga cayendo.
+[01:57:59] Por eso, él espera para fulminar los stops que a él le gustan, son los de estos.
+[01:58:09] Y los stops de estos son los de estos.
+[01:58:12] Esta gente no nos miran a nosotros.
+[01:58:15] Esta gente miran a estas personas.
+[01:58:17] Y estas personas no miran a nosotros.
+[01:58:23] Sí, sí, perdón, estaba hablando de parate.
+[01:58:26] Pero ustedes entendieron lo que yo les dije.
+[01:58:27] estos
+[01:58:29] perdón, que lo dije al revés
+[01:58:32] estos son los que
+[01:58:33] le interesan estos
+[01:58:35] estos stop
+[01:58:38] estos azules que son los que están comprando
+[01:58:41] porque estos son los
+[01:58:43] institucionales que ya están tratando de
+[01:58:45] posicionarse desde hace tiempo y le interesa que
+[01:58:47] sigan cayendo, bien
+[01:58:49] por eso nosotros vemos estos valores
+[01:58:53] estos valores no los vemos a lo loco y lo único
+[01:58:55] que hacemos es mirar lo que ellos
+[01:58:57] están haciendo
+[01:58:58] no lo que están diciendo
+[01:59:00] no que la noticia, que Juan Pérez
+[01:59:02] que el diablo se llevó al demonio
+[01:59:04] que el carajo
+[01:59:06] que salió Powell, yo no sé el que me ha visto
+[01:59:08] el que me sigue aquí y está conmigo
+[01:59:10] sabe que yo le he dicho
+[01:59:13] mañana pasa tal noticia, a mí no me importa
+[01:59:15] lo que la noticia va a decir, el mercado
+[01:59:16] se va a mover y va a hacer esto
+[01:59:18] pero esta es la dirección que yo estoy entendiendo
+[01:59:20] que va a pasar
+[01:59:21] porque es lo que están haciendo
+[01:59:24] lo que están diciendo es una cosa, lo que están haciendo
+[01:59:26] otra, y se llama opinión
+[01:59:29] contraria
+[01:59:29] ya, yo creo que hablé mucho
+[01:59:32] lo voy a dejar hasta ahí, ya está bueno
+[01:59:34] anoten esta página
+[01:59:36] esta es gratis
+[01:59:38] esta es gratis
+[01:59:39] y lo que nosotros leemos son
+[01:59:42] estos tres
+[01:59:44] individuos, los fondos
+[01:59:48] apalancados, los gestores
+[01:59:50] el gestor de activo institucional
+[01:59:52] y el distribuidor
+[01:59:54] bien, alguna pregunta
+[01:59:56] hasta ahí. ¿Alguna
+[01:59:58] pregunta? Señores, hablen ahora
+[02:00:03] o callen para siempre.
+[02:00:17] No. Bien.
+[02:00:20] Bien, bien, bien, bien, bien, bien, bien, bien,
+[02:00:23] bien, bien, bien, bien, bien,
+[02:00:25] bien, bien.
+[02:00:27] Un dato.
+[02:00:29] ¿En qué me ayuda esto? Semana
+[02:00:31] tras semana. ¿En qué me ayuda esto? Semana
+[02:00:33] tras semana. Que si este viernes que viene
+[02:00:34] estas posiciones en largo
+[02:00:37] cambian y estas reducen,
+[02:00:39] ya yo puedo ir pensando
+[02:00:41] en que mi swing
+[02:00:43] ya puede ir buscando
+[02:00:45] una zona
+[02:00:47] de protección. Porque
+[02:00:49] el que crea la tendencia
+[02:00:51] se está girando. Mientras
+[02:00:53] le esté sumando contratos
+[02:00:54] en el corto, todo
+[02:00:57] mi análisis, yo lo
+[02:00:59] que voy a hacer es alinearlo a lo técnico.
+[02:01:02] Entonces, vamos bien.
+[02:01:03] ¿Sí? Nada, chicos.
+[02:01:05] Pasen buenas. Espero
+[02:01:07] que
+[02:01:08] descansen.
+[02:01:10] mucha información
+[02:01:11] de lo que importa
+[02:01:14] realmente lo que importa es
+[02:01:15] la ubicación
+[02:01:17] y todavía vamos por la mitad
+[02:01:19] todavía vamos por la mitad
+[02:01:22] en cuanto a lo que es el contexto
+[02:01:23] todavía vamos por la mitad
+[02:01:25] yo creo que la otra vez fue
+[02:01:28] tres horas que nos pasamos
+[02:01:30] tres horas que nos pasamos la otra vez
+[02:01:32] porque yo le di corrido
+[02:01:33] pero hoy estoy medio cansadito
+[02:01:35] entonces el miércoles nos vemos
+[02:01:38] Dios mediante, pasen buenas
+[02:01:39] Chao, chao, bendiciones
+[02:01:41] Hagan bien y no me metan con nadie
+[02:01:43] Bye, bye
+
+[FIN]

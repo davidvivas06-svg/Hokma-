@@ -1,0 +1,449 @@
+# CLASE 27 YOSE
+# archivo: CLASE 27 YOSE.mp4
+# duracion: 00:21:45
+
+[00:00:00] Ah, la cumbra.
+[00:00:04] Current date y color time.
+[00:00:06] No, Myronis.
+[00:00:07] Si tú ves la anotación, puse prior date y current date.
+[00:00:11] Lo demás no lo usamos.
+[00:00:15] Entonces, la EMA en prior date solo para dos minutos.
+[00:00:18] Sí.
+[00:00:18] Fíjense que todo esto solamente lo he puesto gráfica de un minuto.
+[00:00:22] No me mezclen todo esto con la gráfica de 120.
+[00:00:25] No, no, no.
+[00:00:26] En 120 usamos una cosa.
+[00:00:28] En dos minutos es que ponemos todas estas cosas.
+[00:00:31] no llenemos tanto la gráfica de indicadores
+[00:00:34] entonces parámetro número 2
+[00:00:36] parámetro número 2
+[00:00:39] el precio
+[00:00:42] tiene que estar por encima
+[00:00:43] de las emas
+[00:00:45] parámetro número 2
+[00:00:49] el precio tiene que estar por encima de las emas
+[00:00:51] pero eso tiene que estar al momento
+[00:00:54] de esta entrada, la de los 5 parámetros
+[00:00:57] fíjense que el precio
+[00:00:59] el precio
+[00:01:01] no seguimos emas, el precio
+[00:01:03] está por encima de las 2 emas
+[00:01:05] a 200
+[00:01:08] en 5 también, estoy hablando de 2 minutos
+[00:01:12] de entradas en 2 minutos, ya si la aplican
+[00:01:14] en 5 minutos, ya tendría que ver la opción esto ahí
+[00:01:16] número 3
+[00:01:20] número 3
+[00:01:22] en la primera
+[00:01:25] o la segunda vela
+[00:01:27] o sea, la entrada
+[00:01:29] tiene que quedar en la primera o la segunda vela
+[00:01:31] de eliminación, ¿qué quiere decir esto?
+[00:01:35] ejemplo
+[00:01:35] en la primera o la segunda vela
+[00:01:39] de la eliminación, aquí se da
+[00:01:40] la eliminación, fíjense
+[00:01:42] aquí se da la eliminación
+[00:01:48] fíjense, una vela
+[00:01:51] verde, dos velas verdes, tres velas
+[00:01:53] verdes, cuatro velas verdes, cinco velas verdes
+[00:01:55] seis velas verdes, siete, no sea el tonto
+[00:01:57] que viene a comprar ahí, por el amor de Dios
+[00:01:59] más tardar
+[00:02:02] tenías esta vela y esta vela
+[00:02:04] o sea, después de la eliminación
+[00:02:06] lo correcto es entrar ahí
+[00:02:09] se te fue el movimiento, tienes la segunda vela
+[00:02:12] para entrar, pero no vengas a entrar
+[00:02:14] ahí, ya te va a agarrar el proceso
+[00:02:16] a eso me refiero con
+[00:02:18] que la entrada tiene que quedar en la primera
+[00:02:20] o la segunda vela
+[00:02:22] cuarto parámetro
+[00:02:25] la entrada tiene que quedar en la primera o la segunda
+[00:02:29] vela
+[00:02:30] cuarto parámetro
+[00:02:35] todo esto es dos minutos
+[00:02:42] todo esto es dos minutos
+[00:02:43] cuarto parámetro
+[00:02:46] en el primer o segundo
+[00:02:48] impulso
+[00:02:49] Primer o segundo
+[00:02:52] Impulso de la tolerancia
+[00:02:54] O sea, todos estos parámetros
+[00:02:56] Tienen que cumplirse juntos
+[00:02:57] No que uno sí, uno no, no, no
+[00:02:59] Tienen que estar los mismos
+[00:03:00] Primero o segundo impulso
+[00:03:03] De la tolerancia
+[00:03:04] Ya por aquí, fíjense que ahí está la entrada
+[00:03:06] Pero no va
+[00:03:08] Porque ya lleva demasiado impulso
+[00:03:10] Uno, dos, tres
+[00:03:13] Ya aquí no va
+[00:03:15] La entrada
+[00:03:16] Si se salta en este parámetro
+[00:03:19] van a tener muchos stop-loss
+[00:03:21] y sus entradas no le van a correr.
+[00:03:25] Tiene que ser el primer o segundo impulso de la tendencia.
+[00:03:31] Primer o segundo impulso de la tendencia.
+[00:03:34] Parámetro número 5.
+[00:03:36] Si tenemos la zona de acumulación de bajo, mucho mejor.
+[00:03:41] Esta zona.
+[00:03:43] O sea, mientras más cerca te quede la entrada
+[00:03:45] de la acumulación, mucho mejor.
+[00:03:48] No es lo mismo comprar aquí arriba
+[00:03:51] en esta eliminación que comprar aquí cerca de la zona de acumulación
+[00:03:57] si tenemos la zona acumulación debajo mucho mejor y eso serían los cinco
+[00:04:03] parámetros dígame si no notaron
+[00:04:28] se han notado los tonos días debajo de la vela que se elimina así exacto por
+[00:04:34] Si entramos acá, esto va debajo.
+[00:04:37] Entra aquí, esto es lo de abajo.
+[00:04:40] Exacto.
+[00:04:42] Si entramos,
+[00:04:44] vamos a limpiar.
+[00:04:45] Si estamos aquí,
+[00:04:48] esto es lo de abajo.
+[00:04:51] Igual,
+[00:04:51] si la entrada da el 2 a 1,
+[00:04:53] cumplió con su trabajo.
+[00:04:59] Repetir el quinto, por favor.
+[00:05:00] El quinto parámetro, a ver si tenemos la zona de acumulación
+[00:05:02] debajo.
+[00:05:02] A 4.50.
+[00:05:06] Tiene que ir el cuarto
+[00:05:07] parámetros, 4 parámetros en la
+[00:05:09] primero, segundo impulso de la tendencia
+[00:05:11] primero
+[00:05:13] segundo impulso de la tendencia
+[00:05:15] 2 a 1
+[00:05:19] ¿qué como hace? para no pensar en los puntos
+[00:05:31] dinero como es, como bien dice
+[00:05:33] que dejaste de tomar la baja en caso de no
+[00:05:35] tomarla en la zona de la situación
+[00:05:37] igual y la entrada de los
+[00:05:39] 5 parámetros, la entrada
+[00:05:41] de los 5 parámetros no va aquí abajo
+[00:05:43] no va aquí abajo
+[00:05:45] la entrada de los 5 parámetros
+[00:05:47] la entrada específica de los cinco parámetros
+[00:05:50] va por encima de la doble
+[00:05:52] ok
+[00:05:53] recuerde que es una entrada diferente
+[00:05:56] que se pueden complementar
+[00:05:58] todas, se pueden complementar todas
+[00:06:00] pero cada uno va en un lugar distinto
+[00:06:02] ok
+[00:06:04] fíjense que cada una de estas entradas
+[00:06:10] tienen los cinco parámetros
+[00:06:11] cada una tiene los cinco parámetros
+[00:06:14] parámetro uno, la fuerza de compra
+[00:06:17] está eliminando
+[00:06:19] la fuerza de compra, está eliminando
+[00:06:20] la de venta, el giro. Ahí.
+[00:06:23] Vamos a acercarnos.
+[00:06:26] En cada uno de los casos está pasando eso.
+[00:06:28] La fuerza de compra está eliminando
+[00:06:30] la fuerza de venta.
+[00:06:32] La fuerza de compra eliminando la fuerza de venta.
+[00:06:34] Parámetro 2. Por encima
+[00:06:36] de la sema. Las tres entradas están
+[00:06:38] por encima de la sema. Parámetro
+[00:06:40] 3. En la primera
+[00:06:42] a la segunda vela.
+[00:06:44] La primera a la segunda vela.
+[00:06:46] O sea, no entrará ahí. No, no, no.
+[00:06:48] Primero a la segunda vela.
+[00:06:49] parámetro 4, primero, segundo impulso
+[00:06:54] no puede ser aquí
+[00:06:56] ya es tarde, ya es tarde la fiesta
+[00:06:58] pulso 1
+[00:07:01] pulso 2
+[00:07:03] descansa
+[00:07:05] desde que hay más de dos velas hacia atrás
+[00:07:08] ya yo cuento eso como un descanso
+[00:07:10] desde que hay más de dos velas
+[00:07:13] todo esto es un solo impulso
+[00:07:15] fíjate que apenas vino a tener un descanso real
+[00:07:17] tres velas rojas aquí arriba
+[00:07:19] Y quinto, si tiene la zona de acumulación de baja
+[00:07:24] Mucho mejor
+[00:07:24] Solo de las estaciones azules sacan los precios
+[00:07:30] Que podrían visitar el mercado
+[00:07:31] O hay otra forma
+[00:07:31] Hasta ahora
+[00:07:34] Esa y las zonas de demanda
+[00:07:39] Pero esto te va a ayudar brutal
+[00:07:41] Mira que llegó ahí
+[00:07:42] Por ejemplo, haber entrado ahí
+[00:07:45] Más adelante hablaremos de cómo sacamos las operaciones
+[00:07:47] Mañana hablaremos de eso
+[00:07:48] Haber sacado un tralgue ahí y otro tralgue ahí
+[00:07:52] Mañana hablamos de cómo sacar los trades
+[00:07:54] Y la parte psicológica
+[00:07:55] Bien, con la venta
+[00:07:58] Vamos con la venta
+[00:08:00] Ya veo que hubo oportunidades brutales
+[00:08:02] Viene siendo lo opuesto
+[00:08:05] Zona de distribución allá arriba
+[00:08:08] Y voy con los parámetros
+[00:08:10] Parámetro 1
+[00:08:11] La fuerza de venta
+[00:08:13] Tienes que estar eliminando la fuerza de compra
+[00:08:15] El giro
+[00:08:16] Acá
+[00:08:18] Acá
+[00:08:19] Acá
+[00:08:21] La fuerza, es decir, el giro hacia abajo
+[00:08:25] La fuerza de venta tiene que estar eliminando la fuerza de compra
+[00:08:29] Número 2
+[00:08:36] Número 2
+[00:08:38] La fuerza de venta en la primera o la segunda vela
+[00:08:44] En la primera o la segunda vela de la eliminación
+[00:08:48] Es decir, no es lo mismo entrar ahí
+[00:08:50] Que entrar aquí
+[00:08:52] Primero la segunda vela
+[00:08:56] primero la segunda vela parámetros 3 efectividad directa 55 menos de todas las
+[00:09:13] entradas a la que menos probabilidad yo por lo general usted entra solamente
+[00:09:19] para promedio está en tráfico lo uso para promedio cuando ya ha entrado un
+[00:09:23] segundo golpe y vengo entonces a dos minutos a sumarle
+[00:09:29] posiciones parámetro número 3 parámetro 1 3 sería por debajo de la entrada de
+[00:09:41] edad por debajo de los primeros la segunda vela en la primera
+[00:09:51] Puedes ir a vender ya después que hay un montón de velas que vienen.
+[00:09:58] Si la primera vela del señor te cuenta como una.
+[00:10:02] Sí, cuenta como una.
+[00:10:07] Bien, porque es de dos minutos.
+[00:10:10] Parámetro cuatro.
+[00:10:15] Parámetro cuatro.
+[00:10:17] Primer o segundo impulso de la tendencia.
+[00:10:24] Primer o segundo impulso de la tendencia.
+[00:10:30] Cuando combinamos todo se vuelve una chulería.
+[00:10:33] yo sé que hasta ahora es muchos datos pero por eso tienen tiempo para irla
+[00:10:39] practicando parámetro el número 5 si la zona de distribución
+[00:10:46] está arriba mucho mejor en este caso la zona de distribución está hasta acá
+[00:10:53] arriba no es lo mismo una entrada cerca de la zona de distribución que a
+[00:10:59] kilómetros de la zona de distribución de lo mismo ya sabes que por aquí va a
+[00:11:05] y luego tranquilito lo van practicando entretenerse igual
+[00:11:22] 55 y 60 ambas entradas son de más entradas tiene una probabilidad de 50 55 pero si se
+[00:11:36] busca el rápido 2 a 1 y la clave recuerda siempre la clave de ninguna de las entradas
+[00:11:42] que yo he hecho, es el porcentaje
+[00:11:44] de efectividad, esa es la clave
+[00:11:46] la clave es
+[00:11:48] el ratio de los autos
+[00:11:49] esa es la clave
+[00:11:51] y mínimo, porque apenas estamos
+[00:11:53] porque estoy diciendo que mínimo tus entradas tienen que salir
+[00:11:56] mínimo con dos autos
+[00:11:58] nosotros luego vamos a enseñar otra manera de dejar correr el trade
+[00:12:00] por ejemplo, si se entró
+[00:12:02] ahí, donde yo hubiera
+[00:12:04] sacado ese trade, aquí
+[00:12:05] por aquí, hubiera yo
+[00:12:10] sacado ese trade, o sea, ya
+[00:12:16] ahí no me estás dando el 2 a 1
+[00:12:17] y eso, y es una entrada a los 5 parámetros
+[00:12:20] esa es una entrada a los 5 parámetros
+[00:12:22] saco una posición
+[00:12:25] con el 2 a 1
+[00:12:27] listo
+[00:12:28] y tengo mi 2 a 1
+[00:12:31] y otra parte de la posición la saco aquí
+[00:12:36] ¿cuánto me va a dar eso?
+[00:12:37] arreglar 200
+[00:12:38] para hacer
+[00:12:40] 1300
+[00:12:42] bueno, ya yo tengo 5 a 1
+[00:12:44] las próximas 5 operaciones me pueden salir negativas
+[00:12:48] y no hay problema
+[00:12:50] entonces pensar
+[00:12:53] o aguantar o entrar a la zona
+[00:12:54] sencillo, yo
+[00:12:56] una parte de la posición, yo siempre voy
+[00:12:58] trabajando eso, una parte de la posición
+[00:13:00] otra parte para dejar correr, yo siempre estoy dejando correr
+[00:13:03] es más que por lo general
+[00:13:04] yo prefiero que se me regresen los tres
+[00:13:06] yo siempre estoy intentando dejar correr, siempre, siempre
+[00:13:09] siempre, siempre, no de que una vez sí
+[00:13:10] una vez no, yo no digo que tienen que ser como yo
+[00:13:13] si te queréis por dos a uno, perfecto
+[00:13:15] vaya por sus dos a uno, yo trato
+[00:13:16] siempre, siempre, siempre
+[00:13:18] de dejar correr las entradas
+[00:13:20] de cada 10 entradas
+[00:13:22] 9 yo la dejo correr, aunque se me regresen
+[00:13:25] 9 yo le hago
+[00:13:27] 3 en el stop loss, de cada 10
+[00:13:29] o sea, ya eso está dentro de mí
+[00:13:31] dejar correr las operaciones, sí o sí
+[00:13:33] muchas me regresan, sí, pero cuando
+[00:13:35] corren, la mayoría me corren
+[00:13:36] si de 10 operaciones
+[00:13:39] si de 10
+[00:13:41] operaciones, solamente
+[00:13:45] 3 me corren
+[00:13:46] está bien
+[00:13:47] solamente 4 me cobran
+[00:13:49] yo estoy bien, yo no tengo problema
+[00:13:51] con que 6 operaciones me saquen
+[00:13:53] como hace el Tren Estorblos
+[00:13:55] mañana ya hablaremos de esa última parte
+[00:13:57] pero hoy tenemos la entrada
+[00:13:59] ya hasta aquí llegamos con la parte de entrada
+[00:14:01] tenemos
+[00:14:02] la entrada del segundo golpe
+[00:14:06] la segunda tendencia
+[00:14:07] y la entrada de los 5 parámetros
+[00:14:10] todo se puede combinar
+[00:14:12] todo se puede
+[00:14:16] combinar con otras operaciones entre 12 y 1 se mantiene plan feliz o fue en lo que yo le mandé
+[00:14:22] en el trading plan es un ejemplo nada de eso lo tiene que poner en su trading plan
+[00:14:29] ya mañana yo tocaría ese punto pero es todo eso sólo con no entrar solamente
+[00:14:34] en la entrada
+[00:14:38] marcaste ahora el gráfico sería entrada contra tendencia y el segundo cinco parámetros aquí
+[00:14:44] sería el contra tendencia y aquí sería cinco parámetros aunque también eso es una entrada
+[00:14:50] sin comparar esa de aquí es las dos pero mira lo chulo mira lo chulo de estos chicos miren
+[00:14:58] los miren donde que esto se hace brutal esto también aquí en una entrada segundo golpe esto
+[00:15:06] lo hay arriba entra el segundo gol que hay
+[00:15:12] y donde te envuelvo bueno con cuatro micro en esta área que tienen cuatro
+[00:15:31] metros le pusimos esto vaya al segundo gol
+[00:15:35] y eso es que para que lo vean
+[00:15:41] una batería por ahí entonces aquí agregaríamos una posición otra posición
+[00:15:58] otra posición, si no es que agregamos alguna carta
+[00:16:02] también acá, de la posición
+[00:16:03] ya por aquí, salida por el momento
+[00:16:06] mañana vamos a estar hablando
+[00:16:08] de esa salida por el momento
+[00:16:10] ok, muerde de pilas
+[00:16:16] jajaja
+[00:16:18] tengo que buscar por ahí
+[00:16:19] algunas pilas que me queden por ahí
+[00:16:22] eh
+[00:16:24] por favor, repita los parámetros
+[00:16:26] 4, 5 de entrada, los 5 parámetros
+[00:16:28] escríbeme, Radelis, escríbeme
+[00:16:30] al whatsapp para volverte la edad
+[00:16:32] Porque ya llevamos unos minutos pasados
+[00:16:35] Y hay gente que se tiene que ir
+[00:16:37] Nada chicos
+[00:16:40] Entonces mañana
+[00:16:41] Continuamos con
+[00:16:43] Cómo sacamos las operaciones
+[00:16:45] Y la parte de psicología
+[00:16:47] ¿Ok?
+[00:16:48] Y si hasta las 10
+[00:16:48] Si no, lo que pasa es que hay gente
+[00:16:50] Que no puede hasta las 10
+[00:16:52] Si por mí fuera yo lo haría hasta las 10
+[00:16:53] Pero ya veo que hay gente que no puede
+[00:16:55] Hasta las 10
+[00:16:57] Pero yo, traten de
+[00:16:58] Cualquier cosa que tengan
+[00:16:59] Después de la clase
+[00:17:00] Moverla de la agenda
+[00:17:01] porque por lo general me gusta poder durar más tiempo
+[00:17:04] pero también tengo que respetar
+[00:17:06] el tiempo de las dos horas
+[00:17:08] mañana, tratando de no agendar
+[00:17:10] nada
+[00:17:11] si tenemos que durar hasta las nueve, duramos hasta las nueve
+[00:17:14] porque yo sé que es mucha información
+[00:17:16] ¿no? entonces tenemos
+[00:17:18] dos entradas, tres entradas
+[00:17:20] contratendencia
+[00:17:21] segundo golpe
+[00:17:25] que ya tiene unos parámetros, contratendencia
+[00:17:27] tiene unos parámetros
+[00:17:28] por ejemplo, tres gráficos vendría bien
+[00:17:34] un diario
+[00:17:37] un 120 y un segundo golpe
+[00:17:40] o sea, perdón
+[00:17:42] mira como voy bien, un diario
+[00:17:44] me está diciendo
+[00:17:46] José, acabamos de dar un segundo golpe a una zona diaria
+[00:17:49] y tenemos una zona de sobrecompra
+[00:17:51] importante, bueno
+[00:17:52] y estamos aquí
+[00:17:54] bueno pues
+[00:17:56] si este mercado
+[00:17:58] comienza a subir, pudiéramos
+[00:18:00] esperar una entrada con los 5
+[00:18:02] parámetros por aquí
+[00:18:04] me está apoyando esta zona diaria
+[00:18:07] me está apoyando la zona de 120
+[00:18:09] todo se puede combinar
+[00:18:13] no usaría demasiado contrato porque a nivel diario
+[00:18:17] están mandando los vendedores
+[00:18:19] pero el mercado está dando un retroceso hacia arriba
+[00:18:22] sería muy interesante ver mañana esa vela que va a hacer
+[00:18:27] si va a ser verde o roja
+[00:18:28] si es verde, pues el mercado pudiera buscar este nivel
+[00:18:32] lo que es rápido cae, rápido sube
+[00:18:35] ok, entonces esperar alguna entrada
+[00:18:38] con los 5 parámetros por aquí
+[00:18:40] Joseph, ya no puedo entrar en segundo golpe
+[00:18:42] porque fue aquí abajo
+[00:18:43] bueno, para eso la entrada de los 5 parámetros
+[00:18:46] no puedes
+[00:18:48] sumarte acá porque ya te dejó
+[00:18:51] te unes
+[00:18:52] con los 5 parámetros, igual aquí
+[00:18:54] Joseph, no pude agarrarla ahí arriba
+[00:18:56] cuando llegué al gráfico
+[00:18:57] ya estaba cayendo, bueno, por aquí hay oportunidades
+[00:19:01] de los 5 parámetros
+[00:19:03] cuando combinas
+[00:19:04] las tres cosas que se va haciendo brutal
+[00:19:06] pero imagínate, se pudo haber entrado ahí
+[00:19:08] se pudo entrar el segundo golpe
+[00:19:10] y haber aprovechado toda la caída
+[00:19:12] promediando
+[00:19:13] con cinco parámetros
+[00:19:15] y haber sacado
+[00:19:18] todo ahí
+[00:19:19] brutal, eso hubiera sido brutal
+[00:19:22] de zona a zona
+[00:19:24] es una salida
+[00:19:26] por contexto, que mañana estaremos
+[00:19:28] hablando de eso, hay varias formas
+[00:19:30] de salirse de eso
+[00:19:31] ¿cómo se
+[00:19:40] ¿cómo se que una redistribución no es una acumulación?
+[00:19:44] esperando que rompa Andrea
+[00:19:45] esperando que rompa
+[00:19:47] si el mercado está así
+[00:19:49] hay que esperar que rompa
+[00:19:51] si rompe hacia arriba, bueno pues
+[00:19:53] si el mercado viene de abajo y hace esto
+[00:19:55] si rompe hacia arriba, bueno pues esto fue una reacumulación
+[00:19:58] por favor, ¿cómo se marca la línea
+[00:20:07] de tendencia?
+[00:20:10] esa pregunta es de la primera
+[00:20:13] clase. Tienes que tener en cuenta los últimos dos giros. Tenemos giro uno, giro dos en el
+[00:20:20] diario. Entonces, giro uno, giro dos. Los últimos dos giros. Miren, me encantaría
+[00:20:31] ver al mercado romper esa línea hacia arriba. Me encantaría. Porque el mercado pudiera
+[00:20:37] estará haciendo esto.
+[00:20:38] Cae.
+[00:20:40] Cae.
+[00:20:42] Hacia arriba.
+[00:20:43] Rompe la línea de tendencia.
+[00:20:45] Pull back.
+[00:20:47] Y hacia arriba otra vez.
+[00:20:49] Si hace eso, los toros llegaron aquí.
+[00:20:53] Si mañana
+[00:20:54] Isabela cierra por aquí arriba,
+[00:20:58] los toros llegaron a este mercado.
+[00:21:00] Me encantaría ver eso.
+[00:21:02] Si es que se da.
+[00:21:05] Bueno.
+[00:21:07] porque otras preguntas la mandan al whatsapp y ya durante los meses durante el mes de seguimiento
+[00:21:17] que se puede entender si lo quieren hacer ya la vamos responde o sea no todo lo tenemos que
+[00:21:21] responder ahora ahora tenemos chance de explicar ya cualquier otra las preguntas la van haciendo
+[00:21:28] directamente al whatsapp al whatsapp mío que al mío ahí no al de dior y si no es directamente
+[00:21:34] número colegio. Éxito a todos y mañana
+[00:21:37] nos vemos a la misma hora. Traten de
+[00:21:39] tener libre el tiempo para que nos podamos
+[00:21:40] extender. Bye bye.
+[00:21:43] Gracias a todos.
+
+[FIN]

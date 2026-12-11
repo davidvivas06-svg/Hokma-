@@ -1,0 +1,7 @@
+clase 32 lista en 116s
+clase 34 lista en 164s
+clase 35 lista en 167s
+clase 36 lista en 195s
+clase 37 lista en 252s
+clase 38 lista en 195s
+TODAS LISTAS
