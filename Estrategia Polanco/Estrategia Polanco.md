@@ -224,7 +224,7 @@ Mientras DAVID no resuelva los choques, los agentes dan el reporte con las regla
 
 ## 13. Yose 2.0 (segundo curso de Yose, 4 módulos, unas 13 horas)
 
-Fuente: `Curso Yose 2/modulo-N.txt` (transcripción automática con horas). La carpeta `E:\COPIA ALIENWARE\Curso Yose 2.0` trae 13 archivos pero son solo 4 videos distintos; el resto son copias idénticas (mismo tamaño, duración y contenido al inicio y al final). Estado: módulos 1, 2 y 3 extraídos; módulo 4 en transcripción. Es un método distinto del curso 1: no usa velas de tiempo ni EMA, usa gráfico de volumen, VWAP y área de valor. Audio con errores ("BWAP" es VWAP, "valeria" es área de valor, "POSI" es POC). Los gráficos no se ven: los ejemplos en dólares no son evidencia de rendimiento. Se presenta en las dos capas que pide DAVID.
+Fuente: `Curso Yose 2/modulo-N.txt` (transcripción automática con horas). La carpeta `E:\COPIA ALIENWARE\Curso Yose 2.0` trae 13 archivos pero son solo 4 videos distintos; el resto son copias idénticas (mismo tamaño, duración y contenido al inicio y al final). Estado: los 4 módulos transcritos y extraídos. Es un método distinto del curso 1: no usa velas de tiempo ni EMA, usa gráfico de volumen, VWAP y área de valor. Audio con errores ("BWAP" es VWAP, "valeria" es área de valor, "POSI" es POC). Los gráficos no se ven: los ejemplos en dólares no son evidencia de rendimiento. Se presenta en las dos capas que pide DAVID.
 
 **CAPA B: visión del mercado (quién manda y hacia dónde va el dinero)**
 - Tesis: el institucional mueve el mercado y el trabajo es alinearse. Si no hay idea clara de lo que hace, no se entra. Contexto primero, entrada después. [M1]
@@ -283,6 +283,34 @@ Capa A:
 - La entrada es "lo de menos" con contexto claro: una vela que elimina la otra, el segundo golpe o romper una resistencia. Segundo golpe a una zona semanal de sobrecompra o sobreventa: 70 %; tercero: 50 %. Promete 10, 15 o 20 formas de entrar en clases siguientes. [M3 02:57 a 03:00]
 - Horizonte de los objetivos: 100 a 1000 puntos y trades de varios días. Tamaño por combinación semanal y diario (1 contrato contra 3) es decisión de DAVID. [M3 02:05, 02:17]
 
+**Módulo 4 (último, 3 h): segundo golpe en 120 con el indicador NCAT, gestión y psicología**
+
+Respuesta a lo que Yose prometió: las "10, 15 o 20 formas de entrar" no las da. Dice tener unas 8 o 10 entradas tras 7 años: la A (mucha confianza) es el segundo golpe y comprar en imbalance alcista o vender en imbalance bajista; la B y la C no las nombra. No hay un trading plan formal, solo un checklist de 5 pasos.
+
+Capa B:
+- Orden de lectura (checklist): (1) quién manda en semanal y diario (línea de tendencia y zonas de sobrecompra y sobreventa); (2) dónde estamos, cuántos días lleva subiendo o bajando; (3) VWAP: balance o imbalance; (4) hipótesis y esperar que el precio la confirme, si no se da no entra; (5) riesgo 1 a 5 %. [M4 01:42]
+- El diario es "el máster de los mercados" y el semanal da la dirección. No analizar el futuro en 2m, 5m o 4h (ruido). Pide seis meses mirando solo el diario para que la lectura sea intuitiva. [M4 00:06, 02:41]
+- Filtro de la vela semanal: una zona de 120 dentro de una vela semanal roja falla más, salvo el viernes; cuidado con comprar en semana bajista. [M4 00:13, 00:19]
+- Cuando mandan los toros, las zonas rojas se ignoran y tienden a reventarse; 5 stops seguidos significa que se va contra quien manda. Comprimir el gráfico dice quién controla (más zonas verdes que rojas). [M4 01:19 a 01:22]
+- Cómo opera el institucional: trabaja una zona, sale el precio y le queda posición; al volver, compra el mismo banco u otro. Eso es el segundo golpe. Toda caída o subida grande empieza y termina en una zona de 120. Zona sin romper dura para siempre; rota, deja de existir. [M4 00:26, 00:44]
+- Zona nueva del mismo día suele ser el máximo o mínimo del día. La zona creada ayer y retesteada hoy, tras 3 o 4 días en contra, es la "entrada bestial". [M4 00:43, 00:47]
+- Caja del mercado: extensiones 38, 61 y 100 del rango del día anterior; solo 1 de cada 20 días el precio pasa la 100 y se queda fuera. Sirve de objetivo, no de entrada; también prior high y prior low (muy manipulados). [M4 01:22 a 01:31]
+- Nasdaq rompe la zona por pocos ticks y gira (manipulación): puede reentrar de alta probabilidad si lo sacan. Estacionalidad sin estadística no vale. [M4 01:04, 01:06]
+- Dice que el año que viene será alcista; sin base y con audio roto. No se usa.
+- No hay COT, macro ni Fed en este módulo.
+
+Capa A:
+- NCAT solo en diario y 120 (y 240); no funciona sobre el gráfico de volumen (se usa uno u otro). Si NinjaTrader se congela, bajar los días cargados a unos 10 o poner Calculate en "On bar close". [M4 00:10, 00:46]
+- Segundo golpe: (1) quién manda en diario y semanal, (2) localización por días (1-2-3-cambio) y vela semanal a favor, (3) el precio vuelve por segunda vez a una zona de 120 (cambia de color). Orden limit dentro de la zona, sin confirmación, sin esperar el cierre: esperar el cierre es un "parámetro 5" que cambia la ventaja estadística y no se agrega. Stop debajo de toda la zona (más amplio que el de la mayoría; ejemplos de 2.300 a 2.600 dólares en mini). Objetivo mínimo 2 a 1; ejemplos de 4 a 1, 10 a 1 y más dejando correr. Probabilidad: 70 % el segundo golpe, 50 % el tercero (menos contratos), el cuarto sin estadística. Aparecen 1 a 3 oportunidades por semana; días sin entrada "está bien". [M4 00:15 a 01:01, 01:55]
+- Entrada con VWAP (scalping 2 a 1, stop pequeño) para los días sin segundo golpe: imbalance alcista o bajista, o el VAL en balance. [M4 00:21, 01:38]
+- Salida: 50 y 50 (la mitad con trailing, la otra a 2 a 1 o 3 a 1). Trailing: el área que el precio respeta, el VWAP, vela a vela (el que más recomienda) o pivotes. [M4 01:39 a 01:42, 02:32]
+- Promediar solo después de dominar el 2 a 1 (la mayoría de los últimos 50 trades con 2 a 1): más contratos abajo y menos al sumar. Es decisión de tamaño de DAVID, no se propone. [M4 01:48 a 01:52]
+- Estadística: con 2 a 1 basta 40 % de aciertos; con 3 a 1, 50 %; con 5 a 1, 20 %. [M4 01:58 a 02:06]
+- Límite diario: 2 negativos y se va; 2 o 3 positivos y se va; si el primero fue muy bueno, se va; si el primero fue negativo y el segundo positivo, puede intentar un tercero y se va pase lo que pase. Con 2 o 3 años de disciplina, hasta 5 a 7. [M4 02:29]
+- Camino: demo con las entradas, luego prueba de fondeo (para probar emociones, con presupuesto, por ejemplo 500 dólares para 5 pruebas), luego real. 1 a 5 % de riesgo, a veces "hasta 1,5 %". Reto de la cuenta de 5 mil: 1 trade por día, stop 250, objetivo 500. [M4 02:07 a 02:11, 01:45]
+- Psicología: tres pilares (ventaja estadística, control del riesgo, mentalidad probabilística); sobreoperar es el error principal; si un micro te hace sentir algo, estás sobreapalancado. [M4 02:11 a 02:22]
+- Zona de 120: no usa zonas de 5, 10 o 15 minutos. Recomienda Russell y S&P para novatos (respetan mejor los niveles). Swing con CFD (no disponible en EE. UU.). [M4 01:12 a 01:16, 00:33]
+
 **Choques de Yose 2.0 con lo anterior (sin resolver, DAVID decide)**
 1. Herramienta: VWAP, área de valor y barras de volumen contra la EMA 9 de Polanco, la EMA 20 y la línea de tendencia del curso 1 y los niveles de Erixon. Nada de esto se calcula hoy con velas de tiempo.
 2. Quién manda: el curso 1 lo lee en diario y semanal con la línea de tendencia; el curso 2, hasta ahora, lo lee por balance o imbalance y aceptación en el día.
@@ -293,7 +321,9 @@ Capa A:
 
 **Igual al curso 1 de Yose:** primero el contexto; el giro no es la entrada; entra sin esperar el cierre; 2 a 1; break even desde 2 a 1; trailing por pivotes; 1 a 5 % de riesgo; máximo 2 a 3 operaciones; una sola ventaja a la vez; Russell y S&P respetan mejor las zonas que el Nasdaq.
 
-Pendiente: módulos 3 y 4, y las entradas y objetivos completos de las barras de volumen si Yose los da ahí.
+Resumen del curso 2: es un solo método con dos usos. Para días con zona de 120, el segundo golpe con NCAT (el mismo del curso 1, con el filtro de la vela semanal añadido). Para los demás días, entradas con VWAP, área de valor y barras de volumen según sea balance o imbalance. La capa B más fuerte está en el módulo 3 (línea semanal, descuento contra caída real, Fed, comprar y sostener). No hay COT, opciones ni fechas de ciclo. Las entradas nunca llegan a 10, 15 o 20. Ejemplos en dólares y sin precios: no hay evidencia de rendimiento.
+
+Se pide a DAVID decidir (nuevo del módulo 4): el filtro de la vela semanal (una zona de 120 dentro de semana roja falla más) y el límite diario de trades. Ambos se pueden medir con datos.
 
 ## 14. Erixon, Mentoría Leader 2.0 (3 días, unas 7 horas, más clase de opciones)
 
@@ -364,6 +394,7 @@ La recomendación sale de qué se puede probar con datos, no de quién tiene raz
 | 11 | Contratendencia | Solo a favor del sesgo | Retrocesos contra la mensual con trailing y objetivo corto | Pequeña en curso 1; endurecido en imbalance | Solo a favor mientras no haya backtest. La contratendencia pide regla escrita aparte. |
 | 12 | Filtro de recorrido | No tiene | 300 puntos del día y pasa a scalping | No tiene | Agregarlo como filtro probable, pero hay que fijar el punto de partida (cierre de Londres o apertura de NY). Medible con datos. |
 | 13 | Horarios | Base antes de 6:30 am PT; sin límite fijo | Intradía y swing por precio; scalping desde 9:35 ET | Hipótesis al cierre de NY; revisión a las 8 am NY | Mantener la base de 6:30 am PT y agregar el límite de scalping después de que se confirme la hora final. |
+| 15 | Filtro de la vela semanal (nuevo, Yose 2.0 módulos 3 y 4) | No tiene | Mensual manda, semanal localiza | Zona de 120 dentro de semana roja falla más, salvo viernes; cuidado con comprar martes a jueves de semana bajista | Probar en backtest como filtro opcional: ya hay datos de velas semanales. No se aplica hasta probarlo. |
 | 14 | Sumar a la posición | Decide DAVID | Solo a favor; la regla del stop es de CFD | Tamaño según semanal y diario | Fuera de lo que se propone. Decide DAVID. |
 
 ## 16. Estado
@@ -371,5 +402,5 @@ La recomendación sale de qué se puede probar con datos, no de quién tiene raz
 - Agente: `Grupo NY` (`.claude/agents/grupo-ny.md`) trabaja con las reglas de los tres mentores etiquetadas por mentor. No usa todavía la sección 14.
 - Rutina: id 8, 6:00 am PT, creada y apagada. DAVID la enciende.
 - Estrategia en pandas (Creator): escrita y probada con la prueba técnica, no creada todavía. Faltan: objetivo, contratos y nombre. Su stop actual (6 velas de 5m, 1 punto de margen) no coincide con el de este texto (3 puntos).
-- Mentores incorporados: Polanco (1 a 9), Erixon live (10 y 11), Yose curso 1 (12), Yose 2.0 módulos 1 y 2 (13) y Erixon Mentoría Leader 2.0 (14). Falta Yose 2.0 módulos 3 y 4, en transcripción. Los choques siguen sin resolver (sección 15).
+- Mentores incorporados: Polanco (1 a 9), Erixon live (10 y 11), Yose curso 1 (12), Yose 2.0 módulos 1 y 2 (13) y Erixon Mentoría Leader 2.0 (14). Yose 2.0 módulos 1 a 4 completos (sección 13, ya incluida). Los choques siguen sin resolver (sección 15).
 - Nada de esto está aprobado ni probado en rendimiento.
