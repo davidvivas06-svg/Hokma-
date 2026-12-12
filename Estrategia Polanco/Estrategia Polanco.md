@@ -399,7 +399,7 @@ La recomendación sale de qué se puede probar con datos, no de quién tiene raz
 
 ## 16. Estado
 
-- Agente: `Grupo NY` (`.claude/agents/grupo-ny.md`) trabaja con las reglas de los tres mentores etiquetadas por mentor. No usa todavía la sección 14.
+- Agente: `Grupo NY` (`.claude/agents/grupo-ny.md`) lee este documento completo (secciones 1 a 15) y entrega las reglas de los tres mentores etiquetadas por mentor, con la capa B (visión del mercado) separada de la capa A (técnico y entradas). Conectado el 2026-12-11; aún no se ha corrido con las reglas nuevas.
 - Rutina: id 8, 6:00 am PT, creada y apagada. DAVID la enciende.
 - Estrategia en pandas (Creator): escrita y probada con la prueba técnica, no creada todavía. Faltan: objetivo, contratos y nombre. Su stop actual (6 velas de 5m, 1 punto de margen) no coincide con el de este texto (3 puntos).
 - Mentores incorporados: Polanco (1 a 9), Erixon live (10 y 11), Yose curso 1 (12), Yose 2.0 módulos 1 y 2 (13) y Erixon Mentoría Leader 2.0 (14). Yose 2.0 módulos 1 a 4 completos (sección 13, ya incluida). Los choques siguen sin resolver (sección 15).

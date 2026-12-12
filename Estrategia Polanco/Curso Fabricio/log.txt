@@ -1,0 +1,4 @@
+backtesting listo en 435s
+dia-1 listo en 1101s
+dia-2 listo en 670s
+dia-3 listo en 880s
