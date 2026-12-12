@@ -1,0 +1,3250 @@
+# GREGORY clase-1
+# archivo: DOW JONES GREGORI 1.mp4
+# idioma detectado: es
+# duracion: 02:41:55
+
+[00:00:01] previamente de entrar a un mercado, lo que yo analizo previamente de entrar a un mercado,
+[00:00:07] y para esto, pues, cada final del curso van a poder preguntar cualquier cosa que no les haya quedado claro,
+[00:00:15] y ustedes van a poder ahí interactuar conmigo, y para poder así, cada curso, digo, cada nivel,
+[00:00:23] podamos ir avanzando bien y que les pueda ayudar, pues, en sus respectivas preguntas, ¿ok?
+[00:00:31] Sí me escucha muy bien, ¿verdad? Para que ya podamos iniciar.
+[00:00:37] ¿Sí? Ya, ok.
+[00:00:43] Perfecto. Bueno, vamos a grabar aquí, vamos a grabar.
+[00:00:55] Ya. Ok.
+[00:00:58] Bueno, ante todo, lo que tenemos que entender en los mercados,
+[00:01:03] En este caso, en la parte del Dow Jones, para todos ustedes que también están aquí presentes, hay que entender que al ser un mercado de negociaciones, siempre vamos a estar abiertos a cualquier movimiento que pueda suceder en los mercados.
+[00:01:19] En este caso, los mercados se pueden mover por varios motivos, por la oferta y la demanda, por las noticias, por cualquier situación que pueda suceder, puede hacer que acelere la volatilidad, como también puede hacer que disminuya la volatilidad.
+[00:01:37] ¿Ok? En esto lo que vamos a aprender es un poco entender también el temple del inversor, ¿no? No solamente entender cómo los mercados se pueden mover todos los días, sino también entender, ¿ya? Por qué el mercado muchas veces no se mueve y por qué muchas veces el mercado acelera los movimientos.
+[00:02:01] ¿Ok? Los mercados para mí, principalmente para poder entender, lo veo desde una forma, digamos, empresarial, para poder yo entender que detrás de un Dow Jones teniendo 30 empresas, ¿qué sería la oportunidad para, en este caso, de los inversores?
+[00:02:21] La idea es entender en qué momento las noticias pueden afectar de una forma
+[00:02:29] Y en qué momento las noticias pueden afectar diferente a estos activos
+[00:02:36] La tarea principal de un trader tiene que ser primero detectar la tendencia
+[00:02:42] Eso es clave
+[00:02:44] Así tú operes en minutos, así tú operes en horas, en días, en meses
+[00:02:53] Lo primero que tenemos que entender es la tendencia
+[00:02:56] Eso es clave
+[00:02:57] Y cómo uno entiende la tendencia
+[00:03:00] No solamente de una forma estructural
+[00:03:03] Sino hay que entender desde una forma, como mismo dices, un hombre tendencial
+[00:03:08] Sabemos que la tendencia, podemos verlo como una moda, por ejemplo
+[00:03:13] ¿No? Han visto en Spotify, te dicen, las 100 más con tendencia, ¿no? Lo que más se escucha, ¿no? Son las tendencias que en ese momento están funcionando.
+[00:03:26] Entonces, los mercados van a tener momentos de mucha demanda, como también va a tener momentos de que no es, no es, no tiene apetito a que la gente quiera invertir en ello.
+[00:03:37] ¿no? entonces por eso
+[00:03:40] hay que entender que va a haber momentos
+[00:03:42] en las cuales los mercados
+[00:03:44] se van a volver mucho
+[00:03:46] más volátil y va a haber momentos
+[00:03:48] en las cuales el mercado
+[00:03:49] deja de moverse
+[00:03:51] o se negocia menos
+[00:03:53] ¿no? por eso para los que
+[00:03:56] vinieron por ejemplo a la conferencia o para los que
+[00:03:58] han visto conmigo, han visto varios
+[00:04:00] Zoom así gratuitos
+[00:04:01] se han podido percatar que muchas veces
+[00:04:04] los mercados son estacionales
+[00:04:06] ¿no?
+[00:04:07] ¿Qué quiere decir estacionales? Que muchas veces hay meses donde hay mucho más demanda y hay meses donde no hay mucho movimiento en el mercado.
+[00:04:17] Para no ir más allá nomás, vámonos al mes de diciembre, que es un mes bastante movido.
+[00:04:24] Es un mes, por ejemplo, ustedes buscan en internet, por ejemplo, el rally navideño.
+[00:04:29] ¿Por qué se llama el rally navideño? Porque sabemos que en Navidad el que no tiene plata se presta, pero está ahí para comprar algo.
+[00:04:37] menos, ¿no? Entonces, en Navidad
+[00:04:39] el PBI, que es el Producto Bruto
+[00:04:41] Interno, que es lo que vamos a ver también,
+[00:04:43] se mueve mucho más.
+[00:04:46] Entonces,
+[00:04:47] entendiendo desde que
+[00:04:49] los mercados es como un negocio,
+[00:04:52] hay que verlo así.
+[00:04:53] Por eso siempre yo les voy
+[00:04:55] a decir, ¿no?
+[00:04:57] No inviertas de una forma de
+[00:04:59] apostador, ¿no? ¿Por qué?
+[00:05:01] De una forma de apostador.
+[00:05:03] Apostar es tener más
+[00:05:05] de 10 trades en un día.
+[00:05:06] imagínate abrir 10 negocios en un día
+[00:05:12] no vas a poder
+[00:05:13] no vas a poder dar seguimiento a los 10 en un día
+[00:05:17] Gregory, pero yo sí puedo
+[00:05:21] no, o sea, es buscar la calidad
+[00:05:24] por cada inversión que tú abres
+[00:05:25] entonces cuando vayamos a entender
+[00:05:30] un poco qué es lo que yo veo en el mercado
+[00:05:33] te vas a dar cuenta que muchas veces
+[00:05:35] no es necesario tener 10 trades, 5 trades, 4 trades abiertos en un día.
+[00:05:42] Te basta un trade para mejorar todos los días.
+[00:05:47] ¿Entienden?
+[00:05:48] Imagínate que un día tú tengas 10 inversiones
+[00:05:51] o 20 personas que te propongan para invertir,
+[00:05:54] tú tengas la liquidez,
+[00:05:56] yo estoy seguro que no vas a querer invertir en los 20.
+[00:06:00] Y si inviertes en 10,
+[00:06:02] estoy seguro que
+[00:06:04] a los 10 no les vas a dar
+[00:06:06] el mismo tiempo
+[00:06:07] pero si inviertes en 2
+[00:06:10] o en 3
+[00:06:11] tienes más tiempo para dedicarles
+[00:06:14] a cada uno
+[00:06:15] pero si encuentras el negocio
+[00:06:18] de esos 20 que más te atraiga
+[00:06:20] con los números
+[00:06:22] le vas a dedicar tiempo, calidad
+[00:06:24] y vas a aprender hasta de los errores
+[00:06:27] eso es la idea
+[00:06:30] la idea es que en el tiempo
+[00:06:32] ustedes entiendan que la pérdida
+[00:06:34] va a hacer que ustedes mejoren
+[00:06:36] ese es
+[00:06:38] el punto inicial
+[00:06:40] de todo esto
+[00:06:41] entonces si ustedes están en este
+[00:06:44] curso, lo que yo les quiero decir que
+[00:06:45] van a aprender a tener calidad
+[00:06:48] que cantidad
+[00:06:49] entonces vamos a poner un ejemplo
+[00:06:54] hay traders que son
+[00:06:56] bastante, lo llaman los
+[00:06:57] osos, que son los traders
+[00:06:59] más bajistas, que les gusta
+[00:07:02] más short
+[00:07:03] o en cortos, como lo llamamos, y hay traders que son más alcistas, son más toros, ¿no?
+[00:07:12] Entonces, hay diferentes, ¿no? Diferentes tipos de traders.
+[00:07:16] Hay traders que esperan años para coger una posición en corto, ¿no?
+[00:07:22] Hay traders que aprovechan las caídas de los mercados para recién entrar en compras.
+[00:07:28] por eso hay que ser selectivo
+[00:07:32] vayan a verse por ejemplo
+[00:07:36] The Big Short
+[00:07:38] una película bastante interesante
+[00:07:40] está en Netflix
+[00:07:41] esperó varios
+[00:07:44] tiempos para meter un corto en el
+[00:07:46] 2006, aguantó hasta el 2008
+[00:07:48] dos años en posiciones negativas
+[00:07:50] para después hacer casi un
+[00:07:52] 480%
+[00:07:53] pero bastó una posición
+[00:07:56] entonces
+[00:07:59] la idea es que
+[00:08:01] cada cosa que ustedes tengan en el mercado
+[00:08:04] tenga
+[00:08:05] mayor claridad
+[00:08:08] para que tú entres hacia esa dirección
+[00:08:10] ¿qué te puede dar
+[00:08:12] esa claridad?
+[00:08:14] la tendencia
+[00:08:15] ¿cómo uno va a entender la tendencia?
+[00:08:19] de muchas maneras
+[00:08:21] estructural
+[00:08:22] macroeconómica
+[00:08:25] y sentimental
+[00:08:28] ¿cómo Gregory?
+[00:08:31] si estamos en sentimental de una parte
+[00:08:34] de un sentimiento al consumidor
+[00:08:36] o un fear and greed
+[00:08:37] más tirando para greed
+[00:08:39] que quiere decir más un optimismo
+[00:08:41] en el mercado, estás seguro
+[00:08:43] que el mercado está con ganas de
+[00:08:45] invertir su dinero
+[00:08:47] entonces hay
+[00:08:49] liquidez y cuando hay
+[00:08:51] liquidez hay más movimiento
+[00:08:53] dos
+[00:08:55] si tienes una buena economía
+[00:08:57] si tienes datos
+[00:08:59] que favorecen a un crecimiento
+[00:09:01] económico
+[00:09:02] Si tienes una inflación baja, por ejemplo, si tienes unos tipos de interés abajo, incentivos al crecimiento económico, tienes una tendencia más clara.
+[00:09:17] Hablando en los índices. Ahora, si queremos hablar de divisas, hablemos de su PBI.
+[00:09:26] ¿Cómo está Europa? ¿Está endeudado? ¿No está endeudado? ¿Cuál es su visión de Europa?
+[00:09:31] Recortes, aumentos
+[00:09:33] Inflación, trabajo
+[00:09:35] Eso te puede dar una mejor visión
+[00:09:38] ¿Cómo está haciendo el dólar?
+[00:09:42] Inicia una época inflacionaria
+[00:09:44] Ok, entonces va a iniciar
+[00:09:46] Una época de subida de tipos de interés
+[00:09:49] Entonces
+[00:09:51] Va a agarrar más fuerza el dólar
+[00:09:54] Por ende, un euro dólar
+[00:09:57] Lo vas a tener bajista
+[00:09:58] ¿Ven?
+[00:10:00] entonces ya vas entendiendo
+[00:10:03] el razonamiento
+[00:10:04] en las divisas también
+[00:10:06] ¿no?
+[00:10:08] lo mismo para las criptos
+[00:10:10] ¿no? es un poco más aparte
+[00:10:12] pero puede funcionar
+[00:10:13] en la parte tecnológica ¿no?
+[00:10:17] entonces
+[00:10:18] tiene varios mercados que puedes aprovechar
+[00:10:20] entendiendo un poco el razonamiento
+[00:10:22] detrás de la
+[00:10:24] parte macro, eso no quiere decir que
+[00:10:26] lo macro tenga siempre la razón
+[00:10:28] ¿no?
+[00:10:29] Si no es un apoyo más a que te puede brindar, pues una dirección, ¿no? Ahí te das cuenta que vas sumando varios ingredientes para tener una dirección mucho más clara, ¿ok?
+[00:10:44] Entonces, todo esto es lo que vamos a ver aquí, solamente yo sé que es bien pesado, para los que son nuevos, va a ser bien pesado, son más de 140 páginas que vamos a ver, ¿ya?
+[00:10:54] pero en lo pesado está lo bonito
+[00:10:57] porque lo fácil no te hace ganar
+[00:10:59] dinero, te lo aseguro en estos mercados
+[00:11:01] ok
+[00:11:02] entonces para lo que ya hemos
+[00:11:05] me han visto, vamos a hacer un pequeño repaso
+[00:11:07] para los que ya han estado en el Dow Jones
+[00:11:09] 1.0
+[00:11:11] también va a ser un repaso
+[00:11:13] pero al final van a ver lo que hemos agregado
+[00:11:15] lo que he podido entender este año
+[00:11:17] y lo que nos espera en los
+[00:11:19] siguientes meses
+[00:11:20] la idea es entender que
+[00:11:23] recuerden que yo llevo recién
+[00:11:25] 5 años en el mercado
+[00:11:27] financiero y ya se viene
+[00:11:29] mi sexto año
+[00:11:30] con el Dow Jones ya llevo casi 3 años
+[00:11:33] solamente operando Dow Jones
+[00:11:35] ningún otro par
+[00:11:36] pero 3 años
+[00:11:39] es poco a que puedo
+[00:11:41] aprender de aquí 7 años más
+[00:11:43] entonces recuerden que
+[00:11:44] los ciclos de mercado
+[00:11:46] para esto leanse el libro de Ray Dalio
+[00:11:49] que también siempre les digo
+[00:11:50] van a poder entender que
+[00:11:53] el mercado es cíclico
+[00:11:55] hay meses
+[00:11:58] o años donde te da
+[00:12:00] de comer y hay años
+[00:12:02] donde te quita la comida
+[00:12:03] ¿no? porque recuerden
+[00:12:06] no siempre es para arriba
+[00:12:07] y no siempre es
+[00:12:09] para abajo
+[00:12:10] ¿ok? entonces
+[00:12:13] vamos a iniciar, confirmenme si ven
+[00:12:16] bien ahí o apagamos
+[00:12:18] algo de esto ¿no?
+[00:12:21] Nelson
+[00:12:22] ¿se puede apagar esto?
+[00:12:23] Ya, para los chicos que están en el Zoom, ¿sí se ve?
+[00:12:28] Confíenme, chicos, si ven bien, por favor, el PDF
+[00:12:36] Para los que están ahí en... ¿sí? Ya, perfecto
+[00:12:42] Perfecto, entonces, la idea, ya primero vamos a iniciar
+[00:12:47] Vamos a iniciar con la parte del Dow Jones
+[00:12:49] Como siempre les voy a mencionar
+[00:12:52] Ya es como se llama
+[00:12:53] El PDF se les va a enviar en el grupo
+[00:12:55] Tranquilos, ya para que lo puedan tener
+[00:12:57] También ahí, no se preocupen
+[00:12:59] Pero al terminar la sesión
+[00:13:01] Se las va a enviar, ok
+[00:13:03] Por ejemplo, vamos a ver un poco
+[00:13:05] La historia, ¿no?
+[00:13:07] Lo que ya hemos visto, para los que han estado
+[00:13:09] En el 1.0, para los nuevos
+[00:13:11] Pues va a ser, tomen
+[00:13:13] Atención, tomen nota
+[00:13:14] Lo inicio, hay que entender
+[00:13:17] La historia, ¿por qué es importante
+[00:13:19] la historia en los mercados financieros o por qué es importante conocer la historia en cualquier
+[00:13:26] otro mercado? Porque la historia te va a enseñar, te va a enseñar a entender primero la visión de
+[00:13:34] cómo se inició, qué pasó, en qué fallaron, qué podría pasar entendiendo ello y qué cosas podrían
+[00:13:44] tener un ciclo muy parecido. Por eso es muy importante conocer la historia, ¿ok? La historia
+[00:13:51] va a enseñar bastante. Yo sé que es un poco aburrido, pero la historia de conocer quién estuvo
+[00:13:57] detrás de esto es entender un poco cuál fue su visión, ¿no? En este caso, Charles Gerry Dow,
+[00:14:05] ¿ya? Un economista que también fundó lo que es The Wall Street Journal, ¿ya? The Wall Street
+[00:14:12] Journal hasta la actualidad existe, ¿no?
+[00:14:16] Es un portal donde pueden ver las
+[00:14:18] noticias en directo de lo que está
+[00:14:19] sucediendo en Wall Street, ¿ya? Algo muy
+[00:14:23] interesante que hasta la actualidad
+[00:14:24] funciona. Y él es uno de los creadores,
+[00:14:27] ¿ya? Es uno de los creadores del Dow
+[00:14:31] Jones, como pueden ver su nombre Dow, ¿ya?
+[00:14:35] Inicialmente también, en la actualidad
+[00:14:37] también hay un Dow Jones de transporte,
+[00:14:40] Ya, para los que no sepan, es DJI o DJTA, lo pueden encontrar.
+[00:14:48] Había épocas, y un poco he hecho ese backtesting,
+[00:14:51] en la cual el Dow Jones de transporte, si se movía al alza,
+[00:14:58] le seguía el Dow Jones, la que vemos normalmente, ¿no?
+[00:15:04] Y entonces había épocas donde si el movimiento del transporte del Dow Jones
+[00:15:10] Se movía al alza, tú ya sabías que en apertura se iba a ir al alza con el Dow Jones normal, ¿no?
+[00:15:20] Pero no siempre funciona así.
+[00:15:23] Entonces descarté esa teoría, solamente era por momentos.
+[00:15:28] Pero eran en épocas de verano aquí en Perú.
+[00:15:33] O sea, eran entre enero, febrero y a veces hasta marzo.
+[00:15:37] pero por ejemplo este año no he visto
+[00:15:39] mucha
+[00:15:40] esa lógica, si van juntos
+[00:15:43] en dirección, pero en movimiento
+[00:15:46] en apertura había esta estrategia
+[00:15:47] que uno anticipaba al otro
+[00:15:49] pero si desean, ustedes pueden hacer
+[00:15:51] su backtesting también, se los dejo ahí
+[00:15:53] ustedes lo pueden encontrar
+[00:15:55] el Dow Jones normal es
+[00:15:57] DJI o Dow 30
+[00:15:59] lo pueden encontrar, y el de transportes
+[00:16:02] es DJTA
+[00:16:03] también está en TradingView
+[00:16:05] Ya, lo pueden comparar, pueden encontrar ahí a veces una lógica que les pueda ayudar en una semana, un mes, pero recuerden que no siempre es así.
+[00:16:13] Entonces, yo lo descarté porque no siempre se seguían así, ¿ok?
+[00:16:20] Ahora, el Dow Jones, en este caso, pues inició primero con pocas compañías, después se posicionó recién con 30 compañías, ¿ya?
+[00:16:31] Son compañías industriales, ¿ya? Por eso muchas veces me preguntan, Gregory, si el Dow Jones sube, Nasdaq sube, no necesariamente, son dos, son distintos, el otro es tecnología, siguen siendo empresas, pero es tecnología, a cambio el Dow Jones es más industrial, ¿ya? Está un poco más mezclado, ¿ya?
+[00:16:56] Entonces, pero sí, a largo plazo, sí tienen una tendencia parecida.
+[00:17:03] ¿A cuál más se parece, por ejemplo, el Dow Jones?
+[00:17:06] O digamos que los dos índices que siguen un poco la dirección es S&P 500.
+[00:17:14] S&P 500, al tener más empresas, tiene una dirección mucho más concreta
+[00:17:20] y muchas veces Nasdaq le sigue mucho más seguido al S&P 500,
+[00:17:26] Y después a veces le sigue el Dow Jones
+[00:17:29] Pero el movimiento va por ahí
+[00:17:31] Pero el S&P 500 por lo general
+[00:17:33] Es un movimiento mucho más claro
+[00:17:35] Después que viene también ahí
+[00:17:38] Que podríamos decir
+[00:17:40] Aparte del S&P 500
+[00:17:41] Es el
+[00:17:42] El GDAO
+[00:17:45] Se escribe GDAO
+[00:17:48] Que es lo que lo vamos a ver después
+[00:17:50] Pero también es un índice
+[00:17:52] Que son las 100 empresas más grandes del mundo
+[00:17:55] que también da una buena dirección
+[00:17:58] tendencial
+[00:17:59] entonces, él es Charles Dow
+[00:18:02] digamos gracias a él
+[00:18:04] pues estamos viendo
+[00:18:06] el Dow Jones
+[00:18:07] en este caso, ¿quién es él?
+[00:18:10] ¿qué es lo que ha hecho él en su
+[00:18:12] en su momento?
+[00:18:15] podemos ver que
+[00:18:16] él creó lo que es la teoría de Dow
+[00:18:18] yo sé que muchos no han conocido
+[00:18:20] la teoría de Dow
+[00:18:21] o muchos no han conocido
+[00:18:24] ¿Qué es esta teoría? Esta teoría inspiró a Richard Wyckoff, que es lo que para los que operan con Wyckoff, inspiró a Richard Wyckoff, inspiró, de Richard Wyckoff salen muchas más cosas, Smart Money, de seguro lo han escuchado, lo habrán usado, viene, de ahí viene pues un poco lo de ICT, ¿no?
+[00:18:49] Varias inspiraciones vienen desde Richard Wyckes, pero Richard Wyckes se inspiró a la teoría de Dow.
+[00:18:57] Y de la teoría de Dow también viene bastante inspiración para los heliotistas.
+[00:19:03] Entonces, hay que ir a la matriz, ¿no?
+[00:19:05] Qué bonito saber de dónde vienen muchas cosas.
+[00:19:09] Entonces, ¿qué es lo que nos muestra en la teoría de Dow?
+[00:19:13] Si se dan cuenta, lo principal que te habla aquí, ¿qué es?
+[00:19:17] La tendencia.
+[00:19:18] eso es clave
+[00:19:21] ¿por qué? porque saber la tendencia
+[00:19:24] lo que te va a permitir
+[00:19:27] a ti es diversificar
+[00:19:29] tu inversión
+[00:19:30] ¿no?
+[00:19:32] ¿cómo voy a diversificar mi inversión?
+[00:19:36] si tú sabes que estás en una tendencia
+[00:19:39] alcista
+[00:19:39] ¿a cuál le vas a apostar
+[00:19:43] más en riesgo?
+[00:19:45] ¿al alza o a la baja?
+[00:19:48] al alza
+[00:19:49] No es cierto. Entonces, la idea es entender que cuando tú tengas la tendencia, puedes entender a qué le puedes apostar un poco más respecto al otro.
+[00:20:02] Por ello, muchas veces, muchos de nosotros, al entrar en contratendencia, a veces apostamos lo mismo que apostamos a favor de la tendencia.
+[00:20:11] Y si te das cuenta, en la lógica, le estás apostando el mismo valor a algo que tiene menos probabilidad.
+[00:20:25] Y si tú apuestas a algo que tiene menos probabilidad, o igual al que tenga probabilidad, vas a hacer pan con pan.
+[00:20:34] Por eso dices, no avanzo. ¿Qué pasa? No entiendo.
+[00:20:39] porque estás apostando a lo mismo
+[00:20:42] a dos mercados que tienen
+[00:20:44] estadísticamente
+[00:20:45] opciones diferentes
+[00:20:48] ¿no?
+[00:20:50] muchas veces hasta
+[00:20:52] al apostar a la
+[00:20:54] contratendencia y tal vez te metes
+[00:20:56] en más posiciones
+[00:20:58] en contratendencia, terminas
+[00:21:00] perdiendo mucho más todavía
+[00:21:02] ¿no? por eso la idea
+[00:21:06] es que la tendencia a ti te puede
+[00:21:08] dar una claridad
+[00:21:09] algo mejor para poder entrar al mercado.
+[00:21:14] Primero, tenemos una tendencia primaria
+[00:21:17] que esa tendencia primaria puede durar años.
+[00:21:23] ¿A quién le interesa una tendencia primaria?
+[00:21:25] La tendencia primaria, por lo general,
+[00:21:29] pues se basan los inversores, ¿no?
+[00:21:32] Los que pueden poner su dinero a largo plazo, ¿no?
+[00:21:37] Ahí están los inversores, los que realmente aguantan hasta grandes épocas de drawdown, pero son los que saben que de aquí 10 años eso va a estar arriba, ¿no?
+[00:21:54] Pero esa mentalidad, la única forma que vas a poder tener esa mentalidad o ganar esa mentalidad es viéndolo empresarialmente.
+[00:22:06] Muchas veces te vas a dar cuenta que un trader empresario o un empresario que se vuelve trader, se le hace un poco más fácil gestionar, no analizar, ojo que hay que gestionar.
+[00:22:22] Porque puede entender que puede ser un poco más a largo plazo
+[00:22:26] A diferencia de alguien que entra de la nada
+[00:22:31] Y ve números rápidos
+[00:22:34] Y dice, aquí puedo ganar rápido
+[00:22:37] Pero también puedes perder rápido
+[00:22:40] La idea, yo siempre les voy a preguntar
+[00:22:44] ¿Ustedes quieren ganar o perder?
+[00:22:47] Quieren ganar
+[00:22:47] Entonces, ahí está el punto
+[00:22:50] Si tu ganancia lo quieres rápido, también tienes que entender que tu pérdida puede ser rápido, ¿entienden? Si tu ganancia lo ves un poco más a largo plazo, entiende que también tu pérdida puede ser un poco más a largo plazo.
+[00:23:07] Pero ahí viene el hack, que en el largo plazo tú le puedes determinar un riesgo mínimo, en el corto plazo se te hace difícil tener ese riesgo mínimo, para ganar rápido me tengo que sobre apalancar, ¿no?
+[00:23:24] Entonces, esa es la idea. Por eso en la tendencia primaria, por lo general, están los que son inversores. ¿Ok? Entonces, ¿cómo tú ganas una mentalidad de inversionista entendiendo que la rentabilidad de una empresa promedio a decir que es buena está entre 20 y 30%?
+[00:23:52] Si ya sacas un margen de 50 o 100, ya tienes la empresa, ¿no?
+[00:23:59] Y ya si eso se hace 200, 300, 400%, ya tienes el unicornio, ¿no?
+[00:24:05] Que ya literalmente te da muchísima más rentabilidad.
+[00:24:10] Pero hay que partir de ello.
+[00:24:13] Ahora, ¿después de qué viene de ello?
+[00:24:16] Por ejemplo, en los índices, ¿qué tendencia primaria creen que estemos?
+[00:24:21] Al Sista.
+[00:24:22] desde su creación
+[00:24:23] no ha parado de subir
+[00:24:25] es una tendencia al alza
+[00:24:28] entonces
+[00:24:30] partiendo
+[00:24:31] de pensar como un inversor
+[00:24:34] por eso al inicio le dije
+[00:24:36] hay traders de todo tipo
+[00:24:37] ese inversor
+[00:24:40] a tendencia de largo plazo
+[00:24:43] ¿qué crees
+[00:24:45] que es lo que más va a esperar?
+[00:24:47] ¿un corto?
+[00:24:48] ¿o una venta como decimos?
+[00:24:51] ¿o esperar que el mercado
+[00:24:52] caiga?
+[00:24:53] para comprar y quedarse a ese largo plazo que es alcista.
+[00:25:00] Al largo plazo que es alcista.
+[00:25:03] Por eso, muchos esperan que el mercado corrija,
+[00:25:07] corrija, que haga su descuento, y ahí se suma.
+[00:25:12] Un claro ejemplo para que lo puedan estudiar, Warren Buffett.
+[00:25:16] Sus compras masivas que ha tenido de sus acciones
+[00:25:19] han sido en épocas de recesión, épocas de inflación, épocas de guerra,
+[00:25:26] épocas donde el mercado sufría.
+[00:25:30] ¿Por qué? Porque él te dice que mientras nadie quiere comprar por miedo,
+[00:25:35] la oportunidad está barata.
+[00:25:39] Entonces, esos son traders o inversores que buscan a largo plazo.
+[00:25:46] Es un poco como les contaba ayer el sábado también.
+[00:25:49] en épocas de recesión
+[00:25:51] échenle ojo no solamente
+[00:25:53] al mercado virtual
+[00:25:55] échenle ojo también a tu mercado
+[00:25:57] local
+[00:25:58] qué empresa pequeña
+[00:26:01] tiene un buen digamos
+[00:26:03] qué empresa o negocio
+[00:26:06] que hayas visto
+[00:26:07] con buen potencial de crecer
+[00:26:09] pero por no tener un market
+[00:26:11] o sea por no tener capital
+[00:26:13] sufre en las épocas de
+[00:26:15] recesión
+[00:26:16] Pero tú sabes que eso tiene futuro. Tienes para comprarlo barato. Compras sus deudas o inyectas capital y te vuelves inversor. Y si eres más inteligente, te vuelves socio.
+[00:26:36] ahí también están las oportunidades
+[00:26:40] por ello, al entender la teoría
+[00:26:42] de Dow, no solamente hay que verlo
+[00:26:44] desde la parte de trading
+[00:26:45] sino también las oportunidades que hay allá afuera
+[00:26:47] ¿no?
+[00:26:50] ahora, vayamos a la tendencia
+[00:26:52] secundaria, que en la secundaria
+[00:26:54] por lo general puede durar meses
+[00:26:56] ¿ya? hasta un año puede durar
+[00:26:58] por lo general meses
+[00:27:00] hay quienes se pueden posicionar
+[00:27:02] los swing traders
+[00:27:03] ¿no? los que
+[00:27:05] aguantan dos meses, tres meses
+[00:27:08] cuatro meses su posición
+[00:27:10] un poco como lo que
+[00:27:12] yo hacía hace tiempo y lo que estoy
+[00:27:14] volviendo a hacer
+[00:27:14] yo tenía cortos o ventas
+[00:27:18] desde el pico y a veces compra
+[00:27:19] desde abajo, entonces
+[00:27:20] era bello porque dejabas correr
+[00:27:24] los trades y no te interesaba si el mercado
+[00:27:26] subía o bajaba porque
+[00:27:27] tenías una dirección
+[00:27:29] eso puede
+[00:27:32] durar meses, no es difícil
+[00:27:34] pero hay que entender que puedes tener
+[00:27:36] un mes puedes estar más 5
+[00:27:38] y el siguiente mes puedes estar
+[00:27:40] más 1
+[00:27:41] se te recoge todos los 4
+[00:27:44] pero al siguiente mes puedes estar más 10
+[00:27:46] y ahí si tú no tienes una buena psicología
+[00:27:50] lo cierras en más 1
+[00:27:51] y cuando cierras ves más 10 después
+[00:27:55] dice chuta
+[00:27:56] entonces
+[00:27:59] ahí hay bastante también
+[00:28:01] la parte de interiorizar
+[00:28:04] el riesgo
+[00:28:05] ¿Ok? Entonces, en la tendencia secundaria están los swing traders.
+[00:28:10] Ahora, en la tercera, en la tendencia tercera, pueden durar días o máximo semanas.
+[00:28:20] ¿Quiénes se pueden sumar ahí? Los intradays, los scalpers, ¿no?
+[00:28:27] Hasta para un scalper es bueno saber una tendencia secundaria, una tendencia tercera, digo.
+[00:28:33] ¿Por qué? Porque puedes entender que tu dirección puede tener una mejor visión
+[00:28:39] entendiendo cuál tiene mayor probabilidad, ¿ok?
+[00:28:43] Cuando vemos aquí ya el DAO, ¿ok?
+[00:28:49] Te dice estas tres fases, fases importantes, interesantes realmente,
+[00:28:56] ya como pueden ver al inicio hay una acumulación, ¿ya?
+[00:29:00] Esa acumulación
+[00:29:02] Por lo general es un
+[00:29:04] Vamos a ponerlo aquí
+[00:29:05] Si lo logran ver
+[00:29:07] Aquí por ejemplo
+[00:29:09] Ya, la acumulación
+[00:29:12] Es un punto por lo general
+[00:29:14] Difícil para un trader
+[00:29:16] Digamos
+[00:29:18] Intraday
+[00:29:20] O swing trader sumarte al pip
+[00:29:22] En las acumulaciones
+[00:29:26] Los que gozan son
+[00:29:27] Los scalpers
+[00:29:28] Son los que compran y venden
+[00:29:31] Están felices ahí, ¿no?
+[00:29:34] Pim, pum, le dicen, ¿no?
+[00:29:36] Entonces, ahí están felices en las acumulaciones.
+[00:29:39] En estas acumulaciones, por lo general, es donde el mercado juega de una forma estratégica.
+[00:29:49] ¿Por qué, Gregorio, de una forma estratégica?
+[00:29:52] Porque hay que entender que en la acumulación es donde nadie apuesta para que eso suba.
+[00:30:00] Por ejemplo, una acumulación puede ser cuando tú abras un negocio y tú quisieras que en ese negocio apuesten las personas a comprar o que los inversores se interesen en ello.
+[00:30:16] ¿Es difícil o no? Es difícil ir a un inversor y decirle, mira, yo tengo este proyecto, invierte en mí. Es difícil.
+[00:30:22] Entonces ahí es donde se la juegan
+[00:30:26] Ahí es donde inicia
+[00:30:30] Donde el mercado tiene que iniciar
+[00:30:32] A tener demanda
+[00:30:34] Para que eso suba
+[00:30:36] Entonces hay que jugar
+[00:30:39] Psicológicamente ahí
+[00:30:40] Por eso muchas veces
+[00:30:42] En la acumulación pasa esto
+[00:30:44] Vamos a poner aquí
+[00:30:46] Vamos a ponerlo aquí
+[00:30:48] Una flechita si lo ven
+[00:30:49] A veces en la acumulación pasa esto
+[00:30:52] Está acumulando
+[00:30:53] y días y días
+[00:30:55] y tú estás comprando por aquí
+[00:30:57] cada rato te saca
+[00:31:00] te saca, te saca, te saca
+[00:31:02] diciendo eso se va a ir para arriba
+[00:31:03] eso se va a ir para arriba
+[00:31:04] y de la nada hace esto
+[00:31:05] pum, se va para abajo
+[00:31:06] y tú dices
+[00:31:08] eso creo se va para abajo
+[00:31:11] y vendes aquí
+[00:31:13] dices esto va a ser
+[00:31:14] ¿no?
+[00:31:17] y tú vendes aquí
+[00:31:19] pero el mercado no hace eso
+[00:31:22] El mercado después cuando dice, ah, ya todos están vendiendo en este punto, todos están vendiendo ahí, entonces el mercado entra con sus compras masivas.
+[00:31:35] ¿Y qué hace? Se va para arriba. Entonces, para crear eso, hay que tener principalmente el timing, que es lo que vamos a ver más adelante.
+[00:31:56] El timing muchas veces es la intuición que vayamos a tener como inversores.
+[00:32:02] El olfato.
+[00:32:04] También es muy importante tener el olfato en el trading.
+[00:32:09] Se han dado cuenta que hay empresarios que son empresarios porque olfatean donde probablemente ese negocio va a ir bien.
+[00:32:18] Apuesto ahí.
+[00:32:20] Y le va bien.
+[00:32:22] Apuesto que ese negocio va a ir bien.
+[00:32:23] Va, mete ahí.
+[00:32:25] Le va bien.
+[00:32:26] Ese es el olfato también.
+[00:32:29] ¿Y eso cómo lo ganas?
+[00:32:31] Con el tiempo.
+[00:32:33] Con el tiempo estando en el mercado, pero dándole tiempo de calidad.
+[00:32:39] Cosa que no todos le dan calidad al mercado.
+[00:32:46] ¿Por qué?
+[00:32:47] Porque aburre el mercado.
+[00:32:53] Eso tienen que entender, que el mercado es aburrido
+[00:32:57] si no le logras entender la lógica detrás de la compra y venta
+[00:33:02] intuición del movimiento del mercado
+[00:33:04] ok
+[00:33:07] y eso pues
+[00:33:09] se basa en la parte de la acumulación
+[00:33:12] cuando ya el mercado
+[00:33:14] sale de una acumulación
+[00:33:15] logra lo que nosotros
+[00:33:18] llamamos la tendencia
+[00:33:20] donde entra la participación
+[00:33:22] pública
+[00:33:23] donde muchos
+[00:33:26] esperan esto
+[00:33:27] que viene aquí
+[00:33:28] disculpen
+[00:33:30] que viene así
+[00:33:33] dice, no, vamos a ponerlo más grande
+[00:33:35] para que se pueda ver
+[00:33:36] ahí está, rojito
+[00:33:43] dice, no, pa, y compran
+[00:33:46] aquí, no, en su línea de tendencia
+[00:33:48] o pa, compran en su línea de
+[00:33:50] tendencia, no
+[00:33:50] entonces, por lo general, ahí
+[00:33:54] está la participación
+[00:33:55] pública, no, entonces
+[00:33:57] por ello, ya
+[00:33:59] por ello, cuando nosotros
+[00:34:02] como se llama, entendamos esto
+[00:34:04] ya, hay que
+[00:34:06] ver que la participación pública
+[00:34:08] ya, por lo general
+[00:34:10] la participación pública es donde
+[00:34:11] nosotros nos sumamos
+[00:34:13] y es mucho más fácil
+[00:34:16] ok
+[00:34:17] y es por ello ahí donde ya inician
+[00:34:19] a crear la oferta y la demanda
+[00:34:22] la oferta y la demanda
+[00:34:23] la oferta y la demanda y tú dices
+[00:34:25] trazas tu línea de reacción o tu línea
+[00:34:28] de tendencia y rebota
+[00:34:29] bonito, no, dices
+[00:34:31] pero ahí está la cuestión
+[00:34:33] que tú esperas varios
+[00:34:35] rebotes, varios rebotes
+[00:34:37] y te sumas al último
+[00:34:40] rebote, y ahí está
+[00:34:46] la lógica, que muchas veces
+[00:34:47] nos sumamos tarde
+[00:34:49] y quienes se suman tarde después de haber
+[00:34:51] visto un gran movimiento
+[00:34:53] la euforia ahí inicia
+[00:34:56] las compras ya sin lógica
+[00:35:00] ahí entran
+[00:35:01] todos ahí
+[00:35:02] todos los que han comprado bitcoin
+[00:35:05] a 70 mil, a los años
+[00:35:07] pasados
+[00:35:08] ahí entran todos, ¿no?
+[00:35:11] Me han dicho, se va a ir a medio millón,
+[00:35:15] 70 mil, pá, imagínense todos los que han comprado en 70, 75 mil
+[00:35:19] y han aguantado hasta 15 mil.
+[00:35:24] Se han aguantado, ¿no?
+[00:35:25] No sé si habrán aguantado, pero...
+[00:35:28] Pero ahí es donde se suma la euforia.
+[00:35:32] Ya.
+[00:35:34] Después que viene la distribución.
+[00:35:36] La distribución, en este caso,
+[00:35:40] que está en la parte final
+[00:35:42] ya para convertirse
+[00:35:44] bajista, al igual manera
+[00:35:46] funciona ahí
+[00:35:47] muchas veces lo que pasa es esto
+[00:35:50] llega y está ahí
+[00:35:52] rebotando, rebotando
+[00:35:54] rebotando
+[00:35:55] o a veces en la teoría de
+[00:35:58] Richard Wyckoff, la fase 1
+[00:36:00] la fase 2, que es lo que vamos a ver
+[00:36:02] al final de este curso
+[00:36:03] es donde te incentiva
+[00:36:07] de muchas maneras
+[00:36:08] y muchas veces la gente piensa que va a hacer esto y compra aquí, ¿no?
+[00:36:16] ¿Y qué hace ahí? Cuando la gente ya compra ahí, o sea, compra aquí,
+[00:36:20] ¿qué pasa cuando la gente compra ahí?
+[00:36:27] Logra el objetivo, el mercado, a que la gente compre a ese precio.
+[00:36:37] Recuerden que para que el mercado liquide, ¿qué quiere decir liquide?
+[00:36:44] Yo ya he comprado este producto, este iPhone, a 100 dólares, pongamos, ¿no? Y sube, sube el precio y ya está 2.000 dólares, vamos a poner. Está en 2.000 dólares.
+[00:36:57] Entonces, para yo tener ese dinero, o sea, esa liquidez en mi patrimonio o esa liquidez en mi banco o donde sea, tengo que lograr que vender esto, ¿o no?
+[00:37:15] Si no, va a seguir teniendo este producto, o sea, lo compré siempre a 100, pero si no lo vendo, no va a poder tener esa ganancia.
+[00:37:24] entonces
+[00:37:26] si yo lo compré a 100
+[00:37:27] y lo tengo a 2000
+[00:37:29] para que me lo compren
+[00:37:32] que tengo que hacer pensar a las personas
+[00:37:35] pregunta
+[00:37:37] para los que están en Zoom
+[00:37:39] y pregunta para ustedes
+[00:37:40] que va a subir más
+[00:37:43] o sea yo tengo que hacer ver
+[00:37:47] yo tengo que hacer ver
+[00:37:48] que pues
+[00:37:49] que esto va a costar muchísimo más
+[00:37:52] de lo que está
+[00:37:53] ¿no?
+[00:37:55] Y ahí es donde vienen los famosos fake news, ahí es donde vienen noticias que llamamos que alientan a eso, proyecciones falsas, ¿no? Por eso muchas veces cuando JP Morgan sale, ¿no? Dice, se viene la gran caída de los mercados, haz lo contrario, porque ese te alienta a vender.
+[00:38:20] Mírense
+[00:38:23] Los tweets de JP Morgan
+[00:38:26] O las noticias
+[00:38:27] Siempre todo lo que dice
+[00:38:30] Al revés sucede
+[00:38:31] ¿Por qué creen? Porque hay personas
+[00:38:35] Que invierten basado en noticias
+[00:38:38] Hay brokers
+[00:38:42] Que llaman a personas y le dicen
+[00:38:44] Vende oro
+[00:38:45] Y está haciendo la guerra
+[00:38:47] Yo he escuchado esto
+[00:38:52] Brokers han incentivado a vender
+[00:38:58] A las personas
+[00:38:59] ¿me entienden?
+[00:39:01] eso también es otro mercado donde los brokers
+[00:39:03] también ganan de esa forma
+[00:39:04] ¿por qué creen que incentivan? estudia trading
+[00:39:07] ¿quién cree que inició a invertir
+[00:39:10] para que la gente aprenda trading?
+[00:39:14] ¿se han puesto a prensar eso?
+[00:39:19] hay un documental
+[00:39:20] molésteme en los grupos para pasárselos
+[00:39:22] hay un documental
+[00:39:24] en Netflix donde te explica eso
+[00:39:26] ¿quiénes fueron
+[00:39:28] los primeros que incentivaron a hacer
+[00:39:30] ciertas cosas al público?
+[00:39:31] Los brokers incentivaban a que estudien las personas, por ende, te daban información que no te iba a servir. Tú metías tu dinero, te llamaban, ¡se viene la mejor inversión en el oro! Y hacían todo lo contrario. ¿Y quién ganaba? Los brokers.
+[00:39:51] Por eso, tal vez si nos alcanza al final de todo este curso, les voy a enseñar, ya que me he metido bastante en el brokeraje, porque estoy conociendo lo que es un broker en book A, un broker en book B, los brokers híbridos, para que entiendan cuál es el negocio también detrás de los brokers.
+[00:40:12] si me alcanza el tiempo
+[00:40:16] les enseño
+[00:40:17] entonces para que entiendan
+[00:40:20] eso
+[00:40:21] para no irnos más allá
+[00:40:23] si yo quiero vender esto a 2000 tengo que incentivar
+[00:40:27] a las
+[00:40:28] personas
+[00:40:29] a que me compren este producto caro
+[00:40:33] entonces que puedo decir
+[00:40:34] es el último iPhone
+[00:40:36] queda solamente 10 en el mundo ya no va a haber
+[00:40:38] más hay muchas maneras
+[00:40:40] de venderlo a 2000 dólares
+[00:40:42] Tiene la mejor cámara, la actualización
+[00:40:46] No sé
+[00:40:47] Y ahí está donde
+[00:40:50] Viene la labia del
+[00:40:51] Vendedor
+[00:40:53] Y la labia del vendedor no solamente
+[00:40:56] Es yo te incentivo
+[00:40:58] A que me compres
+[00:40:59] Sino también se va
+[00:41:01] Desde los gráficos también
+[00:41:03] ¿Me entienden?
+[00:41:06] Entonces por eso el trading no es que
+[00:41:08] Sea 95% psicológico
+[00:41:11] Sino que el trading
+[00:41:12] Hay que verlo con calma
+[00:41:14] Y con calma logras entender dónde los mercados te intuyen a que tú entres.
+[00:41:22] Por eso yo le diría, estudien ICT, lo he podido ver, tiene buena lógica,
+[00:41:29] se basa bastante en ciclos, muy bueno, es gratis, lo pueden ver en internet.
+[00:41:34] Y hay otro que estoy también aprendiendo, y eso es lo que yo quiero que ustedes entiendan también,
+[00:41:39] aprendan gente, no es porque yo ya conozco esto y yo me tire en el mercado y digo,
+[00:41:44] ya sé, no, siempre
+[00:41:45] hay que aprender, siempre hay
+[00:41:47] que dejar el ego del lado
+[00:41:49] ¿no? no es porque yo haya hecho
+[00:41:53] ya casi 800 mil dólares
+[00:41:54] me siento el más, el mejor
+[00:41:57] no, hay gente que hace
+[00:41:59] billones de dólares
+[00:42:00] y hay que aprender más
+[00:42:02] hay un curso que se llama
+[00:42:05] Lit
+[00:42:06] Liquidity
+[00:42:07] exacto
+[00:42:10] es muy bueno, les recomiendo también
+[00:42:13] son muy buenos
+[00:42:14] estuve hablando con el CEO, con el que
+[00:42:16] creó eso, que genios gente
+[00:42:19] muy buenos, mil respetos
+[00:42:21] para esa estrategia
+[00:42:23] que hay, por ejemplo eso se basa en
+[00:42:24] liquidez de mercado
+[00:42:26] ¿no?
+[00:42:29] ahí les voy a pasar
+[00:42:30] si quieren lo pasas en el grupo
+[00:42:32] para que lo puedan ver
+[00:42:34] estudienlo, me parece un buen curso
+[00:42:36] me parece un buen
+[00:42:38] un buen teorema
+[00:42:40] porque no lo llamaría estrategia
+[00:42:42] es más un teorema
+[00:42:44] me parece más que sea
+[00:42:50] un teorema que una estrategia
+[00:42:51] y eso lo que yo les estoy
+[00:42:54] mencionando chicos es para que ustedes
+[00:42:56] se den cuenta como los mercados
+[00:42:57] tienen que lograr a que tú compres
+[00:43:00] caro
+[00:43:01] obviamente si tú tienes
+[00:43:04] pues 2000 dólares
+[00:43:05] y no te mueve ni un por ciento en tu bolsillo
+[00:43:08] lo vas a comprar
+[00:43:09] pero recuerden que los mercados
+[00:43:13] no solamente son los
+[00:43:15] institucionales. También hay fondos
+[00:43:18] pequeños que mueven mucho dinero y
+[00:43:21] tienen que ser incentivados. Recuerden
+[00:43:24] que el mercado financiero no solamente
+[00:43:26] es mercado y nosotros, ¿no? Nosotros
+[00:43:31] también formamos parte del mercado.
+[00:43:33] El mercado es como una pecera, ¿no?
+[00:43:37] Y dentro de esa pecera están bancos,
+[00:43:40] fondos, traders
+[00:43:42] retails
+[00:43:43] instituciones
+[00:43:45] está lleno
+[00:43:48] de ballenas
+[00:43:49] de tiburones, de pescaditos
+[00:43:52] y de insectos
+[00:43:54] como nosotros, chiquititos que no nos vemos
+[00:43:56] ni se acuerdan de nosotros
+[00:44:00] pero en volumen
+[00:44:01] si hacemos un movimiento
+[00:44:04] pero para que se den cuenta
+[00:44:06] que somos varios
+[00:44:08] en un mercado
+[00:44:09] y por eso hay una lógica
+[00:44:14] cuando hablamos
+[00:44:15] el mercado tiene la razón
+[00:44:18] dicen
+[00:44:18] han escuchado esa frase
+[00:44:21] el mercado siempre tiene la razón
+[00:44:23] pero el mercado, ¿quién es el mercado?
+[00:44:28] nosotros
+[00:44:29] formamos parte del mercado también
+[00:44:31] entonces ¿por qué no tenemos la razón?
+[00:44:34] el mercado siempre gana
+[00:44:38] ¿quién es el mercado?
+[00:44:42] nosotros también
+[00:44:43] ¿Siempre ganamos? Creo que no
+[00:44:44] ¿Ve? Hay que pensar
+[00:44:47] Quienes son parte del mercado
+[00:44:49] El mercado formamos todos, los que compran, los que ven
+[00:44:51] Los que negocian dentro
+[00:44:52] Entonces, vayamos desde esa parte
+[00:44:55] Igual aquí
+[00:44:56] Cuando ya te induce a que
+[00:44:59] Por eso hay esas lateralizaciones
+[00:45:01] Donde juegan con tu psicología
+[00:45:03] Donde llega un momento donde dices
+[00:45:04] Ya no sé qué va a ser el mercado
+[00:45:06] Para arriba, para abajo, o sea, no sé
+[00:45:09] ¿Ya? Ese es el objetivo
+[00:45:11] del mercado, a que pierdas
+[00:45:13] la noción
+[00:45:14] cuando ya la gran
+[00:45:17] mayoría pierde
+[00:45:19] la noción y va hacia una dirección
+[00:45:21] es donde el mercado
+[00:45:24] liquida y le dice ya tome mi producto
+[00:45:26] carísimo, yo sé que nadie lo va a comprar
+[00:45:28] pero ustedes tomen
+[00:45:30] por eso el mercado muchas veces hace esas caídas
+[00:45:32] profundas porque liquidan
+[00:45:34] fuertemente
+[00:45:35] pero para que ellos liquiden
+[00:45:37] que tienen que tener
+[00:45:39] compradores
+[00:45:41] entonces esa es la lógica detrás de todo
+[00:45:46] eso
+[00:45:46] y de ahí cuando ya nos sacaron del
+[00:45:50] stop loss viene la fase de participación
+[00:45:52] pública donde ya dice ya tendencia
+[00:45:54] bajista ya eso ya cambió de tendencia
+[00:45:57] pero también viene ahí donde dice no ya
+[00:46:03] ya cambió de tendencia pero te metes
+[00:46:10] recién aquí
+[00:46:11] cuando podías meterte aquí voy a
+[00:46:15] meterte aquí podías meterte aquí
+[00:46:16] Pero te metes en la última parte
+[00:46:19] ¿Y quién está en la última parte?
+[00:46:21] ¿Qué forma?
+[00:46:22] El pánico
+[00:46:23] Y en el pánico
+[00:46:27] ¿Qué dice Warren Buffett?
+[00:46:30] Lo que les mencioné al inicio
+[00:46:32] Que en momentos de miedo
+[00:46:34] Están las mejores oportunidades
+[00:46:37] Al precio baratísimo
+[00:46:40] Por ejemplo
+[00:46:43] Aquí en Arequipa
+[00:46:46] Hay el Misti
+[00:46:47] Es un volcán
+[00:46:48] Para los que son del extranjero
+[00:46:50] O que están en el sur
+[00:46:50] estoy en una ciudad donde hay un volcán gigante
+[00:46:53] aquí
+[00:46:53] ¿qué creen que pasaría
+[00:46:56] si vienen noticias
+[00:46:58] falsas pero que vienen reforzados
+[00:47:01] de más confirmaciones
+[00:47:03] donde digan
+[00:47:04] el MISTE va a explotar dentro
+[00:47:07] de un mes o dos meses
+[00:47:08] y va a calcinar
+[00:47:10] toda Arequipa
+[00:47:11] y tú tienes tu casa aquí
+[00:47:16] ¿qué creen que harían ustedes?
+[00:47:18] a ver, dígame
+[00:47:19] ¿qué van a vender?
+[00:47:22] su casa, y el pánico
+[00:47:24] todo, ¿no? Pucha, al menos
+[00:47:25] para mi viaje, ya te lo remato,
+[00:47:28] dice, ¿no? Imagínense
+[00:47:31] que suceda eso.
+[00:47:34] Y ahí,
+[00:47:35] el que ha querido manipular el mercado
+[00:47:37] dice, ah, ya, me compro todo.
+[00:47:41] Pero cuando ya tú has firmado notaría,
+[00:47:43] todo sale, eso era noticia
+[00:47:45] falsa. ¿A quién
+[00:47:47] le vas a reclamar si ya le pasaste
+[00:47:49] el título ya?
+[00:47:52] ¿Ven?
+[00:47:53] Hay muchas formas de manipular los mercados.
+[00:47:57] Ya les di una, miren, ¿para qué manipulo?
+[00:48:03] Y para no irnos más allá, por ejemplo,
+[00:48:07] una vez lo vimos claramente para los que están en Trading en Vivo,
+[00:48:11] no sé si ustedes también estuvieron,
+[00:48:13] una vez sacaron una noticia que bombardearon el Pentágono
+[00:48:18] y era una noticia fake news.
+[00:48:21] Hecho por el IA.
+[00:48:23] ¿Y qué hizo el mercado en ese momento? Se fue abajo. ¿Ven? Una noticia bastó para que muchos liquiden sus posiciones. El mercado es así, gente. Estamos en un mercado donde justo ya vi que le comentaron a Nelson, ¿no? El mercado de índice sintético es manipulado, le dicen.
+[00:48:45] todos los mercados pueden manipularlo
+[00:48:47] de muchas maneras
+[00:48:48] muchas formas de manipular
+[00:48:51] la única cuestión hay que estar
+[00:48:53] bien alertas
+[00:48:55] a lo que veamos
+[00:48:56] entonces estas son las formas de lo que como se llama
+[00:48:59] si podría ser parlay
+[00:49:03] eso lo vamos a ver al terminar
+[00:49:05] la semana para ver todo lo que
+[00:49:07] vamos a explicar ahorita
+[00:49:09] y vamos a analizar el mercado
+[00:49:11] en tiempo real el viernes
+[00:49:13] Entonces, esto es una parte de las, digamos, de las fases en los mercados.
+[00:49:20] Después está Edward Jones, también economista, también fundador, pues, con Dow,
+[00:49:26] lo que es el, ¿cómo se llama? El Journal, el Wall Street Journal.
+[00:49:32] Pero, a Edward Jones no le daría mucho, digamos, tiempo, porque en realidad se fue,
+[00:49:39] a 1899
+[00:49:41] se fue
+[00:49:43] dejó de ser socio
+[00:49:45] pero dejó su nombre al menos
+[00:49:46] al menos dejó su nombre
+[00:49:49] por eso se llama Dow Jones
+[00:49:51] entonces no lo encuentro
+[00:49:53] muy principal
+[00:49:54] eventos importantes
+[00:49:57] gente, en los eventos
+[00:49:59] importantes, como bien le dije ese día
+[00:50:01] es para que ustedes puedan ver
+[00:50:03] cuántos puntos puede
+[00:50:05] mover este índice
+[00:50:07] Este índice, por ejemplo, ya, esto es un poco para que puedan entender, la mayor ganancia que tuvo en un solo día, en puntos, fue el 24 de marzo de 2020. ¿Cuánto ganó? 2100 puntos en un solo día.
+[00:50:30] Y esos movimientos se dan, pues, chicos, en épocas de bastante volatilidad.
+[00:50:42] 2.000 puntos es muchos puntos en un solo día.
+[00:50:47] Si tú logras coger ese movimiento, pues, te puedes hacer a 0.10, 2.000 dólares, a un lote, 20.000 dólares.
+[00:50:55] Y bueno, si ya tienes un capital más grande, hasta 200.000 dólares, ¿no?
+[00:50:59] Eso es un movimiento que se puede hacer en un día. Mayor ganancia en un día porcentual, el Dow Jones en 1933 subió 15.34%. 15%. 15% es un montón. En puntos es un montón. Y eso en futuros, olvídate. Mucho dinero. 15%.
+[00:51:31] Después vamos a la mayor pérdida en un día.
+[00:51:36] Este índice en un día perdió casi 3.000 puntos en un solo día.
+[00:51:44] Igualmente aquí a un 0.10, 3.000 dólares.
+[00:51:46] A un lote, 30.000.
+[00:51:47] Llega a 10 lotes, 300.000.
+[00:51:50] Y su mayor pérdida porcentual en un día fue del 22%.
+[00:51:56] Esto de aquí lo voy a borrar.
+[00:51:58] No tiene nada que ver.
+[00:51:59] Se repitió la de arriba.
+[00:52:00] Pero más o menos para que puedan darse cuenta, estos puntos o estos porcentajes son puntos y porcentajes que no es que lo veamos todos los días.
+[00:52:13] Por eso yo les digo, hay traders que esperan ciertos movimientos.
+[00:52:21] Hay traders que se esperan que el mercado corrija bien para sumarse a largo plazo.
+[00:52:26] como también hay traders que esperan
+[00:52:29] un precio para poder liquidar
+[00:52:31] y hacen mucho dinero
+[00:52:32] hay para todos gente
+[00:52:35] en el mercado hay para todos
+[00:52:37] hay para el que le gusta comprar
+[00:52:38] y hay para el que le gusta vender
+[00:52:41] es parte de
+[00:52:43] es parte de la oferta y la demanda
+[00:52:45] ¿no?
+[00:52:46] pero en este caso yo quiero que me digan
+[00:52:49] en esos movimientos fuertes
+[00:52:51] ¿ven algo en común?
+[00:52:56] marzo
+[00:52:57] si ustedes se dan cuenta
+[00:53:00] también para los chicos de Zoom
+[00:53:02] se dan cuenta, marzo
+[00:53:04] marzo es
+[00:53:06] una fecha que por lo general
+[00:53:08] ha habido movimientos fuertes en los
+[00:53:10] mercados
+[00:53:11] entonces marzo es un mes
+[00:53:14] que podríamos echarle ojito
+[00:53:16] siempre
+[00:53:17] por ejemplo especialmente en 1933
+[00:53:20] en quincena de marzo
+[00:53:23] y el
+[00:53:25] 16 de marzo de 2020
+[00:53:26] también fue una fecha interesante
+[00:53:28] ¿qué más
+[00:53:30] podemos sacar de aquí?
+[00:53:33] que las ganancias
+[00:53:34] o las
+[00:53:35] compras
+[00:53:37] son menos que las
+[00:53:40] pérdidas, o sea, los cortos
+[00:53:42] si se dan cuenta
+[00:53:45] las caídas han sido más fuertes que las
+[00:53:48] subidas
+[00:53:49] ¿por qué creen?
+[00:53:53] el miedo
+[00:53:54] gana más
+[00:53:55] que el optimismo
+[00:53:57] Si se dan cuenta
+[00:53:59] Miren, perdió 22%
+[00:54:01] A una diferencia de 15
+[00:54:03] Cayeron 3000 puntos
+[00:54:07] A una diferencia de 2000
+[00:54:08] El miedo es más fuerte
+[00:54:11] Por eso no se han dado cuenta
+[00:54:13] Que las subidas son así
+[00:54:16] Y de ahí frena
+[00:54:17] Y de ahí sube despacio
+[00:54:19] Pero las caídas son
+[00:54:20] Recupera
+[00:54:22] Se van así en picada
+[00:54:25] Porque el mío es mucho más fuerte
+[00:54:27] Otra cosa también
+[00:54:29] Si ustedes pueden ir a ver en su MetaTrader
+[00:54:31] Seguro tienen más ventas que compras
+[00:54:33] Chequen eso
+[00:54:35] Miren cuántas
+[00:54:38] Sus posiciones
+[00:54:39] Miren si es más compras o ventas
+[00:54:42] Si es mixto
+[00:54:43] Están en el camino del
+[00:54:45] Del balance
+[00:54:46] Pero si tiene más ventas que compras
+[00:54:49] Pues retente
+[00:54:51] Que es un trader más bajista
+[00:54:53] Optas más por el corto
+[00:54:57] Para las ventas
+[00:54:58] Si tienes más compras
+[00:55:01] Pues retente un
+[00:55:03] Trader más optimista
+[00:55:04] Un trader más toro
+[00:55:07] Como lo llaman
+[00:55:07] Y si lo tienen mixto es lo ideal
+[00:55:10] Es lo ideal que se buscan
+[00:55:12] Entonces eso
+[00:55:14] Lo tienen ahí para que puedan entender
+[00:55:17] Ahora continuemos
+[00:55:20] Aquí
+[00:55:22] Ya que ustedes están
+[00:55:24] el curso, les voy a pasar
+[00:55:26] el pdf, es una cronología
+[00:55:28] cada punto está
+[00:55:30] explicado qué pasó cada
+[00:55:32] fecha, se pueden
+[00:55:34] percatar cada 5 años a 10
+[00:55:36] años sucede algo
+[00:55:37] se los he enumerado
+[00:55:40] para que lo puedan ver con tranquilidad
+[00:55:42] en su casa, y es una cronología
+[00:55:44] de eventos
+[00:55:46] principales que ha sucedido en el
+[00:55:48] Dow Jones
+[00:55:49] entonces cuando les vaya a pasar en el grupo
+[00:55:52] lo van a tener ahí y traten de no compartir este PDF, gente, porque a mí me ha costado tiempo, paciencia.
+[00:56:00] Si ustedes están aquí o los chicos también del Zoom, por favor, les pediría bastante consideración de eso, ¿no?
+[00:56:07] Es un material bastante, ¿cómo se llama?, completo.
+[00:56:11] Después vemos las empresas con más porcentaje en el Dow Jones, ¿ya?
+[00:56:16] Es importante entender qué empresas están dentro. ¿Por qué?
+[00:56:20] Porque en los earnings o en los reportes de ganancias o pérdidas de las empresas,
+[00:56:26] las empresas que tengan mayor volumen en el índice pueden lograr moverlo.
+[00:56:33] Por ejemplo, si vemos que un Apple o un Intel o un Microsoft
+[00:56:37] tiene mayor cantidad en su market en el Dow Jones,
+[00:56:42] pues muy probablemente que si sale una noticia de menos ganancia en Microsoft,
+[00:56:48] vamos a ponerlo, pues
+[00:56:50] puede afectar al Dow Jones
+[00:56:51] si hay una noticia negativa de
+[00:56:55] Apple, vamos a poner, puede afectar
+[00:56:57] al Dow Jones, pero ojo
+[00:56:59] eso no quiere decir que afecte
+[00:57:01] toda una tendencia, sino
+[00:57:03] afecte una reacción
+[00:57:05] ¿ok?
+[00:57:07] hay que entender ello, ¿qué quiere
+[00:57:09] decir? que si hay un reporte
+[00:57:11] malo de una empresa
+[00:57:12] y tiene buen volumen
+[00:57:15] en el Dow Jones
+[00:57:16] puede ser que haga que una vela se mueva
+[00:57:19] a la baja y de ahí
+[00:57:21] siga subiendo si es alcista.
+[00:57:24] ¿Entienden?
+[00:57:25] No quiere decir que cambie la tendencia,
+[00:57:27] pero sí el momento
+[00:57:29] de la acción puede tener
+[00:57:31] un efecto.
+[00:57:35] Y esto es un poco las
+[00:57:36] estaciones del Dow Jones,
+[00:57:38] para que puedan entender,
+[00:57:40] por ejemplo, entre mayo y octubre
+[00:57:42] sus subidas de los cines
+[00:57:44] han sido un promedio de 2%,
+[00:57:46] a diferencia
+[00:57:47] del 5.4%,
+[00:57:50] ¿Qué se logra en noviembre y abril?
+[00:57:54] O sea, si te das cuenta, hay meses donde rinde menos
+[00:57:57] y hay meses donde rinde un poco más el índice.
+[00:58:02] Si ustedes se han dado cuenta, por ejemplo, en octubre y noviembre
+[00:58:05] han sido los meses donde se han realizado los rallies.
+[00:58:08] Miren, octubre de 2022 fue el punto más bajo del Dow Jones
+[00:58:13] de estos últimos cuatro años.
+[00:58:15] Fue 27.500 o 28.000, creo.
+[00:58:18] Estamos por ahí.
+[00:58:20] no, el anteaño pasado
+[00:58:22] eso fue cuando
+[00:58:24] cayó, después de la subida
+[00:58:26] de tipo de interés fue 28.500
+[00:58:28] si no mal recuerdo
+[00:58:29] y el año pasado
+[00:58:31] también uno de sus
+[00:58:34] pisos más bajos, pero no menos
+[00:58:36] de 28.500, fue más arriba de
+[00:58:38] 28.500, pero también fue
+[00:58:40] octubre, y noviembre
+[00:58:42] inició a ser
+[00:58:43] alcista, por eso si se dan cuenta
+[00:58:46] hay estaciones donde hay
+[00:58:48] meses donde son mucho más
+[00:58:50] alcista
+[00:58:51] por eso a mí, para mí abril
+[00:58:54] era un mes que para mí abril
+[00:58:56] hubiese rendido más al alza
+[00:58:58] pero ven
+[00:59:01] fue más un mes de corrección
+[00:59:04] por ello les digo
+[00:59:05] la estadística no quiere decir que no falle
+[00:59:08] la estadística lo que te da
+[00:59:11] es una mayor probabilidad
+[00:59:13] de que pueda pasar
+[00:59:14] ¿entienden?
+[00:59:18] entonces hay que recorrer
+[00:59:19] ello también, recuerden que la estadística
+[00:59:21] no siempre es perfecta
+[00:59:23] pero tiene mayor
+[00:59:25] probabilidad a que suceda
+[00:59:27] ¿ok? entonces por ejemplo
+[00:59:29] dice ¿no? un poco
+[00:59:30] desde 1950
+[00:59:32] se ha podido obtener
+[00:59:34] que entre mayo y octubre las subidas del
+[00:59:37] Dow Jones se han limitado al 0.3
+[00:59:39] o sea
+[00:59:41] mayo y octubre
+[00:59:43] han sido meses que
+[00:59:45] el índice ha crecido
+[00:59:46] poquísimo, 0.3
+[00:59:49] podrían decir que son meses donde tal vez
+[00:59:53] son más correctivos
+[00:59:56] o son precios más
+[00:59:57] bajos que se pueden
+[00:59:59] encontrar
+[01:00:00] entonces eso también
+[01:00:03] hay que entender
+[01:00:04] chicos entonces esta es la primera
+[01:00:07] parte, o sea no quiere decir que hemos
+[01:00:09] terminado sino esta primera parte de aquí
+[01:00:11] quisiera saber si tienen alguna
+[01:00:13] pregunta aquí
+[01:00:14] si tienen alguna pregunta los chicos del Zoom
+[01:00:17] respecto a lo que hemos visto de estos
+[01:00:19] 14 puntos
+[01:00:21] claves, si tienen algunas preguntas
+[01:00:23] chicos, alguna
+[01:00:25] inquietud para ya pasar
+[01:00:27] a la parte de la Reserva
+[01:00:29] Federal
+[01:00:29] una pregunta, también ahí
+[01:00:32] los chicos del Zoom
+[01:00:34] todo claro, si tienen todo claro, digan
+[01:00:36] todo claro Gregory, para pasar
+[01:00:39] ok, todo claro, perfecto
+[01:00:43] no hay nadie que tenga una pregunta
+[01:00:46] perfecto, perfecto
+[01:00:47] claro como el agua dice aquí
+[01:00:49] una pregunta, todo claro
+[01:00:51] perfecto, me da mucho gusto
+[01:00:54] Nelson, ¿tú crees que
+[01:00:56] me puedas regalar una botella de agua?
+[01:00:58] no, no, por
+[01:00:59] la cosa que has sacado
+[01:01:02] ah
+[01:01:03] que muy bien, gracias
+[01:01:05] ok, perfecto chicos
+[01:01:10] entonces avancemos
+[01:01:11] la FED
+[01:01:13] el terror
+[01:01:16] de los traders
+[01:01:17] vamos chicos, vamos
+[01:01:22] el terror de los traders
+[01:01:24] ya, entonces
+[01:01:29] es muy importante
+[01:01:31] entender que si
+[01:01:33] en un momento donde nosotros
+[01:01:35] logramos aprender
+[01:01:38] y conocer
+[01:01:39] detrás de la fe
+[01:01:41] vamos a tener más bien
+[01:01:43] más que un enemigo
+[01:01:44] vamos a tener un aliado
+[01:01:47] pero muchas veces
+[01:01:49] es aliado, no es tan
+[01:01:51] claro, y en esos momentos da ganas
+[01:01:53] de decir, no sé,
+[01:01:55] más claro, ¿no?
+[01:01:57] Pero en el tiempo
+[01:01:59] vas entendiendo
+[01:02:01] su discurso,
+[01:02:03] vas entendiendo sus palabras,
+[01:02:05] sus gestos también.
+[01:02:08] Es importante
+[01:02:09] tener ello.
+[01:02:11] Pero para iniciar, ¿quién es la FED?
+[01:02:13] ¿O quién es la FED?
+[01:02:15] Hay que entender que todos los
+[01:02:19] países tienen un banco central.
+[01:02:21] En Perú tenemos nuestro banco central, en el país que ustedes estén tiene un banco central y Estados Unidos tiene la FED, que es su banco central.
+[01:02:33] fue creada en 1913
+[01:02:36] no más de
+[01:02:39] 111 años
+[01:02:42] 111 años
+[01:02:44] no es antigua
+[01:02:46] tu tatarabuelo lo ha pasado
+[01:02:49] y tu abuelo tal vez podría haber sido
+[01:02:54] trader
+[01:02:54] entonces
+[01:02:59] no ha pasado mucho tiempo
+[01:03:01] no ha pasado mucho tiempo
+[01:03:03] Pero ¿por qué se crean estos bancos centrales o por qué se crea la Reserva Federal? Porque se pusieron tres objetivos claves para que nosotros podamos entender la tarea de esta Reserva Federal.
+[01:03:18] Número uno es la estabilidad de los precios
+[01:03:22] Gregory, ¿cómo la estabilidad de los precios?
+[01:03:26] Ya hice el punto porque es tan importante entender la inflación
+[01:03:30] Porque cuando los precios inician a subir
+[01:03:34] Al inicio es bonito
+[01:03:38] Porque crea demanda, crea prosperidad, ¿no?
+[01:03:41] Tu negocio sube de precios
+[01:03:45] Al inicio de la inflación, recuerden
+[01:03:49] de una inflación, si tú estás sumado
+[01:03:51] en ese mercado
+[01:03:52] o en los mercados que se inician
+[01:03:55] a inflar, pero tú eres
+[01:03:57] el que provee, o sea el que
+[01:03:59] vende, o sea
+[01:04:00] la cabeza
+[01:04:01] por un momento es bueno porque
+[01:04:05] tus precios se inician a elevar por la demanda
+[01:04:07] o por otros factores también
+[01:04:09] pero por un momento
+[01:04:12] después
+[01:04:14] llega a ser un
+[01:04:16] problema
+[01:04:17] ¿Por qué?
+[01:04:19] Porque no todos tienen el mismo poder de adquisición
+[01:04:23] Tu público se inicia a ser más pequeño
+[01:04:27] Por ende, tus ganancias inician a ser menores
+[01:04:33] Por eso es muy importante entender la inflación
+[01:04:39] Por eso su tarea de la Reserva Federal o de los bancos
+[01:04:44] Es estabilizar los precios
+[01:04:48] ¿Ok?
+[01:04:50] ¿Qué segunda tarea tiene?
+[01:04:53] Mantener la estabilidad financiera.
+[01:04:57] ¿Qué viene ahí?
+[01:04:59] La salud de los bancos.
+[01:05:01] O sea, mantener un buen sistema financiero.
+[01:05:08] Y ahí es donde entran los bancos.
+[01:05:13] ¿Ok?
+[01:05:14] Tercero es maximizar el empleo.
+[01:05:21] Muchos dirán, pero Gregorio, ¿qué tiene que ver el Banco Central con los empleos?
+[01:05:27] Yo pensé que era mi presidente y que tenía que darme trabajo.
+[01:05:32] Porque todo viene, ¿el empleado de qué vive? ¿De un sueldo o no?
+[01:05:39] Ya, el empresario si contrata a un empleado es porque la empresa está creciendo.
+[01:05:48] Si no crece, ¿para qué voy a contratar a un empleado?
+[01:05:53] Mejor estoy solito, ¿no?
+[01:05:55] Si crece la empresa, va a necesitar de más personal.
+[01:06:04] Y si crece una empresa, es porque la salud empresarial y la salud financiera, ¿cómo está?
+[01:06:12] Está bueno.
+[01:06:13] Y si la salud financiera está buena, la economía está bien.
+[01:06:24] Por ende, los precios, ¿cómo están? Están bien.
+[01:06:30] Está balanceado la oferta y la demanda.
+[01:06:34] Entonces, hay prosperidad.
+[01:06:38] ¿Ven?
+[01:06:39] ¿Y de dónde te ha jalado el empleo?
+[01:06:41] hasta los precios
+[01:06:45] porque si
+[01:06:48] como les dije al inicio, si los precios
+[01:06:50] inician a subir, al inicio es bonito
+[01:06:52] porque todavía hay gente
+[01:06:54] que compra y todo, ganas un poco más
+[01:06:56] porque los precios están subiendo
+[01:06:57] pero llega un momento donde los precios ya
+[01:06:59] no tienen el poder adquisitivo
+[01:07:01] tu público se reduce
+[01:07:03] y cuando se reduce tu público y ganas menos
+[01:07:06] y al inicio contrataste
+[01:07:08] 100 personas empleadas
+[01:07:10] pero ahora estás ganando la mitad
+[01:07:11] ¿qué vas a hacer?
+[01:07:13] reducir personal
+[01:07:15] entonces
+[01:07:18] desempleo
+[01:07:20] ven como jala el empleo
+[01:07:24] la reserva federal
+[01:07:26] y esa es su tarea
+[01:07:28] maximizar
+[01:07:30] el empleo
+[01:07:32] entonces por eso viene
+[01:07:36] una lógica de por qué
+[01:07:38] en Dreamers buscamos de operar
+[01:07:40] subsidio de desempleo
+[01:07:42] tasa de desempleo
+[01:07:44] NFP
+[01:07:48] que es empleo
+[01:07:50] es importante
+[01:07:52] por ello pues hay que entender
+[01:07:54] que esa es una de las tareas
+[01:07:56] del banco central
+[01:07:57] ok entonces
+[01:08:00] pero para tener
+[01:08:02] digamos la manipulación
+[01:08:05] o mejor dicho
+[01:08:07] para tener la regularización
+[01:08:09] de los precios
+[01:08:10] que herramienta tiene la FED
+[01:08:13] o los bancos centrales
+[01:08:15] que pueden usar? Los tipos de interés.
+[01:08:20] Por eso los tipos de interés es muy
+[01:08:22] importante, por eso todo el mundo está
+[01:08:24] pendiente en los tipos de interés.
+[01:08:28] ¿Por qué, chicos? ¿Por qué los tipos de
+[01:08:31] interés es importante? Porque eso es lo
+[01:08:34] que va a regularizar los precios, ¿ya? Y
+[01:08:39] eso es lo que vamos a ver dentro de poco.
+[01:08:42] ¿Qué más? Después de usar esta, digamos,
+[01:08:45] esta herramienta tan potente que es los
+[01:08:47] tipos de interés, ¿ya? También su tarea
+[01:08:51] de la FED es supervisar y regularizar
+[01:08:55] las entidades financieras. En este
+[01:08:59] caso, toda la parte del sistema
+[01:09:02] financiero, o sea, los bancos. Tiene que
+[01:09:06] echarle ojito a los bancos, que están
+[01:09:08] haciendo mal, que están haciendo bien,
+[01:09:12] las irregularidades.
+[01:09:15] Y eso más adelante vamos a ver
+[01:09:17] Recuérdense eso, supervisar los bancos. Recuérdense esa palabra. Entonces, ¿cuál es uno de los problemas que en la actualidad sufre Estados Unidos?
+[01:09:33] Gregory, ¿pero por qué estamos hablando de Estados Unidos?
+[01:09:37] Porque ahí está el Dow Jones, ¿no?
+[01:09:40] Entonces, por eso es muy importante entender la economía americana
+[01:09:45] Porque ahí está nuestro querido Dow Jones
+[01:09:48] ¿Influye en otros países?
+[01:09:51] Vamos a ver más adelante si influye en otros países
+[01:09:53] Pero principalmente está situado en Estados Unidos
+[01:09:58] ¿Ok?
+[01:10:00] ¿Por qué la inflación?
+[01:10:02] La inflación, como bien ustedes pueden saber, es el incremento continuo de los precios.
+[01:10:10] Por ejemplo, vamos a hablar una inflación, por ejemplo, de producto aquí en Perú.
+[01:10:17] El limón, ¿hay momentos de inflación o no?
+[01:10:20] Se dispara el precio.
+[01:10:22] Creo que de 3 soles, 2 soles a 15 soles, creo 13 soles el kilo.
+[01:10:28] Millonario, ¿no?
+[01:10:29] Ni Bitcoin hace eso.
+[01:10:30] Para que ustedes puedan entender, chicos, por ejemplo, el limón aquí en Perú te puede costar pues entre 50 centavos, 70 centavos de dólar, ¿ya? Y después te cuesta pues entre 4 dólares el kilo, ¿no? Entonces más o menos para que puedan entender cómo se dispara, ¿no? Por 10, ¿no? Entonces más o menos eso es lo que muchas veces sucede.
+[01:10:53] ¿Qué otro producto más se dispara así?
+[01:10:56] Aquí en Perú, por ejemplo
+[01:10:58] Cebolla, ¿no?
+[01:11:00] Cebolla, ¿ven?
+[01:11:00] Otro producto que aquí en Perú se dispara de la nada
+[01:11:03] Cebolla
+[01:11:04] Entonces, eso chicos
+[01:11:05] Por ejemplo
+[01:11:06] Esa inflación
+[01:11:08] ¿Cómo nosotros la vamos a encontrar?
+[01:11:11] Pues el ceviche, en pocas palabras
+[01:11:13] Sí, el ceviche también
+[01:11:15] Como IPC
+[01:11:18] ¿Ya?
+[01:11:20] Índice del precio del consumidor
+[01:11:23] Así lo van a encontrar, como IPC, índice del precio del consumidor. Así se mide la inflación.
+[01:11:31] Hay que entender la inflación porque es un problema que de mi parte yo siento que es un problema que es difícil en la actualidad de regresar a los tiempos pasados.
+[01:11:44] Por ello, viene, para que ustedes puedan entender, desde ahí viene, chicos, desde ahí viene lo que te dicen, ¿no? Invierte, no ahorres. Invierte, no tengas tu dinero en el banco. ¿Por qué? Porque cada año la inflación va subiendo poco a poco.
+[01:12:06] Obviamente, la guerra contra la inflación existe, o sea, los bancos trabajan en ello, ¿no?
+[01:12:19] Pero, por ejemplo, ¿por qué la FED quiere una inflación a 2%, llegar a una inflación de 2%?
+[01:12:26] Porque es lo que sube en el año, ¿entienden?
+[01:12:31] Esa es su tarea de la FED actualmente, llegar al 2% de inflación, porque a cero es un poco difícil,
+[01:12:37] pero su base es 2%
+[01:12:41] que quiere decir que cada año
+[01:12:44] va subiendo 2%
+[01:12:46] 2%
+[01:12:47] pero si la inflación estaba en
+[01:12:50] 9.8 que llegó
+[01:12:52] el 2022
+[01:12:53] 9.8
+[01:12:56] quiere decir que en un año
+[01:12:57] 9.8 se devalúa tu dinero
+[01:13:00] tenías 100.000
+[01:13:01] era como tuvieses pues
+[01:13:03] 90.000
+[01:13:04] por eso es la guerra contra la inflación
+[01:13:08] por eso en la actualidad
+[01:13:12] si ustedes se pueden percatar
+[01:13:14] es mucho más caro
+[01:13:17] si hay que verlo así
+[01:13:18] comprar una propiedad
+[01:13:20] respecto a hace 30 años, 40 años
+[01:13:23] los que compraron, por eso te dicen
+[01:13:26] ¿por qué creen que dicen que el mercado
+[01:13:28] del real estate
+[01:13:29] es uno de los mercados más seguros?
+[01:13:33] porque inviertes en tierra
+[01:13:35] y tu tierra
+[01:13:36] no se devalúa
+[01:13:38] ¿y por qué creen que no se devalúa
+[01:13:42] la tierra?
+[01:13:42] La pregunta es, ¿no se devalúa tu tierra o se devalúa tu dinero? Por ende, tu tierra va a costar un poco más, ¿no?
+[01:14:01] Por eso el otro día subí un post, ¿no? Había unos lingotes de oro que antes costaban pocas monedas y en la actualidad pues te cuesta dos mil dólares casi.
+[01:14:12] Y ahí te decía, ¿es que el oro ha subido su precio o el dólar ha perdido su valor?
+[01:14:21] Hay que pensar también de esa forma.
+[01:14:28] Entonces, por ello, invertir en tierra es como ponerte en un refugio.
+[01:14:35] Al igual como el oro, ¿no? Un refugio, por eso muchos van al oro, ¿no? Se refugian en el oro.
+[01:14:40] ¿Por qué creen que los bancos centrales tienen oro?
+[01:14:43] su respaldo
+[01:14:46] por eso es
+[01:14:48] un metal bien apreciado
+[01:14:51] por eso la tierra
+[01:14:55] es importante entender
+[01:14:57] que es algo muy bueno
+[01:14:59] de invertir
+[01:15:00] aunque no lo creas
+[01:15:02] es muy importante comprarte al menos una tierra
+[01:15:05] fuera de Arequipa
+[01:15:06] porque tú sabes que de aquí 20, 30 años
+[01:15:09] va a estar lleno aquí
+[01:15:10] van a buscar afuera
+[01:15:11] igual en sus ciudades
+[01:15:13] y eso va a costar
+[01:15:15] un poco más
+[01:15:16] con una tierra lo puedes vender aquí
+[01:15:19] dos años, tres años, no se ha devaluado
+[01:15:21] más bien has ganado
+[01:15:22] por eso un gran problema
+[01:15:25] es la inflación
+[01:15:27] una tarea que les dejo
+[01:15:30] para ustedes que están en el Zoom y también para
+[01:15:32] ustedes que están aquí, busquen
+[01:15:34] la inflación
+[01:15:36] mundial
+[01:15:37] con eso ven eso
+[01:15:40] ya no van a querer ni siquiera vivir
+[01:15:42] día. Dicen, ¿pa' qué vivo? Dicen, ¿pa' qué
+[01:15:44] trabajo? ¿No? Busquen la inflación
+[01:15:47] mundial. Esa ya es la inflación
+[01:15:49] generalizada de todos, ¿no?
+[01:15:53] Entonces, hay que echarle ojito. Por
+[01:15:56] ello, si ustedes se dan cuenta, hay IPC
+[01:15:59] mensual, IPC anual. Por eso mucha gente
+[01:16:03] me dice, Gregorio, no entiendo por qué
+[01:16:05] hay varios IPCs cuando sale, ¿no? Hay
+[01:16:08] IPC anual, IPC mensual, IPC
+[01:16:10] subyacente y PC normal y es lo que vamos
+[01:16:12] a ver después, ¿no? ¿Cuál es
+[01:16:14] la diferencia? Pero
+[01:16:16] para que entiendan, la inflación
+[01:16:18] en la actualidad es un
+[01:16:20] gran problema.
+[01:16:22] Inviertan gente, pero inviertan
+[01:16:24] también inteligentemente.
+[01:16:26] No inviertan al primero que te dice
+[01:16:28] 30% mensual.
+[01:16:31] No, no.
+[01:16:32] Inviertan realmente
+[01:16:34] donde ustedes mismos puedan
+[01:16:36] sacarle el dinero.
+[01:16:38] ¿Ya? Vamos a los
+[01:16:42] Por ello, viene la parte de los tipos de interés. ¿Por qué es importante los tipos de interés? Y esta es una anécdota que también se los conté ayer, el sábado, disculpen, estoy con ayer, el sábado, y también se los explico a ustedes.
+[01:16:59] uno de mis mentores
+[01:17:02] que es lo que movía el dinero
+[01:17:04] a
+[01:17:05] ¿cómo se llama?
+[01:17:08] a Claro
+[01:17:09] y Coca-Cola si no mal recuerdo
+[01:17:11] pero todo Sudamérica
+[01:17:13] le daban el dinero para que gestionen el portafolio
+[01:17:16] uno de sus consejos
+[01:17:17] era que me decía, si tú aprendes a
+[01:17:19] reconocer y aprender los tipos
+[01:17:21] de interés, vas a hacer
+[01:17:23] mucho dinero
+[01:17:24] ¿por qué? porque los tipos
+[01:17:27] de interés o también tasas
+[01:17:29] de interés
+[01:17:30] es lo que tú pagas en el tiempo
+[01:17:33] determinado
+[01:17:34] por ejemplo en este caso
+[01:17:37] en los bancos, pero también
+[01:17:39] es el valor determinado en el tiempo
+[01:17:41] también que puede tener tu moneda
+[01:17:43] ¿por qué?
+[01:17:47] ¿por qué la FED
+[01:17:49] sube los tipos de interés
+[01:17:51] en épocas de inflación?
+[01:17:54] porque cuando la
+[01:17:58] inflación sube
+[01:17:59] el valor
+[01:18:01] de tu dinero
+[01:18:02] baja
+[01:18:04] y estos dos se alejan
+[01:18:07] y que se alejen estos dos
+[01:18:08] es peligroso
+[01:18:11] ¿cuántos argentinos están conectados
+[01:18:13] aquí? a ver, hay algún argentino
+[01:18:15] o creo que también Colombia
+[01:18:17] también creo pasó con inflación, creo, ¿no?
+[01:18:19] hay varios argentinos
+[01:18:21] Argentina, por ejemplo
+[01:18:25] se aleja
+[01:18:26] sube su inflación y su moneda
+[01:18:29] se va más para abajo
+[01:18:30] eso es la diferencia
+[01:18:33] que se aleje
+[01:18:34] ahora, ¿por qué suben los tipos
+[01:18:39] de interés? para que esto
+[01:18:41] que está cayendo
+[01:18:42] haga esto
+[01:18:44] recupere el valor
+[01:18:48] pero entonces tú dices, pero entonces que la FED
+[01:18:52] suba todos los tipos de interés para que
+[01:18:54] esto se plane
+[01:18:55] obvio, sería bonito, ¿no?
+[01:18:59] pero ¿quiénes sufren ahí?
+[01:19:01] nosotros mismos
+[01:19:03] es bonito pues decir
+[01:19:07] como se llama, es bonito decir
+[01:19:09] si hay que subirlo todo para
+[01:19:11] aplanar la inflación pero
+[01:19:13] sufren los bancos, sufren los que han
+[01:19:15] sacado préstamos, sufren las
+[01:19:17] empresas que quieran expandirse
+[01:19:19] eso es
+[01:19:25] el colateral de la subida
+[01:19:27] de los tipos de interés
+[01:19:28] por eso cuando
+[01:19:31] entendamos que una subida
+[01:19:33] de tipos de interés
+[01:19:34] ¿Por qué afecta al mercado?
+[01:19:38] No solamente hay que entender
+[01:19:39] Ah, suben los tipos de interés, cae el mercado
+[01:19:41] No, hay que entender por qué
+[01:19:43] ¿Qué es lo que hace?
+[01:19:44] Muchas gracias
+[01:19:45] Gracias
+[01:19:46] ¿Por qué el mercado cae o sufre en estos escenarios?
+[01:19:57] ¿Ok?
+[01:19:58] Entonces
+[01:19:58] Ese es un punto clave, chicos
+[01:20:01] Que quería que ustedes entiendan
+[01:20:03] Por ello, cuando suben los tipos de interés
+[01:20:06] ¿Qué hacen?
+[01:20:06] es que tratan de que esto más se acerque a la inflación.
+[01:20:10] O sea, que la inflación, en realidad,
+[01:20:12] es que, por eso si se dan cuenta,
+[01:20:14] es que la inflación caiga
+[01:20:16] o es que la moneda le alcance a la inflación.
+[01:20:20] ¿No?
+[01:20:21] Es que estos dos se acerquen más y más.
+[01:20:24] Y que llegue un momento que la inflación se regularice
+[01:20:28] y cuando los tipos estén aquí y la inflación caiga,
+[01:20:32] ya no hay necesidad de que los tipos estén arriba.
+[01:20:38] Entonces, ¿qué hace?
+[01:20:39] La reducen.
+[01:20:42] Y ahí está el balance de la oferta y la demanda.
+[01:20:48] Pero para llegar a eso,
+[01:20:51] pues la inflación tiene que llegar a un objetivo.
+[01:20:54] Pero si no se llega,
+[01:20:57] ahí viene el problema,
+[01:20:58] porque ¿cuánto tiempo vas a mantener los tipos arriba?
+[01:21:02] Por ello, en la actualidad,
+[01:21:04] Se dice, ¿cuándo van a ser los recortes de los tipos?
+[01:21:10] ¿Ven?
+[01:21:12] Por eso vienen ciertas preguntas para poder entender
+[01:21:15] Y ahí viene ya poco a poco, viene la magia de entender las noticias
+[01:21:19] Entonces, una subida de tipo de interés es para controlar la inflación
+[01:21:26] Esa es su tarea principal
+[01:21:30] Pero cuando inicias a entender esas épocas
+[01:21:34] puedes sacarle el jugo por ejemplo
+[01:21:38] a un euro dólar
+[01:21:39] vayamos a no un ejemplo
+[01:21:42] tan lejos que pasó en el
+[01:21:43] 2022 cuando la FED inició a subir
+[01:21:46] los tipos de interés
+[01:21:46] el dólar
+[01:21:50] inició a tomar fuerza
+[01:21:51] porque si tú subes los
+[01:21:54] tipos de interés subes el valor
+[01:21:56] del dólar
+[01:21:57] y que pasaba
+[01:21:59] el euro dólar
+[01:22:01] que pasó
+[01:22:02] No inició a cotizar menos del dólar
+[01:22:06] ¿Se acuerdan?
+[01:22:08] Inició a costar 0.98
+[01:22:09] Creo 0.97 yo voy a costar
+[01:22:12] Porque estaban subiendo fuerte
+[01:22:15] Los tipos de interés
+[01:22:16] Y entonces ahí está
+[01:22:18] Era fácil entender que
+[01:22:21] En la subida del tipo de interés
+[01:22:22] Tu tendencia de euro dólar iba a ser
+[01:22:24] Bajista
+[01:22:26] Entonces ¿Qué más hubieses hecho en euro dólar?
+[01:22:30] ¿Hubieses comprado o vendido?
+[01:22:33] Vendido
+[01:22:33] Por eso cuando mi papá mandaba dinero a su familia en esa época, yo le decía, papá, mándale en dólares, que el euro ahorita no es bonito, le dije. Entonces, eso también es la idea. ¿Qué pasó con el sol peruano? ¿El dólar a dónde se disparó? A cuatro, ¿no es cierto?
+[01:22:59] ¿Ve?
+[01:23:01] ¿Quién vino a la conferencia
+[01:23:03] De hace dos años?
+[01:23:05] Que viene aquí, ¿alguien vino?
+[01:23:08] ¿Tú viniste? ¿Sí?
+[01:23:10] Cuando estábamos en el pico
+[01:23:11] Cuando ya sabíamos que los tipos
+[01:23:13] De interés estaban en 5.5, ¿qué les dije
+[01:23:15] Que hagan con el dólar?
+[01:23:17] ¿Te acuerdas? Les dije, vendan, estaban en
+[01:23:19] 3.98
+[01:23:20] Y le dije, vendan
+[01:23:23] Porque ya los tipos ya no iban a subir más de
+[01:23:25] 5.5
+[01:23:26] Estaban en 4.5
+[01:23:29] Y de ahí a dónde cayó, 3.65.
+[01:23:38] Eso es la magia de saber los tipos de interés.
+[01:23:41] Por eso, si ustedes también que están en el Zoom,
+[01:23:44] ven sus tipos de interés de su país, no solamente de Estados Unidos,
+[01:23:48] pueden aprender cuándo cambiar su moneda con otra moneda.
+[01:23:53] Y eso les va a ayudar bastante.
+[01:23:55] ¿Ven, chicos? Por eso es muy importante conocer los tipos de interés.
+[01:23:59] ¿Ok?
+[01:23:59] Si nos vamos aquí, por ejemplo, si se dan cuenta, los tipos de interés son todos estos que ven aquí, en este gráfico de aquí, todo este gráfico que ven en esta parte, ¿a qué les recuerda? Vamos a ver aquí, miren chicos, vamos a compartir aquí la pantalla, vamos a ver para que ustedes se puedan ver, miren esto, ya que estamos con mayor tranquilidad aquí, compartir.
+[01:24:29] si se ve toda la pantalla
+[01:24:32] no, no se ve toda la pantalla
+[01:24:33] ahora sí, si ve toda mi pantalla
+[01:24:36] ¿verdad chicos? los que están en el zoom
+[01:24:38] por favor, si me pueden confirmar
+[01:24:39] si se ve, ¿no?
+[01:24:44] se ve mi gráfico
+[01:24:46] y el gráfico del PPT, ¿verdad?
+[01:24:48] ya, perfecto
+[01:24:50] miren esto
+[01:24:51] aquí, vamos a ver lo mensual
+[01:25:04] y vámonos
+[01:25:10] a estas épocas
+[01:25:11] Miren eso
+[01:25:13] ¿Han visto este punto máximo
+[01:25:17] Del dólar
+[01:25:18] Ese precio máximo que llegó el dólar
+[01:25:26] ¿En qué año?
+[01:25:28] Pueden ver
+[01:25:29] ¿Qué año fue?
+[01:25:30] El 85
+[01:25:32] Fue el precio más alto
+[01:25:36] Que tuvo
+[01:25:37] El dólar
+[01:25:39] Si se pueden percatar
+[01:25:41] Fue un precio
+[01:25:43] que llegó hasta, miren, a 165, a 165, y llegó a cotizar, o sea, este es en el índice del dólar.
+[01:26:00] Gregory, ¿y qué pasó ahí? ¿Por qué el dólar estaba tan alto?
+[01:26:07] ¿Por qué creen que el dólar estaba ahí, chicos, su precio más alto?
+[01:26:11] ¿La economía estaba bien? ¿Qué creen? ¿Los tipos? Altos, muy bien.
+[01:26:20] Esto es lo que ven a su izquierda
+[01:26:32] Es lo que ven a su izquierda, chicos
+[01:26:35] Es los tipos de interés que se han subido
+[01:26:38] Cada época que se han subido los tipos de interés
+[01:26:41] ¿Qué año fue este pico alto?
+[01:26:46] Miren ahí
+[01:26:46] Entre el 80 y el 85
+[01:26:49] Fue su época
+[01:26:52] Esto ustedes lo pueden ver
+[01:26:55] Desde el 81 para adelante
+[01:26:58] Y eso, ¿qué te da?
+[01:27:02] Te da una estructura del dólar
+[01:27:06] A su izquierda pueden ver la subida de tipo de interés
+[01:27:10] Y a su derecha pueden ver el valor del dólar
+[01:27:14] Por ello, es muy importante conocer, chicos
+[01:27:20] Y si ustedes se pueden dar cuenta
+[01:27:22] Ahí ustedes pueden darle una tendencia en base a los tipos de interés
+[01:27:30] Al valor del dólar
+[01:27:32] ¿Ok?
+[01:27:35] Entonces eso es un...
+[01:27:38] Podríamos llamarlo una forma de que ustedes puedan ver tendencialmente
+[01:27:42] ¿Ok?
+[01:27:45] Entonces ¿Qué pasó ahí chicos?
+[01:27:47] La inflación
+[01:27:48] ¿Cómo ahora hay la inflación?
+[01:27:52] Lo que pasa ahí es que la inflación inició a caer, a caer
+[01:27:56] Y la FED dijo ya pues ya estaba controlada la inflación y ¿qué hizo? Inició a reducir sus tipos de interés. ¿Y qué hizo la inflación de la nada? Se dio la vuelta y la FED pues no tuvo más remedio de seguir subiendo los tipos y eso para el mercado fue pues malísimo.
+[01:28:21] ¿Por qué? Porque imagínate al empresario que le digas, llegamos a la meta, ya vamos a recortar tipos, es más, hicieron su primer recorte, si no mal recuerdo, y ya imagínate a los empresarios, ya se viene el dinero más barato, podemos sacar más préstamos, y de la nada, ¡pum!
+[01:28:44] Imagínate ese momento
+[01:28:47] Dispararse a 15
+[01:28:53] En la actualidad están sufriendo con 5.5
+[01:28:56] Pero imagínate ahí con 15
+[01:28:59] Con 15 es para que veas a todos los mercados abajo
+[01:29:02] Y ese es el miedo que en la actualidad todavía circunda
+[01:29:08] Que pueda suceder algo parecido
+[01:29:11] Por ello, desde ahí ya se van dando cuenta
+[01:29:16] que es una decisión difícil
+[01:29:18] para la fe
+[01:29:19] no crean que
+[01:29:21] el señor Powell
+[01:29:23] o el como se llama
+[01:29:25] el viejito Powell como le llamamos
+[01:29:28] lo tenga fácil
+[01:29:30] no, lo tiene difícil
+[01:29:32] ¿por qué?
+[01:29:34] porque si en sus manos está
+[01:29:36] la economía
+[01:29:38] americana
+[01:29:39] que si se hace una decisión
+[01:29:42] mala
+[01:29:43] pues puede venir cosas como también buenas, pero también, si se equivoca, cosas malas.
+[01:29:54] Por eso no reducen rápido los tipos.
+[01:29:57] Ahí está la respuesta, chicos.
+[01:29:59] ¿Por qué Powell no reduce rápido?
+[01:30:04] ¿Por qué el mercado financiero cuando dicen este año todavía no vamos a recortar tipos,
+[01:30:09] le duele y cae
+[01:30:11] porque el mercado lo que quiere ahorita
+[01:30:15] es que reduzcan los tipos
+[01:30:16] porque al tú tener los tipos
+[01:30:21] arriba
+[01:30:22] sigue siendo caro para el
+[01:30:25] empresario
+[01:30:26] y eso es lo que vamos a ver
+[01:30:29] ahorita y quiero
+[01:30:31] que esto en el 1.0
+[01:30:33] no se los había mencionado pero ahora los voy a mencionar
+[01:30:35] aquí, vamos a poner
+[01:30:37] aquí, vamos a hacer un zoom, vamos a ponerlo aquí
+[01:30:39] vamos a ver varias
+[01:30:44] épocas de los
+[01:30:46] tipos de interés, fases, ¿ya? Y esto es
+[01:30:50] algo que he podido entender y vamos a
+[01:30:53] entender con lo que vaya a pasar
+[01:30:54] también, ¿ya? Al inicio, cuando la
+[01:30:57] inflación ya sí viene a ser un problema,
+[01:31:01] o sea, ojo, recuerden que no quiere decir
+[01:31:04] que la FED inicia a subir los tipos de
+[01:31:07] interés rápido. No, no, no, no. La FED
+[01:31:12] espera todavía entender si la inflación
+[01:31:14] va a ser un problema
+[01:31:15] cuando entiende que la inflación
+[01:31:19] va a ser un problema
+[01:31:20] ahí dice
+[01:31:22] es hora de iniciar
+[01:31:24] a subir los tipos
+[01:31:26] entonces para el mercado
+[01:31:29] cuando inician a subir
+[01:31:31] primera vez los tipos
+[01:31:33] el mercado
+[01:31:35] tiene un efecto diferente
+[01:31:37] muy probablemente que cuando
+[01:31:42] inician a subir los tipos el mercado
+[01:31:43] siga subiendo todavía
+[01:31:45] ¿por qué? porque todavía
+[01:31:49] no es un problema. Y es más, les diría, aprovechan a sacarle más el jugo ahí todavía
+[01:31:59] porque saben que si se suben más los tipos, van a pasar épocas no tan buenas. Entonces,
+[01:32:06] ¿qué es lo que tratan de hacer? Más bien sacarle el jugo a esos momentos que ya probablemente
+[01:32:11] pueden iniciar a subir más los tipos. Eso es la primera fase. La segunda fase es cuando
+[01:32:22] Pero el mercado, vamos a ponerlo aquí, la segunda fase ya es cuando el mercado se da cuenta que la inflación ya viene a ser un problema no tan fácil de hacer.
+[01:32:38] Entonces dice, ok, la FED va a seguir subiendo los tipos y ahí viene la siguiente ola de subida de tipos. ¿Qué pasa ahí con el mercado? Ahí sí lo inicia a tomar de forma negativa, como viene bien.
+[01:33:00] al inicio no lo toman todavía de forma negativa
+[01:33:03] es más, como bien le digo
+[01:33:04] al inicio aprovechan de sacarle más el jugo
+[01:33:07] todavía, porque saben que
+[01:33:08] tienen que sacarle profit para aguantar
+[01:33:11] en momentos no buenos
+[01:33:12] que se vienen
+[01:33:13] cuando se vienen ya los momentos
+[01:33:16] malos, en las subidas
+[01:33:18] cuando ya vienen a ser más agresivas
+[01:33:20] y ahí
+[01:33:22] por lo general, el mercado inicia
+[01:33:24] a corregir
+[01:33:25] inicia a caer, cada subida
+[01:33:28] de tipos Dow Jones
+[01:33:30] abajo
+[01:33:31] cada subida de tipos Dow Jones
+[01:33:35] abajo
+[01:33:36] pero esto es los tipos
+[01:33:42] de interés que lo que les estoy dibujando
+[01:33:44] aquí son los tipos de interés
+[01:33:45] pero vamos a dibujar también
+[01:33:47] a la inflación
+[01:33:49] de otro color, la inflación vamos a poner
+[01:33:52] el de azul
+[01:33:52] para que la FED inicie a subir los tipos
+[01:33:56] la inflación ya ha tenido que ya estar por aquí
+[01:33:58] o sea
+[01:33:59] como bien le dije
+[01:34:01] no quiere decir que la FED
+[01:34:04] inicia a subir
+[01:34:06] los tipos rápido
+[01:34:07] primero tiene que buscar
+[01:34:09] entender si esa inflación
+[01:34:12] va a subir, entonces quiere decir
+[01:34:14] que ya cuando la inflación inició a subir
+[01:34:16] de aquí, la FED recién cuando ve
+[01:34:18] que es un problema, inicia a subir los tipos
+[01:34:20] y ahí es donde hay que entender
+[01:34:23] si la inflación sube rápidamente
+[01:34:25] que es lo que va a hacer
+[01:34:26] y cuando la inflación inicia
+[01:34:32] a subir más rápido
+[01:34:33] la FED se vuelve más
+[01:34:35] agresiva
+[01:34:37] por eso, si ustedes van a ver
+[01:34:40] la historial de la subida de tipo
+[01:34:41] de interés, vas a ver que inicia
+[01:34:43] subiendo 0.25
+[01:34:45] 0.25
+[01:34:47] pero cuando ve que ya es
+[01:34:49] un problema
+[01:34:50] ¿qué sube? 0.50
+[01:34:54] ¡ah!
+[01:34:56] y ahí es donde el mercado
+[01:34:58] dice ¡ah! ya aquí
+[01:35:00] se está poniendo difícil la cosa
+[01:35:02] porque ya está siendo más agresivo
+[01:35:05] y la inflación
+[01:35:08] sigue subiendo
+[01:35:09] la inflación
+[01:35:12] sigue subiendo
+[01:35:13] y cuando la inflación
+[01:35:16] inicia a seguir subiendo
+[01:35:18] y la FED
+[01:35:21] y para que vean la FED
+[01:35:22] ya, y esto es
+[01:35:24] uno que
+[01:35:25] ustedes van a poderlo ver ahí en los
+[01:35:28] IPC, una de sus
+[01:35:30] últimas subidas o casi para
+[01:35:32] llegar al objetivo
+[01:35:34] la FED subió
+[01:35:36] 0.75
+[01:35:37] o sea, inició 0.25
+[01:35:42] después 0.50
+[01:35:44] pero 0.75
+[01:35:46] estás diciéndome que casi es
+[01:35:47] 1% de tipos de interés
+[01:35:50] que le estás subiendo
+[01:35:51] y eso sucedió por aquí
+[01:35:53] y eso ya es
+[01:35:56] síntomas de que ya
+[01:35:58] está siendo mucho más agresivo
+[01:36:00] la FED
+[01:36:00] entonces
+[01:36:02] El mercado ahí reacciona mucho más fuerte a la baja, pero también ya viene haciendo más cautelosos sus cortos.
+[01:36:16] ¿Por qué, Gregory? Porque no solamente hay que echarle ojito a la subida agresiva, sino también hay que echarle ojito a qué es lo que está haciendo la inflación.
+[01:36:31] Cuando la inflación inicia a tener una curva, ¿qué quiere decir? Que ya inicia a subir más lento y ya en vez de subir inicia a hacer esto, su curvita, ¿no? Ya la baja inicia a hacer, ¿no?
+[01:36:52] cuando inicia a hacer su curva
+[01:36:55] la inflación
+[01:36:56] la FED inicia a decir
+[01:36:59] 0.75 o 0.50
+[01:37:04] o 0.25
+[01:37:08] ahí es donde prueba
+[01:37:11] si ustedes vayan a ver
+[01:37:12] sus últimas subidas
+[01:37:13] fue de solamente 0.25
+[01:37:15] y prueba nuevamente
+[01:37:17] dice vamos a probar
+[01:37:18] tal vez
+[01:37:20] ya es momento de subir
+[01:37:22] pero no tan agresivo
+[01:37:23] sube despacito
+[01:37:28] 0.25
+[01:37:31] y se da cuenta
+[01:37:34] que la inflación está haciendo
+[01:37:37] esto, entonces que dice la
+[01:37:40] Fed
+[01:37:40] está dando efecto
+[01:37:44] mi subida de tipos
+[01:37:46] de interés y ahora
+[01:37:49] el mercado como ha funcionado al inicio
+[01:37:52] nos hemos dado cuenta
+[01:37:53] que al inicio el mercado
+[01:37:55] y para esto el mercado
+[01:37:57] lo voy a poner de color
+[01:37:58] vamos a ponerlo de color
+[01:38:00] blanco para que se diferencie
+[01:38:03] y esto va a ser el Dow Jones
+[01:38:05] El mercado viene de una subida, ¿sí? De una subida. En la primera fase de subida de tipos sube también, trata de aprovechar lo máximo y cuando ya son agresivos por esta época amarilla, ¿qué inicia a hacer? A corregir, ¿no? A corregir.
+[01:38:26] Corregir. Pero cuando ya el mercado se inicia a topar por esta parte, si se entiende hasta ahí, ¿no? Bueno, chicos, hasta ahí sí me siguen, ¿verdad? Confíenme, por favor, para no cortar el mood. Ok, perfecto. Sí, ¿no? Ya. Listo, chicos.
+[01:38:56] Entonces, cuando ya el mercado llega hasta esa zona, ¿ya? Obviamente el Dow Jones inicia a corregir y corregir, pero ya llega por esta parte de aquí y cuando ya las últimas subidas de tipos de interés, que son estos últimos respiros, ya 5.25, no, 5, una subida de 5.25 y ¡ping! 5.50, que es lo que estamos en la actualidad, ¿no? Despacito inició a subir ya, ¿no?
+[01:39:25] Esa parte, el techo
+[01:39:29] La inflación
+[01:39:31] Sigue corrigiendo, sigue bajando
+[01:39:34] Su curva lo ha hecho muy bien
+[01:39:36] ¿Qué creen que va a pasar
+[01:39:40] En esta línea blanca
+[01:39:42] Que he trazado
+[01:39:43] ¿Qué creen que vaya a pasar con el Dow Jones?
+[01:39:46] Vamos chicos
+[01:39:51] Respondan nomás, no tengan miedo
+[01:39:53] Al alza, no es cierto
+[01:39:56] ¿Por qué?
+[01:39:59] Porque la inflación ya está teniendo
+[01:40:01] el efecto a la baja
+[01:40:04] entonces quiere decir
+[01:40:06] que la subida de tipos
+[01:40:07] está funcionando
+[01:40:10] ok
+[01:40:11] entonces por eso si ustedes se dan cuenta
+[01:40:14] Dile a EasyMarket
+[01:40:16] que te deje meter 100 lotes
+[01:40:17] esa es una anécdota
+[01:40:19] para los que me conozcan 2022
+[01:40:21] yo compré Dow Jones a 28.500
+[01:40:24] fui uno de los pocos
+[01:40:26] traders que compraron ahí
+[01:40:27] porque todos que es lo que pasaba ahí
+[01:40:29] y esa es una anécdota
+[01:40:31] que fue una de las últimas subidas
+[01:40:33] de tipo de interés de la Fed
+[01:40:34] que la gente decía
+[01:40:36] ¡Ah! ¡Suben los tipos de interés!
+[01:40:38] ¿El mercado qué tiene que hacer? ¡Caer!
+[01:40:42] Pero esos son los que
+[01:40:43] no están en el curso del Dow Jones, ¿no?
+[01:40:46] Entonces
+[01:40:46] ¿Por qué deberían
+[01:40:49] haber comprado? Porque la curva
+[01:40:51] de inflación estaba siendo
+[01:40:53] más achatada, lo llaman
+[01:40:54] en los economistas
+[01:40:56] la curva estaba siendo más achatada
+[01:40:59] o sea, estaba teniendo una curva ya
+[01:41:00] a la baja
+[01:41:01] y recuerden
+[01:41:04] por eso el mercado muchas veces no
+[01:41:06] trabaja en lo que está
+[01:41:08] pasando
+[01:41:09] funciona en lo que podría
+[01:41:12] ya pasar
+[01:41:13] en la perspectiva
+[01:41:16] ojo con ello, en la perspectiva
+[01:41:19] porque no quiere
+[01:41:22] decir que ya la inflación llegó a su
+[01:41:24] objetivo, porque creen
+[01:41:26] que el mercado ahí sube, aparte
+[01:41:28] de la inflación que esté cayendo
+[01:41:30] que los tipos de interés
+[01:41:33] puedan bajar
+[01:41:35] podrían iniciar a bajar
+[01:41:37] o ya llegó a su
+[01:41:39] a su tope
+[01:41:41] muy bien
+[01:41:42] entonces para ti empresario dices
+[01:41:44] al menos pues ya no van a subirlo
+[01:41:49] se va a mantener ahí
+[01:41:51] es una respiración más
+[01:41:53] porque que dice
+[01:41:54] dicen pues ok
+[01:41:56] ya al menos puedo respirar
+[01:42:00] porque ya no me van a castigar
+[01:42:02] más con tipos más caros
+[01:42:04] menos ya puedo trabajar al menos
+[01:42:06] en esa cantidad de tipos
+[01:42:07] me la puedo hacer al menos en esa cantidad
+[01:42:10] de tipos, puedo lucharla al menos
+[01:42:12] entonces
+[01:42:13] el mercado que hace ahí
+[01:42:15] por eso inicia a tener la confianza
+[01:42:18] y inicia
+[01:42:20] a subir
+[01:42:21] ¿no?
+[01:42:24] entonces esta época
+[01:42:25] que ustedes ven aquí
+[01:42:27] fue octubre del
+[01:42:29] 2022
+[01:42:30] para que ustedes puedan ver
+[01:42:33] creo que si Harley
+[01:42:35] voy a averiguarlo pero
+[01:42:37] eso lo podemos ver a finales
+[01:42:39] de las clases
+[01:42:41] pero creo que si, creo que si se puede
+[01:42:43] si hay algunos que te dejan
+[01:42:46] ver para poderlo comparar
+[01:42:48] después
+[01:42:50] de eso chicos si ustedes se dan cuenta
+[01:42:51] el Dow Jones inicia a subir
+[01:42:53] ya
+[01:42:54] Y ahí ustedes si se dan cuenta, las noticias han funcionado de forma diferente en tres fases. Primera fase, una forma, segunda fase, otra forma, tercera fase, otra forma y quinta fase de otra forma.
+[01:43:14] ¿Se dan cuenta? Entonces, cuando ya la inflación inicia a ser, pues, ¿cómo se llama? Cuando ya la inflación inicia a tener esa curva, esa curva, para el mercado ya es, ah, ok, ya estamos caminando bien, estamos yendo por el buen camino, entonces me va a dar más confianza a mí de comprar que de seguir vendiendo.
+[01:43:40] Por ello, en estas fases de la fase, no diría tanto de la fase 1, sino vamos a llamarle fase 2, fase 3 y vamos a llamarle el último, fase 4.
+[01:44:00] atentos aquí
+[01:44:02] en la fase 1, que puede pasar
+[01:44:07] en la fase 1, y ahí vamos a ver
+[01:44:09] anoten lo que creen que les pueda
+[01:44:11] servir, va a ser más
+[01:44:13] hablado, en la fase
+[01:44:15] 1
+[01:44:16] cuando la inflación está subiendo
+[01:44:19] ya, pero todavía no es un problema
+[01:44:21] y los tipos de interés
+[01:44:23] inician a subir
+[01:44:24] un mercado o una economía
+[01:44:29] en crecimiento
+[01:44:31] que puede decir
+[01:44:33] hay más trabajo
+[01:44:34] hay auge de trabajo
+[01:44:37] la gente sigue comprando
+[01:44:40] sigue usando las tarjetas
+[01:44:42] de crédito
+[01:44:42] en la fase 1
+[01:44:44] tener una noticia de que el PBI
+[01:44:47] está subiendo o hay más trabajo
+[01:44:49] o la gente, su confianza
+[01:44:51] en el consumidor sigue siendo mucho mejor
+[01:44:53] el mercado
+[01:44:56] la noticia buena lo va a tomar
+[01:44:58] buena
+[01:44:59] lo va a tomar buena
+[01:45:03] porque recién la inflación está haciendo
+[01:45:05] un problema
+[01:45:08] entonces en la fase 1
+[01:45:10] una noticia buena
+[01:45:12] va a ser buena para el mercado
+[01:45:14] hay trabajo
+[01:45:16] entonces va, confianza
+[01:45:18] la gente está consumiendo
+[01:45:20] va, confianza
+[01:45:21] ¿no?
+[01:45:24] entonces ahí
+[01:45:26] ahí
+[01:45:27] digamos que al inicio
+[01:45:30] ya, al inicio
+[01:45:32] ya, dinero gratis es
+[01:45:34] época, es esa época, ¿no? No
+[01:45:36] necesariamente con el dinero
+[01:45:37] gratis, ¿no? Que los tipos estén
+[01:45:39] baratos, sino también hay que
+[01:45:41] verlo en otras épocas, ¿no? No
+[01:45:43] necesariamente hay, pero por lo
+[01:45:44] general, sí, sí podemos decir
+[01:45:46] que los tipos están bajos, ¿no?
+[01:45:48] Los tipos de interés están
+[01:45:49] bajos. Cuando ahí me preguntan
+[01:45:51] dinero gratis, se refieren a la
+[01:45:55] época del dos mil veinte. Dos
+[01:45:57] mil veinte, después de la
+[01:45:58] pandemia, y ahí eso lo vamos a
+[01:46:01] ver dentro de poco también
+[01:46:02] mejor explicado, pero para que
+[01:46:03] puedan entender, en el 2020, después de
+[01:46:06] la pandemia, al haber sufrido muchos
+[01:46:10] empresarios, ¿qué hicieron los bancos? Los
+[01:46:13] bancos dieron oportunidades de
+[01:46:15] financiamiento a tipos de interés
+[01:46:19] bajísimos. En Estados Unidos era cero.
+[01:46:22] Aquí en Perú, por ejemplo, salió el
+[01:46:24] proyecto reactiva. Ya, ese es un estímulo.
+[01:46:29] Están inyectando dinero a liquidez, ¿no?
+[01:46:33] entonces, eso es un estímulo
+[01:46:36] ¿no? eso es un momento
+[01:46:38] de auge
+[01:46:39] ¿no? eso es bueno
+[01:46:41] pero no siempre va a pasar así, sino también va a haber
+[01:46:44] épocas donde los tipos van a estar baratísimos
+[01:46:46] ¿no? van a estar en uno
+[01:46:48] ¿no? por medio, pero
+[01:46:50] en la fase uno, donde les he puesto
+[01:46:52] la fase uno, es épocas
+[01:46:54] donde la noticia buena es buena
+[01:46:56] para el mercado
+[01:46:57] ¿qué pasa en la fase dos ya?
+[01:47:01] cuando la inflación
+[01:47:02] inicia a ser ya algo que ya no es bueno
+[01:47:08] cuando ya los tipos inician a subir y la
+[01:47:15] inflación inicia también a subir
+[01:47:17] fuertemente
+[01:47:18] la noticia buena ya no es buena para el
+[01:47:23] mercado
+[01:47:24] y ahí es donde vienen las épocas de
+[01:47:28] noticia mala ya
+[01:47:30] es buena para el mercado y la noticia
+[01:47:36] buena es mala para el mercado. ¿Por qué, Gregory? Porque en la fase dos, donde ya la
+[01:47:45] inflación inicia a dispararse y los tipos también inician a subir, a tener más trabajo
+[01:47:53] no ayudan. La FED lo que ahí ya necesita es enfriar el área laboral, porque si hay
+[01:48:02] más trabajadores quiere decir que hay más dinero, pero en época de inflación lo que
+[01:48:06] se busca es reducir
+[01:48:08] más bien el dinero
+[01:48:09] entonces en esas épocas
+[01:48:14] lo que busca la FED es que haya
+[01:48:16] menos trabajo
+[01:48:19] en pocas
+[01:48:21] palabras, enfriamiento
+[01:48:22] económico, que la gente
+[01:48:26] inicie a gastar menos
+[01:48:27] por eso en la fase 2
+[01:48:31] si la gente sigue comprando
+[01:48:34] ya no
+[01:48:36] es bueno para el mercado
+[01:48:37] porque si sigue comprando
+[01:48:39] sigue alentando a la
+[01:48:41] a la inflación
+[01:48:43] ¿por qué Gregory?
+[01:48:46] porque si sigues subiendo los precios
+[01:48:48] deberías dejar de gastar
+[01:48:50] ¿no?
+[01:48:51] pero si siguen gastando
+[01:48:53] no alientas porque más demanda
+[01:48:55] más suben
+[01:48:57] los precios
+[01:48:58] ¿cómo bajas al precio?
+[01:49:02] cuando no hay
+[01:49:03] cuando no hay demanda
+[01:49:05] le bajas el precio
+[01:49:08] pero la gente
+[01:49:09] no, tarjetazo ¿no?
+[01:49:11] Eso es lo que están habituados en Estados Unidos, usar la tarjeta de crédito, ¿no? Por eso en la fase 2, noticia buena es mala para el mercado y noticia mala es buena para el mercado.
+[01:49:27] ¿Qué es una noticia mala? Subieron las tasas de desempleo. Buena para el mercado. ¿Por qué? Porque el mercado dice, ah, se está enfriando la economía. Me va a ayudar a que no suba mucho la inflación. Ah, PBI está bajando, quiere decir que hay menos producción. Ah, ya se está enfriando la economía. Buena para el mercado. ¿Ven?
+[01:49:55] En fase 3 también es igual a la fase 2. Malo es bueno, bueno es malo. ¿Qué pasa en la fase 4, gente? En la fase 4 inicia a ser ya más mixto. ¿Por qué, Gregory?
+[01:50:16] La fase 4 es donde nos encontramos actualmente. ¿Por qué, Gregory? Porque la inflación ha bajado considerablemente.
+[01:50:35] Su objetivo de la FETE es que la inflación llegue nuevamente por estas partes a un 2%.
+[01:50:45] Eso es su objetivo de la inflación.
+[01:50:49] Pero actualmente está aquí, miren.
+[01:50:51] Está cerca, pero lejos.
+[01:50:54] Está por aquí.
+[01:50:56] Está en un 3.5, 3.6, creo que está.
+[01:51:01] Vamos a ponerlo 3.5%.
+[01:51:09] Pero llegó a un máximo de casi 9.8, 9.7 por ciento.
+[01:51:15] Ponele 9.8.
+[01:51:17] Llegó hasta ahí.
+[01:51:20] Una barbaridad, ¿no?
+[01:51:22] ¿Ha bajado?
+[01:51:24] Sí, ha bajado la inflación.
+[01:51:27] ¿Pero su objetivo cuál es?
+[01:51:29] Dos.
+[01:51:31] ¿Dónde está?
+[01:51:33] Está 3.5.
+[01:51:34] ¿Y desde qué fecha está en 3.5?
+[01:51:36] que no logra bajar de 3% desde ya el año pasado.
+[01:51:45] Y ese es el problema de la Fed, que no está logrando bajar esos últimos porcentajes.
+[01:51:53] Aunque sí ha bajado, sí ha bajado, pero no ha llegado o no está llegando a su objetivo.
+[01:52:05] Por eso el mercado, cuando inició a caer la inflación, inició a marcar nuevos saltos, nuevos máximos. 40.000. El Dow Jones. ¿Por qué? Porque sí estaba bajando la inflación. El Dow Jones está mejorando. Bien, aprovechemos.
+[01:52:29] sé que los tipos que están aquí
+[01:52:32] los tipos de interés que están
+[01:52:34] vamos a ponerlo de su color
+[01:52:36] está 5,5%
+[01:52:43] sé que es el techo que ha llegado
+[01:52:46] no está pasando de ello
+[01:52:48] sigo siendo
+[01:52:49] por eso como le dije
+[01:52:50] el mercado se acomoda
+[01:52:53] el mercado se acomoda
+[01:52:56] tú como empresario dirías
+[01:52:59] Ah, voy a trabajar todavía cuando se bajen los tipos
+[01:53:02] No creo
+[01:53:02] Tú vas a decir, ah, ok, ya me pusieron 5.5
+[01:53:05] Voy a trabajar en eso
+[01:53:06] Ese es mi techo, ese es el techo que han puesto
+[01:53:09] Voy a trabajar
+[01:53:10] En eso, ya no me están subiendo
+[01:53:14] Ya, eso al menos
+[01:53:14] Uff, respiro
+[01:53:16] Pero ya no me están castigando ya
+[01:53:19] ¿No? Entonces
+[01:53:21] ¿Qué pasa ahí?
+[01:53:25] Que si la inflación
+[01:53:26] Rebota de ahí
+[01:53:29] en vez de llegar a su objetivo
+[01:53:31] y la inflación
+[01:53:33] rebota nuevamente a
+[01:53:35] 3.8, 4
+[01:53:37] ahí va a ser
+[01:53:39] el problema
+[01:53:39] ¿por qué Gregory?
+[01:53:42] porque muy probablemente
+[01:53:44] su techo ya nace a 5.5
+[01:53:47] y pongan
+[01:53:48] un objetivo a la feta decir
+[01:53:50] ah, tal vez
+[01:53:52] tengo que subir un poco más todavía
+[01:53:55] y eso
+[01:53:57] al empresario que dice
+[01:53:58] el empresario primero ya está cómodo en 5.5
+[01:54:01] desde que han pausado
+[01:54:03] el año pasado los tipos
+[01:54:05] ahí es donde el empresario dice
+[01:54:08] ah ok
+[01:54:09] creo que ya es hora de
+[01:54:12] sacar las ganancias de mis
+[01:54:14] toda mi subida que me he dado
+[01:54:16] y ahí es donde
+[01:54:18] viene el juego doble
+[01:54:20] ¿cuál era
+[01:54:22] el juego doble?
+[01:54:24] ¿se acuerdan del ejemplo del celular?
+[01:54:29] tengo que incentivar
+[01:54:31] de todos modos a que la gente
+[01:54:33] siga viendo que eso
+[01:54:35] va a seguir subiendo
+[01:54:38] ¿ven?
+[01:54:41] ustedes mismos están
+[01:54:41] respondiendo ¿ven? la lógica detrás de
+[01:54:43] todo esto, ahora
+[01:54:47] ¿cuándo sería bueno
+[01:54:49] para el mercado esto? que
+[01:54:51] pues en vez de subir
+[01:54:53] la inflación inicie a perforar al menos
+[01:54:55] ese 3 y inicie por
+[01:54:57] 2.9, 2.8
+[01:55:00] ya eso ya es para
+[01:55:01] el mercado, esos ya son nuevos máximos
+[01:55:03] ya. ¿Por qué? Porque
+[01:55:05] dice, ah, ok, ya se
+[01:55:07] está yendo para su objetivo,
+[01:55:09] entonces yo sigo para arriba.
+[01:55:13] Ya estamos viendo los dos panoramas,
+[01:55:15] entonces ya ahorita, ustedes con este
+[01:55:17] concepto, ya más o menos deben
+[01:55:19] entender que si la inflación
+[01:55:21] rompe de 3.5
+[01:55:23] a 3.4, 3.3
+[01:55:25] y más abajo de 3,
+[01:55:28] son nuevos máximos de los
+[01:55:29] mercados. Pero si no
+[01:55:34] rompe y más bien se va para
+[01:55:36] arriba nuevamente a 3.8, 4, si ya 4 es un
+[01:55:40] número para el mercado, ¡ah! Atención, y ahí
+[01:55:46] saben que puede venir un cambio, un giro
+[01:55:49] de tendencia secundaria, ojo, no primaria,
+[01:55:54] la primaria es alcista, sino la
+[01:55:56] secundaria, ¿ok? Entonces, ¿qué es lo que
+[01:56:01] pasa ahora? Ahí, ahí es donde estamos en
+[01:56:04] la actualidad, estamos en un techo de
+[01:56:06] 5.5, estamos
+[01:56:08] en una inflación que no logra romper
+[01:56:10] pero igual
+[01:56:12] el mercado ha aprovechado toda
+[01:56:14] esa caída para lograr llegar a los
+[01:56:16] 40.000 en el Dow Jones
+[01:56:18] ¿no? entonces
+[01:56:20] ahora, ¿qué pasa en la
+[01:56:22] fase 4 con las noticias?
+[01:56:24] se vuelve a ser mixta
+[01:56:26] ¿por qué Gregory?
+[01:56:28] y ahora les voy a explicar
+[01:56:29] la tarea de la
+[01:56:34] FED es que subiendo los
+[01:56:35] tipos de interés
+[01:56:36] logre bajar la inflación
+[01:56:39] pero no afecte a la economía
+[01:56:42] esa es su tarea de la FED
+[01:56:45] pero igual va a afectar
+[01:56:49] a la economía
+[01:56:51] pero su tarea es que no le afecte
+[01:56:53] tanto a llegar a una recesión
+[01:56:56] ¿qué es una recesión?
+[01:56:59] lo vamos a ver dentro de poco
+[01:57:00] pero es un momento donde el PBI
+[01:57:02] está por debajo de cero
+[01:57:04] que quiere decir que la economía
+[01:57:06] inicia a perder en vez de ganar
+[01:57:09] recuerden que la economía
+[01:57:11] de tu país es como una empresa
+[01:57:13] tiene que tener ganancias
+[01:57:17] si no, ¿cómo paga
+[01:57:18] al que limpia la calle? ¿cómo pagan
+[01:57:20] a estos? y esto ya es más
+[01:57:22] una política fiscal
+[01:57:24] nosotros ahorita estamos viendo la política
+[01:57:26] monetaria
+[01:57:27] la fiscal que viene
+[01:57:30] tus impuestos
+[01:57:34] el IVA
+[01:57:35] todo lo que pagamos eso
+[01:57:37] es en la parte política fiscal
+[01:57:40] nosotros ahorita estamos hablando más
+[01:57:42] la monetaria, pero la monetaria que lleva
+[01:57:44] a la salud
+[01:57:47] de la economía
+[01:57:48] ¿no?
+[01:57:51] ¿nuestro país qué tiene?
+[01:57:54] tiene
+[01:57:55] minas, tiene agricultura
+[01:57:57] tiene turismo
+[01:57:58] somos una empresa igual
+[01:58:03] por eso si nuestro
+[01:58:05] presidente gestiona mal
+[01:58:07] es como
+[01:58:09] una empresa
+[01:58:10] ¿Qué pasa? El país no factura. Si no factura, no crece. Desde ahí tienen que entender por qué un país como Perú, teniendo tantas formas de ganar dinero, no crece. ¿Por qué? Porque nuestros políticos, desgraciadamente, o nuestros políticos que están ahí, no logran ver más allá de lo que tal vez deberían ver.
+[01:58:36] ¿No? Por eso tenemos nosotros aquí en Perú la frase, ¿no? Somos pobres sentados en un, no sé cómo se llama. Ajá, exacto. Si supiésemos un poco más gestionar eso, podríamos ser muy grandes. Pero para ello, si se dan cuenta, estoy aquí.
+[01:58:57] Y por eso también se dan cuenta por qué al Estado no le gusta invertir en educación, porque si tú inviertes en educación, despiertas a una población, y si despiertas a una población, le cortas el caño a la mafia de la parte política, ¿entienden?
+[01:59:20] Entonces, es por eso que si ustedes se dan cuenta aquí, en esas épocas de la fase 4, por lo general, lo que pasa es que, como bien les decía, la FED, ya, su tarea es, sí, subo los tipos por la inflación, pero también no quiero afectar mucho a mis empresarios.
+[01:59:41] No quiero afectar a los trabajadores, pero les va a afectar, pero no hasta llegar al extremo. ¿Cuándo sucede llegar al extremo? Cuando no da resultados en la inflación.
+[01:59:56] si la inflación
+[01:59:59] se gira ahí
+[02:00:00] ahí es donde va a venir el miedo
+[02:00:02] ¿por qué? porque aunque ustedes no lo hayan
+[02:00:06] visto, si ustedes han visto
+[02:00:08] las noticias del PBI
+[02:00:09] no ha estado mal en los últimos meses
+[02:00:12] el PBI americano
+[02:00:14] ha estado creciendo
+[02:00:15] recién estos últimos meses
+[02:00:18] ha estado cayendo de nuevo
+[02:00:20] esta última vez el PBI
+[02:00:22] ha caído de Estados Unidos fuerte
+[02:00:23] pero no está debajo de cero
+[02:00:26] sigue estando arriba de cero
+[02:00:28] pero
+[02:00:31] cuando es un problema
+[02:00:33] cuando el PBI inicia a estar por debajo
+[02:00:36] de cero
+[02:00:36] y eso es lo que no quiere causar la Reserva
+[02:00:41] Federal que viene a ser
+[02:00:43] recesión
+[02:00:44] y en épocas de recesión los mercados
+[02:00:49] caen, ¿por qué?
+[02:00:52] porque no ganan
+[02:00:53] pero hasta ahorita
+[02:00:57] Powell ha hecho una buena tarea
+[02:01:00] al parecer porque no les ha llevado
+[02:01:02] a una recesión que podrían decir
+[02:01:04] se están muriendo todos
+[02:01:06] es más, ha crecido
+[02:01:08] el PBI en un momento
+[02:01:10] y ahí es donde viene la pregunta en la fase 4
+[02:01:15] cuando por ejemplo
+[02:01:19] ahora sale que hay
+[02:01:21] más trabajo
+[02:01:22] ¿cómo creen que lo toma el mercado?
+[02:01:34] ¿ven?
+[02:01:36] ¿por qué? porque si la inflación
+[02:01:38] está abajo
+[02:01:40] y los tipos de interés
+[02:01:42] ya no están subiendo
+[02:01:43] ¿qué dice el mercado? dice
+[02:01:46] ya no suben los tipos
+[02:01:49] la inflación mediamente está
+[02:01:51] controlada
+[02:01:53] entonces quiere decir que
+[02:01:55] nuestra economía está
+[02:01:57] yendo bien, hay trabajo
+[02:01:59] puede ser lo que
+[02:02:01] llamamos soft landing
+[02:02:04] en español
+[02:02:05] aterrizaje suave
+[02:02:07] hard landing
+[02:02:10] aterrizaje duro
+[02:02:13] ¿qué hay
+[02:02:15] de esas dos diferencias? que el hard landing
+[02:02:17] o el aterrizaje duro
+[02:02:19] es cuando llegas pues a la
+[02:02:21] a la recesión
+[02:02:23] afectas a
+[02:02:25] fuertemente a la economía, o sea
+[02:02:27] los llevas a castigar fuerte
+[02:02:29] para que recién caiga la inflación
+[02:02:31] ¿no?
+[02:02:33] o sea los castigas
+[02:02:34] como dicen coloquialmente
+[02:02:37] los haces arrojar sangre
+[02:02:39] hasta que los haces arrojar sangre al mercado o a la política, digamos, a la economía,
+[02:02:47] recién ahí dices, ah, ok, recién puedo reducir los tipos de interés.
+[02:02:53] Pero en la actualidad ha llegado a un punto medianamente bueno,
+[02:02:58] pero no les ha hecho arrojar sangre.
+[02:03:00] Han estado una economía moderada, podríamos decir, ¿no?
+[02:03:04] Por eso, en la actualidad, si hay más trabajo, lo está tomando bien, ¿no? Pero, por ejemplo, noticias como confianza del consumidor. A mayor confianza, estamos hablando que la gente está consumiendo, ¿no?
+[02:03:28] ¿Cómo creen que lo tomaría en la actualidad una confianza positiva en el mercado?
+[02:03:37] ¿Bueno o malo?
+[02:03:43] ¿Ven? La parte 4 de la fase 4 es bien difícil de ver en el mercado.
+[02:03:51] Por eso el 2.0 viene a ser ya desde mi experiencia actual.
+[02:03:57] ¿Por qué?
+[02:03:58] Porque en la fase 4 es donde el mercado inicia a partirse en dos.
+[02:04:06] ¿Cuál de estos dos va a elegir?
+[02:04:10] ¿Por qué?
+[02:04:12] Porque si me sale un buen sentimiento al consumidor positivo,
+[02:04:17] me quiere decir que la gente está consumiendo.
+[02:04:21] Vamos para la economía para arriba.
+[02:04:22] pero también puede alentar
+[02:04:25] a que la inflación
+[02:04:27] pueda voltearse
+[02:04:29] y verlo de forma mala
+[02:04:33] ¿ven?
+[02:04:36] entonces
+[02:04:37] si la confianza del consumidor es positiva
+[02:04:43] ¿cómo lo tomaría el Dow Jones?
+[02:04:45] Anthony, por eso hemos explicado
+[02:04:46] en cada fase es diferente
+[02:04:48] ahorita estamos en la fase 4
+[02:04:50] o sea en la fase 4
+[02:04:53] por eso como bien les digo
+[02:04:54] ya es difícil
+[02:04:57] es mixto
+[02:05:00] como bien lo podemos decir
+[02:05:02] como bien el mercado puede decir
+[02:05:04] bien estamos consumiendo
+[02:05:07] vámonos para arriba
+[02:05:08] o como también el mercado puede decir
+[02:05:10] la inflación
+[02:05:13] puede volver a girarse
+[02:05:14] ¿ven?
+[02:05:19] ahí es donde viene
+[02:05:20] la lateralización
+[02:05:23] donde el mercado está así
+[02:05:25] sube, baja
+[02:05:27] un día está subiendo fuerte
+[02:05:28] después baja
+[02:05:29] entonces
+[02:05:33] eso es donde ya viene el mercado
+[02:05:35] se pone un poco más
+[02:05:36] inestable
+[02:05:38] y es por eso, ¿quién te da una visión
+[02:05:45] o quién puede dar una visión
+[02:05:46] mejor en estos momentos
+[02:05:48] de la fase 4?
+[02:05:50] ¿quién creen chicos?
+[02:05:54] la FED, muy bien
+[02:05:56] una conferencia de
+[02:05:58] Powell, muy bien
+[02:06:01] por eso en estos momentos
+[02:06:02] lo que más busca el mercado
+[02:06:05] es escuchar al viejito
+[02:06:06] cuál es su postura
+[02:06:10] escuchar
+[02:06:12] estamos mal, estamos bien
+[02:06:15] este año
+[02:06:17] vamos a reducir los tipos, este año
+[02:06:18] no vamos a reducir los tipos
+[02:06:20] vemos problemas a posible
+[02:06:23] subida de tipos, cuando diga eso
+[02:06:25] agárrense
+[02:06:26] cuando diga
+[02:06:28] estamos viendo que la inflación
+[02:06:30] sigue siendo un problema y probablemente
+[02:06:33] subamos, ahí agárrense
+[02:06:36] el mercado ahí se va para abajo
+[02:06:37] por eso es muy importante
+[02:06:41] escuchar lo que habla
+[02:06:43] o también puede decir
+[02:06:45] estamos bien, está yendo
+[02:06:48] bien y probablemente
+[02:06:49] recortemos uno o dos veces
+[02:06:52] este año, ah el mercado dice
+[02:06:53] ah ok
+[02:06:54] ya estamos bien, este año
+[02:06:57] nos vamos a parar
+[02:06:58] y siga subiendo el mercado
+[02:07:00] por eso se escucha
+[02:07:03] Por ello, en la fase 4 es la fase donde más tienes que escuchar que guiarte por las noticias.
+[02:07:13] Es la fase donde tienes que escuchar a la FED, el objetivo.
+[02:07:23] ¿Ok? Es la fase un poco más difícil, podríamos llamarla.
+[02:07:28] Donde vas a encontrar gente que es muy alcista,
+[02:07:31] Donde también vas a encontrar gente que es muy bajista
+[02:07:39] Y en esos momentos tú tienes que ser más, como siempre lo he dicho, un camaleón
+[02:07:43] Tratar de adaptarte en los dos lugares
+[02:07:47] ¿Por qué estaría aquí?
+[02:07:50] ¿O por qué debería estar aquí?
+[02:07:52] No cerrarte
+[02:07:53] ¡Ah, no! ¡Eso se va para arriba! ¡Para arriba!
+[02:07:56] No
+[02:07:56] O eso se va para abajo, para abajo
+[02:07:58] No
+[02:07:59] Ser más cauteloso
+[02:08:02] ¿Por qué me iría para arriba?
+[02:08:06] ¿Por qué me iría para abajo?
+[02:08:11] Y preguntarte como empresario, decirte, ¿compraría o no compraría ahí?
+[02:08:16] Con esta situación.
+[02:08:20] Ahí es donde ya vas a iniciar a pensar más, ¿no?
+[02:08:22] Ah, no compraría.
+[02:08:24] Hay que ver qué es lo que hace.
+[02:08:26] Por eso, la paciencia.
+[02:08:30] Ah, ok, está haciendo lo que yo veo, creo.
+[02:08:32] Ya, un retroceso me sumo.
+[02:08:37] Por eso, paciencia, ¿no?
+[02:08:39] Entonces, por ello, chicos, en la fase 4 es un poco más, digamos, más difícil de especular en el mercado.
+[02:08:48] Por eso en la fase 4 hay que escuchar más a mi tío Paul.
+[02:08:54] ¿Ok?
+[02:08:55] ¿Hasta ahí todo bien?
+[02:08:57] ¿Claro?
+[02:08:58] Perfecto.
+[02:08:59] Tenemos media hora todavía, ¿no?
+[02:09:01] Ok.
+[02:09:06] Continuemos, chicos.
+[02:09:08] ¿Todo bien ahí en el Zoom, gente?
+[02:09:09] Si me pueden confirmar, por favor.
+[02:09:11] ¿Se entendió?
+[02:09:12] ¿Claro?
+[02:09:13] ¿Clarísimo?
+[02:09:15] A ver, por favor. Grande, chico, grande, Harley. Perfecto. Ok, perfecto. Vayamos a la parte de la recesión. Es un poco lo que les está enseñando primero.
+[02:09:36] La recesión, ya en este caso, como bien pueden ver ahí en la imagen, es cuando el mercado, su PBI, está por debajo de cero, se dice recesión cuando está dos trimestres por debajo de cero, dos trimestres vienen a ser seis meses, que un país no esté facturando, alguien esté en pérdida.
+[02:10:02] esas épocas
+[02:10:05] son duras para un país
+[02:10:06] por lo general es un poco
+[02:10:08] difícil de saber
+[02:10:11] cuando estamos en recesión
+[02:10:13] casualmente
+[02:10:15] se sabe que estábamos en recesión
+[02:10:17] cuando ya terminó la recesión
+[02:10:19] ¿por qué Gregory?
+[02:10:22] porque tú puedes
+[02:10:23] estar un mes por debajo
+[02:10:24] de cero y al siguiente mes
+[02:10:26] puedes estar en uno
+[02:10:29] ya no es recesión
+[02:10:30] O puedes estar dos meses en negativo
+[02:10:34] Y la tercera es positiva
+[02:10:35] No es recesión
+[02:10:37] O puedes estar cinco meses en negativo
+[02:10:40] Y el sexto justo es positivo
+[02:10:42] Casi recesión
+[02:10:44] Por eso se dice que la recesión
+[02:10:47] Todavía se dice recesión
+[02:10:49] Cuando ya cumplieron sus seis meses
+[02:10:51] De por debajo del PBI
+[02:10:54] ¿No?
+[02:10:55] Claro, y eso se puede anticipar
+[02:10:57] Hay fórmulas
+[02:10:59] hay formas que puedes
+[02:11:02] anticipar
+[02:11:03] especular, así como la tendencia
+[02:11:05] de los mercados
+[02:11:07] también hay fórmulas
+[02:11:09] para esto yo les recomendaría
+[02:11:12] tomen su curso con
+[02:11:13] Juan Odar, que es bastante
+[02:11:15] de economía, está baratísimo, está
+[02:11:17] 99 dólares
+[02:11:18] él es el asesor del
+[02:11:21] Ministerio de Economía del Perú, para que entiendan
+[02:11:24] él educa en Dreamers
+[02:11:25] él ha sido
+[02:11:27] él trabajó con
+[02:11:29] con Velarde
+[02:11:30] es muy bueno, es un curso
+[02:11:33] de economía básica
+[02:11:34] que les puede ayudar
+[02:11:37] entonces, hay formas de
+[02:11:39] entender la recesión
+[02:11:41] ¿cómo puedes entender?
+[02:11:44] si hay menos trabajo
+[02:11:45] ¿no? si
+[02:11:47] las empresas están despidiendo
+[02:11:49] masivamente, esos son
+[02:11:51] índices de recesión
+[02:11:52] son indicadores de recesión
+[02:11:54] por eso como bien dice ahí
+[02:11:56] Disminuye el consumo y la inversión
+[02:11:59] Y aumente el desempleo
+[02:12:02] ¿Cómo disminuye el consumo y la inversión?
+[02:12:06] Lo puedes ver pues con el sentimiento del consumidor
+[02:12:08] Cuando inicia a caer
+[02:12:10] Pero caer fuertemente
+[02:12:12] Si ustedes ven sus índices del consumidor del Perú, por ejemplo
+[02:12:17] Parece como tarea, se los dejo
+[02:12:19] Busquen en Google
+[02:12:21] Índice del sentimiento del consumidor del Perú
+[02:12:23] En épocas de pandemia
+[02:12:25] ahí nadie quería comprar
+[02:12:28] eso estaba por abajo
+[02:12:30] estaba el que menos
+[02:12:32] por eso en esas épocas
+[02:12:34] los precios se vuelven baratos
+[02:12:36] vayan a la época de pandemia
+[02:12:40] podrías haber hecho
+[02:12:42] buenos negocios que han estado
+[02:12:44] baratísimos
+[02:12:45] cuánta gente inició a mudarse del país
+[02:12:49] porque ya se tenía otra casa
+[02:12:51] en otro lugar
+[02:12:52] o iniciaron a vender sus casas baratísimos
+[02:12:55] cuánta gente inició
+[02:12:59] en este caso
+[02:13:02] en pandemia
+[02:13:03] sus restaurantes
+[02:13:06] se iniciaron a cerrar
+[02:13:06] tú en pandemia si tenías dinero
+[02:13:09] podías haber comprado varios negocios
+[02:13:11] te lo hubiesen vendido baratísimo
+[02:13:13] te lo aseguro
+[02:13:14] solamente era aguantar, tener la liquidez
+[02:13:17] se lo llama
+[02:13:18] por eso les digo siempre
+[02:13:21] no gasten, ahorren
+[02:13:23] porque esas épocas
+[02:13:24] son buenas para hacer dinero
+[02:13:27] Gregory
+[02:13:29] y llegaremos a una nueva
+[02:13:30] una nueva
+[02:13:31] pandemia
+[02:13:33] no sé, pero cuando llegue
+[02:13:37] ya sabemos qué hacer
+[02:13:38] por eso es bonito
+[02:13:41] aprender lo que es macroeconomía
+[02:13:43] porque te das cuenta que en ciertas
+[02:13:45] épocas es muy bueno
+[02:13:47] saber los movimientos
+[02:13:48] imagínate
+[02:13:50] a Warren Buffett
+[02:13:52] ha pasado muchos momentos negativos.
+[02:13:57] Imagínate,
+[02:13:57] Warren Buffett ha pasado el 85 en esa mega inflación.
+[02:14:03] Los años negativos que han pasado.
+[02:14:05] Imagínate cuánta información puede tener el viejito.
+[02:14:09] Por eso no es malo invertir él.
+[02:14:13] O sea,
+[02:14:14] vas visionando.
+[02:14:16] Ahora,
+[02:14:16] cuando tú un momento llegues a ver que,
+[02:14:18] no sé,
+[02:14:19] que el petróleo llega a costar cero por X cosas,
+[02:14:21] sabes que,
+[02:14:22] pues,
+[02:14:22] eso en cero no se va a quedar
+[02:14:25] si aún llega
+[02:14:27] si seguimos teniendo reservas
+[02:14:29] o sea va a seguir habiendo petróleo
+[02:14:31] entonces
+[02:14:35] es muy bonito entender
+[02:14:37] por ello las épocas de recesión
+[02:14:39] son los momentos donde los negocios
+[02:14:42] o hay oportunidades de comprar
+[02:14:44] barato
+[02:14:44] no solamente en el mercado porque en época
+[02:14:47] de recesión
+[02:14:48] los índices caen
+[02:14:51] las acciones caen
+[02:14:55] Para ir más allá de esto nomás, si ustedes se acuerdan, en la época de la pandemia, ya, todo cayó, muy barato, pero calzó perfecto para una industria. ¿Cuál fue?
+[02:15:16] ¿Parmacéuticas? Ok. Pero hay una industria que más favoreció.
+[02:15:21] Tecnología
+[02:15:29] Tecnología, chicos
+[02:15:32] ¿Con qué te comunicabas en pandemia?
+[02:15:36] Si tengas tus fármacos
+[02:15:39] Tengas
+[02:15:39] La tecnología
+[02:15:43] Yo me acuerdo que Apple costaba en pandemia
+[02:15:55] 30 dólares
+[02:15:56] 60 dólares, me acuerdo.
+[02:15:58] Ahora está más de 400, creo.
+[02:16:03] Facebook estaba baratísimo.
+[02:16:04] Yo me acuerdo, fijo, verlo en 50 dólares
+[02:16:07] en pandemia.
+[02:16:10] Todo tecnología estaba baratísimo.
+[02:16:15] Bitcoin, 3.000.
+[02:16:18] ¿Ven?
+[02:16:20] Por eso, esas épocas
+[02:16:22] son interesantes ver
+[02:16:24] qué es lo que va a pasar.
+[02:16:26] Ahora, a largo
+[02:16:28] plazo, si ustedes se dan cuenta,
+[02:16:31] tecnología
+[02:16:32] va a seguir teniendo
+[02:16:34] más cabida
+[02:16:35] o sea la evolución tecnológica
+[02:16:39] no va a parar
+[02:16:40] ¿qué mercado creen
+[02:16:43] que está recién
+[02:16:45] creciendo
+[02:16:46] y va a ser un mercado que va a ser
+[02:16:49] del futuro?
+[02:16:52] sí también
+[02:16:53] pero ¿qué más creen?
+[02:16:55] el IA, inteligencia artificial
+[02:16:57] ok
+[02:16:58] pero por ejemplo ¿qué problema tenemos
+[02:17:01] en la actualidad? ya miren desde aquí
+[02:17:03] vamos a iniciar ya a ver cosas
+[02:17:05] más allá de todo.
+[02:17:08] ¿Qué creen?
+[02:17:10] Ambiental, muy bien.
+[02:17:13] Energía,
+[02:17:14] energías renovables.
+[02:17:17] El ambiente, gente.
+[02:17:19] ¿De qué vivimos? Respiramos.
+[02:17:22] Si el ambiente inicia
+[02:17:22] a ser contaminada,
+[02:17:23] hay que pagar
+[02:17:25] para... Y eso va a llegar
+[02:17:27] en un momento. En algún
+[02:17:29] momento va a llegar.
+[02:17:32] Ahora,
+[02:17:32] Ahora, si nuestros autos, nuestros carros contaminan, ¿qué creen que va a iniciar a cambiar el concepto también de eso? Los eléctricos, ¿entienden?
+[02:17:51] Y ahora los eléctricos, ¿qué usan? Baterías. Y las baterías, ¿qué usan? Litio. ¿Y dónde deberían estar viendo para invertir? En Bolivia.
+[02:18:07] y ahí hay otro
+[02:18:16] tú mismo te has respondido
+[02:18:19] ha salido la batería
+[02:18:20] es en base de sodio
+[02:18:22] puede ser un cambio total de eso
+[02:18:24] es un nicho
+[02:18:25] ahí ya les dio
+[02:18:34] una idea
+[02:18:36] Y así tú llegas a lo que a un largo plazo puede ser una buena inversión.
+[02:18:46] Miren, chicos, ustedes mismos se han dado cuenta
+[02:18:48] qué cosas pueden invertir en el largo plazo.
+[02:18:55] ¿Qué más?
+[02:18:56] Si el medio ambiente inicia a ser contaminado por el CO2 y todo esto,
+[02:19:04] lo que nos purifica, ¿qué es?
+[02:19:07] Los árboles. Y a un futuro, no muy lejano, y ya muchos países lo están haciendo, te van a pagar por tener un árbol. Y si tienes una foresta, te van a pagar mucho más.
+[02:19:24] miren su proyecto nomás de
+[02:19:28] energía renovables
+[02:19:30] de JP Morgan
+[02:19:32] comprando
+[02:19:34] muchos bosques
+[02:19:36] ¿ustedes creen que él está
+[02:19:39] comprando para mañana?
+[02:19:41] no, mañana
+[02:19:43] lo que entra somos nosotros cuando dice
+[02:19:44] ¡ay! ya todos están comprando sus bosques
+[02:19:47] yo también voy a comprar
+[02:19:48] ¿qué parte es eso?
+[02:19:52] el fomo
+[02:19:53] de euforia
+[02:19:56] pero pocas están al inicio
+[02:19:59] se dan cuenta
+[02:20:02] entonces
+[02:20:04] y cuando ya el árbol no inicia
+[02:20:07] ya absorber porque recuerden tiene una época
+[02:20:09] también de absorción
+[02:20:10] de contaminación
+[02:20:13] cuando ya no absorba
+[02:20:15] que se convierte ese árbol en
+[02:20:17] madera, otra ganancia más
+[02:20:19] ¿ven?
+[02:20:21] y mientras tu tierra
+[02:20:23] subió también de valor
+[02:20:25] otra inversión
+[02:20:29] ¿ven? entonces por eso
+[02:20:31] les digo, hay muchas formas
+[02:20:33] ustedes mismos se responden, pregúntense
+[02:20:35] ustedes mismos, razonen
+[02:20:37] ¿no? y ahí pueden encontrar
+[02:20:39] muchas cosas
+[02:20:40] en la respuesta de ustedes, pero bueno
+[02:20:43] esa es un poco la característica de la recesión
+[02:20:45] que les estaba hablando, lo pueden leer cuando
+[02:20:47] les pase el pdf mucho más
+[02:20:49] tranquilo, ahí también
+[02:20:50] se dice como una
+[02:20:53] recesión se determina
+[02:20:55] pero pasamos a la burbuja
+[02:20:58] vamos chicos
+[02:21:00] ya estamos ya por
+[02:21:02] terminar, vamos, no se
+[02:21:04] me caigan, ya les veo
+[02:21:09] con sueño ya
+[02:21:10] a ver que país hay que nos sigue, ya deberían
+[02:21:13] ya dormir ya
+[02:21:14] a ver chicos, cualquiera que está
+[02:21:17] de madrugada o ya
+[02:21:18] bien tarde
+[02:21:20] hay alguien conectado
+[02:21:22] Argentina a las 12
+[02:21:25] dice wow, bien Argentina
+[02:21:26] Felicidades, ya son medianoche
+[02:21:28] Despiertos
+[02:21:30] Desde Chile a las 11
+[02:21:31] Aquí en el país de Arequipa
+[02:21:36] Recién son las 9 y 40
+[02:21:38] España, bien Danilo
+[02:21:43] Bien, desde España
+[02:21:44] Bien chicos
+[02:21:46] Bueno, sigamos
+[02:21:49] ¿No? Ahora
+[02:21:50] A ver, la burbuja
+[02:21:53] Chicos, es una cosa interesante
+[02:21:55] La burbuja, al igual como la inflación
+[02:21:57] Pero en la burbuja
+[02:21:58] Por ejemplo, lo que hablamos del limón y de la cebolla lo llamaría más burbuja que inflación, ¿ok? Ahí sí me rectifico. Las burbujas, pues en este caso, consisten en el aumento del precio de un producto que viene a ser muy superior a su valor razonable, el limón, ¿no? A su valor razonable, o sea, la cebolla, ¿no?
+[02:22:25] Ahora, esas burbujas, chicos, vamos a ver qué burbujas han existido en el mundo
+[02:22:33] y cuáles han sido los que han afectado a los mercados, ¿ya?
+[02:22:37] Vamos a ver un poco ello.
+[02:22:39] Pero las subidas de las burbujas muchas veces son rápidas o también a veces son lentas,
+[02:22:46] pero tienden a subir, a subir, a subir, a subir, a subir.
+[02:22:49] Pero cuando la burbuja estalla, ¡pah!
+[02:22:53] Eso cae rapidísimo.
+[02:22:55] Ojo, eso no es que caiga corrigiendo, no, eso cae, se desinfla.
+[02:23:03] Por eso, cuando vayamos a ver a veces algunas burbujas, ya, eso, pa, pa, pa, pa, pa, pa,
+[02:23:10] y eso lo vas a ver en un día, dos días, cayendo todo lo que le ha tomado varios tiempos subir,
+[02:23:16] lo puede hacer en uno o dos días caer todo eso.
+[02:23:20] Le tomó cinco meses subir, en dos días ya lo aniquiló, ¿no?
+[02:23:27] Por eso las burbujas, al momento de que, ¿cómo se llama? Estallan, ¿ya? Estallan así.
+[02:23:36] Bueno, vamos a ver.
+[02:23:37] Una de las burbujas más conocidas, la crisis de los tulipanes, ¿ya?
+[02:23:42] Los tulipanes fueron una de las burbujas, digamos, más conocidas.
+[02:23:47] En este caso, pues, inició en Holanda.
+[02:23:51] Las burbujas en los tulipanes, pues, en esos momentos, los tulipanes eran como tener estatus, ¿no?
+[02:23:57] o sea, no todos tenían
+[02:23:59] un tulipán en casa, si tú tenías un tulipán
+[02:24:02] era como, ah, ese
+[02:24:03] tiene dinero
+[02:24:04] era estatus, literal
+[02:24:06] tener tulipanes, por eso en la actualidad
+[02:24:09] también los tulipanes son
+[02:24:10] caritos, si se han dado cuenta
+[02:24:13] no están baratos
+[02:24:14] entonces en esas épocas los tulipanes
+[02:24:17] eran como que
+[02:24:18] si tú tenías tulipanes, decían, ah, ese
+[02:24:21] está bien posicionado
+[02:24:23] pero llegó un momento
+[02:24:25] a hacerse viral
+[02:24:26] Todos querían tener tulipanes
+[02:24:29] Entonces
+[02:24:31] Inició a tener demanda
+[02:24:33] Y la gente
+[02:24:35] Inició a ver negocio ahí
+[02:24:37] Iniciaron a sembrar
+[02:24:39] A tener producciones de tulipanes
+[02:24:42] La gente inició a
+[02:24:44] Invertir en tulipanes
+[02:24:45] A plantar tulipanes
+[02:24:48] El precio
+[02:24:50] Pero llegó un momento
+[02:24:53] Donde ya todos vendían tulipanes
+[02:24:54] ¿Qué hizo el precio?
+[02:24:56] y boom, pa' abajo.
+[02:25:00] O sea, los que invirtieron en tulipanes
+[02:25:01] demasiado tarde,
+[02:25:03] los que compraron Bitcoin en el 75,
+[02:25:06] pa', eso no cayó.
+[02:25:08] ¿No?
+[02:25:10] ¿Qué más?
+[02:25:12] La burbuja de los mares del sur.
+[02:25:16] Igual aquí,
+[02:25:17] en la época donde
+[02:25:18] ya esta nueva apertura de ruta comercial
+[02:25:21] que por los mares
+[02:25:23] ya se podía comerciar y llevar,
+[02:25:26] ¿no?
+[02:25:26] El comercio,
+[02:25:27] La gente inició a invertir en barcos
+[02:25:31] Navegación
+[02:25:32] Había pues
+[02:25:34] Empresas donde como se llama
+[02:25:36] Iniciaron a ver que
+[02:25:38] Invertías y
+[02:25:40] Se elevaba el valor de los barcos
+[02:25:42] De las acciones
+[02:25:44] Y había gente
+[02:25:46] Que inició a prestarse
+[02:25:48] Inició a meter mucho más dinero
+[02:25:50] Pero igual
+[02:25:52] Pa pa pa pa pa pa pa pa pa
+[02:25:54] Llega un momento donde ya todos tienen
+[02:25:57] ya no es atractivo
+[02:26:00] ¡pum! de nuevo
+[02:26:03] el CRAN de 1929
+[02:26:08] ¿qué fue aquí?
+[02:26:09] aquí más que nada pues es
+[02:26:12] la gran depresión aquí
+[02:26:13] de seguro me escuchó la gran depresión
+[02:26:16] de Estados Unidos
+[02:26:16] en este caso
+[02:26:19] la bolsa
+[02:26:21] de valores en este caso
+[02:26:23] la gente pensaba que era
+[02:26:25] como jugar póker
+[02:26:27] la gente inició a entender que era como
+[02:26:29] jugar, metes tu dinero y ganas
+[02:26:31] y mucha gente
+[02:26:33] aquí sí metió dinero
+[02:26:35] desenfrenadamente
+[02:26:37] o sea, se prestaban
+[02:26:39] demasiado para meter dinero, dinero, dinero
+[02:26:42] y en un momento
+[02:26:43] donde eso no era sostenible
+[02:26:45] para abajo
+[02:26:47] y ahí sí hubo muertes, o sea, la gente
+[02:26:50] se mataba porque
+[02:26:52] se endeudaban demasiado
+[02:26:54] eso es un poco
+[02:26:56] como la actualidad en el trading
+[02:26:58] ¿no? ¿cuánta gente se endeuda
+[02:27:00] para comprar una cuenta de fondeo
+[02:27:02] cuánta gente se endeuda
+[02:27:04] mete dinero en el broker sin saber
+[02:27:06] ah me ha hecho el broker
+[02:27:08] vender oro
+[02:27:09] justo ese día bombardean
+[02:27:11] en la guerra
+[02:27:13] y el broker es hábil porque te dice
+[02:27:18] yo te
+[02:27:20] yo te dije
+[02:27:22] una oportunidad
+[02:27:23] pero el que le dio click a comprar o a vender
+[02:27:26] fuiste
+[02:27:27] tú, limpio
+[02:27:32] ¿Ven?
+[02:27:34] Es otro mundo
+[02:27:35] La burbuja de los .com
+[02:27:39] Esto fue en el 2000
+[02:27:40] Si ustedes ya tienen 30 años como yo
+[02:27:44] Lo han pasado
+[02:27:45] Hemos tenido 7 años
+[02:27:47] Los que han nacido en esa época pues no lo han visto
+[02:27:50] Pero en esa época
+[02:27:52] Pues fue
+[02:27:53] El auge del internet
+[02:27:55] En los años 2000
+[02:27:58] El que menos
+[02:28:00] Quería tener internet en su casa
+[02:28:02] Pero era carísimo
+[02:28:03] El que tenía internet en su casa en los años 2000
+[02:28:06] Decías, ah, ese tiene dinero
+[02:28:09] Porque en los años 2000
+[02:28:14] Aquí en Perú
+[02:28:15] También tal vez
+[02:28:17] Uno de ustedes
+[02:28:18] Inició el auge de las cabinas, ¿o no?
+[02:28:22] Ah, no tengo internet
+[02:28:23] Pero me voy a una cabina de internet
+[02:28:25] 50 centavos
+[02:28:27] Media hora
+[02:28:28] Ahora no sé cómo ya será
+[02:28:31] Un solo una hora
+[02:28:34] para los que están ahí en el zoom
+[02:28:37] 35 centavos de dólares
+[02:28:39] una hora de internet
+[02:28:41] y era un auge
+[02:28:43] no se dieron cuenta
+[02:28:44] en el momento uno tenía
+[02:28:46] el vecino que abrió su
+[02:28:48] abrió su cabina, se forraba
+[02:28:50] dinero y inició a construir su casa o no
+[02:28:52] y de ahí
+[02:28:54] iniciaron a ver cada esquina de las cabinas
+[02:28:56] y llegó un momento donde ya
+[02:28:58] todos tenían cabinas
+[02:28:59] ya no era rentable
+[02:29:01] Entonces ahí también es una burbuja
+[02:29:06] Pero en este caso
+[02:29:07] Lo que más se volvió burbuja
+[02:29:09] Son las páginas web
+[02:29:10] Las páginas web se iniciaron a costar
+[02:29:13] Demasiado, exuberante
+[02:29:15] Ya eran los precios
+[02:29:16] Millones y millones de dólares por una página web
+[02:29:19] Y un momento donde
+[02:29:21] Ya era exagerado y explotó
+[02:29:23] Y ahí también perdieron mucho dinero
+[02:29:25] Muchas personas
+[02:29:26] Y uno de los más cercanos
+[02:29:30] Pues la bruja inmobiliaria
+[02:29:32] 2008
+[02:29:33] Esto entre paréntesis
+[02:29:36] Para que puedan
+[02:29:37] Entender
+[02:29:41] La bruja inmobiliaria
+[02:29:44] Para que más o menos puedan entender
+[02:29:46] La historia
+[02:29:47] La bruja inmobiliaria
+[02:29:49] Arrastra
+[02:29:50] Desde el 2001
+[02:29:52] Pero su pico
+[02:29:55] Fue en el 2008
+[02:29:57] ¿Cómo así Gregory?
+[02:30:00] ¿Se acuerdan
+[02:30:00] lo de las torres gemelas
+[02:30:02] los atentados
+[02:30:05] ya
+[02:30:06] en esa época de los atentados
+[02:30:09] se corría mucho pánico
+[02:30:10] que si iba a haber la guerra entre
+[02:30:12] Estados Unidos y
+[02:30:13] entre Irán
+[02:30:17] o Irán, ¿quién era?
+[02:30:21] Irán, ¿a dónde iremos?
+[02:30:25] A ver chicos del Zoom, ¿contra quién era?
+[02:30:26] ¿Irán o Irán? A ver
+[02:30:27] no nací todavía
+[02:30:31] ah pues chicos
+[02:30:36] ya cualquiera de ellos, ya Irán
+[02:30:38] Irán, Irán
+[02:30:40] Irán, Irán, cualquiera de los dos
+[02:30:42] vecinos son igual
+[02:30:44] Irán, ya
+[02:30:45] entonces si ustedes se dan cuenta
+[02:30:48] había mucho miedo
+[02:30:50] de que se desate la guerra
+[02:30:52] igual habían atentados
+[02:30:54] ¿se acuerdan? había muchos atentados
+[02:30:57] entonces
+[02:30:58] había miedo, pánico
+[02:31:01] Y un país que tiene probabilidades de guerra, ¿quién quiere invertir ahí?
+[02:31:11] Obviamente podrías invertir en armamentos, pero no todos tienen acceso a eso, ¿no?
+[02:31:17] No es algo popular, pero tu PBI se mueve por importación, exportación, negocios.
+[02:31:25] ¿Pero quién quiere abrir un negocio cuando puede haber un atentado al lado de mi negocio?
+[02:31:29] El miedo
+[02:31:31] Por eso en el 2001
+[02:31:33] Después de las torres gemelas
+[02:31:35] Estados Unidos hizo también un incentivo
+[02:31:37] Bajaron
+[02:31:39] Los tipos a uno
+[02:31:41] Y cuando bajaron a uno
+[02:31:43] Los tipos
+[02:31:44] Pues es fiesta para el mercado
+[02:31:46] Porque dice, ah, dinero barato
+[02:31:49] ¿No?
+[02:31:51] Dinero barato
+[02:31:51] Entonces cuando el dinero inicia a ser barato
+[02:31:55] La gente inicia a sacar préstamos
+[02:31:57] porque le cuesta menos
+[02:31:59] el retorno
+[02:32:00] ¿no?
+[02:32:03] ¿pero qué hicieron ahí los bancos?
+[02:32:05] iniciaron a, y esa época
+[02:32:07] iniciaron a dar préstamo
+[02:32:09] a cualquier persona
+[02:32:11] ah, tú ganabas mil dólares, ah, ¿quieres tu casa?
+[02:32:16] compra tu casa
+[02:32:17] y te daban préstamo, así tú no
+[02:32:21] cumplas con los parámetros
+[02:32:23] que pedían los bancos
+[02:32:24] daban préstamos a cualquiera
+[02:32:27] para ellos darte préstamo era un golazo
+[02:32:30] ah me aceptó
+[02:32:32] el préstamo, se han dado cuenta que ahorita
+[02:32:34] llaman y te dicen tienes un crédito
+[02:32:36] aprobado
+[02:32:37] algo parecido pero en esa época pues
+[02:32:40] darte ese préstamo y te lo vendían
+[02:32:44] en forma de casa
+[02:32:45] quien no quiere una casa
+[02:32:48] pero se creó
+[02:32:52] lo que era pues
+[02:32:53] el préstamo pero
+[02:32:56] con los intereses variables, ¿no?
+[02:33:03] O sea, en ese momento está uno, te dice,
+[02:33:05] ah, yo te presto ahorita a la tasa que está ahorita,
+[02:33:09] pero puede variar respecto a que las tasas suban.
+[02:33:13] Pero ahorita está uno, aprovechate a uno, cómpratelo.
+[02:33:16] Y la gente dice, pues, obviamente,
+[02:33:20] ¿cómo no me voy a comprar mi casa, no?
+[02:33:23] Me compro varios, dice, ¿no?
+[02:33:24] Entonces
+[02:33:26] O sea, tú podías comprar muchas casas
+[02:33:29] Gente, comprabas uno
+[02:33:31] Hipotecabas eso y comprabas otro más
+[02:33:33] ¿No?
+[02:33:35] Y así iniciaron
+[02:33:36] A comprar casas
+[02:33:38] Poco a poco más, 2003, 2004
+[02:33:41] Hasta que 2004
+[02:33:43] 2005 la fe dice
+[02:33:44] Es hora de subir los tipos de interés
+[02:33:49] De uno a dos
+[02:33:53] De dos a tres
+[02:33:54] y ahí saben cuál fue su techo
+[02:33:58] 5.50 como ahora
+[02:34:00] 5.50
+[02:34:03] pero imagínate
+[02:34:06] que tú hayas sacado tu préstamo a 1
+[02:34:08] y ahora
+[02:34:10] tienes que devolver por 5
+[02:34:12] vamos a poner un ejemplo
+[02:34:15] tú ganabas 1000 dólares
+[02:34:17] y tu préstamo pues era
+[02:34:19] a 1% no sé
+[02:34:21] de 100.000 lo vamos a poner
+[02:34:22] ¿qué pagaba? pues
+[02:34:24] 1000 dólares
+[02:34:26] pero si tú lo ponías
+[02:34:28] en diferentes cuotas
+[02:34:31] tal vez se te acomodaba
+[02:34:32] tú ganabas 1000, podías pagar 500 por ejemplo
+[02:34:35] pero ahora que tengas
+[02:34:37] que pagar por 5
+[02:34:38] es
+[02:34:40] 2000 dólares
+[02:34:42] 2500 dólares
+[02:34:44] pero si tú ganas 1000
+[02:34:48] y tienes que pagar 2500 dólares
+[02:34:51] te mueres, no puedes pagarlo
+[02:34:54] y eso es lo que pasó
+[02:34:56] en esa época
+[02:34:57] La gente no podía pagar sus casas.
+[02:35:03] Entonces, ¿qué pasó ahí?
+[02:35:06] En el 2007, la gente ya inició a no poder pagar sus préstamos.
+[02:35:12] La gente ya no podía pagar sus préstamos.
+[02:35:15] ¿Qué iniciaron? A vender las casas.
+[02:35:18] Mucha gente inició a abandonar sus casas.
+[02:35:25] De mucha demanda, demanda, demanda, demanda.
+[02:35:28] De la nada, todos vendiendo sus casas.
+[02:35:31] Y cuando entra una oferta fuerte, ¿qué es? Cuando la burbuja explota y ¡boom! Los mercados paraban. ¿Quién más sufrieron ahí? ¿Quiénes creen? Muy bien, los bancos. ¿Por qué sufrieron los bancos?
+[02:35:53] no le pagaban
+[02:35:56] las deudas
+[02:35:58] ahí es donde
+[02:36:00] Lehman Brothers, grande banco que
+[02:36:02] quebró de Estados Unidos, era como el
+[02:36:04] BCP aquí tener, imagínate que
+[02:36:06] el BCP quiebre tu dinero
+[02:36:08] ya así fue
+[02:36:11] Lehman Brothers
+[02:36:12] uno de los bancos más grandes
+[02:36:14] quiebra
+[02:36:15] ok, y nada chicos
+[02:36:21] vamos a ver aquí
+[02:36:23] nos queda todavía unos 3 minutos
+[02:36:25] chicos, a ustedes de Zoom
+[02:36:28] les debo a ustedes también
+[02:36:30] 20 minutos, se los voy a devolver
+[02:36:32] pero como estamos aquí en una oficina
+[02:36:35] estamos con el tiempo
+[02:36:36] pero les juro que les voy a devolver los 20 minutos
+[02:36:38] ¿ya?
+[02:36:42] igual nos quedan 4 slides
+[02:36:44] porque aquí terminamos, pero más o menos
+[02:36:46] para que puedan entender
+[02:36:47] QEQT
+[02:36:51] son como se llama
+[02:36:54] estímulos, ¿ya?
+[02:36:56] Que es lo que yo les decía. ¿Qué es un
+[02:36:58] QE y es un QT? Pues son estímulos
+[02:37:00] por ejemplo, cuando
+[02:37:02] inician a un QT, vamos a
+[02:37:04] poner, por ejemplo, un QT es cuando
+[02:37:06] los bancos centrales aumentan
+[02:37:08] las tasas de interés.
+[02:37:10] ¿Ok? ¿Qué quiere decir?
+[02:37:12] Por ejemplo, cuando iniciaron a subir los tipos de interés
+[02:37:14] esa época se le llama
+[02:37:16] ajuste cuantitativo, o sea
+[02:37:18] QT.
+[02:37:20] ¿Ya? Y cuando es
+[02:37:22] QE se refiere a que
+[02:37:24] los bancos, ya en este
+[02:37:26] caso, inician a estimular la
+[02:37:28] economía, que quiere decir
+[02:37:30] que los tipos son
+[02:37:31] bajos. Por ejemplo, en
+[02:37:35] pandemia, había
+[02:37:37] QE. ¿Por qué? Porque los tipos
+[02:37:39] estaban baratísimos. ¿Para
+[02:37:41] qué? Para estimular la economía.
+[02:37:44] A cambio, un QT
+[02:37:45] es cuando los tipos de interés
+[02:37:47] inician a subir.
+[02:37:50] ¿Ok?
+[02:37:51] Se usa bastante ello. Hoy ya les voy a compartir
+[02:37:53] el pdf, Isabela, no se preocupe
+[02:37:55] ahorita al terminar nomás la
+[02:37:57] la conferencia
+[02:37:59] chicos, entonces
+[02:38:01] el cisne negro
+[02:38:03] por ejemplo, ya el cisne negro
+[02:38:05] para que puedan entender
+[02:38:06] el cisne negro es algo que sucede
+[02:38:10] pero no te lo venías
+[02:38:12] venir
+[02:38:13] ¿no? por ejemplo
+[02:38:15] cuando, bueno
+[02:38:17] todos hemos pasado por un momento donde
+[02:38:19] el chico, la chica se ha ido con otro
+[02:38:21] ese es nuestro cisne negro, ¿no?
+[02:38:23] no me lo venía a venir, le dices, ¿no?
+[02:38:27] Ya, ese es un cisne negro, ¿no?
+[02:38:29] ¿Ok?
+[02:38:30] Porque estabas tan ahí, tan ahí,
+[02:38:32] no me lo veía a ver.
+[02:38:34] Hay un ejemplo rápido para dárselos,
+[02:38:36] para que puedan entender un poco la ley del cisne negro.
+[02:38:39] Por ejemplo, imagínate que tú alimentas un pollito desde pequeño,
+[02:38:44] tú lo alimentas todo,
+[02:38:46] y todos los días le das de comer,
+[02:38:48] y el pollito que hace un momento,
+[02:38:50] ¿te sigue por todos lados o no?
+[02:38:51] Dice, ah, ese es mi papá, mi mamá
+[02:38:53] Te sigue por todos lados
+[02:38:55] Por todos lados
+[02:38:56] Y el pollito inicia a crecer
+[02:39:00] A crecer
+[02:39:01] A crecer
+[02:39:02] Crece y crece
+[02:39:06] Ya no es un pollito, es un pollazo
+[02:39:08] Pero para el pollo dice
+[02:39:10] Este es mi familia
+[02:39:12] Ya no tengo nada que hacer
+[02:39:13] Como duermo
+[02:39:14] Y hago mis necesidades felices
+[02:39:17] Ese es mi papá
+[02:39:19] Llega tu cumpleaños
+[02:39:22] ¡Ah!
+[02:39:26] Tapechón, ¿no?
+[02:39:29] Llega el siguiente día y el pollo dice
+[02:39:32] ¿Dónde está mi comida?
+[02:39:34] Extraño
+[02:39:35] A la olla
+[02:39:39] Ese día
+[02:39:42] Su cisne negro
+[02:39:44] Fue la del pollo
+[02:39:46] Porque nunca hubiese pensado
+[02:39:49] El pollo
+[02:39:49] Que eso iba a suceder
+[02:39:52] Y hay una frase donde dice
+[02:39:56] Que la misma, el mismo
+[02:39:58] La misma política
+[02:40:00] Nuestro mismo estado
+[02:40:01] Hace eso con nosotros
+[02:40:03] Nos da de comer, nos da de comer
+[02:40:06] Estamos tan cegados que un momento
+[02:40:08] ¡Pah!
+[02:40:10] ¿No?
+[02:40:12] Entonces
+[02:40:13] Eso es un cisne negro, chicos
+[02:40:16] ¿Ya? Y para cerrar
+[02:40:17] ¿Ya? Y para cerrar
+[02:40:19] ¿Me regalas tres minutitos, por favor?
+[02:40:24] Punto, vale, eso no
+[02:40:25] Ya, chicos, entonces
+[02:40:27] mañana vamos a ver chicos
+[02:40:29] lo que es el último slide
+[02:40:31] que es el de un cisne negro
+[02:40:33] en la parte del
+[02:40:35] Silicon Valley Bank
+[02:40:37] eso vamos a ver mañana, es el último slide
+[02:40:40] pero quería saber
+[02:40:41] si todo bien, entendible
+[02:40:43] me han entendido
+[02:40:45] todo claro para los chicos del Zoom
+[02:40:47] chicos, si todo hasta aquí, todo claro
+[02:40:49] todo perfecto
+[02:40:51] si me pueden confirmar, por favor
+[02:40:53] ¿sí?
+[02:40:54] perfecto chicos
+[02:40:58] entonces nada, voy a dejar de compartir
+[02:41:00] gracias
+[02:41:02] a todos los que
+[02:41:04] se han quedado hasta este momento
+[02:41:06] chicos, muchas gracias
+[02:41:08] hoy día voy a
+[02:41:10] enviarles el pdf
+[02:41:12] para que lo puedan repasar
+[02:41:14] también la
+[02:41:15] grabación se lo voy a pasar ahí en el grupo
+[02:41:18] para que lo puedan tener
+[02:41:19] y nada chicos, mañana nos vemos
+[02:41:21] 7 de la noche puntual, hoy habíamos tenido un poco
+[02:41:23] este retraso, pero mañana
+[02:41:25] estamos puntual, muchísimas
+[02:41:27] gracias, espero que les haya gustado
+[02:41:29] esta primera parte
+[02:41:30] teoría, recuerden, para que
+[02:41:33] puedan, como se llama, aprender
+[02:41:35] nada chicos, muy buenas
+[02:41:37] noches, muchas gracias
+[02:41:38] y nos estamos viendo el día de
+[02:41:41] mañana, un aplauso a todos chicos
+[02:41:43] gracias
+[02:41:46] y nos vemos, muy buenas noches
+[02:41:49] chau chau
+
+[FIN]

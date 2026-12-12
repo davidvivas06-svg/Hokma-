@@ -1,0 +1,4 @@
+clase-1 listo en 791s
+clase-2 listo en 792s
+clase-3 listo en 723s
+clase-4 listo en 648s

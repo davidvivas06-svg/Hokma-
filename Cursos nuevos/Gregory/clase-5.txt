@@ -1,0 +1,2735 @@
+# GREGORY clase-5
+# archivo: DOW JONES GREGORI 5 .mp4
+# idioma detectado: es
+# duracion: 02:25:52
+
+[00:00:00] Ahí está
+[00:00:09] Ok, entonces
+[00:00:11] Aquí lo que tenemos que entender, chicos
+[00:00:13] Es la cosa que hemos estado viendo
+[00:00:15] Principalmente
+[00:00:16] En la parte
+[00:00:19] Digamos, inicial
+[00:00:21] En toda la teoría
+[00:00:22] Y para esto va a necesitar la pizarra
+[00:00:25] Vamos a hacerle la pizarra
+[00:00:27] Puedes prestarte tu móvil
+[00:00:29] Ya vamos a hacerle la pizarra
+[00:00:31] Porque lo que quiero aquí mostrarles
+[00:00:34] Es cómo vamos a evaluar
+[00:00:35] Todo, el balance de todo
+[00:00:37] Ya, desde aquí lo que vamos a ver es
+[00:00:39] Horarios
+[00:00:40] Vamos a ver
+[00:00:42] Estructura, vamos a ver
+[00:00:45] Los tiempos, vamos a ver las aperturas
+[00:00:48] Todo
+[00:00:48] Así que
+[00:00:50] Que me traigan un plumón para seguir
+[00:00:52] Y para ustedes chicos que están ahí
+[00:00:55] Conectados
+[00:00:57] Vamos a compartir la pizarra
+[00:01:00] Y ustedes me dicen si se ve bien
+[00:01:01] O no se ve bien
+[00:01:03] Chicos, ustedes me van a decir si veían
+[00:01:46] Vamos a poner esto aquí
+[00:01:49] Vamos a dejar de compartir
+[00:01:53] Ok
+[00:01:58] Voy a llevar mi computadora allá
+[00:02:02] No van a necesitar tanto ahí
+[00:02:05] Si no van a necesitar más allá
+[00:02:07] ¿Me ayudas Nelson, por favor?
+[00:02:15] Sí, por favor
+[00:02:15] Ya
+[00:02:19] Hay que llevarlo ahí
+[00:02:24] Me ha llegado
+[00:02:24] Ya chicos
+[00:02:34] Usted me va a decir si se ve bien
+[00:02:36] Espera ya
+[00:02:38] Si quieres yo apunto
+[00:02:42] Sí
+[00:02:43] Como cámara
+[00:02:45] Y ahí yo le doy seguimiento
+[00:02:47] Gracias
+[00:02:49] Si ustedes digan si se ve bien
+[00:02:56] ya tengo mi asistente
+[00:02:58] ya chicos, ustedes van a decir
+[00:03:00] si se ve bien
+[00:03:01] si se ve bien, ¿no?
+[00:03:09] confirme si se ve bien o no se ve bien
+[00:03:12] ya, tienen el micrófono
+[00:03:17] para poder activar ya, si no se ve bien
+[00:03:19] activan y me dicen
+[00:03:20] ya chicos, lo principal
+[00:03:23] que tenemos que ver aquí
+[00:03:25] es
+[00:03:26] vamos a ir
+[00:03:29] por varias facetas, ¿ya?
+[00:03:31] Principalmente, lo que tenemos que entender
+[00:03:33] es los tiempos, ¿ya?
+[00:03:36] Los tiempos es fundamental
+[00:03:39] para que nosotros podamos entender
+[00:03:42] los movimientos de los mercados, ¿ok?
+[00:03:45] Para eso, principalmente,
+[00:03:47] lo que tienen que entender es
+[00:03:49] la cosa principal,
+[00:03:52] la apertura de la bolsa
+[00:03:54] y el cierre de la bolsa, ¿ya?
+[00:03:57] Ese es el principal.
+[00:03:59] ¿Qué hora abre y qué hora cierra?
+[00:04:02] Ojo con ello.
+[00:04:03] O sea, la idea es que cuando nosotros vamos a ver siempre al mercado,
+[00:04:09] siempre lo vemos abierto, ¿no?
+[00:04:10] Lo vemos que igual sigue abierto en, ¿cómo se llama?
+[00:04:15] En todas las sesiones.
+[00:04:17] Pero la idea es entender qué hace en su sesión de apertura de Wall Street, ¿ok?
+[00:04:21] Que por lo general abre 8 y media y cierra a las 3 y media.
+[00:04:27] Pero sigue abierta hasta las 4. Pero principalmente es ciclo, ¿no? Esa es su apertura, que pongamos desde las 8, si lo queremos redondear, hasta las 4, ¿ya? Esa es hora, pero, ¿ok? Esa es hora, pero, o sea, si estás en tu país, ¿ya? Tienes otro horario, ¿ok?
+[00:04:51] ¿Por qué les digo que es importante aquí?
+[00:04:55] Porque tú vas a tener aquí
+[00:04:57] Entender qué precio toma
+[00:04:59] Eso es en el intraday
+[00:05:01] Como yo he dicho, voy a hacer intraday
+[00:05:04] Ahora hago más swing
+[00:05:05] Para mí más es el movimiento macro
+[00:05:08] De lo que podría ser
+[00:05:09] Pero vamos a ir en el intraday
+[00:05:12] Porque la gran mayoría hace intraday
+[00:05:14] O hace scalping, ¿ok?
+[00:05:17] Y aquí tienen que entender
+[00:05:18] Qué precio cierre
+[00:05:20] Por lo general, en los mercados, cuando tú vas a ver, por ejemplo, cualquier portal o todo esto, te dicen, ¿no? El día de hoy Dow Jones subió 1%, el día de hoy Dow Jones bajó 0.50%, ¿no?
+[00:05:40] Si tú vas a ir reconociendo cada una de estas cosas, te vas a percatar cuánto porcentaje puede ir moviendo en un día normal y cuánto de porcentaje puede ir moviendo en un día de alta volatilidad.
+[00:05:55] Eso tienen que entender, es muy clave.
+[00:05:58] ¿Por qué?
+[00:05:58] Porque entendiendo que de esta hora a esta hora mueve un X por ciento, tú tienes que darte cuenta cuánto mueve, por ejemplo, un lunes, un martes, un miércoles, un jueves y un viernes, ¿ya?
+[00:06:24] eso es clave, o sea
+[00:06:25] ¿por qué les digo que tienen que entender
+[00:06:27] esto? porque
+[00:06:29] yo en el 1.0
+[00:06:31] en el Dow Jones
+[00:06:32] traté de enseñarles lo más macro
+[00:06:35] pero nunca les enseñé
+[00:06:37] lo intraday
+[00:06:39] no me enfoqué tanto en intraday
+[00:06:41] sino me enfoqué bastante en que vean
+[00:06:43] la dirección macro
+[00:06:45] ahora, si nos damos cuenta
+[00:06:47] los lunes
+[00:06:49] siempre vamos a ver una X cantidad
+[00:06:51] de porcentaje, los martes
+[00:06:53] porcentaje en el porcentaje y vamos a poner que te va a ayudar a hacer esto te
+[00:07:06] va a ayudar a hacer tener una estadística así muestra que no
+[00:07:12] entonces vas a tener un porcentaje entonces ese porcentaje lo que te va a
+[00:07:19] a guiar a ti es si tú lo tienes en una agenda o en un Excel, vas a poder tener promedios.
+[00:07:28] Cosa que por lo general no todos lo hacen. La idea es que tengan promedios. Si tú quieres
+[00:07:35] mejorar tu estrategia en tu intraday, dependiendo de lo que tú hagas, te vas a dar cuenta que
+[00:07:41] los lunes mueven un X porcentaje, los martes mueven un X porcentaje, los miércoles también
+[00:07:47] los jueves también y los viernes también
+[00:07:49] tienen una X cantidad
+[00:07:52] de movimiento
+[00:07:54] y negociación por día
+[00:07:55] esto que te va a llevar a tener
+[00:07:58] te va a llevar a tener
+[00:07:59] a que cuando tú abras
+[00:08:02] un trade
+[00:08:03] cuando tú abras un trade
+[00:08:04] puedas entender más o menos
+[00:08:06] dónde puede terminar
+[00:08:07] la ejecución de ese trade
+[00:08:10] ¿por qué?
+[00:08:12] porque tú ya tienes el precio
+[00:08:14] inicial
+[00:08:15] tienes un precio inicial
+[00:08:20] y de ese precio tu balance
+[00:08:21] vas viendo cuánto porcentaje mueve
+[00:08:24] el promedio de esos días
+[00:08:25] entonces, si inicia con
+[00:08:28] X% y tú sabes que los miércoles
+[00:08:30] mueve, máximo
+[00:08:32] mueve 0.80%
+[00:08:33] si tú ves que ya tuvo un flujo de 0.80%
+[00:08:36] tú sabes que
+[00:08:38] más de eso, estadísticamente
+[00:08:40] va a ser
+[00:08:42] difícil que llegue
+[00:08:43] entonces ya está en tu decisión
+[00:08:46] si aguantas a ver
+[00:08:48] si llega un poco más
+[00:08:49] o te basas en la estadística de recortar
+[00:08:52] ahí. Desde ahí viene
+[00:08:53] lo que es el plan de gestión
+[00:08:55] de trading. Desde ahí
+[00:08:57] es donde inicias a entender
+[00:08:59] que tu gestión
+[00:09:00] puede tener un plan respecto a los
+[00:09:03] porcentajes que mueve día a día
+[00:09:05] el índice. Eso viene
+[00:09:07] en el trading. ¿Qué más puedes tener
+[00:09:09] en estos de aquí?
+[00:09:11] Te vas a dar cuenta que
+[00:09:13] cuando inicias a hacer el pack testing
+[00:09:15] y hacer bypassing chicos
+[00:09:18] lo puedes hacer de forma automatizada
+[00:09:20] si tienes la capacidad
+[00:09:22] de usar
+[00:09:23] pues algoritmos
+[00:09:26] o eso para poder tener una media
+[00:09:28] mucho más rápido hacerlo manual
+[00:09:30] y para eso también hay
+[00:09:31] personas que te enseñan a hacer ello
+[00:09:34] o lo puedes
+[00:09:36] hacer manual
+[00:09:36] manual yo creo que aprendes un poco más
+[00:09:40] te va a llevar
+[00:09:41] mucho tiempo
+[00:09:43] pero se te queda en la cabeza
+[00:09:45] y esa es la tarea
+[00:09:47] antes piensen que lo hacían así
+[00:09:49] ¿qué te va a llevar a hacer?
+[00:09:52] que tú tienes por ejemplo
+[00:09:53] enero
+[00:09:55] febrero
+[00:09:56] marzo, abril, mayo
+[00:09:59] junio, julio
+[00:10:01] agosto
+[00:10:03] septiembre, octubre
+[00:10:05] noviembre y diciembre
+[00:10:07] ¿no?
+[00:10:09] eso te va a llevar a decir que
+[00:10:11] en la gran mayoría de enero
+[00:10:12] que las aperturas de los lunes son flojos.
+[00:10:18] Ya tienes una data y sabes que en enero, por ejemplo,
+[00:10:21] puedes abstenerte de trellar los lunes.
+[00:10:24] Ya tienes una estadística de que te puedes ahorrar un día.
+[00:10:29] ¿Qué más?
+[00:10:30] Te puedes dar la estadística que en enero, los miércoles y los jueves,
+[00:10:35] por lo general, son días bastante volátiles.
+[00:10:38] Te puedes dar cuenta que, por ejemplo, en estos inicios de los meses,
+[00:10:46] muchas veces
+[00:10:47] viernes es bien flojo
+[00:10:49] y te puedes dar cuenta
+[00:10:52] que por ejemplo
+[00:10:53] abril
+[00:10:55] los viernes mueven
+[00:10:58] mucho más que estos días pasados
+[00:11:00] entonces todo esto
+[00:11:03] lo puedes sacar
+[00:11:04] haciéndote una estadística
+[00:11:07] ¿cómo te haces tu estadística?
+[00:11:09] con tu tablero
+[00:11:11] entonces
+[00:11:12] es por eso que
+[00:11:14] todo esto
+[00:11:16] solamente lo va a poder lograr entender
+[00:11:19] yendo a analizando qué es lo que hace
+[00:11:24] porcentualmente día a día, mes a mes.
+[00:11:29] Usted no va a poder ver eso simplemente
+[00:11:31] como una estructura.
+[00:11:34] La estructura, bien o mal, lo que te muestra
+[00:11:37] son donde, como le dije al inicio,
+[00:11:39] donde uno puede ver qué es lo que hizo
+[00:11:42] el mercado en base a las negociaciones
+[00:11:45] que tiene, es el rastro que te deja el mercado, pero al final si tú ves el precio, ¿se acuerdan
+[00:11:52] cuando vimos precio-sentimiento, estructura-sentimiento y toma de decisión? ¿Se acuerdan o no? Eso
+[00:12:00] es lo que te va a brindar el precio, el precio te va a brindar estatística, te va a brindar
+[00:12:04] movimiento, ¿ok? Entonces esa parte es muy puntual para que puedan entender qué es lo
+[00:12:12] que pasa en los mercados cada día. Pueden iniciar tranquilamente, chicos. Lo pueden
+[00:12:19] agarrar, por ejemplo, ahora que estás en mayo, puedes agarrarte los últimos cuatro
+[00:12:25] años de los últimos años, ver qué hace en mayo. En mayo hay dos fórmulas. Dicen
+[00:12:33] en mayo vende y vete del mercado. Hay una frase que dice así. Esa frase no es que salga
+[00:12:42] porque alguien se inventó, ¿no?
+[00:12:45] Había una lógica detrás de esto, ¿no?
+[00:12:47] Mayo vende y ya vende el mercado.
+[00:12:51] Pero ha salido otra estadística
+[00:12:54] donde mayo más bien ha sido el mes
+[00:12:56] donde más ha generado ganancias.
+[00:13:00] Entonces, ¿a quién vas a escuchar
+[00:13:04] si solamente tú también puedes sacar tu lógica
+[00:13:08] dentro del mercado?
+[00:13:09] Porque como bien les dije al inicio,
+[00:13:12] Todo lo que está ahí afuera no es para que te ayude siempre en el trading,
+[00:13:17] sino es muchas veces manipulado por quién, les dije, los brokers, ¿no?
+[00:13:22] Y es lo que yo les quería enseñar el otro día, les iba a decir,
+[00:13:26] si nos alcanzaba el tiempo, una clase de frase de los brokers que es lo que pasa, ¿no?
+[00:13:33] Pero es más o menos para que puedan entender, ¿no?
+[00:13:35] Ahora, cuando tú entiendes el precio entre cierre, apertura y cierre,
+[00:13:43] entre estos dos, chicos, en apertura y cierre,
+[00:13:46] cuando tú entiendas eso, te vas a dar cuenta que las sesiones anteriores
+[00:13:50] o las sesiones después de estos,
+[00:13:53] son sesiones que no se negocian realmente en la bolsa de Nueva York,
+[00:14:00] que es lo que realmente es donde se están operando las acciones.
+[00:14:03] Y las acciones son lo que brindan la dirección al índice.
+[00:14:08] Por ello, ¿qué es lo que te dicen muchas veces?
+[00:14:14] Cuando te deja Londres un alto, busca que eso rompa, reteste y caiga, te dicen.
+[00:14:22] O a veces te dicen que el banco de Londres que vaya, lo coja, lo rompa y se va para arriba.
+[00:14:28] o lo mismo funciona
+[00:14:32] después Asia en general por ejemplo
+[00:14:34] acumula bastante
+[00:14:36] para que reciba Londres
+[00:14:37] ¿no?
+[00:14:40] ¿pero en qué se basa ello?
+[00:14:41] eso se basa simplemente en los precios
+[00:14:44] tienen que ver qué precio ha cerrado
+[00:14:46] aquí
+[00:14:47] cuando tú te des cuenta en qué precio ha cerrado
+[00:14:50] vas a ir a buscar
+[00:14:52] qué precio negoció Londres
+[00:14:54] ¿ven?
+[00:14:57] si se dan cuenta estamos más viendo
+[00:15:00] ya no estructura, miren hasta ahorita no les he puesto
+[00:15:02] estructura, hasta ahorita
+[00:15:04] estoy hablando de precios
+[00:15:06] o sea, si tú sabes que
+[00:15:08] no sé, Nueva York
+[00:15:10] cerró un precio
+[00:15:12] X
+[00:15:13] y tú sabes que ese precio
+[00:15:17] respecto
+[00:15:19] al precio inicial
+[00:15:20] y ahí es donde viene, ¿no?
+[00:15:24] fue N
+[00:15:24] por ciento
+[00:15:25] su precio fue N
+[00:15:27] Si de N a X hubo un movimiento de 1% arriba
+[00:15:34] Vamos a ponerlo más fácil
+[00:15:38] De 10 dólares subió a 12 dólares
+[00:15:42] Tu pregunta va a ser
+[00:15:46] En Londres, ¿cuánto van a negociar este precio de 12 dólares?
+[00:15:52] Ahora la pregunta es
+[00:15:55] Si en Londres van a querer comprar a ese precio
+[00:15:58] O van a querer vender a ese precio
+[00:16:00] ¿Ven? Cuando yo hablas de precio
+[00:16:05] Estás viendo realmente el valor
+[00:16:13] De lo que tú deberías ver
+[00:16:15] Entonces si tú dices
+[00:16:17] Ah, ok
+[00:16:18] Nueva York
+[00:16:20] Lo tuve a 10
+[00:16:22] Y lo cerré en 12
+[00:16:25] Ahora Londres coge el precio
+[00:16:27] De 12, pero no lo quiere
+[00:16:29] Coger ese precio, más bien lo están
+[00:16:31] shorteando porque no les atrae
+[00:16:33] ese precio
+[00:16:34] ¿qué hacen? de 12, por ejemplo
+[00:16:37] Londres, pongamos que el mínimo
+[00:16:39] de Londres, su precio más bajo
+[00:16:41] su precio más bajo de Londres
+[00:16:43] fue 8
+[00:16:45] o sea, inició aquí en 10
+[00:16:47] aquí cerró en 12
+[00:16:49] y Londres su mínimo fue 8
+[00:16:51] y lo llevó a negociar
+[00:16:53] en su más alto
+[00:16:54] vamos a poner que en su más alto
+[00:16:58] llegó a 10
+[00:16:58] y ahí te das cuenta
+[00:17:05] que han bajado el precio
+[00:17:07] para acoger a una demanda mejor
+[00:17:09] y es por eso
+[00:17:11] ahí viene la lógica donde te dice
+[00:17:13] que rompa el precio más barato
+[00:17:15] para que después suba en Nueva York
+[00:17:16] entonces si te das cuenta ahora
+[00:17:21] tú sabes que
+[00:17:23] tú sabes que previo
+[00:17:25] a Nueva York
+[00:17:26] hubo un precio mínimo de 8
+[00:17:29] y un precio mínimo de 10
+[00:17:31] pero en qué precio te está
+[00:17:33] ahora esperando para la nueva
+[00:17:35] apertura. Esa es la
+[00:17:37] pregunta.
+[00:17:39] ¿Qué pasa si te está esperando en
+[00:17:41] 9?
+[00:17:43] Estás en el medio de los dos
+[00:17:45] precios. Ahora, si te espera
+[00:17:47] 9, ahí es donde dices,
+[00:17:49] ¿no? ¿A dónde se
+[00:17:51] va a ir? Y ahí
+[00:17:53] es donde te vas a dar cuenta que un
+[00:17:55] minuto antes de apertura, el mercado
+[00:17:57] hace lo contrario de lo que va a hacer
+[00:17:59] en la fractura. Y eso
+[00:18:04] por eso, si yo fuese scalper,
+[00:18:06] usaría simplemente esa estrategia.
+[00:18:08] Yo no soy calvo, ¿no? No me gusta estar ansioso en ello, ¿no? Pero por lo general, ¿qué hace en la apertura? Con algo que te abre en 9, ¿ya? Y previo a apertura de 9, fue a buscar a 8 o tal vez a 7, y en apertura se va rompiendo el nivel de 8 o 10, y tal vez llega a buscar el precio 12.
+[00:18:36] y forma un nuevo máximo
+[00:18:39] en los precios
+[00:18:40] no en la estructura
+[00:18:41] en los precios del día siguiente
+[00:18:44] si se dan cuenta
+[00:18:48] todo es negociación de valores
+[00:18:50] ¿qué precios le atraen mejor?
+[00:18:53] al banco
+[00:18:54] a la institución
+[00:18:56] ¿qué precios le atraen mejor?
+[00:19:00] ¿no?
+[00:19:01] entonces cuando ya hablemos de precio
+[00:19:04] ustedes van a iniciar a ver
+[00:19:06] cosas diferentes más allá de una
+[00:19:08] estructura, por eso cuando
+[00:19:12] ya tú tengas eso, vas a saber
+[00:19:14] que si estás negociando un
+[00:19:16] lunes, la liquidez
+[00:19:18] se te puede terminar a las
+[00:19:20] 10 de la mañana y después ranguea
+[00:19:22] nomás ahí, está por las puras
+[00:19:23] hasta las 10
+[00:19:25] o sabes que los lunes
+[00:19:29] o los miércoles en la gran mayoría
+[00:19:31] mueve 1%
+[00:19:33] y solo movió hasta las 12
+[00:19:35] se movió 0.30%
+[00:19:37] y sabes que todavía
+[00:19:39] puede ejecutar 0.70
+[00:19:41] y es por eso donde viene
+[00:19:43] muchas veces a la una, a las dos
+[00:19:45] el movimiento más fuerte
+[00:19:46] ¿por qué? porque no uso
+[00:19:49] la liquidez total promedio
+[00:19:51] que usa
+[00:19:52] por eso cuando mueve
+[00:19:55] por ejemplo previo, tú ves y te das cuenta
+[00:19:57] movió poquito, o tal vez
+[00:19:59] regular, pero todavía le queda gasolina
+[00:20:01] para el siguiente
+[00:20:02] ¿no? entonces por eso
+[00:20:05] y te vas percatando también la liquidez
+[00:20:07] de cuánto va moviendo día a día.
+[00:20:11] ¿Ven? Y ahí con eso tú te puedes ir dando cuenta
+[00:20:14] cuándo puedes recortar tu trade en el intraday.
+[00:20:21] Acá ve cuando tú me dices, por ejemplo,
+[00:20:23] Gregory, ¿ya cerraste tu trade del swing?
+[00:20:26] Y él sabe, mira, ¿desde cuándo estamos tradeando?
+[00:20:30] Domingo.
+[00:20:31] Domingo, ¿cuántas posiciones se ha abierto?
+[00:20:33] Una.
+[00:20:34] ¿Y me has visto abrir más?
+[00:20:36] Nada.
+[00:20:36] y esto ya me dice, yo pensé que
+[00:20:39] hubiéramos hecho más trades
+[00:20:41] pero no lo he hecho
+[00:20:43] nada más, tú sabes, porque
+[00:20:45] mi dirección es macro, o sea, no estoy
+[00:20:47] viendo si sube o baja, sé que
+[00:20:49] voy a tener, he estado 2%
+[00:20:51] arriba y ahorita estoy menos 0.3%
+[00:20:54] abajo
+[00:20:54] sé mi riesgo, sé a dónde voy
+[00:20:59] sé a dónde quiero
+[00:21:00] me conozco a mí, sé a dónde
+[00:21:03] voy a llegar
+[00:21:04] y si pierdo sé que voy a aprender
+[00:21:07] lo pierdo, tal vez pierda tiempo
+[00:21:12] en el aprendizaje, pero en el intraday es un poco
+[00:21:19] más estricto si te das cuenta
+[00:21:21] en el intraday hay que ser más puntuales
+[00:21:24] en lo macro también hay que ser puntuales
+[00:21:27] pero nos vamos guiando poco a poco a la gestión
+[00:21:30] digamos más geopolítica, macroeconómica
+[00:21:33] datos económicos
+[00:21:35] pero aquí en sí hay que ver el precio
+[00:21:39] ¿Ok?
+[00:21:41] Por eso cuando yo les llevé a decir
+[00:21:44] Hay que ir a ver el precio
+[00:21:46] ¿Ya? Hay que ver el precio
+[00:21:48] Y hay que ver como se llama
+[00:21:50] Las emociones
+[00:21:52] Te vas a ir dando cuenta
+[00:21:53] Que cada precio tiene un valor
+[00:21:56] Respecto a lo que va a negociar
+[00:21:58] Todo el tiempo ¿Ok?
+[00:22:00] Entonces esa es parte uno
+[00:22:01] ¿Alguna pregunta?
+[00:22:06] ¿Alguna pregunta chicos?
+[00:22:12] ¿No?
+[00:22:12] Claro, ¿alguna pregunta ahí?
+[00:22:16] Chicos, ¿pueden prender su micro también
+[00:22:17] si quieren acortar algo?
+[00:22:23] ¿Nada?
+[00:22:25] Eso también pasa.
+[00:22:27] Yo tengo una pregunta.
+[00:22:31] Bien.
+[00:22:32] Aquí han preguntado. Dame un minutito,
+[00:22:33] por favor.
+[00:22:35] Con las noticias,
+[00:22:37] con las noticias, o sea,
+[00:22:40] la noticia lo que va a hacer es
+[00:22:41] acelerar la oferta y la demanda.
+[00:22:44] Al final las negociaciones
+[00:22:45] mejoran, las negociaciones siempre
+[00:22:47] van a mejorar en base
+[00:22:49] a lo que probablemente
+[00:22:52] puede, ¿cómo se llama?
+[00:22:54] pasar
+[00:22:54] emocionalmente, que nada
+[00:22:58] ¿entienden? pero los precios
+[00:23:01] se van a mantener siempre en las negociaciones
+[00:23:03] siempre, o sea
+[00:23:04] cuando tú ya inicias a darte cuenta
+[00:23:07] que en ciertos días
+[00:23:09] tienes un precio y una oferta
+[00:23:11] y se maximiza la oferta
+[00:23:13] y la demanda, ya, es donde
+[00:23:15] se recuerdan que yo siempre les he dicho
+[00:23:17] lo que buscan es el balance entre la oferta
+[00:23:19] y la demanda, ahí es donde
+[00:23:21] o se inclina más hacia la oferta
+[00:23:23] o se inclina más
+[00:23:25] hacia la demanda
+[00:23:27] y ahí es cuando ya cambia
+[00:23:29] la curva de la oferta y la demanda
+[00:23:31] entonces ahí ya los precios
+[00:23:33] van a variar, ¿por qué?
+[00:23:35] porque en la demanda que vas a ver
+[00:23:36] una subida
+[00:23:39] de precios, en la oferta
+[00:23:41] que vas a ver una bajada
+[00:23:43] de precios
+[00:23:43] A ver, ya estamos
+[00:23:47] Gregory, buenas noches
+[00:23:50] Te hablo desde
+[00:23:52] Desde Colombia
+[00:23:54] ¿Qué tal, Edwin?
+[00:23:57] Un saludo
+[00:23:57] Gregory, bueno, cuando hablas
+[00:24:01] Acerca de como la balanza
+[00:24:03] Que se genera entre oferta y demanda
+[00:24:06] Yo veo que tomas
+[00:24:09] Pues como el tema
+[00:24:10] En base al promedio, ¿cierto?
+[00:24:13] entonces tú vas detectando cuando el precio está sobrecomprado cuando pues ya está también en
+[00:24:21] sobreventa exacto entonces la pregunta puntual es si el índice de volatilidad también se ve
+[00:24:30] cotejar como entre ese trading en ese trading cuantitativo que manejas la volatilidad del
+[00:24:37] VIX, te refieres. Sí, al índice
+[00:24:39] de volatilidad, exacto.
+[00:24:41] Ahí es donde ya coge, y ahí es donde
+[00:24:43] vamos a llegar dentro de poco, cuando
+[00:24:45] ya inicia ese, ese, digamos
+[00:24:47] ese desbalance, ese movimiento
+[00:24:49] entre la oferta y la demanda más fuerte,
+[00:24:52] es donde la volatilidad inicia
+[00:24:53] a subir. En caso,
+[00:24:56] en caso,
+[00:24:57] sea más, ¿cómo se
+[00:24:59] llama? Sea más
+[00:25:01] oferta que demanda, ¿no? Porque
+[00:25:03] la oferta al final lo que crea es despojarte
+[00:25:05] de lo que has comprado
+[00:25:07] y eso es causado por el miedo
+[00:25:10] entonces ahí lo que vas a ver
+[00:25:12] es por eso, se acuerdan
+[00:25:14] no sé si tú has estado en la clase de las mechas
+[00:25:16] del bici
+[00:25:17] y así te das cuenta
+[00:25:19] cuando veíamos esos mechones que disparaban
+[00:25:22] fuerte y después cambiaban
+[00:25:24] bruscamente
+[00:25:25] la dirección y yo les decía
+[00:25:27] esa mecha nos está indicando que va a
+[00:25:30] haber una fuerte subida, no sé si te acuerdas
+[00:25:32] entonces ahí es donde
+[00:25:34] ahí vienen los desbalances más fuertes
+[00:25:36] y por lo general eso sucede
+[00:25:38] cuando ya va a haber un grande movimiento
+[00:25:40] previo, por lo general eso sucedía
+[00:25:42] no sé si te recuerdas
+[00:25:43] previo a cierre de mercado
+[00:25:45] casi todo eso ha sido
+[00:25:47] casi previo a cierre de mercado
+[00:25:49] y anticipaban lo que probablemente
+[00:25:52] iba a pasar al día siguiente
+[00:25:53] y eso sí, lo promedio también con la volatilidad
+[00:25:56] Pues no sé si
+[00:25:58] sea directamente relacionado
+[00:26:00] a que digamos
+[00:26:00] los institucionales tienen que
+[00:26:04] digamos, a abrir posiciones o soltar, digamos, los capitales que están administrando
+[00:26:11] que no pueden quedar con ese capital, pues, como tal en sus balances, ¿cierto?
+[00:26:18] Sí, o sea, se despojan muchas veces de posiciones o muchas veces hacen lo que es el falso movimiento, ¿no?
+[00:26:27] Sí, sí, correcto.
+[00:26:28] Lo pueden leer en el libro Flash Boys, cómo manipulan los movimientos en falsas demandas y falsas ofertas.
+[00:26:37] Son posiciones que colocan en los mercados, fuertes posiciones, que es solamente para modificar la oferta o la demanda y después lo quitan.
+[00:26:48] Entonces, eso también es como, ustedes saben que nosotros tenemos un buy store, sell stop, ¿no?
+[00:26:53] Ya, las empresas grandes también tienen algo parecido, son posiciones, y ahí es donde entran los order books, ¿no? Entran ahí, ponen grandes posiciones, generan expectativa que va a entrar esa posición, pero de ahí lo retiran, ¿no? Entonces, eso, Edwin, espero haberte ayudado con mi respuesta.
+[00:27:18] Vale, sí, sí, muchas gracias, Gregory, buena noche.
+[00:27:21] grande, bueno
+[00:27:22] vamos a pasar ahora un poco
+[00:27:25] a la estructura, bueno así vamos a
+[00:27:27] cambiar de cámara
+[00:27:28] ¿por qué
+[00:27:30] has puesto 8 y medio?
+[00:27:34] ah no
+[00:27:34] porque lo redondé
+[00:27:36] o sea 8 y medio
+[00:27:37] pero ya desde las 8 inicia ya
+[00:27:40] el pre-market
+[00:27:41] ya cierra a las 3 y media pero lo ves
+[00:27:44] viendo, moviendo hasta las 4 todavía
+[00:27:47] o sea
+[00:27:49] en realidad cierra a las 3 y media
+[00:27:50] pero se mueve hasta las 4
+[00:27:53] en las 4 cierra todo
+[00:27:55] pero
+[00:27:57] cripto no
+[00:27:58] solamente eso
+[00:28:00] pero porque te digo porque se promueve en base
+[00:28:03] a la bolsa de las acciones
+[00:28:05] las acciones cierran 3 y medio
+[00:28:07] 3 y medio ya no hay movimiento
+[00:28:09] pero
+[00:28:10] los índices se mueven esos 30 minutos
+[00:28:13] siguientes todavía
+[00:28:14] por eso si te das cuenta los reportes
+[00:28:16] de las empresas son
+[00:28:19] tres y media, ¿ya?
+[00:28:21] Y a las tres y media las acciones ya
+[00:28:23] cerraron, pero todavía puede
+[00:28:24] estrellar a Dow Jones porque le queda
+[00:28:26] esos treinta minutos todavía de cierre.
+[00:28:31] ¿Ok? ¿Ok? ¿Ni una
+[00:28:33] pregunta, chicos? Listo.
+[00:28:40] Listo. Vamos nuevamente
+[00:28:44] nuevamente
+[00:28:47] a los gráficos, chicos.
+[00:28:58] ¿Podemos apagar esa luz?
+[00:29:00] ¿Se apagaron?
+[00:29:04] ¿Se prendió?
+[00:29:13] Confíenme si ven mi pantalla por favor
+[00:29:41] Si, si creen
+[00:29:44] Perfecto
+[00:29:46] Entonces
+[00:29:47] Eso de los precios
+[00:29:49] Lo que le va a ayudar es un poco tener
+[00:29:51] Un promedio
+[00:29:53] De lo que ustedes probablemente
+[00:29:56] Pueden ver
+[00:29:56] Siempre en sus trades
+[00:29:59] y es por eso que
+[00:30:01] agregué para hacerles análisis
+[00:30:03] ¿por qué entonces toman los horarios de apertura y cierre?
+[00:30:06] sí, sí Miguel
+[00:30:07] ahí es donde vas a iniciar a ver
+[00:30:09] los movimientos, los valores que se han
+[00:30:11] promediado entre apertura
+[00:30:13] y cierre de la bolsa
+[00:30:15] entonces ya teniendo
+[00:30:18] eso chicos, viendo un poco
+[00:30:20] la dirección
+[00:30:21] si ustedes se dan cuenta
+[00:30:24] muchas veces cuando van a ver
+[00:30:25] en líneas
+[00:30:27] te vas a dar cuenta
+[00:30:29] que muchas veces no vas a entender, ¿no?
+[00:30:33] Dice, ¿cómo puedo trellear en líneas?
+[00:30:37] Y ahí es donde viene, si tú no puedes trellear en líneas,
+[00:30:41] te puedes guiar a los precios.
+[00:30:44] Los precios son importantes.
+[00:30:46] La única cosa que la vela nos brinda
+[00:30:48] es que tenemos las sesiones de apertura y de cierre.
+[00:30:54] O sea, tú puedes ver donde una vela abre,
+[00:30:56] de donde una vela cierre
+[00:30:58] dependiendo a qué temporalidad lo quieres ver
+[00:31:00] diario, semanal
+[00:31:02] mensual, una hora
+[00:31:04] va a depender
+[00:31:06] de los tiempos que tú lo veas
+[00:31:08] ahora
+[00:31:09] cuando yo me
+[00:31:11] dedico a decirles, por ejemplo
+[00:31:14] traten de
+[00:31:16] ver primero el mercado
+[00:31:18] qué es lo que va a hacer
+[00:31:19] antes de lo que ustedes pueden decidir
+[00:31:23] en su toma de decisiones
+[00:31:25] en sus trades
+[00:31:26] para ello, yo ya en el mensual
+[00:31:28] yo tenía una perspectiva, por ejemplo
+[00:31:30] que aquí el mercado podría caer
+[00:31:32] ya, cuando a mi me anula
+[00:31:35] este trade
+[00:31:35] que es un trade que tengo corriendo
+[00:31:38] ya, recién cambia
+[00:31:41] mi perspectiva para
+[00:31:42] reanalizar lo que yo estoy viendo
+[00:31:44] por eso cuando yo les digo
+[00:31:47] calidad que cantidad
+[00:31:49] hace que seas
+[00:31:50] más selectivo en tus movimientos
+[00:31:53] de nada sirve
+[00:31:54] que tradees todo el mes y me generes
+[00:31:56] 4% que con un trade
+[00:31:58] sin tradear todo el mes
+[00:32:00] puedes hacer lo mismo
+[00:32:01] ¿no?
+[00:32:04] entonces la idea es perfeccionar
+[00:32:06] donde vas a colocar tus posiciones
+[00:32:09] previo
+[00:32:10] a un movimiento
+[00:32:11] por ejemplo
+[00:32:13] ya cuando inicio a
+[00:32:16] a ir a ver yo por ejemplo
+[00:32:18] el intraday
+[00:32:19] yo inicio ya desde un semanal
+[00:32:22] por ejemplo, y en el semanal
+[00:32:24] ¿qué es lo que hago?
+[00:32:26] inicio a ver qué es lo que estamos pasando
+[00:32:28] ahí es donde me guío
+[00:32:30] principalmente
+[00:32:31] de lo macro
+[00:32:33] y voy guiándome también un poco
+[00:32:36] desde lo que va pasando en Freedom Grid
+[00:32:39] cosa interesante es que
+[00:32:42] el Freedom Grid
+[00:32:43] aún teniendo una grande
+[00:32:46] subida
+[00:32:47] no ha pasado al neutral
+[00:32:49] ¿qué me puede guiar
+[00:32:54] esto o darme una conclusión del
+[00:32:59] mercado? Si tú has visto que
+[00:33:01] desde ayer y hoy día el mercado
+[00:33:04] ha hecho esto y no ha parado de
+[00:33:06] subir, ¿por qué me estás diciendo
+[00:33:09] que aún no ha podido pasar ni
+[00:33:12] siquiera neutral? O sea, si te
+[00:33:16] puedes percatar, aún hay miedo,
+[00:33:21] pero si aún hay miedo, ¿por qué
+[00:33:22] siguen comprando en el mercado
+[00:33:24] con fuerza? Y ahí es donde
+[00:33:29] Inicias a preguntarte
+[00:33:30] Esta herramienta no es que
+[00:33:33] Necesariamente te vaya a servir para
+[00:33:34] Comprar o vender
+[00:33:36] Esta herramienta lo único que te va a ayudar es a entender
+[00:33:39] Probabilidades
+[00:33:41] Del mercado en base a su sentimiento
+[00:33:43] ¿Por qué les digo esto?
+[00:33:47] Porque
+[00:33:47] El mercado estaba ya por aquí
+[00:33:50] Ayer, antes de ayer
+[00:33:52] Hoy ya salió una noticia que ha
+[00:33:56] Reforzado la alza
+[00:33:57] Pero se ha ido a la baja
+[00:33:59] ¿Por qué creen?
+[00:34:03] Y ahí es la pregunta, ¿por qué creen que en vez de neutral pasar a grid se ha mantenido inferior? Todavía no hay confianza en datos. O sea, esa subida que hemos podido ver el día de hoy, recuerden, es una subida ya principalmente que por el corto plazo es bueno.
+[00:34:30] O sea, malo es bueno. Pero a lo largo del plazo, como bien le dije al inicio, no es bueno. O sea, si la FED recorta sus tipos y no hay mejora en laboral, no hay mejora en su crecimiento económico y encima la inflación no cae, eso va a ser un gran problema para Powell.
+[00:34:57] entonces que es lo que pasa ahí
+[00:35:01] es que ahí tú mismo te puedes dar cuenta
+[00:35:03] que la gente no se la cree todavía
+[00:35:06] que eso vaya a subir
+[00:35:07] que es lo que pasa en estos casos
+[00:35:11] es la psicología
+[00:35:13] la psicología obviamente
+[00:35:17] atúa a entender que el mercado
+[00:35:19] va a subir y va a jugar en contra
+[00:35:21] a una noticia
+[00:35:22] que estamos hablando de recorte de tipos
+[00:35:25] va a tratar de jugar
+[00:35:27] a lo contrario de lo que va a buscar la gran mayoría
+[00:35:30] porque actualmente la gran mayoría está buscando
+[00:35:34] que los mercados retrocedan con fuerza
+[00:35:36] y ahí es donde viene
+[00:35:39] la posición inversa que mientras
+[00:35:42] la gran masa quiere una cosa
+[00:35:44] lo que tiene la liquidez para generar mejor
+[00:35:48] oferta y demanda va a ser lo contrario
+[00:35:51] entonces cuando nosotros
+[00:35:57] o en este caso cuando yo entro al mercado
+[00:36:00] y veo
+[00:36:02] que estamos en Fear
+[00:36:04] y tengo un impulso todavía
+[00:36:06] al alza, para mí son
+[00:36:08] dos cosas puntuales
+[00:36:09] o que esa subida
+[00:36:12] no está siendo realmente
+[00:36:13] caída por el mercado
+[00:36:16] ese es uno
+[00:36:17] y la otra es
+[00:36:19] que esa subida que se viene
+[00:36:22] tiene tanta gasolina
+[00:36:23] que recién va a iniciar
+[00:36:25] su subida de verdad
+[00:36:27] entonces ahí es donde tú dices
+[00:36:32] Gregory, entonces
+[00:36:34] ¿por qué vemos algo
+[00:36:36] donde realmente
+[00:36:37] no me da seguridad hacia donde puede ir?
+[00:36:40] en realidad el mercado
+[00:36:42] puede hacer lo que quiera
+[00:36:43] eso tienen que entender
+[00:36:49] la seguridad
+[00:36:50] al 100% no existe
+[00:36:51] y es un punto que yo quiero que también
+[00:36:56] entiendan porque en esta parte
+[00:36:59] de la práctica que vamos a ver
+[00:37:00] poco a poco les voy a ir metiendo también
+[00:37:02] la parte de lo que es la
+[00:37:04] psicología
+[00:37:05] tienes que entender que si tú
+[00:37:08] estás en el mercado
+[00:37:10] si no quieres arriesgar
+[00:37:12] vas a ganar poco
+[00:37:14] o realmente
+[00:37:16] no vas a ganar
+[00:37:17] porque tomar una posición es un
+[00:37:20] riesgo
+[00:37:21] tú le das valor a ese riesgo
+[00:37:24] tomar el riesgo
+[00:37:27] es entrar y darle clic
+[00:37:29] a compra o venta
+[00:37:32] entonces ahí donde
+[00:37:36] tienes que iniciar a jugar en la
+[00:37:38] cual tú dices, ok
+[00:37:39] estoy en fear
+[00:37:41] tengo mis niveles que vamos a ver
+[00:37:44] ahora, pero si rompe eso
+[00:37:46] y aún se mantiene en fear
+[00:37:47] es muy probablemente que la
+[00:37:50] subida que viene, se viene
+[00:37:51] con mucho más fuerza
+[00:37:53] ¿por qué? porque cuando de fear pase
+[00:37:57] a neutral y el mercado esté
+[00:37:59] de arriba arriba, olvídate
+[00:38:02] mire cuánto tiene de neutral
+[00:38:03] aquí para que todavía llegue
+[00:38:06] ¿ven? por eso este
+[00:38:10] herramienta del field and grid lo que
+[00:38:13] simplemente nos va a ayudar es entender
+[00:38:15] cómo está el sentimiento del mercado
+[00:38:17] qué es lo que está pasando con el
+[00:38:22] sentimiento del mercado por eso cuando
+[00:38:24] nosotros nos fuimos aquí y vimos en
+[00:38:27] mensual y vemos que hay una hay una
+[00:38:30] vela envolvente y por lo general que
+[00:38:33] hemos visto que cada vez que toca eso
+[00:38:35] el mercado cae en mi parte mensual veo
+[00:38:39] que podría todavía caer
+[00:38:41] cuando se deshabilita
+[00:38:44] todo esto
+[00:38:45] cuando yo tengo este Fibonacci
+[00:38:49] que es tranquilamente, lo pueden copiar
+[00:38:51] ahí, para mí son
+[00:38:52] los más puntuales que necesiten
+[00:38:54] no necesito más 0.382
+[00:38:57] 0.618
+[00:38:59] 1, 0.5
+[00:39:01] y un 0.7
+[00:39:02] que es lo que ahí me brinda
+[00:39:06] en el Fibonacci
+[00:39:07] para mí tengo simplemente
+[00:39:10] tres niveles en los cuales yo puedo
+[00:39:12] esperar que el mercado tenga una reversión
+[00:39:15] ¿y cuáles son?
+[00:39:16] para mí toda esta zona de aquí
+[00:39:18] toda esa zona de ahí, para mí
+[00:39:23] hasta que no tenga
+[00:39:25] una reversión de ahí
+[00:39:27] o sea, si esto
+[00:39:29] no viene y revienta
+[00:39:31] aquí, yo todavía
+[00:39:33] veo esto
+[00:39:35] por eso, cuando tú me preguntas
+[00:39:41] ¿Gregory, todavía tienes el swing?
+[00:39:43] sí, todavía tengo
+[00:39:44] Ahora, la cuestión cómo está en estas cosas, que cuando el mercado te da de comer, porque yo estuve casi un 2%, ahí es donde tú mismo te preguntas, ¿vale la pena arriesgar esos 2% para seguir esperando un movimiento grande?
+[00:40:02] y tú me dirás ahí, ¿no?
+[00:40:04] Entonces, Gregorio, ¿por qué no cerraste ahí
+[00:40:06] y abriste otra posición nuevamente arriba?
+[00:40:10] Porque yo no sé si va a regresar arriba
+[00:40:12] y como también no sé si se puede dar la vuelta antes
+[00:40:19] y seguir cayendo.
+[00:40:23] Eso hablando desde lo macro.
+[00:40:25] Pero si nos vamos en diario
+[00:40:27] o en cuatro horas o en una hora,
+[00:40:30] sí se veía bonito ese retroceso hacia arriba.
+[00:40:33] Y es donde yo voy.
+[00:40:35] Si yo cambio mi forma de ver el mercado,
+[00:40:38] yo mismo traiciono a lo que quiero
+[00:40:41] llegar a ser
+[00:40:42] yo estoy buscando ser swing trader
+[00:40:47] actualmente
+[00:40:48] estoy tratando de tener solamente
+[00:40:51] una o dos posiciones al mes
+[00:40:53] punto
+[00:40:54] pero no se preocupen
+[00:40:56] porque vamos a ver el intraday
+[00:40:58] para que ustedes también puedan aprovechar
+[00:41:01] el año pasado era full intraday
+[00:41:03] si ustedes han estado conmigo
+[00:41:05] en trading en vivo
+[00:41:05] full intraday
+[00:41:07] pero como te predico
+[00:41:10] libertad financiera
+[00:41:11] si voy a estar siempre pegado al mercado
+[00:41:13] no hay sentido
+[00:41:16] quiero aprender que
+[00:41:19] puedo tener un trade abierto y gestionarlo
+[00:41:21] en cualquier parte del mundo
+[00:41:23] entendiendo mis
+[00:41:24] zonas donde yo estoy buscando
+[00:41:27] entonces
+[00:41:29] ese es el punto
+[00:41:30] si queremos llegar a ver
+[00:41:32] ahora, cuando yo me voy a un trade
+[00:41:35] lo primero que siempre
+[00:41:37] voy a entender y buscar es
+[00:41:39] qué es lo que está pasando en los últimos meses de mi, en este caso, del Dow Jones.
+[00:41:50] Entonces sabemos que en octubre hubo una curva bastante ya de baja de la inflación.
+[00:42:02] Podemos ver que ahí el mercado apoya de la mejor manera.
+[00:42:06] Y para eso, cuando yo inicio a trabajar en temas de semanal o diario, siempre me voy a cuestionar las cosas.
+[00:42:18] Por ejemplo, la época más bonita donde se pudo trillear el Dow Jones fue esta época.
+[00:42:25] Si tú hubieses iniciado a trillear en el 2022, hubieses hecho mucho dinero.
+[00:42:31] ¿Por qué? Porque en el 2022 era fácil.
+[00:42:36] Para mí el 2022 fue la época más fácil de trading en los índices.
+[00:42:41] ¿Por qué? Porque formó una estructura perfecta de caída.
+[00:42:46] ¿Y qué más?
+[00:42:48] Que cada pico que llegaba, cada pico que llegaba,
+[00:42:57] era Powell hablando que subía los tipos de interés.
+[00:43:02] Era simple.
+[00:43:02] Tú sabías que previo a su conversación ya el mercado lo estaba llevando a un precio caro.
+[00:43:07] hablaba Powell, Powell
+[00:43:10] tú lo único que tenías que saber
+[00:43:12] era si Powell subía
+[00:43:14] 0.25 o 0.50
+[00:43:16] si era 0.25
+[00:43:18] sabías que iba a caer
+[00:43:19] ligero, pero sabías si era 0.50
+[00:43:23] el mercado iba a caer con fuerza
+[00:43:24] y si te sorprendía
+[00:43:26] con 0.75
+[00:43:27] pero ahí es donde yo aprendí
+[00:43:33] a entender que el mercado
+[00:43:35] cada vez que venía
+[00:43:37] descontaba
+[00:43:38] subía para que le encuentre un precio caro, caía, subía, hablaba power, entonces para mí esa época
+[00:43:53] fue bonito para poder aprender, pero también qué es lo que me pude percatar, me pude percatar que
+[00:44:01] Cada vez que, por ejemplo, el mercado hizo esto, vino, recogió, vino, recogió, vino, recogió.
+[00:44:13] Y si se dan cuenta en esta última estructura, el mercado rompe este precio de aquí.
+[00:44:23] Y ahí es donde tú te vas a preguntar y ahí es donde vamos a entender más que la estructura, el precio.
+[00:44:29] Rompe un precio de oferta
+[00:44:33] Que ustedes se dan cuenta
+[00:44:34] Cada vez que tocó
+[00:44:36] Esta es una oferta, esta es una oferta, esta es una oferta
+[00:44:39] Pero aquí buscó una oferta
+[00:44:42] Pero con un precio mayor que esta
+[00:44:44] Entonces para mí
+[00:44:51] Este precio de aquí que vemos en esta zona de aquí
+[00:44:55] Fue un precio que después de una lectura de caída
+[00:44:59] va a representar un nivel clave en el futuro del Dow Jones
+[00:45:04] Gregory ¿por qué?
+[00:45:08] porque después de enero y llegar hasta agosto
+[00:45:11] después de casi 8 meses
+[00:45:13] de tener una buena estructura
+[00:45:16] ya era un precio que deshabilita la oferta anterior
+[00:45:23] es como decirte que el mercado
+[00:45:26] quería tener un precio mayor
+[00:45:29] para su última caída.
+[00:45:40] ¿Pero qué hizo en esa caída?
+[00:45:42] Para su última venta, gente.
+[00:45:46] No lo miren desde la manipulación, desde el otro.
+[00:45:50] Mírenlo desde el negociante.
+[00:45:54] Cada vez que bajaba tenía un precio barato, caía,
+[00:45:59] un precio, disculpen, un precio caro, caía, un precio caro, caía.
+[00:46:05] Pero en este último buscó un precio más caro del anterior.
+[00:46:12] Vamos a hacer el trabajo nuevamente del celular, ¿ya?
+[00:46:15] Te costaba 100 mil dólares, caía a 500, compraba 500, subía a 800,
+[00:46:22] de 800 caía nuevamente a 400, de 400 subía a 700,
+[00:46:29] y de 700 cayó a su último, a ese mínimo, pongamos a 300.
+[00:46:37] Y tú piensa que ya tu precio, tu precio, que vas a llegar más barato de esto,
+[00:46:46] que de 300 podrías llegar a 200 o a 100, vas a comprar barato.
+[00:46:55] Y tú sabes que vas a comprar barato.
+[00:46:58] Y ahora para que compres barato, tú sabiendo que vas a tener un precio menor a esto,
+[00:47:03] en la última negociación
+[00:47:06] para comprar más cosas baratas
+[00:47:10] ¿a dónde más lo deberías llevar el precio?
+[00:47:13] en tu último impulso
+[00:47:15] un poco más caro
+[00:47:17] por eso si se dan cuenta
+[00:47:20] ven, aquí liquidan
+[00:47:22] compran barato
+[00:47:25] liquidan, compran barato
+[00:47:28] liquidan, compran barato
+[00:47:30] y esto tranquilamente podría haber liquidado por aquí
+[00:47:33] Y eso es la teoría de Huayco, lo lleva a un precio más alto respecto a esto y puede generar un poco más de dinero en esa última venta. ¿Para qué? Para que cuando rompa este último bajo, tenga más liquidez para comprar aquí.
+[00:47:54] Mírenlo así
+[00:47:57] No lo miren solamente desde la estructura
+[00:48:00] Mírenlo en el precio
+[00:48:04] ¿Ven? Se dan cuenta
+[00:48:07] Cuando tú sabes
+[00:48:09] Cuando tú sabes y ahí es donde viene
+[00:48:11] ¿Qué es lo que tú sabes ahí?
+[00:48:14] En su última caída
+[00:48:15] Que es aquí octubre
+[00:48:17] ¿Qué es lo que podías saber?
+[00:48:19] Vamos chicos, piensen
+[00:48:23] ¿Qué creen que pasaba ese octubre ahí?
+[00:48:30] Hasta abajo
+[00:48:33] eso fue su última subida de tipos
+[00:48:35] ahí todavía, y esa subida de tipos
+[00:48:37] fue ahí, abajo
+[00:48:38] esa subida de tipos de interés fue abajo
+[00:48:43] aquí, aquí fue su última
+[00:48:45] subida de tipos
+[00:48:46] y la gente decía, eso se va para abajo
+[00:48:49] y Fear and Grit
+[00:48:51] estaba en 3
+[00:48:52] ahí abajo
+[00:48:53] estaba en 3
+[00:48:56] más barato
+[00:49:00] o sea, más miedo
+[00:49:01] que nunca has podido ver
+[00:49:04] o sea, estaba en 3
+[00:49:05] empezaron a pausar
+[00:49:11] más que pausar
+[00:49:12] empezaron a ver que la curva
+[00:49:15] de inflación
+[00:49:16] ya estaba ya cayendo chicos
+[00:49:19] y ahí donde por eso
+[00:49:23] les enseño, les digo
+[00:49:24] la curva de inflación gente
+[00:49:27] no todo lo que hemos visto
+[00:49:29] en noticias, tienes que verlo
+[00:49:31] en noticias, tienes que verlo como
+[00:49:33] nos vamos aquí
+[00:49:35] te puedes ir a
+[00:49:39] Investing también, lo puedes tener en gráfico
+[00:49:41] 5 años
+[00:50:02] y miren aquí
+[00:50:04] ¿qué pasó aquí?
+[00:50:06] este es 2022
+[00:50:08] este es el interanual
+[00:50:13] vamos a ver el otro
+[00:50:15] vamos a verlo aquí
+[00:50:18] aquí está
+[00:50:29] ¿qué mes estamos aquí?
+[00:50:35] julio
+[00:50:36] Julio, ¿qué mes estamos aquí? Agosto, aquí, septiembre, aquí, octubre, y miren ahí, espero romper esto, si lo queremos ver, por ejemplo, ahí está, más bonito, es como una estructura también, ¿verdad?
+[00:51:18] ¿Qué rompe?
+[00:51:21] Este último de aquí
+[00:51:22] ¿Qué fecha fue?
+[00:51:27] ¿Qué fecha fue?
+[00:51:30] Septiembre
+[00:51:31] Septiembre rompe esto de aquí
+[00:51:33] Y ahí está octubre
+[00:51:35] La curva
+[00:51:37] Finalmente
+[00:51:39] De la inflación
+[00:51:42] Inició a caer
+[00:51:43] ¿Qué fecha fue?
+[00:51:45] Septiembre
+[00:51:46] Cuando rompe esto
+[00:51:48] Septiembre de 2022
+[00:51:51] ¿Qué dice ahí?
+[00:52:00] Septiembre
+[00:52:01] Vamos a poner esto
+[00:52:02] Voy a esconder esto de aquí
+[00:52:05] ¿Qué dice ahí?
+[00:52:13] Septiembre de 2022
+[00:52:16] Y octubre
+[00:52:18] Miren cómo frena el mercado ahí
+[00:52:20] La curva de inflación
+[00:52:23] Inició a voltearse
+[00:52:25] ¿Y qué es lo que más podíamos ver ahí?
+[00:52:29] Que los mercados
+[00:52:30] Iniciaron a entender
+[00:52:31] Que era momento de comprar
+[00:52:34] Y tú dirás, Gregory, pero si recién está cambiando, curviéndose la inflación.
+[00:52:41] Ahí es donde les digo, el mercado no trabaja en base a lo que sucede, sino en base a las expectativas.
+[00:52:49] Todo es expectativa en el mercado.
+[00:52:54] ¿Qué te compra en la especulación?
+[00:52:57] El que mejor especula, mejor gana, gente.
+[00:53:02] Yo por eso siempre les voy a decir, hay muchas formas de estrategias allá afuera.
+[00:53:06] Pero cuando yo les digo, a ver, demuéstrame realmente tus resultados, no hay resultados.
+[00:53:15] Yo les he brindado una cuenta Investor un mes y les he demostrado sacar 10%.
+[00:53:20] O sea, ¿a qué es lo que voy con esto?
+[00:53:26] A lo que voy con esto es que con una simple, en épocas de inflación, ya noten esto, en épocas de inflación, tu indicador favorito va a ser IPC.
+[00:53:39] Y ahora imagínense que tú te hubieses ahorrado trellear desde enero hasta septiembre,
+[00:53:52] te hubieses ahorrado trellear y esperado nomás la curva de la inflación
+[00:53:57] y meter todo lo que hubieses apostado aquí.
+[00:54:01] Pongamos, creo yo anualmente puedo apostar, no sé, 10% de mi capital.
+[00:54:07] Perfecto, aquí le metías tus 10%.
+[00:54:10] Y miren, por eso es como vuelvo a decir a la parte inicial, hay traders que operan pocas veces en el año, esperan el movimiento donde le dé mayor confirmación.
+[00:54:31] Bueno, y más allá, Michael Burry, la gran apuesta para ver el Big Short, un corto, 2006, aguantó hasta el 2008, menos 19%, para que cuando cayó el mercado sacó 400%, ¿ven?
+[00:55:00] y ahí les digo
+[00:55:02] gente
+[00:55:03] nunca, y eso es lo que siempre
+[00:55:07] voy a decirle, nunca ataquen
+[00:55:09] a un trader, es tu colega
+[00:55:10] y eso es lo que pasa en la industria
+[00:55:13] siempre uno quiere tener
+[00:55:15] la razón, si tú eres intraday
+[00:55:16] y eres rentable, felicidades
+[00:55:18] si tú eres scalper y eres rentable
+[00:55:20] felicidades
+[00:55:21] si eres un swing trader
+[00:55:24] y eres rentable, felicidades
+[00:55:27] aquí
+[00:55:28] todos pueden ganar.
+[00:55:32] ¿Ven? O sea, por ejemplo, a uno
+[00:55:34] le bastó esperar dos años para hacerse
+[00:55:36] 400%.
+[00:55:37] Tal vez a un intraday le cueste
+[00:55:42] sacar, por ejemplo, 10%
+[00:55:43] mensual en un año, cada mes a la
+[00:55:45] perfección son 120%.
+[00:55:47] En dos años son 240.
+[00:55:53] En cuatro años
+[00:55:54] recién haces tus 400%.
+[00:55:56] Por eso les digo,
+[00:56:01] aquí la idea es
+[00:56:03] saber entender
+[00:56:04] cuál lo de los movimientos te va a dar
+[00:56:08] mayor seguridad y confirmación al
+[00:56:11] momento de trillar. Entonces, cuando ya
+[00:56:14] tú te das cuenta, ahí que ya los
+[00:56:16] mercados iniciaron a cambiar por la, por
+[00:56:20] los datos de inflación, porque era el
+[00:56:21] problema en ese momento, la gran compra
+[00:56:24] se vino ahí.
+[00:56:26] ¿Y qué es lo que les dije? Ya en estos
+[00:56:28] precios máximos, ya que crean
+[00:56:31] previamente a eso
+[00:56:32] crea liquidez, un precio que
+[00:56:35] en el tiempo va a ser un precio
+[00:56:37] ideal, va a ser un precio donde
+[00:56:39] los mercados van a negociar
+[00:56:41] y ahí es donde viene
+[00:56:42] la zona IMAG
+[00:56:53] que al final se convierte
+[00:56:55] en un soporte de resistencia
+[00:56:57] donde los mercados van a reposar
+[00:56:59] y miren, yo vi solamente esto
+[00:57:01] no vi ni siquiera del pasado
+[00:57:03] y miren, en el pasado ya estaba
+[00:57:05] ahí agarrando el precio
+[00:57:07] ¿Por qué les dije que este precio era interesante?
+[00:57:14] Porque este precio aniquila este precio de aquí
+[00:57:16] ¿Para qué?
+[00:57:17] Porque fue el último precio más caro
+[00:57:19] De esta tendencia bajista
+[00:57:21] Para que después compren
+[00:57:23] Barato aquí
+[00:57:26] Entonces en mis niveles
+[00:57:29] Si vayamos a verlo
+[00:57:31] Estos niveles de aquí
+[00:57:34] Van a ser importantes
+[00:57:37] En mis siguientes
+[00:57:39] y ahí es donde vamos a tener
+[00:57:54] por ejemplo ya dos niveles
+[00:57:56] mi primer nivel
+[00:57:58] en la cual
+[00:57:59] en un futuro de corrección
+[00:58:03] en caso llegue
+[00:58:04] puede apoyar ahí
+[00:58:06] y otro precio
+[00:58:09] donde pueda llegar
+[00:58:11] es esta de aquí
+[00:58:12] esta zona de aquí
+[00:58:14] entonces te vas dando cuenta
+[00:58:16] al igual como los precios que vimos en la pizarra ya te vas dando cuenta que estas zonas van a ser
+[00:58:23] importantes cuando los precios se acerquen a esa zona entonces para mí va a ser como bien le dije
+[00:58:31] una zona imán como bien le dije no y esto ya te puedes ir guiando de que te puedes ir guiando
+[00:58:38] aquí por ejemplo esta zona fue tan fuerte que le tomó cuánto tiempo le tomó desde noviembre de 2022
+[00:58:50] hasta noviembre de 2023 para salir de ahí cuánto tiempo de negociación le tomó al mercado ahí
+[00:58:59] 2022, 2023
+[00:59:04] le tomó un año al mercado salir de ahí
+[00:59:11] y ahí es donde te vas dando cuenta
+[00:59:16] que el mercado en este caso
+[00:59:20] para que más o menos se entiendan
+[00:59:22] el mercado cuando llega por esta zona
+[00:59:26] junio
+[00:59:30] esta zona de aquí
+[00:59:33] el mercado lateralizó un montón
+[00:59:35] un montón
+[00:59:37] para mí el año 2023
+[00:59:40] fue un año bastante lateralizado
+[00:59:43] a diferencia de un 2022
+[00:59:46] ahora cuando ya llegan estos precios
+[00:59:50] niveles interesantes donde el mercado
+[00:59:52] le cuesta salir
+[00:59:54] ¿Qué es lo que podría hacer si estamos viendo un mercado por parte macroeconómica mejorando la inflación?
+[01:00:04] Y ahora yo les pregunto a ustedes, ustedes ya saben que, por ejemplo, pongamos que ustedes son empresarios y sepan que ya, ni siquiera que sepan, están viendo que la inflación está cayendo con fuerza, ¿ya?
+[01:00:16] Y tú vas a querer comprar. ¿Comprarías en este precio o buscarías un precio mucho más cómodo?
+[01:00:30] Mucho más cómodo. Entonces ahí vienes en tu precio menor y tu precio mayor.
+[01:00:41] ¿Y a dónde va a descontar? Al 50% de descuento.
+[01:00:46] Por eso cuando el mercado estaba por aquí, ya por estas zonas, el mercado literalmente lo único que buscaba era un precio mucho más barato, entonces cogiendo esta zona de aquí, este precio de aquí, cogiendo este precio de aquí, ¿qué hizo el mercado?
+[01:01:14] por primera vez después de intentar desde noviembre, en marzo, que hace el mercado, logra subir y en mayo tiene esta corrección ligera
+[01:01:28] para después junio y julio subir. Por eso actualmente se dice que esa corrección se ha hecho aquí.
+[01:01:41] ahora, se acuerdan que ayer yo les dije
+[01:01:48] yo les puedo mostrar
+[01:01:50] de todas formas
+[01:01:51] como puede ser un mercado alcista
+[01:01:54] y al inicio dijeron
+[01:01:55] si, se nota que es alcista
+[01:01:58] tenemos 3 años para arriba
+[01:02:00] y de ahí les mostré
+[01:02:01] la otra forma y dijeron
+[01:02:03] uy, si, podría caer
+[01:02:06] entonces, la idea
+[01:02:09] por eso cuando yo les digo chicos
+[01:02:11] cuando yo les digo
+[01:02:13] Siempre traten de abrir su mente
+[01:02:16] O sea, no se queden en una sola posibilidad
+[01:02:18] Siempre abran su mente
+[01:02:21] ¿Y qué es lo que hace que tú puedas ganar en el mercado?
+[01:02:26] Que cuando tú tienes una apertura de alza o de baja
+[01:02:31] Dale una cantidad X de posiciones
+[01:02:36] Y ahí es donde desgraciadamente si tú eres intraday
+[01:02:41] te come todos los días
+[01:02:44] un trade si estás en contra
+[01:02:46] de la tendencia
+[01:02:47] pero a cambio si eres un trader
+[01:02:50] que solamente busca uno o dos
+[01:02:52] a la semana
+[01:02:53] perdiste dos la siguiente semana
+[01:02:56] y la siguiente semana recuperas con uno
+[01:02:58] o sea, no te cambia nada
+[01:03:02] es más, y si te sumas
+[01:03:04] a la dirección exacta
+[01:03:06] tienes todo el recorrido que se va a comer
+[01:03:08] ¿quién está en trading en vivo aquí?
+[01:03:13] ¿alguien está?
+[01:03:15] allá al fondo
+[01:03:16] el mes pasado estuviste tú
+[01:03:18] ¿no?
+[01:03:19] ¿tú estuviste el mes pasado?
+[01:03:21] ¿sí?
+[01:03:22] ¿alguien aquí en Zoom
+[01:03:24] estuvo en tren vivo el mes pasado?
+[01:03:27] ya, ¿se acuerdan que
+[01:03:29] el mes pasado iniciamos con dos
+[01:03:30] iniciamos y ustedes
+[01:03:32] tuvieron mi cuenta
+[01:03:35] con menos 2%
+[01:03:36] en la cuenta investor
+[01:03:38] y yo les dije
+[01:03:41] todo no lo determina
+[01:03:45] un día, una
+[01:03:46] semana, lo determina a fin de mes, me
+[01:03:51] bastó a que llegue la guerra y a que
+[01:03:55] eso marque 10% arriba, entonces ahí es
+[01:04:02] donde voy, hay que ser selectivos, a veces
+[01:04:07] al estar, hay varios ciudadanos,
+[01:04:12] ni siquiera les digo que es solamente
+[01:04:15] uno, ya hay varios economistas, varios
+[01:04:19] inversores que he podido sentarme
+[01:04:21] ya
+[01:04:22] y todos coinciden en decirme
+[01:04:25] que el intraday tiene mucho más riesgo
+[01:04:28] y coincide con
+[01:04:32] la estadística porque
+[01:04:33] el 95% pierde
+[01:04:35] y es la verdad chicos
+[01:04:42] no estoy aquí para decirles
+[01:04:44] si vamos a ser millonarios
+[01:04:47] no, les digo
+[01:04:48] con la estadística
+[01:04:49] porque creen que los brokers
+[01:04:52] cada vez existen más brokers
+[01:04:54] porque si tú metes
+[01:04:56] tu dinero en ese broker sabe que
+[01:04:58] el 90% de personas que
+[01:05:00] van a meter su dinero ahí van a perder
+[01:05:02] los brokers crecen, ganan dinero
+[01:05:05] las cuentas de fondeo
+[01:05:11] se financian con
+[01:05:13] las pérdidas de los traders
+[01:05:14] y cada vez le hacen más difícil
+[01:05:16] ¿por qué? porque saben que ya
+[01:05:22] en lo fácil de pasar
+[01:05:24] una cuenta de 10%
+[01:05:26] el primer mes y 5% al siguiente mes
+[01:05:29] era difícil
+[01:05:30] los primeros, el 2020
+[01:05:32] 2021, cuando la gente
+[01:05:34] empezó a conocer las cuentas
+[01:05:36] de fondeo
+[01:05:37] y era 30 días para hacer
+[01:05:41] 10%, era una
+[01:05:43] locura, o sea, ahí era
+[01:05:45] el 97%
+[01:05:47] perdía, ¿entienden?
+[01:05:54] Entonces, es por eso
+[01:05:56] como se llama lo que les trato de decir
+[01:05:58] no desanimar
+[01:06:00] del intraday, no les quiero
+[01:06:02] desanimar de hacer intraday
+[01:06:04] solamente les quiero decir
+[01:06:06] que quieren entrar a un mercado donde
+[01:06:08] solamente el 3% es rentable
+[01:06:10] o el 5%
+[01:06:14] es rentable
+[01:06:15] entonces pregúntate si realmente
+[01:06:20] quieres llegar
+[01:06:21] a ese poquito
+[01:06:23] por eso yo admiro a los dueños
+[01:06:28] de las cuentas de fondeo, a los brokers
+[01:06:30] porque vieron
+[01:06:32] un mercado
+[01:06:34] donde pocos lo ven
+[01:06:35] como Gregory
+[01:06:38] ve un mercado donde
+[01:06:40] literalmente la gran mayoría
+[01:06:42] ya pierde. Y es el mercado
+[01:06:45] más bonito
+[01:06:47] para jugarlas. ¿Y ellos
+[01:06:49] a quiénes temen?
+[01:06:51] A los rentables.
+[01:06:56] Y muchas veces esos rentables
+[01:06:58] pueden hacer mucho dinero.
+[01:07:01] Por eso
+[01:07:02] yo cuando les digo, a veces el
+[01:07:04] intraday te da
+[01:07:06] mucho en una semana y la
+[01:07:08] siguiente semana te quita todo.
+[01:07:15] Pero si tienes una buena gestión
+[01:07:17] emocional y un buen plan
+[01:07:19] de trading, todo es rentable
+[01:07:21] por eso si tu mente
+[01:07:24] todavía no está en lo adecuado
+[01:07:26] lo intraday poco a poco
+[01:07:28] te va comiendo
+[01:07:29] ¿cuántos aquí son fondeados?
+[01:07:34] o aquí los que están en trading view
+[01:07:35] fondeados, ya en real lo tienen
+[01:07:38] uno, dos
+[01:07:39] dos
+[01:07:41] y aquí en el zoom
+[01:07:43] ¿cuántos fondeados?
+[01:07:46] fondeados
+[01:07:47] cinco, cinco, seis
+[01:07:57] siete
+[01:07:58] 7, 7 de 40, ¿ven? Y aquí 2 de 30, ¿no? ¿Ven? 7 de 40, de 43, y 2 de 30, ¿ya?
+[01:08:19] Ahora, los que están fundeados, ¿cuánto han ganado esta virtualidad?
+[01:08:23] aquí
+[01:08:25] ya has ganado 700
+[01:08:30] este año
+[01:08:31] y cuánto has perdido
+[01:08:34] de cuánto
+[01:08:37] de 100 mil
+[01:08:38] cuánto te costó eso
+[01:08:39] 600
+[01:08:40] cuánto has ganado en total
+[01:08:41] 100 dólares
+[01:08:43] ahora aquí chicos
+[01:08:46] los que están en trading en vivo
+[01:08:47] cuánto han retirado
+[01:08:49] y cuánto han gastado
+[01:08:52] esa es su pregunta
+[01:08:57] He ganado 2.000 dólares
+[01:08:59] Pero me he tirado 5.000 dólares
+[01:09:02] En cuenta de Fondeo
+[01:09:03] Empiezas a retirar 2.000
+[01:09:05] Pero has gastado 5.000
+[01:09:07] ¿Entiendes?
+[01:09:14] Y Naufe dice
+[01:09:15] Más de 25 cuentas sobre 100 perdidas
+[01:09:17] Llegué a ganar con mi propio dinero
+[01:09:19] 330.000
+[01:09:21] Literalmente recuperé 3 años de inversiones
+[01:09:24] Ven chicos
+[01:09:28] Sean realistas
+[01:09:29] Eso es lo que trato de decirles
+[01:09:33] sean realistas, no compren un mundo que no es, ¿entienden?
+[01:09:42] Y esto yo no les digo con el afán de que pierdan o de que se vayan de este mundo
+[01:09:48] o de que dejen de trillar, les digo con el afán de que tienen que estudiar.
+[01:09:57] La clave de tu éxito está en cuánto le dedicas a este mercado.
+[01:10:03] pues si te veo durmiendo
+[01:10:05] ahorita con ganas de dormir
+[01:10:06] ya pues es más
+[01:10:08] tú mismo respondete
+[01:10:11] por eso yo siempre les voy a decir
+[01:10:16] tus ganas
+[01:10:17] son coherentes a lo que tú quieres ganar
+[01:10:21] entonces
+[01:10:24] más allá de eso
+[01:10:25] cuando tú encuentras los niveles
+[01:10:28] que yo lo he llamado son imán
+[01:10:30] pero tranquilamente son
+[01:10:32] suporte resistencia
+[01:10:33] para ponerlo más bonito
+[01:10:36] pero eso no quiere decir que yo voy a
+[01:10:39] comprar en un soporte voy a vender una
+[01:10:41] resistencia no la única cuestión que los
+[01:10:45] soportes y resistencias ya que es lo que
+[01:10:48] me va a ayudar a mí los soportes y
+[01:10:51] resistencias lo que me va a ayudar a mí
+[01:10:52] es simplemente entender los niveles
+[01:10:57] donde están negociando los mercados
+[01:10:59] ahora que niveles están negociando por
+[01:11:03] ejemplo ya vimos que en este nivel
+[01:11:05] vamos a llevarla hasta su mechita
+[01:11:08] ya, en este nivel
+[01:11:10] el mercado ha negociado
+[01:11:12] varias veces
+[01:11:14] ha negociado aquí, ha negociado
+[01:11:16] aquí, entonces es un nivel perfecto
+[01:11:19] ok, entonces
+[01:11:20] cuando el mercado
+[01:11:21] en esta parte
+[01:11:23] viene aquí y coge un precio
+[01:11:25] promedio
+[01:11:27] ya, y no
+[01:11:29] cae más, es un precio
+[01:11:32] en la cual en el futuro
+[01:11:34] Muy probablemente también puede responder bien
+[01:11:37] Y físicamente le podemos ver que ahí responde bien
+[01:11:43] Entonces aquí ya te vas dando cuenta tres cosas
+[01:11:46] Y eso es lo que quiero que vean
+[01:11:48] Te van dando tres cosas aquí
+[01:11:50] Que el mercado tuvo un nivel en la cual le costó salir
+[01:11:56] Un nivel en la cual apoyó después de una tendencia fuerte de subida de tipos de interés
+[01:12:02] Entonces, este precio, ¿qué queda para mí? Es un precio clave. ¿Por qué es un precio clave? Porque frenó toda una caída de una tendencia de casi un año, son 10 meses de caída. Entonces, este precio fue muy bueno para la demanda, ¿ok?
+[01:12:22] abrimos la ventana
+[01:12:24] creo ¿no?
+[01:12:25] rápido
+[01:12:25] puede abrir
+[01:12:27] por favor
+[01:12:28] Nelson
+[01:12:28] entonces
+[01:12:29] ahí te vas dando cuenta
+[01:12:31] que en este precio
+[01:12:32] de aquí
+[01:12:33] el mercado
+[01:12:34] frena
+[01:12:35] ¿ya?
+[01:12:37] y este precio
+[01:12:38] de aquí
+[01:12:38] el mercado
+[01:12:40] también frena
+[01:12:41] y eso se acuerdan
+[01:12:44] cuando vimos
+[01:12:44] de los precios
+[01:12:45] es muy bueno
+[01:12:48] entender
+[01:12:48] qué niveles
+[01:12:50] qué precios
+[01:12:51] están frenando
+[01:12:52] los mercados
+[01:12:53] Entonces cuando tú te das cuenta que este nivel no logra romper
+[01:12:57] Va a buscar un precio más barato
+[01:12:59] Para buscar esa liquidez y sumarse a una tendencia
+[01:13:04] Cuando ya ves que aquí el mercado, por ejemplo
+[01:13:08] Rompe este nivel
+[01:13:09] Vamos a poner más fuerte
+[01:13:13] Rompe este nivel de aquí
+[01:13:17] Te vas dando cuenta que el mercado al retroceder
+[01:13:23] frenan este nivel
+[01:13:26] y este nivel
+[01:13:28] se crea
+[01:13:30] un nivel más en el cual
+[01:13:34] los mercados pueden apoyarse
+[01:13:36] ok
+[01:13:38] entonces cuando ya te das cuenta
+[01:13:40] que los precios
+[01:13:41] van subiendo poco a poco
+[01:13:44] entonces la negociación
+[01:13:47] fue de aquí
+[01:13:48] hasta aquí
+[01:13:50] ya
+[01:13:51] Todo este nivel de aquí
+[01:13:54] La cual se ha negociado
+[01:13:57] ¿Por qué lo vamos a llamar niveles?
+[01:14:00] O por ejemplo, zonas de negociación
+[01:14:04] Porque para ti tú sabes que de este punto a este punto
+[01:14:08] Ha creado un nivel de liquidez
+[01:14:11] Un nivel en el cual se ha negociado dinero
+[01:14:14] ¿Ya?
+[01:14:15] Y ahora, de aquí
+[01:14:18] se va a crear una nueva
+[01:14:20] una nueva evolución
+[01:14:24] de dinero en la cual
+[01:14:26] va nuevamente
+[01:14:28] vamos a quitar esto de aquí
+[01:14:29] va nuevamente a negociar
+[01:14:32] ahora, ¿qué pasa
+[01:14:34] en este punto? si te das cuenta
+[01:14:36] el mercado
+[01:14:37] cuando llegó a esta
+[01:14:41] zona de aquí, le tomó
+[01:14:46] tiempo para salir de este
+[01:14:48] nivel, si se dan cuenta, ¿no? le tomó
+[01:14:50] bastante tiempo, ahora la
+[01:14:52] pregunta va a ser si aquí también le va
+[01:14:54] a tomar bastante tiempo pero qué es lo
+[01:14:57] que te vas a poder percatar que el
+[01:14:59] mercado cuando llegó a ese precio ya
+[01:15:02] desgastó la liquidez por eso si se dan
+[01:15:05] cuenta ni bien llega a esa zona que hizo
+[01:15:07] buscó un retroceso no buscó un
+[01:15:13] retroceso ahora
+[01:15:14] cuando tú ves este mercado tan parado
+[01:15:20] como ven aquí ha habido unos niveles
+[01:15:25] interesantes aquí. El mercado inicia a subir con fuerza, con fuerza, con fuerza, con fuerza
+[01:15:33] y coge un techo aquí. Este techo, ¿cuánto le demoró? Diciembre, enero, casi un mes
+[01:15:44] en superar ese techo. Y ese techo, en la actualidad, fue donde frenó el mercado. Recuerden que
+[01:15:55] Muchas veces decimos, ¿no? Los soportes y resistencias no funcionan, pero si lo usas de una forma correcta, sí te va a dar una visión diferente.
+[01:16:04] ¿Visión diferente a qué? Que, por ejemplo, cuando inició a subir el mercado, fue la primera frenada que se dio aquí.
+[01:16:12] ¿Cuál fue su segunda frenada subiendo? Fue esta de aquí, miren.
+[01:16:18] esto fue su segunda frenada
+[01:16:23] cuánto tiempo
+[01:16:25] le tomó salir de ahí
+[01:16:26] febrero
+[01:16:28] marzo
+[01:16:30] un mes le tomó salir de ahí
+[01:16:33] otro nivel donde el mercado
+[01:16:35] le tomó tiempo
+[01:16:37] qué nivel va a ser eso
+[01:16:39] va a ser un nivel donde probablemente
+[01:16:41] sería para mí importante
+[01:16:43] entender si de ahí
+[01:16:45] responde a la baja
+[01:16:47] y si rompe ahí
+[01:16:49] recién yo puedo decir me salgo
+[01:16:52] de mi posición
+[01:16:52] y cambia mi perspectiva
+[01:16:57] y eso solamente viendo los niveles
+[01:17:00] donde el mercado frena
+[01:17:01] o sea niveles donde por lo general
+[01:17:04] el mercado tú dices ah ok
+[01:17:05] aquí le tomó tiempo para que
+[01:17:08] genere demanda
+[01:17:09] aquí le tomó tiempo
+[01:17:12] para que? para que genere demanda
+[01:17:14] pero si se han ido dando cuenta
+[01:17:17] después de una
+[01:17:19] gran subida
+[01:17:21] el mercado ha ido bajando su ritmo de
+[01:17:25] subida. Ahora, para que ese ritmo de
+[01:17:32] subida se mantenga en caso vuelva a
+[01:17:34] subir o siga subiendo, ¿cuál sería la
+[01:17:37] lógica? Que busque un precio mucho más
+[01:17:42] cómodo, ¿para qué? Para que incentive
+[01:17:45] que su visión, si es al alza,
+[01:17:49] si su visión es
+[01:17:52] al alza
+[01:17:53] vamos a ponerlo así
+[01:17:55] si su visión es al alza
+[01:17:57] te está diciendo que aquí era un precio
+[01:18:02] cómodo
+[01:18:07] para que recién genere
+[01:18:09] esta demanda que está en esta
+[01:18:11] parte
+[01:18:12] ahora, por eso ahí es donde va
+[01:18:15] para mí
+[01:18:16] simplemente si rompe esta zona
+[01:18:19] de aquí, yo cambio de postura
+[01:18:21] pero
+[01:18:26] una postura
+[01:18:27] no largoplacista
+[01:18:30] sino en el corto
+[01:18:32] mediano plazo
+[01:18:33] ¿por qué? porque regresemos
+[01:18:36] a los datos
+[01:18:38] que van a salir
+[01:18:39] si los datos no me apoyan
+[01:18:42] yo sé que
+[01:18:44] esas compras
+[01:18:45] estoy en compras
+[01:18:50] entre últimas compras
+[01:18:51] si los datos salen
+[01:18:55] muy negativos
+[01:18:57] sé que el mercado podría estar aguantando por aquí.
+[01:19:04] Si el mercado lateraliza por ahí y le toma tiempo salir de ahí
+[01:19:08] y salen datos negativos, yo me meto en un corto nuevamente ahí.
+[01:19:16] Me meto en un corto nuevamente.
+[01:19:19] Entonces, cada vez que yo vea, por ejemplo,
+[01:19:23] una zona en la cual el mercado es una zona importante para sus salidas,
+[01:19:29] para mí se convierten automáticamente
+[01:19:33] por eso en la mañana
+[01:19:42] ese día que llegó aquí
+[01:19:44] el precio, yo dije
+[01:19:46] ya te he sumado una venta
+[01:19:48] pero sumame un intraday porque usé
+[01:19:49] un margen de mi cuenta
+[01:19:51] dije, si me meto
+[01:19:54] ahí, nuevamente
+[01:19:56] voy a tener que recalcular
+[01:19:57] mi balance
+[01:19:58] entonces preferí
+[01:20:01] básicamente son tomas de decisiones
+[01:20:05] decidí
+[01:20:06] mantenerme en mi posición y no agregar
+[01:20:08] más márgenes
+[01:20:10] en lo que esté haciendo
+[01:20:12] ¿no? entonces
+[01:20:14] ¿cuál es mi objetivo aquí?
+[01:20:17] por ejemplo
+[01:20:18] si en la mañana hubiésemos
+[01:20:20] gracias hermano, si en la mañana hubiésemos
+[01:20:22] comprado, mi objetivo clave
+[01:20:24] hubiese sido en esa zona
+[01:20:25] ahí sería mi zona
+[01:20:29] entonces, ya teniéndolo
+[01:20:37] en diario, semanal
+[01:20:38] mis zonas donde para mí son
+[01:20:41] importantes
+[01:20:42] Por ejemplo, aquí en diario
+[01:20:47] En diario, si ustedes lo pueden ver en diario
+[01:20:50] Tú puedes tirar un Fibonacci
+[01:20:53] Y yo hubiese esperado que el mercado al menos
+[01:21:01] Llegue aquí, a esta zona
+[01:21:06] Yo hubiese esperado que llegue ahí
+[01:21:10] Eso era mi objetivo
+[01:21:12] O sea, que de toda esa subida
+[01:21:16] O sea, de toda esa subida me hubiese encantado
+[01:21:19] que el mercado venga así
+[01:21:20] pero todavía no termina el mes
+[01:21:23] ¿entienden?
+[01:21:24] entonces si yo veo mi visión
+[01:21:26] que si los datos
+[01:21:29] siguen siendo negativos
+[01:21:31] vería mi visión
+[01:21:33] así pa
+[01:21:34] viene pum pum
+[01:21:36] de aquí arma y de aquí
+[01:21:39] pa arriba, eso me encantaría
+[01:21:41] eso para mi sería
+[01:21:44] perfecto
+[01:21:47] Pero como yo no manejo el mercado
+[01:21:51] Pues me puedo adecuar a otras cosas más
+[01:21:55] Pero ya en este caso
+[01:21:57] Por eso esa es la base de la especulación, ojo
+[01:22:00] Esa es la base de la especulación
+[01:22:02] Ahora, como yo tengo esas zonas todavía marcadas
+[01:22:07] Como zonas para mí claves
+[01:22:08] Ahí donde ya me voy en una hora
+[01:22:15] Ahí recién me voy en una hora
+[01:22:19] Si ustedes se han dado cuenta hemos pasado
+[01:22:21] Desde la línea de reacción
+[01:22:23] Macro
+[01:22:24] Viendo todo lo grande
+[01:22:27] Viendo las zonas donde más
+[01:22:29] En la semana le ha tomado tiempo salir
+[01:22:32] Recién me voy
+[01:22:34] A una hora
+[01:22:35] Y en una hora
+[01:22:37] Es en los momentos donde ya viene
+[01:22:40] La salsa
+[01:22:41] Como decimos
+[01:22:42] ¿Qué hago en una hora?
+[01:22:44] ahí es donde viene
+[01:22:46] el intraday
+[01:22:48] creo que te extrañamos en el intraday
+[01:22:54] me dicen ahora
+[01:22:54] pero hay que ya practicar
+[01:22:57] para el swing
+[01:22:58] one trade one month
+[01:23:02] un trade a mes
+[01:23:04] entonces que es lo que vengo aquí
+[01:23:07] y aquí es donde
+[01:23:09] realmente
+[01:23:10] entran las siguientes herramientas
+[01:23:14] que va a
+[01:23:15] entrar ahí
+[01:23:16] vamos a poner aquí al costado
+[01:23:20] la volatilidad
+[01:23:21] vamos a iniciar desde la volatilidad
+[01:23:32] la volatilidad chicos
+[01:23:42] la volatilidad
+[01:23:49] como ya sabemos
+[01:23:50] que es la volatilidad
+[01:23:52] no voy a explicarles que es la volatilidad
+[01:23:54] vamos a ver ahora desde la estructura
+[01:23:59] por eso le dije
+[01:24:00] lo primero es la teoría para que de ahí no me pregunte
+[01:24:03] que es la volatilidad
+[01:24:04] ya deben saber que es la volatilidad
+[01:24:07] entonces ahora
+[01:24:08] que es lo que hago ahí, marcar mis rangos
+[01:24:11] gente
+[01:24:11] y ahí es donde tienes que tener
+[01:24:15] tus rangos
+[01:24:16] claves, especulativos
+[01:24:18] y todo eso
+[01:24:19] entonces, ahí que marco
+[01:24:22] aquí yo no marco
+[01:24:23] zonas, aquí yo voy a marcar
+[01:24:26] precios
+[01:24:27] precios
+[01:24:30] Gregory, que precios, vamos a ver
+[01:24:32] primer precio que podríamos ir a buscar
+[01:24:34] es este precio inicial que hubo en los
+[01:24:36] 90
+[01:24:37] que es el 36.33
+[01:24:40] precio clave
+[01:24:43] ¿qué precio más podemos ir?
+[01:24:45] en estos máximos que tuvo
+[01:24:47] en el 98
+[01:24:49] ¿qué precio más?
+[01:24:53] esto de aquí pues fue
+[01:24:55] este pico alto
+[01:24:56] ¿qué pasó en el 2008?
+[01:24:59] crisis inmobiliaria
+[01:25:01] ahí está
+[01:25:02] ¿qué pasó en el 2020?
+[01:25:07] COVID, miren
+[01:25:08] los picos más altos que tuvo
+[01:25:10] en el miedo extremo fue
+[01:25:12] 2008 y pandemia
+[01:25:14] a lo largo del tiempo
+[01:25:19] hemos tenido solamente estos
+[01:25:21] dos miedos
+[01:25:21] después vienen los promediados
+[01:25:25] 98
+[01:25:26] ¿qué pasó en el 98?
+[01:25:31] 98, 2000, exacto
+[01:25:34] .com
+[01:25:34] 2001, ¿qué pasó en el 2001
+[01:25:37] en septiembre?
+[01:25:40] torre gemela, ¿ven?
+[01:25:41] Esta mecha de aquí, ¿qué ven?
+[01:25:44] Está ahí, es Torre Gemelas
+[01:25:46] ¿2002?
+[01:25:51] ¿Qué pasa?
+[01:26:02] Vamos chicos, ¿qué pasa en el 2002?
+[01:26:09] Irak
+[01:26:09] Cada evento
+[01:26:17] No.com fue en el 2000, Javier
+[01:26:20] Sucedía la expansión de la guerra
+[01:26:26] En esos tiempos, ¿no?
+[01:26:27] Hay que entender que cada mecha que ven ahí
+[01:26:30] Ha sido un evento importante
+[01:26:32] Fuerte
+[01:26:34] Ahora
+[01:26:36] aparte de eso nos vamos a ir también
+[01:26:39] a los puntos más bajos
+[01:26:40] vámonos a
+[01:26:43] los puntos
+[01:26:48] como este de aquí por ejemplo
+[01:26:50] que precio nos marca esto
+[01:26:54] 11
+[01:26:59] los precios más
+[01:27:02] bajos de volatilidad cuando
+[01:27:04] la volatilidad está bien
+[01:27:06] tranquila
+[01:27:07] es alcista para el mercado
+[01:27:12] ahí tú pones una posición
+[01:27:14] y dices ah que corrija nomás
+[01:27:16] esas son las épocas donde vamos a ver
+[01:27:21] aquí en Arequipa nos veamos en 2028
+[01:27:23] tranquilo la volatilidad pasa
+[01:27:29] dependiendo
+[01:27:30] pero si se dan cuenta
+[01:27:34] esas épocas previas
+[01:27:38] y otro lo más mínimo que hemos visto
+[01:27:40] es esta de aquí
+[01:27:41] que es el precio es
+[01:27:43] 8.57
+[01:27:46] y de ahí nos vamos a ver los precios intermedios
+[01:27:51] ¿Cuáles han sido los precios intermedios?
+[01:27:54] Promedio han sido estos precios de aquí
+[01:27:57] Esto de aquí, ahí
+[01:28:00] Precios intermedios
+[01:28:05] ¿Qué precio ha sido?
+[01:28:08] 11.83, ¿no?
+[01:28:10] 11.83, 11.85
+[01:28:12] Podemos ponerlo ahí
+[01:28:15] Y este de aquí es 11, ¿no?
+[01:28:22] Y el 11 ahí viene en punto
+[01:28:24] Ahora, ¿qué pasa? Miren aquí, previo pandemia, ¿qué precio cogió? Miren, este pandemia 2020, miren qué precio cogió, 11.78, antes de lo que suceda pandemia.
+[01:28:45] para que suceda
+[01:28:49] del punto com
+[01:28:50] de la época
+[01:28:53] de la
+[01:28:54] crisis inmobiliaria
+[01:28:57] el mercado no necesitó venir aquí
+[01:28:59] pero ya se iba armando
+[01:29:01] desde que precio
+[01:29:02] desde los
+[01:29:12] 16
+[01:29:13] 16-14
+[01:29:22] cuando sucedió
+[01:29:26] lo de punto
+[01:29:28] lo esperó también
+[01:29:30] el 16
+[01:29:32] En los datos de la inflación de la época de la burbuja de inmobiliaria, 16.
+[01:29:44] Y las que probablemente aquí también tuvimos varias ocasiones en el 2015, ya en el 2018 también, las épocas de los aranceles y todo ello, eso sí, se mantenieron desde la zona 11.50.
+[01:30:04] acá está aquí
+[01:30:10] miren cuánto tiempo se mantuvo ahí
+[01:30:13] pero todo esto el mercado
+[01:30:17] ¿qué hizo? subió
+[01:30:18] solamente subió
+[01:30:20] no fue no, miren
+[01:30:24] solamente subió, subió
+[01:30:27] el mercado puramente subió
+[01:30:28] aquí corrigió un poco, subió, subió, subió
+[01:30:31] pura subida
+[01:30:33] y miren dónde estamos
+[01:30:35] podríamos lateralizar, sí
+[01:30:37] tranquilamente
+[01:30:38] y ahora nos vamos a semanal
+[01:30:42] y ahí es donde ya, ustedes se dan cuenta
+[01:30:47] de mis líneas de que
+[01:30:49] tengo marcadas ahí las que son las claves
+[01:30:51] así las saco chicos
+[01:30:53] o sea, así están marcadas
+[01:30:55] mis líneas en la volatilidad
+[01:30:57] para ver y decirte
+[01:30:59] me gustaría que llegue a este precio
+[01:31:01] ya, así las saco
+[01:31:05] ahora que ya estoy
+[01:31:07] en semanal
+[01:31:08] ahora que ya estoy en semanal
+[01:31:11] por ejemplo, ¿qué puntos más puedo
+[01:31:17] tener, por ejemplo
+[01:31:18] esta zona también, y por eso
+[01:31:21] cada vez que tú bajas, vas a tener
+[01:31:23] zonas más puntuales
+[01:31:24] esta zona de aquí, es otra
+[01:31:29] zona también, que es el
+[01:31:33] precio de
+[01:31:34] 12.84
+[01:31:38] 12.84
+[01:31:51] 12.89
+[01:31:52] el pasado también
+[01:31:56] estuvo ahí, reaccionado
+[01:31:57] entonces miren
+[01:31:59] ya teniendo los puntos
+[01:32:02] donde la volatilidad reacciona.
+[01:32:09] ¿Qué me esperaría aquí, por ejemplo?
+[01:32:13] Me esperaría que podría venir tal vez hasta esta zona
+[01:32:17] y ver cómo va a reaccionar en ese precio.
+[01:32:22] Me voy a diario y en diario ya me voy dando cuenta
+[01:32:28] que las zonas donde va rechazando
+[01:32:31] y ahí es donde tienes que buscar un patrón, ¿no?
+[01:32:35] O sea, las mechas no
+[01:32:38] No, no, Javier
+[01:32:40] Lo único que tú vas a usar el VIX
+[01:32:42] O lo único que va a usar la volatilidad
+[01:32:44] Es para ver su reacción
+[01:32:45] Ya
+[01:32:47] No tanto para ver si
+[01:32:49] O sea, las mechas nos van a guiar
+[01:32:51] En un momento adapto, pero
+[01:32:54] Las mechas
+[01:32:56] No es que nos vayan a dar
+[01:32:58] Que sí o sí va a llenar
+[01:33:00] Por lo general los gaps
+[01:33:01] Sí va a rellenar
+[01:33:03] Y eso también es interesante
+[01:33:05] porque cuando va a rellenar los gaps
+[01:33:07] el mercado del Dow Jones
+[01:33:10] hace lo contrario y ahí puedes aprovechar
+[01:33:12] o sea, si tu gap tiene
+[01:33:14] a la baja, quizás que
+[01:33:16] va a aprovechar a cerrar eso y tu Dow Jones va
+[01:33:18] a subir
+[01:33:20] ¿no?
+[01:33:22] entonces ya cuando la volatilidad
+[01:33:24] ahí te vas dando cuenta que se va
+[01:33:26] deprimiendo, o sea, se está deprimiendo
+[01:33:28] literal, ya
+[01:33:29] ahí puedes ir
+[01:33:32] a marcar por ejemplo
+[01:33:33] una más
+[01:33:35] ya estamos en diario, ya no estamos en semanal
+[01:33:38] y te vas dando cuenta que
+[01:33:44] por ejemplo, las épocas
+[01:33:46] donde ranguearon parecido
+[01:33:48] ¿dónde fue? esta época
+[01:33:49] 2013
+[01:33:55] miren, 2013
+[01:33:59] llego a esa zona
+[01:34:01] miren aquí, y parecidas
+[01:34:04] o esa
+[01:34:04] miren aquí
+[01:34:12] y ahí es donde te vas guiando a la volatilidad
+[01:34:28] ¿por qué creo que te guías a la volatilidad
+[01:34:30] en el pasado? porque recuerden
+[01:34:32] que los sentimientos casi siempre es parecidos
+[01:34:35] viene aquí, llega ahí
+[01:34:39] llega ahí
+[01:34:42] viene, viene, viene
+[01:34:45] reposa abajo
+[01:34:47] le toma un tiempo para salir
+[01:34:49] y de nuevo
+[01:34:52] va, viene, viene
+[01:34:55] le toma un tiempo para salir
+[01:34:57] va
+[01:34:59] y de aquí, por ejemplo
+[01:35:03] viene aquí
+[01:35:06] al precio de este
+[01:35:08] segundo y de ahí
+[01:35:10] de nuevo se dispara
+[01:35:11] Y esto probablemente
+[01:35:13] Estadísticamente podría venir aquí
+[01:35:15] Y después
+[01:35:17] Se podría
+[01:35:18] Disparar
+[01:35:19] ¿Pero qué pasó en esa época?
+[01:35:23] Y ahí es donde vamos a ir a ver
+[01:35:24] ¿Qué pasó en esa época?
+[01:35:31] ¿Se van a ir al baño aquí?
+[01:35:33] ¿Va a hacer una pausa?
+[01:35:35] ¿Sí?
+[01:35:36] Ya chicos, vamos a hacer una pausa de dos minutos
+[01:35:39] Ya pueden tomar su agüita
+[01:35:41] Pueden ir al baño
+[01:35:42] Ah, si todos se han parado
+[01:35:47] Dos minutos chicos
+[01:35:49] Para que vayan al baño
+[01:35:51] Dos minutitos
+[01:35:53] Go, go
+[01:35:55] Bien chicos
+[01:41:37] Vamos a continuar
+[01:41:38] ¿Me puede apagar la luz hermano, por favor?
+[01:41:43] Gracias
+[01:41:44] Let's go
+[01:41:45] Let's go chicos
+[01:41:49] Ya los veo cansados
+[01:41:52] no se cansen pues chicos
+[01:41:58] por favor
+[01:41:59] ya estamos o no
+[01:42:01] que no termine
+[01:42:03] más bien creo que no va a terminar
+[01:42:06] porque creo que mañana les voy a dar
+[01:42:08] más todavía
+[01:42:09] porque nos falta hablar de brokers
+[01:42:14] y todo eso
+[01:42:15] así que mañana tempranito chicos
+[01:42:20] vamos a ver
+[01:42:22] la cuestión es no correr
+[01:42:24] la cuestión es que tengan las cosas bien
+[01:42:26] claro
+[01:42:27] ya chicos, entonces
+[01:42:30] aquí teniendo un poco lo que
+[01:42:32] ya estamos viendo, ya la
+[01:42:34] volatilidad, lo que se
+[01:42:36] busca es que llegue
+[01:42:38] realmente a sus puntos claves
+[01:42:40] pero ahora, aquí es donde
+[01:42:42] ¿qué pasaba en esos momentos con el
+[01:42:44] Dow Jones? vamos a ver
+[01:42:46] ahí
+[01:42:47] no llega
+[01:42:55] mucho, vamos a ver otro
+[01:42:56] aquí
+[01:42:57] vamos a poner
+[01:42:59] este sí debe llegar
+[01:43:17] ok, claro
+[01:43:20] pues ya, miren ahí
+[01:43:22] ya, sí se entiende, ¿no?
+[01:43:24] el de abajo es la volatilidad
+[01:43:26] y el anaranjado es
+[01:43:28] Juan Jones, ¿ya?
+[01:43:29] entonces
+[01:43:30] miren aquí
+[01:43:33] no lo hago de otro panel
+[01:43:37] vamos a ver si puedo hacerlo de otro panel
+[01:43:39] hay que ver si lo puedo
+[01:43:41] llevar a otra escala
+[01:43:42] ahora sí, pues, ya ven
+[01:44:07] vamos a bajarle
+[01:44:10] los niveles de
+[01:44:12] ya, miren esto
+[01:44:20] cada vez que la
+[01:44:22] si se nota bien, ¿no chicos?
+[01:44:23] confirmen por favor si se ve bien
+[01:44:26] para poder
+[01:44:28] continuar
+[01:44:30] para que no se vea tan
+[01:44:42] tan rayado
+[01:44:44] hay que ocultar
+[01:44:47] esto de aquí
+[01:44:47] ya, ahí está chicos
+[01:44:59] ahora sí se debería ver
+[01:45:00] mejor, ya, entonces
+[01:45:02] el anaranjado
+[01:45:04] es Dow Jones
+[01:45:06] y
+[01:45:06] el negrito es la volatilidad
+[01:45:10] miren
+[01:45:12] cada vez que ha pasado cuando la volatilidad
+[01:45:15] se ha disparado, vamos por ejemplo
+[01:45:17] desde donde podríamos llegar
+[01:45:18] a ver, pasado
+[01:45:20] desde 2001
+[01:45:24] vamos a esconder
+[01:45:27] esto aquí
+[01:45:28] y ahora sí
+[01:45:34] entonces, miren esto
+[01:45:36] desde las épocas que la
+[01:45:39] que la volatilidad se ha disparado
+[01:45:41] por ejemplo, vamos a andar un poco
+[01:45:43] Dow Jones aquí
+[01:45:44] miren ahí
+[01:45:49] las épocas que hemos podido
+[01:45:52] ver esa volatilidad
+[01:45:53] dispararse
+[01:45:56] con fuerza
+[01:45:58] por ejemplo que hizo el Dow Jones
+[01:45:59] para caer
+[01:46:02] cae
+[01:46:04] y miren la volatilidad
+[01:46:06] cae, cae, cae poco a poco
+[01:46:08] miren lo que yo quiero que entiendan
+[01:46:10] es esto, el ritmo
+[01:46:11] se dispara de una
+[01:46:13] Dow Jones cae
+[01:46:16] esto cae nuevamente
+[01:46:20] retrocede con fuerza
+[01:46:22] llega a su mínimo
+[01:46:25] y la volatilidad
+[01:46:27] va desinflándose poco a poco
+[01:46:29] poco a poco se
+[01:46:34] desinfla, y el mercado
+[01:46:36] ¿qué hace? aprovecha
+[01:46:38] que el miedo
+[01:46:40] va bajando
+[01:46:44] muy bien
+[01:46:44] ahí nos damos cuenta
+[01:46:47] aquí tiene un repunte
+[01:46:49] y aquí tiene una caída
+[01:46:51] cae, cae, cae
+[01:46:56] sube, sube, sube
+[01:46:57] Después que tiene aquí una subida tan fuerte, ¿ya? Recuerden que esto lo que pasó aquí fue en 2008, la época de la, ¿cómo se llama?, de la burbuja inmobiliaria.
+[01:47:13] después nuevamente
+[01:47:16] cae el mercado
+[01:47:17] ya, disculpen
+[01:47:20] cae el miedo
+[01:47:21] cuando aquí
+[01:47:24] miren aquí está, y cuando cae el miedo
+[01:47:26] el mercado aprovecha
+[01:47:28] en subir
+[01:47:30] ya
+[01:47:31] ¿por qué les muestro esto? porque
+[01:47:33] lo que quiero que se den cuenta
+[01:47:35] ya, es
+[01:47:38] que realmente
+[01:47:40] el mercado
+[01:47:41] en la volatilidad
+[01:47:44] tú te puedes anticipar muchas cosas
+[01:47:46] ya, por lo general
+[01:47:48] en el
+[01:47:49] por lo general en el
+[01:47:52] tiempo, la volatilidad
+[01:47:54] muchas veces anticipa
+[01:47:56] y muchas veces
+[01:47:58] también se retrasa
+[01:48:00] ya, eso es la única
+[01:48:02] cuestión, lo bonito es que
+[01:48:04] cuando te anticipa, ganas tiempo
+[01:48:06] cuando se retrasa
+[01:48:08] es a veces
+[01:48:10] es que todavía no tomas la decisión
+[01:48:12] y lo tomas recién cuando ya se está
+[01:48:14] dando la tendencia, ¿no?
+[01:48:16] La idea es que
+[01:48:17] no solamente te guías a la volatilidad,
+[01:48:20] ¿no? Sino por eso les he dado más herramientas
+[01:48:22] como se pueden guiar.
+[01:48:24] Ahora, vayámonos a la actualidad.
+[01:48:30] ¿Dónde viene?
+[01:48:32] Lo bonito, ¿no?
+[01:48:39] Veamos por aquí.
+[01:48:42] Y vamos a agrandar la volatilidad.
+[01:48:49] Ahora, si ustedes se pueden percatar, ya, el mercado, cuando inicia la pandemia, es todo esto lo que se dispara, miren, todo esto es lo que se dispara, pa y cae, ya, ahora, cuando viene, por ejemplo, vamos a agrandar un poco ya Dow Jones ahí,
+[01:49:12] un poquito más
+[01:49:16] cuando viene por ejemplo esta época
+[01:49:20] donde se atrapa
+[01:49:22] el mercado
+[01:49:23] esa época donde el mercado
+[01:49:30] se estanca ahí si podríamos llamarlo
+[01:49:32] ya
+[01:49:33] y por no decirlo se estanca hasta estos mínimos
+[01:49:36] miren, hasta estos mínimos
+[01:49:38] se estanca, como el mercado
+[01:49:41] inicia a subir más fuerte
+[01:49:43] miren, tiene sus
+[01:49:45] retrocesos, si
+[01:49:46] tiene sus retrocesos, si
+[01:49:49] Pero miren, ahora
+[01:49:55] Vayámonos
+[01:49:57] Más a la actualidad
+[01:49:58] Aquí, si ustedes se pueden
+[01:50:14] Percatar, el mercado
+[01:50:19] En la actualidad
+[01:50:20] Aquí que está, lateral o no
+[01:50:23] Y cómo aprovechó
+[01:50:25] El mercado a subir
+[01:50:26] Cuando tuvo toda esta caída, miren cómo el mercado
+[01:50:29] Aprovechó a subir, la única corrección
+[01:50:31] Que tuvo, es aquí
+[01:50:33] Y ahí es donde te das cuenta
+[01:50:35] Que la volatilidad aquí fue
+[01:50:37] Todo retrasado aquí la volatilidad en su máximo
+[01:50:42] Pero ojo
+[01:50:43] La volatilidad tú no la tienes que agarrar en el pico
+[01:50:46] Sino cuando tú inicias a darte cuenta
+[01:50:50] Que la volatilidad puede anticipar
+[01:50:52] Al inicio de sus subidas
+[01:50:57] O sea
+[01:51:02] Ahí
+[01:51:07] Cuando inicia a subir
+[01:51:09] ¿Qué inicia a ser el mercado?
+[01:51:12] A caer
+[01:51:15] Y ahora que inicia a caer
+[01:51:17] ¿Qué inicia a ser el mercado?
+[01:51:20] a subir y miren ese pico
+[01:51:23] de la volatilidad ahí miren
+[01:51:24] miren ahí
+[01:51:26] nosotros lo agrandamos
+[01:51:28] miren, ahora la pregunta
+[01:51:34] va a ser
+[01:51:34] ¿dónde va a frenar esa caída
+[01:51:37] para nuevamente volver a subir?
+[01:51:41] y es por eso que tuvimos
+[01:51:43] esto de aquí
+[01:51:44] y ahí están las líneas
+[01:52:03] donde podríamos ir a ver
+[01:52:05] donde probablemente podría repetirse
+[01:52:07] los ciclos
+[01:52:08] Donde podrían repetirse los ciclos
+[01:52:15] Ahora, y eso es lo que yo les decía primero
+[01:52:18] Las mechas
+[01:52:19] Las mechas han iniciado a rechazar desde estos precios
+[01:52:27] Desde estos precios de aquí
+[01:52:30] Y vemos cada vez que ha rechazado ahí el mercado
+[01:52:34] Miren cómo ha caído
+[01:52:35] Con fuerza, ¿no es cierto?
+[01:52:39] Y miren cómo acumula abajo
+[01:52:41] y miren como ese es su último pico
+[01:52:43] aquí
+[01:52:44] corrigió
+[01:52:46] un último máximo
+[01:52:49] y de ahí
+[01:52:51] para abajo
+[01:52:52] y es lo que le decimos al inicio
+[01:52:55] el patrón
+[01:52:58] M, se acuerdan o no
+[01:52:59] que era esto
+[01:53:01] de nada me puede decir que esto
+[01:53:08] podría ser esto
+[01:53:09] y es lo que vimos ayer
+[01:53:15] en las líneas de reacción
+[01:53:16] que forme una M
+[01:53:19] y pueda caer
+[01:53:21] y ojo, esto no es que suceda rápido
+[01:53:24] porque si ustedes se dan cuenta
+[01:53:26] aquí en esta fecha
+[01:53:27] esto lo hizo en enero
+[01:53:30] para después hacerlo
+[01:53:32] en febrero
+[01:53:34] literalmente desde
+[01:53:36] inicio de enero hasta fin de febrero
+[01:53:38] casi dos meses
+[01:53:39] o sea, tranquilamente
+[01:53:41] podríamos tener
+[01:53:42] todo junio y julio
+[01:53:46] alcista
+[01:53:46] y ahí es donde yo les digo
+[01:53:50] Por eso le dije ayer, todo va a depender de los datos que vengan, todo depende de eso. Por eso, como bien les voy a comentar siempre, todo va a depender de tus datos, si hablamos de macro, de lo que vengan.
+[01:54:06] Si hablamos en el intraday, juegas con las respuestas de la volatilidad, ¿no?
+[01:54:14] Entonces, ya teniendo ahí, por ejemplo, este mercado que, por ejemplo, rebota ahí,
+[01:54:19] después cae aquí, podría caer tranquilamente hasta 11,
+[01:54:24] o sea, hasta aquí tranquilamente podría llegar hasta 11,
+[01:54:28] tranquilamente, pero puede ser 11.92 o 11.85 podría llegar, ¿sí?
+[01:54:35] Tranquilamente podría llegar.
+[01:54:36] 11.85 podría llegar
+[01:54:38] Pero también viene de aquí
+[01:54:40] Puede ser algo parecido a lo que hizo aquí
+[01:54:42] A todo esto de aquí
+[01:54:44] Viene primero
+[01:54:48] Viene primero aquí
+[01:54:52] Y es lo que les decía aquí
+[01:54:54] Viene aquí
+[01:54:55] Viene aquí
+[01:54:58] Y vamos a ir a ver qué pasó ahí
+[01:55:03] Fue el inicio de este rally
+[01:55:15] Y esto fue el inicio de esta caída
+[01:55:21] donde inicia a subir
+[01:55:23] ahora
+[01:55:25] el mercado desde ahí
+[01:55:27] cae
+[01:55:30] hasta estas zonas de aquí
+[01:55:34] hasta el 1178
+[01:55:36] después
+[01:55:38] acomoda
+[01:55:40] después se dispara
+[01:55:42] estos niveles de 1145
+[01:55:44] ¿qué hace aquí?
+[01:55:46] el mercado viene
+[01:55:47] lateraliza
+[01:55:50] y se viene
+[01:55:52] hasta
+[01:55:53] los mismos niveles
+[01:55:55] ¿qué podría pasar si lo ves en la estadística
+[01:55:58] aquí? que podría venir
+[01:56:00] hasta 11.72
+[01:56:02] esto tranquilamente podría
+[01:56:04] venir hasta 11.72
+[01:56:05] para después
+[01:56:07] subir
+[01:56:09] hasta estas zonas
+[01:56:11] o nuevamente
+[01:56:14] regresar ahí
+[01:56:15] tranquilamente, pero ¿qué pasó en esa época
+[01:56:18] aquí? miren aquí
+[01:56:19] y ahí es donde voy a agrandar
+[01:56:21] Vamos a arrendar un poco el Dow Jones
+[01:56:23] Y esa caída
+[01:56:37] O sea aquí
+[01:56:39] El Dow Jones inició a subir
+[01:56:41] Después llegó a este punto
+[01:56:45] Cae
+[01:56:47] Cae
+[01:56:48] Y en su máximo de aquí
+[01:56:50] Ya
+[01:56:52] Cae aquí
+[01:56:54] Y miren
+[01:56:56] Para al final lateralizar
+[01:56:58] Y después marcar
+[01:57:00] Un nuevo máximo
+[01:57:02] Y miren
+[01:57:03] Puedes caer
+[01:57:05] Y si ustedes se pueden percatar
+[01:57:08] En esa época
+[01:57:09] Solamente fue de su vida y su vida
+[01:57:12] Pero tenía
+[01:57:14] Correcciones cortas
+[01:57:16] Y es lo que probablemente podría hacer ahora
+[01:57:20] También, o sea
+[01:57:21] Lo que podría hacer en la actualidad es lo siguiente
+[01:57:24] Guiándonos en eso
+[01:57:26] Que si nos veníamos por aquí
+[01:57:31] Podría hacer esto
+[01:57:38] Aquí
+[01:57:41] Y hacer esto
+[01:57:52] tranquilamente puede hacer eso
+[01:57:55] ahora
+[01:57:57] por eso en el intraday
+[01:57:59] si nos vamos en una hora
+[01:58:01] ahora vamos a retirar esto
+[01:58:05] y donde vamos a sacar
+[01:58:09] esto de aquí
+[01:58:10] vamos aquí
+[01:58:12] si esto llega a
+[01:58:18] estos niveles que dijimos
+[01:58:20] 11 o
+[01:58:22] 11.82
+[01:58:24] esto tranquilamente podría venir
+[01:58:26] nuevamente aquí
+[01:58:27] aquí
+[01:58:29] Y de ahí de nuevo
+[01:58:31] Venir aquí
+[01:58:32] Y de ahí de nuevo
+[01:58:35] Subir de aquí
+[01:58:37] Y estar así
+[01:58:39] Todo este mes de
+[01:58:41] De mayo
+[01:58:43] Tranquilamente
+[01:58:45] Podría venir a hacer ello
+[01:58:47] Ahora
+[01:58:48] Yo sé que muchos lo ven en 4 horas
+[01:58:51] Yo sé que muchos tratan de verlo
+[01:58:53] En temporalidades
+[01:58:55] Un poco más mayores
+[01:58:57] Pero para que suba esto chicos
+[01:58:59] tranquilamente podría ser
+[01:59:01] una sesión de Wyckoff
+[01:59:02] ¿cómo?
+[01:59:05] y ahí es donde viene la especulación
+[01:59:07] cada vez que el mercado
+[01:59:10] y aquí ya te vas poniendo en una hora
+[01:59:12] te vas poniendo en una hora
+[01:59:17] cada vez que el mercado
+[01:59:19] arme
+[01:59:21] una posición como esta
+[01:59:22] puedes ir yéndote a
+[01:59:24] ¿qué es lo que pasa aquí?
+[02:00:07] aquí si ustedes se dan cuenta
+[02:00:09] cuando crea
+[02:00:10] este SC
+[02:00:11] y ahí es donde inician a ver los precios
+[02:00:14] SC
+[02:00:16] podría ser SC
+[02:00:18] AR
+[02:00:20] AR
+[02:00:23] ST
+[02:00:25] y miren como hace todavía
+[02:00:27] ST
+[02:00:29] rompe AR
+[02:00:32] y esto que podría hacer
+[02:00:36] venir aquí
+[02:00:37] a hacer uno menos de esto
+[02:00:40] todavía
+[02:00:40] y venir de aquí
+[02:00:44] Venía a sumar aquí
+[02:00:45] Después caer nuevamente
+[02:00:48] Y es lo que les decía
+[02:00:49] Mostra un sprint
+[02:00:51] Y ahí recién se sale
+[02:00:53] Ese es Wyckoff
+[02:00:58] O sea
+[02:01:00] Ese ciclo lo podría hacer
+[02:01:03] Tranquilamente
+[02:01:04] ¿Por qué? Porque hemos visto en el pasado
+[02:01:06] Que cada vez que acumula
+[02:01:08] Juega en los niveles
+[02:01:11] Y eso viene a ser
+[02:01:18] Wyckoff
+[02:01:19] Y ahí tranquilamente te podría estar, pues, ¿cómo se llama? Formando esa parte de ahí, ¿no? Entonces, y es por ello, cuando nosotros pongamos, en este caso, ¿no? Vamos a vernos por aquí.
+[02:01:35] nos vayamos aquí
+[02:02:06] ya teniendo en cuenta
+[02:02:09] si ustedes se van dando cuenta
+[02:02:11] yo voy yendo desde lo más grande
+[02:02:14] a lo que podría pasar a lo más pequeño
+[02:02:16] y ahora
+[02:02:17] en una hora
+[02:02:19] te vas a ir a jugar por ejemplo
+[02:02:21] con la volatilidad
+[02:02:24] y el VIX
+[02:02:24] como así
+[02:02:26] y aquí es donde vienen todos los tips
+[02:02:29] Que les voy a decir
+[02:02:30] Primero
+[02:02:32] Las mechas
+[02:02:35] Es importante reconocer
+[02:02:37] Que las mechas con bastante
+[02:02:39] Liquidez, ¿cuáles son las mechas
+[02:02:41] Que usted va a reconocer que tiene bastante
+[02:02:43] Liquidez? Son esas mechas que
+[02:02:45] Normalmente no las ves cotidianamente
+[02:02:48] Como por ejemplo
+[02:02:50] ¿Cuáles? Y esto chicos
+[02:02:51] Solamente en una hora
+[02:02:53] Yo no veo cuatro horas
+[02:02:57] No veo ocho horas, no veo una hora
+[02:03:00] cuáles han sido las temporalidades que hemos visto
+[02:03:02] mensual, semanal
+[02:03:04] diario y ahora a una hora
+[02:03:06] ¿por qué Gregory una hora?
+[02:03:08] porque en una hora a mí lo que
+[02:03:10] me hace ver es la sesión
+[02:03:12] completa
+[02:03:13] la sesión completa de lo que he hecho
+[02:03:17] de 9 a 10, de 10 a
+[02:03:20] 11, de 11 a 12
+[02:03:21] no, no una sesión
+[02:03:24] que esté dentro
+[02:03:26] de una hora, 15 minutos no me sirve
+[02:03:28] 5 minutos no me sirve
+[02:03:29] Ojo, a mí, no estoy diciendo que a otras estrategias no funcione
+[02:03:33] Sino a mí no me sirve
+[02:03:34] Una hora
+[02:03:36] Y en una hora vas a poder observar
+[02:03:40] Literalmente mejor
+[02:03:42] Qué es lo que está haciendo el mercado
+[02:03:44] Porque es su nivel
+[02:03:46] ¿Ya?
+[02:03:49] Ahora, ¿cuáles son esas mechas
+[02:03:50] En la cual tú te vas a percatar?
+[02:03:53] Son estas mechas de aquí
+[02:03:54] Son esas mechas donde tú dices
+[02:03:56] Ok
+[02:03:57] Esa mecha de ahí
+[02:03:59] Esas mechas de ahí por ejemplo
+[02:04:02] Por aquí
+[02:04:05] Esta de aquí puede ser
+[02:04:08] Sí, también puede ser
+[02:04:10] Y ustedes se van a dar cuenta que las mechas
+[02:04:14] Son algoritmos
+[02:04:16] Pero ahorita lo van a ver ya
+[02:04:18] Y van a darse cuenta
+[02:04:20] Que muchas mechas
+[02:04:22] Mueven la misma cantidad de puntos
+[02:04:24] Vamos a ver esta mecha de aquí
+[02:04:28] Miren ahí
+[02:04:31] misma cantidad
+[02:04:33] de esta
+[02:04:34] estas de aquí son interesantes
+[02:04:36] pero lo llamaría
+[02:04:39] más que nada que son
+[02:04:41] una liquidez pequeña
+[02:04:43] que forman
+[02:04:44] no la agarraría mucho pero
+[02:04:46] son puntos de liquidez
+[02:04:48] Greg, las mechas de 4 horas o 1 hora
+[02:04:51] ay Miguel
+[02:04:53] ya ves, les digo que no están atentos
+[02:04:55] mechas de que horas les he dicho
+[02:04:57] 1 hora
+[02:04:59] pues Miguel
+[02:05:00] Miguel
+[02:05:01] se ha ido al baño, espero que me digas que te has ido
+[02:05:04] al baño, espero
+[02:05:07] a ver, ven
+[02:05:14] quería ver si estaban atentos chicos
+[02:05:16] eran una hora gente, una hora
+[02:05:18] grande Miguel
+[02:05:21] ya ves, toda la gente estaba dormida
+[02:05:23] a propósito
+[02:05:24] lo hice
+[02:05:25] gracias
+[02:05:28] gracias Miguel, gracias
+[02:05:29] y todos
+[02:05:32] sí, sí, aquí también
+[02:05:33] en una hora
+[02:05:40] ya, ahí se me pasó
+[02:05:41] en una hora, todo lo que van a ver es en una hora
+[02:05:44] por eso decía tantas mechas
+[02:05:46] ahí ya veo
+[02:05:47] me parecía ya extraño que había
+[02:05:50] demasiadas mechas porque en cuatro horas ves mechas
+[02:05:52] por todos lados, por eso solamente
+[02:05:54] en una hora
+[02:05:55] esas de aquí
+[02:06:00] esas de ahí son
+[02:06:01] esas de ahí, en una hora
+[02:06:04] ya
+[02:06:05] Las de cuatro horas, no chicos
+[02:06:07] ¿Por qué? Porque en cuatro horas
+[02:06:09] Si te percatas, y se han podido percatar
+[02:06:11] Anteriormente, en cuatro horas
+[02:06:13] Hay demasiadas mechas
+[02:06:15] O sea, hay muchas, en una hora
+[02:06:17] Vas a ver esas mechas peculiares
+[02:06:18] Esas, por ejemplo
+[02:06:21] Esta de aquí, le vamos a poner
+[02:06:23] Colorcito, o sea, para que vayan bien
+[02:06:25] Es el negro
+[02:06:29] Vamos a ver si esta de aquí
+[02:06:31] Tiene la misma liquidez de aquí
+[02:06:33] Mira
+[02:06:38] Miren, tienen la misma cantidad
+[02:06:45] Miren
+[02:06:45] La misma cantidad
+[02:06:47] Vamos a buscar otra
+[02:06:50] Profe, ¿importa el cuerpo que deje la vela
+[02:06:55] O simplemente las mechas?
+[02:06:56] Solo las mechas, Javier, solo las mechas
+[02:06:58] Concentremos solamente en esas mechas
+[02:07:00] De una hora, ojo, de una hora
+[02:07:02] No cuatro horas, nada, de una hora
+[02:07:04] Ya, el cuerpo no te va a interesar
+[02:07:07] Vamos a esto, por ejemplo
+[02:07:10] Vamos a ver aquí
+[02:07:10] este debe ser la más chiquita
+[02:07:13] por ejemplo
+[02:07:13] este debe ser la más chiquita
+[02:07:19] por lo general
+[02:07:26] la misma cantidad mueve
+[02:07:28] esa mecha es la misma cantidad
+[02:07:31] mueve
+[02:07:31] vamos a ver otra aquí
+[02:07:55] miren por aquí
+[02:08:01] misma cantidad mueve
+[02:08:13] miren
+[02:08:13] esas mechas
+[02:08:15] y es lo que pocos lo ven
+[02:08:18] miren la misma cantidad
+[02:08:21] esa creo que es igual a la verde
+[02:08:22] miren ahí
+[02:08:39] al PIB o no al PIB
+[02:08:41] por eso como te dice Ferran Font
+[02:08:47] el trading
+[02:08:50] institucional es algorítmico
+[02:08:53] pero no todo trading institucional
+[02:08:55] es algorítmico
+[02:08:56] que te quiere decir
+[02:08:58] que muchas veces los algoritmos
+[02:09:01] funcionan y son perfectos
+[02:09:03] miren tú crees que esa mecha
+[02:09:04] va a decir los traders
+[02:09:06] 10, 9, 8
+[02:09:07] vamos todos en cel en el mismo precio
+[02:09:09] no, son todos mismos
+[02:09:11] mucha perfección
+[02:09:14] para coger los precios
+[02:09:16] son algoritmos
+[02:09:17] y ahí te das cuenta
+[02:09:20] por eso te das cuenta que esos son
+[02:09:21] algoritmos
+[02:09:22] vamos a ver otra mecha aquí también
+[02:09:27] yo creo que es
+[02:09:29] igual a la otra
+[02:09:30] y esta es diferente
+[02:09:38] este ya ha creado
+[02:09:41] otro volumen, un poco, ligeramente
+[02:09:43] casi parecía esta, pero
+[02:09:45] ligeramente un poco más grande
+[02:09:46] le podemos poner otro colorcito
+[02:09:48] pero esas mechas, ¿por qué
+[02:09:54] les estoy haciendo marcar esas mechas?
+[02:09:56] ya, vamos un poco en el pasado
+[02:09:57] también para que lo puedan ver
+[02:09:59] por aquí si hay algunas
+[02:10:02] por ejemplo aquí hay una
+[02:10:05] casi, pero estamos
+[02:10:19] también en esa proporción
+[02:10:20] ya, y aquí hay
+[02:10:25] otras también, ya vamos a llegar hasta
+[02:10:27] esta fecha nomás, ya hasta enero
+[02:10:28] Pero por lo general siempre
+[02:10:30] En los anteriores se van a dar cuenta
+[02:10:33] Eso debe ser
+[02:10:36] Un poco más grande
+[02:10:38] Ligeramente un poco más grande
+[02:11:21] Pero por qué les pongo
+[02:11:23] Estos ejemplos de las mechas
+[02:11:25] Chicos
+[02:11:27] Aquí tenés anteriormente
+[02:11:29] Ese debe ser
+[02:11:34] Igualito a la María
+[02:11:35] Que la María era un poco más
+[02:11:36] Más grande
+[02:11:38] Pero ya, ahí se los pongo
+[02:11:40] ¿Por qué les pongo estas mechas, chicos?
+[02:11:43] Porque por lo general
+[02:11:45] El mercado
+[02:11:46] Va a recoger y cubrir
+[02:11:49] Esas mechas
+[02:11:49] ¿Cómo así?
+[02:11:53] Cuando, por ejemplo
+[02:11:54] El mercado aquí, vamos a ver
+[02:11:56] Vamos a ir desde aquí
+[02:12:00] Vamos aquí
+[02:12:06] Esto es
+[02:12:07] Enero 2024
+[02:12:09] Vamos por aquí
+[02:12:15] Ya
+[02:12:31] Miren esto, esto fue
+[02:12:33] el 11 de enero
+[02:12:36] el 11 de enero
+[02:12:39] es por aquí
+[02:12:42] si ustedes se dan cuenta
+[02:12:49] vamos a poner
+[02:12:51] símbolo, intervalo, retículo
+[02:12:54] si ustedes se dan cuenta
+[02:13:01] al costado se va a poner a la misma
+[02:13:03] altura, para que lo puedan ver
+[02:13:05] por ejemplo, aquí miren
+[02:13:07] esto fue la fecha
+[02:13:09] en la cual tiró este mechazo
+[02:13:11] a la baja
+[02:13:12] podemos darnos cuenta que
+[02:13:15] en ese momento del mechazo
+[02:13:17] el mercado tira
+[02:13:19] en la volatilidad
+[02:13:21] a la baja también un mechazo
+[02:13:23] o sea, más que un mechazo, un cuerpo a la baja
+[02:13:25] ¿no? ¿y qué hora fue?
+[02:13:27] fue a las
+[02:13:28] en este caso fue a las 9
+[02:13:31] ya
+[02:13:32] la volatilidad tiene
+[02:13:37] un horario diferente, son 10 minutos
+[02:13:39] después, ya
+[02:13:40] son 10 minutos
+[02:13:42] después, pero para que puedan darse
+[02:13:45] cuenta, esto de aquí tiró un mechazo
+[02:13:47] antes de bajar con fuerza, ¿ya? ¿Por qué?
+[02:13:51] Porque si nos podemos dar cuenta que a
+[02:13:53] la siguiente vela, ¿qué se tiró? Al alza,
+[02:13:58] miren, con fuerza, ¿ven?
+[02:14:03] Miren esta velota con fuerza al alza,
+[02:14:08] por eso cuando ya ustedes estén en el
+[02:14:11] mercado y tú veas esta fuerza subir, por
+[02:14:15] eso es el desbalance tú vas a te vas a
+[02:14:17] dar cuenta y ahí es donde tiene la otra
+[02:14:20] acotación operamos en los índices en una
+[02:14:25] hora completa
+[02:14:26] yo espero que sea las 9 las 10 las 11
+[02:14:32] las 12 o sea que cierre la vela completa
+[02:14:35] pero por lo general cuando tomo mi
+[02:14:37] decisión
+[02:14:38] 10 minutos después y ahí es donde viene
+[02:14:43] la pregunta y me dicen, no, Gregory, ¿por qué
+[02:14:45] 10 minutos después? Porque 10 minutos
+[02:14:47] después abre la volatilidad
+[02:14:49] su nueva vela. Y en ese
+[02:14:54] desfase de 10 minutos
+[02:14:55] lo que tú tienes que observar
+[02:14:58] es la volatilidad
+[02:15:00] para dónde está tirando
+[02:15:01] más su oferta o su demanda.
+[02:15:06] ¿Ok?
+[02:15:07] ¿Qué más vas a ver ahí, por ejemplo?
+[02:15:12] Vamos, estamos
+[02:15:12] 11, es jueves,
+[02:15:15] ¿no? Jueves.
+[02:15:17] Es jueves 11.
+[02:15:19] enero 2024, y ahí es donde vamos a usar a mi querido GER, el GER, el GER también lo vamos a usar en una hora,
+[02:15:33] no lo vamos a usar en otra temporada, solamente una hora, para esto fue, estamos hablando el 11 de enero,
+[02:15:48] el 11 de enero
+[02:15:55] este es el 11 de enero
+[02:16:03] el 11 de enero de 2024
+[02:16:13] y aquí tú ves que es el 11 de enero de 2024
+[02:16:19] ¿qué veo en el GER?
+[02:16:24] si tú te das cuenta
+[02:16:25] el GER no tuvo ni siquiera un...
+[02:16:27] miren, ¿qué horas son ahí?
+[02:16:29] son las 8, ¿no?
+[02:16:31] Esas son las 8, ¿ya? Son las 11, es el 11 a las 8 de la mañana. Y aquí es el 11, 8 de la mañana es ahí, y 8 de la mañana aquí es aquí.
+[02:17:01] Y ahí es donde viene el timing, en mi entrada ahí. Estar viendo cada cosa cómo se va moviendo. Ahora, mi cuestión que era, si volatilidad baja, ¿qué hace Dow Jones? Sube.
+[02:17:20] Herr es industria de Alemania. Tiene mucha correlación con el Dow Jones. Muchísimo. Porque los dos son industriales. Y muchas veces Herr anticipa el movimiento a Dow Jones.
+[02:17:44] a todos mis secretos
+[02:17:47] que les estoy dando
+[02:17:48] es el último
+[02:17:51] este estado 8.0
+[02:17:53] ya no existe más
+[02:17:54] entonces si ustedes se dan cuenta
+[02:17:59] 11 de enero
+[02:18:02] a las 8
+[02:18:03] y 11 de enero a las 8
+[02:18:09] si ustedes se pueden
+[02:18:12] percatar el mercado
+[02:18:13] aquí tiene
+[02:18:15] una buena volatilidad
+[02:18:17] hasta las 11 y a las 12
+[02:18:19] frena
+[02:18:20] Pero ya frena desde las 11 el mercado
+[02:18:24] Aquí tú te puedes percatar que tiene un volumen bastante bajista
+[02:18:33] Bastante bajista
+[02:18:36] Y ahí es donde te vas a percatar
+[02:18:40] A dónde puede ir a coger la liquidez
+[02:18:43] A rellenarla
+[02:18:46] Y por lo general las mechas
+[02:18:52] No necesariamente lo tiene que llenar toda
+[02:18:55] ya una mecha se considera llenada
+[02:19:00] cuando al menos el 50% va a llenar
+[02:19:04] el cierre de la vela
+[02:19:07] ojo, tiene que cerrar con una vela
+[02:19:10] o sea, que les quiero decir
+[02:19:11] que tu cierre tiene que ser con una vela
+[02:19:14] no con una mecha más
+[02:19:15] o sea, no habría sentido
+[02:19:17] mecha con mecha
+[02:19:18] me dejas vacíos de mercado
+[02:19:20] tiene que cerrar con el cuerpo
+[02:19:22] o sea, con el cuerpo
+[02:19:24] El cuerpo, ¿qué me habla a mí de mecha y cuerpo, gente? La mecha te dice a dónde llegó el precio. Por ende, te dice hasta dónde negoció el mercado. El cuerpo te dice dónde cerró y dónde abrió. Ese es lo concreto, ¿no? Eso es lo concreto.
+[02:19:53] Es como una relación. Vayamos con la relación. Tienes tu época que sales, te conoces todo, y la época donde concretas y dices, ¿quieres ser mi pareja? Sí. Perfecto. Ahí inició la vela. Pero la historia inicia de donde le invitas a salir.
+[02:20:17] tienes tu época
+[02:20:20] de relación
+[02:20:21] tienes tu época de relación
+[02:20:26] ¿ya?
+[02:20:29] y cuando
+[02:20:30] estás por tu época de relación
+[02:20:32] ¿qué dices? pongamos que
+[02:20:34] ya de aquí a un mes te vas a dejar pero no sabes
+[02:20:36] ¿no?
+[02:20:38] ¿qué hacen?
+[02:20:40] uh mi amorcito de aquí
+[02:20:42] tendremos hijos, nos iremos a
+[02:20:44] viajar, papapá
+[02:20:46] el próximo año nos vamos de viaje
+[02:20:48] tu especulación está siendo
+[02:20:50] hacia algo
+[02:20:52] pero el día que termina
+[02:20:56] tu relación, termina
+[02:20:57] la vela
+[02:20:59] entonces
+[02:21:01] tu conclusión es
+[02:21:03] lo concreto es cuando
+[02:21:05] oficializaste y cuando
+[02:21:07] terminaste, pero lo resto
+[02:21:10] fueron momentos
+[02:21:12] en la cual iniciaron
+[02:21:14] las negociaciones
+[02:21:15] ¿me entiendes? lo mismo en la vela
+[02:21:17] La vela es, llega a un punto donde abre el mercado o abre el precio, si especula el precio más abajo, es un precio donde llegó, donde el mercado lo llevó a ese precio, no le gustó ese precio, regresó, se arma el cuerpo de la vela, si llega a un precio máximo, es un precio donde le gustó llegar, pero no todo el mercado le gustó llegar ahí.
+[02:21:42] Y cierra en conclusión. Por eso, lo que tiene más información es el cuerpo que la mecha. La mecha simplemente lo que te habla es, te dice, hasta aquí llegué, pero no concluí nada. ¿Entienden?
+[02:21:59] Es la parte, eso es la parte de las mechas, gente, ¿ya? Entonces, es por eso cuando nosotros hablamos en este caso, ¿ya? Cuando nosotros estamos hablando en este caso, la mecha tiene que ser llenada con el cuerpo, porque el cuerpo lo que tiene es la información del volumen concretado, ¿no?
+[02:22:24] no de lo que se podía llegar
+[02:22:26] a lo que se podía bajar de precio
+[02:22:28] se podía subir de precio
+[02:22:29] no se concretó ahí
+[02:22:31] si se llegó a hablar, si se llegó a ese precio
+[02:22:34] pero no se cerró
+[02:22:36] a ese precio, la negociación no cerró ahí
+[02:22:38] por eso la mecha
+[02:22:40] tiene que ser cerrada
+[02:22:42] con el cuerpo
+[02:22:44] entonces cuando tú tienes esto
+[02:22:48] promedio le puedes tirar
+[02:22:50] un Fibonacci del cuerpo
+[02:22:52] hasta el final de la mecha
+[02:22:54] y tú puedes decir, ok
+[02:22:56] si el mercado
+[02:22:58] cierra su cuerpo por la mitad
+[02:23:00] de eso, para mí es concluido
+[02:23:02] el cierre de esa mecha
+[02:23:06] y miren donde frenó
+[02:23:07] ¿acaso fue a recortar toda la mecha?
+[02:23:11] no, le bastó
+[02:23:11] el 50% de esa negociación
+[02:23:14] en la cual se llegó
+[02:23:15] para poder frenar
+[02:23:17] para mí esa mecha ya fue
+[02:23:19] acogida en ese precio
+[02:23:21] Entonces, cuando tú ves esto
+[02:23:24] Y tú ves que tiene esta mecha
+[02:23:26] Tú sabes que
+[02:23:27] En la parte del
+[02:23:30] G-Audio
+[02:23:31] Cuando abre la negociación
+[02:23:34] Lo que va a buscar es coger este precio
+[02:23:36] Para seguir impulsándose
+[02:23:37] Ya tienes una visión
+[02:23:41] En tu Dow Jones
+[02:23:43] A diferencia
+[02:23:45] ¿Cuál es la diferencia aquí?
+[02:23:47] Que en el GER
+[02:23:48] Tenías una mecha para llenar
+[02:23:49] en el Dow Jones no tenías nada
+[02:23:54] que llenar
+[02:23:54] pero que tenías, tenías una zona
+[02:23:58] un order block que lo pueden
+[02:24:00] llamar, una zona de oferta y demanda
+[02:24:02] como lo que llaman
+[02:24:03] pero por dirección
+[02:24:06] tú sabías que iba a llenar
+[02:24:09] esa mecha
+[02:24:10] ok, entonces
+[02:24:13] esa mecha cuando lo
+[02:24:15] rellena, ya tenemos
+[02:24:17] una nueva dirección y te guías
+[02:24:19] gracias al GER
+[02:24:21] y con esto
+[02:24:23] tu siguiente impulso
+[02:24:25] si ustedes se dan cuenta
+[02:24:26] miren aquí
+[02:24:28] esto fue a las 9
+[02:24:31] ya cuando se dispara
+[02:24:33] con fuerza
+[02:24:34] y el mercado pues
+[02:24:37] cae con fuerza
+[02:24:38] y ahora cual es la otra dirección
+[02:24:41] que esto iba a ir a rellenar
+[02:24:43] esta mecha de arriba
+[02:24:45] y es por eso el nuevo impulso
+[02:24:47] y para los que hacen
+[02:24:49] ping pong en el día
+[02:24:51] Pueden ver ese movimiento
+[02:24:53] Ok chicos
+[02:24:55] Entonces
+[02:24:56] Ya son las 10, ya nos están votando
+[02:24:58] Mañana si podríamos conectarnos
+[02:25:03] Porque falta un montón en realidad
+[02:25:05] He calculado mal el tiempo
+[02:25:09] Pero mañana
+[02:25:11] Si podríamos coordinar para poder
+[02:25:13] Como se llama, continuar
+[02:25:14] Ya
+[02:25:15] Y esto es una parte de las mechas
+[02:25:18] Para que puedan entender
+[02:25:19] es el inicio de mi estrategia
+[02:25:21] para que puedan entender
+[02:25:23] nada chicos, mañana
+[02:25:25] nos vemos
+[02:25:26] hay que coordinar en el grupo
+[02:25:28] me gustaría que sea temprano
+[02:25:31] y nada chicos, gracias
+[02:25:33] gracias chicos, mañana
+[02:25:40] vamos coordinando
+[02:25:42] mañana vamos coordinando
+[02:25:45] o sea, hoy hay que coordinar
+[02:25:47] para mañana ver qué hora nos podemos conectar
+[02:25:49] mañana es sábado, pienso que todos
+[02:25:51] tienen tiempo, ¿no?
+
+[FIN]

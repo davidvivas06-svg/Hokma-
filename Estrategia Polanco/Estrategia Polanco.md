@@ -397,10 +397,38 @@ La recomendación sale de qué se puede probar con datos, no de quién tiene raz
 | 15 | Filtro de la vela semanal (nuevo, Yose 2.0 módulos 3 y 4) | No tiene | Mensual manda, semanal localiza | Zona de 120 dentro de semana roja falla más, salvo viernes; cuidado con comprar martes a jueves de semana bajista | Probar en backtest como filtro opcional: ya hay datos de velas semanales. No se aplica hasta probarlo. |
 | 14 | Sumar a la posición | Decide DAVID | Solo a favor; la regla del stop es de CFD | Tamaño según semanal y diario | Fuera de lo que se propone. Decide DAVID. |
 
-## 16. Estado
+## 16. Curso de Fabricio (bootcamp "MarketLogic", 5 videos, 15,8 horas): solo lo que aporta
+
+Fuente: `Curso Fabricio/*.txt` (transcripción automática en español, con horas). Es un método de rangos con "descuento", enseñado casi todo en oro y forex. El video "Backtesting" no es de backtesting: es un webinar semanal. No hay un método de backtest en ningún video del curso. Los gráficos no se ven. Las horas las da en hora de Perú (igual a la del este de EE. UU. en invierno; California es 3 horas menos). Fabricio opera 3 trades al mes con riesgo de 5 a 10 % y swings de 800 a 1.200 puntos: eso no se adopta. Según el filtro de DAVID, aquí van solo los aportes nuevos y medibles; lo repetido de Polanco, Erixon y Yose y lo de forex u oro quedó fuera.
+
+**Capa A: técnico y entradas**
+1. **Descuento 0.5, 0.7 y 1.0 sobre el rango vigente.** El 0.7 es el descuento óptimo para entrar; el 0.5 es equilibrio. Un máximo o mínimo cuenta como bueno solo si después del impulso hay un retroceso de al menos 70 %; sin ese retroceso la ruptura de estructura es falsa y el precio vuelve a buscar el descuento. Ningún mentor mide la entrada como porcentaje del retroceso. Medible en velas de NQ. [D1]
+2. **Qué swing ancla el rango:** el retroceso más profundo antes de romper, no los picos intermedios. [D1, D2]
+3. **Gancho:** la última vela de oferta o demanda opuesta al impulso. Es el apoyo del nuevo rango; mientras no se rompa, la dirección sigue. No se opera por sí solo. Es una definición de zona distinta de las de los tres mentores (choque 3). Hay que escribir "última vela opuesta" con una regla exacta. [D1, D3]
+4. **Zona original:** la zona donde nace la negociación que cambió el movimiento, no el pico. Mientras no se rompa (cotizar por encima y quedarse), no hay cambio de tendencia. Romper un máximo o mínimo dentro de una zona de oferta no cambia la estructura. [D3]
+5. **Toques de zona (choque 6):** el día 2 dice dos tests como máximo (como Erixon); el día 3 dice que no hay límite mientras la zona no se rompa, y luego que a la cuarta lo probable es que rompa. Es un dato más para la prueba: contar toques 1, 2, 3 y 4 o más en NQ. [D2, D3]
+6. **Filtro del pinbar:** la mecha debe medir al menos 1,5 veces el cuerpo. Programable. [D2]
+7. **Patrones con efectividad declarada:** pinbar, tweezer, envolvente y harami "un poco más del 75 %"; los otros cuatro los descarta por ser 50 y 50. Es un dato suyo sin backtest. Zona de cada patrón: pinbar con cuerpo y mecha; tweezer con las dos velas; envolvente con la vela previa; harami solo el harami. Choca con Erixon (la mecha no cuenta, choque 3). [D2]
+8. **Niveles redondos de 1.000 en 1.000 con subniveles en 200, 500 y 800** (en NQ, por ejemplo 19.000, 19.200, 19.500, 19.800, 20.000). Se trazan en diario o semanal. Regla del cierre: cierre diario sobre el nivel va al siguiente; cierre debajo baja al siguiente. Los niveles del ejemplo son de otra época de precio: se recalculan. Choca con el rompimiento de Polanco y Erixon (choque 5). [D3]
+9. **Objetivo más cercano primero:** si hay un objetivo a 72 puntos y otro a 140, el mercado va primero al de 72. Los máximos y mínimos de Asia y los "malos" de Londres son los objetivos del día en NY. Ayuda a fijar el TP (choque 9). [D4]
+10. **Ventanas de entrada en hora de California** (restando 3 horas a la hora de Perú): Nueva York 6:40 a 7:10, 7:40 a 8:10 y 9:40 a 10:00; Londres 0:30 a 2:00 (no opera después de las 3:00); Asia, un solo trade entre las 18:00 y las 20:30. Un máximo o mínimo "bueno" es el que se forma dentro de ventana; el "malo" se forma fuera y es un objetivo que el mercado toma tarde o temprano. Todo lo anterior a las 9:40 de Perú cuenta como malo. Hay una ventana de unas 3 horas que no se entiende y una variante de 13:10 dudosa. La ventana de 10:40 a 11:10 (7:40 a 8:10 en California) coincide con la que citó un alumno en el webinar. Choca con la base de Polanco antes de las 6:30 y con el límite de horarios (choque 13). [D4, webinar]
+
+**Capa B: visión del mercado**
+11. **Divergencia entre índices (Nasdaq contra Dow):** cuando un índice marca un extremo y el otro no, el sobreextendido corrige y se alinea. El extremo con esfuerzo del que se pasó queda como apoyo y se compra desde ahí con el 70 % del tramo siguiente. Un índice "con deuda" (retroceso al 70 % pendiente) vuelve a buscarla. Se mide con datos de NQ y YM. No está en la tabla de choques: sería un filtro opcional nuevo. [D2]
+12. **Cuadro macro para swing (niveles de la época del curso, hay que revisarlos con los valores de hoy):** VIX 12, 15, 18, 20, 22 y 25; bono a 10 años 3.80, 4.20, 4.50, 4.80 y 5.00; put/call (números con duda de audio). Dice que el bono anticipa al dólar y este a los índices. Sin regla probada. [D3]
+13. **Anatomía del mes y la semana** (todo con "60 a 70 %" dicho a ojo, sin tabla): la primera semana del mes crea el extremo del mes; el lunes crea un máximo o mínimo que el martes barre; el pico o valle de la semana cae miércoles o jueves; los extremos de lunes y viernes son imanes; si el domingo abre bajista, el mercado tiende a tomar esos mínimos en la semana. Sin números exactos en los bordes (se contradice entre martes y miércoles). Medible con velas diarias de NQ. Relacionado con el filtro de la vela semanal (choque 15) y con los días de Yose. [D1, D4]
+14. **No vender el alto de Asia en plena Asia;** es objetivo, no invalidación. Los máximos y mínimos de Asia bien cerrados se repiten al día siguiente (visto en EURUSD, no en NQ). [D2]
+15. **Gap:** no se opera para llenarlo; se opera la reacción. [D3]
+16. **Ciclo:** en movimiento expansivo no se vende, en recesivo no se compra. Repite a Polanco y Erixon.
+
+**Lo que pide una prueba con datos (Hokma lo puede hacer con velas de NQ, no depende de la palabra del instructor):** el descuento al 70 % como entrada (1); toques de zona 1, 2, 3 y 4 o más (5); mecha contra cuerpo y el filtro de 1,5 veces (6 y 7); niveles redondos y regla del cierre diario (8); objetivo más cercano primero (9); ventanas de entrada contra horas fuera de ventana (10); divergencia NQ contra YM (11); día de la semana y bloque del mes (13). Ninguno está probado.
+
+**Fuera:** riesgo de 5 a 10 %, swings de 800 a 1.200 puntos, ventanas de ICT, el calendario mensual confuso, el rally navideño, ideas de acciones y todo lo de divisas, oro y petróleo.
+
+## 17. Estado
 
 - Agente: `Grupo NY` (`.claude/agents/grupo-ny.md`) lee este documento completo (secciones 1 a 15) y entrega las reglas de los tres mentores etiquetadas por mentor, con la capa B (visión del mercado) separada de la capa A (técnico y entradas). Conectado el 2026-12-11; aún no se ha corrido con las reglas nuevas.
 - Rutina: id 8, 6:00 am PT, creada y apagada. DAVID la enciende.
 - Estrategia en pandas (Creator): escrita y probada con la prueba técnica, no creada todavía. Faltan: objetivo, contratos y nombre. Su stop actual (6 velas de 5m, 1 punto de margen) no coincide con el de este texto (3 puntos).
-- Mentores incorporados: Polanco (1 a 9), Erixon live (10 y 11), Yose curso 1 (12), Yose 2.0 módulos 1 y 2 (13) y Erixon Mentoría Leader 2.0 (14). Yose 2.0 módulos 1 a 4 completos (sección 13, ya incluida). Los choques siguen sin resolver (sección 15).
+- Mentores incorporados: Polanco (1 a 9), Erixon live (10 y 11), Yose curso 1 (12), Yose 2.0 módulos 1 y 2 (13) y Erixon Mentoría Leader 2.0 (14). Yose 2.0 módulos 1 a 4 completos (sección 13, ya incluida). Curso de Fabricio (sección 16, solo aportes). Los choques siguen sin resolver (sección 15).
 - Nada de esto está aprobado ni probado en rendimiento.
