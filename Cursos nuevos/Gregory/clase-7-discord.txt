@@ -1,0 +1,1267 @@
+# GREGORY clase-7-discord
+# archivo: video1486004431.mp4
+# idioma detectado: es
+# duracion: 01:59:34
+
+[00:00:02] Ok, ya estamos. Bueno señores, una de las cosas que el día de hoy, esto también me ayuda a mí a repasar, ¿por qué? Porque obviamente por eso se llama el diario del King, porque es un diario donde yo particularmente es lo que yo hago para mí cada tesis antes de entrar y tú me dirás ¿por qué?
+[00:00:22] Porque estas tesis yo las tengo que enviar a mi auditor y decirle, mira, yo entré en esto porque vi esto, esto, esto, esto, ya por ello tengo una auditoría de mi capital que tiene una firma CPA y eso lo que le hace pues es indiscutiblemente ante cualquier auditor en cualquier fondo puedo llegar con esta auditoría y estas firmas y dar la credibilidad.
+[00:00:46] No es un magic book que puede ser trucho, como lo dicen todos, puede ser manipulado, así que eso es algo muy puntual.
+[00:00:54] Para los que no me conocen, gestiono al día de hoy ya casi alrededor, incluido todas las PAMs que tengo,
+[00:00:59] porque tengo varias y en algunos brokers también diferente, estoy gestionando ya casi unos 4.5 millones de dólares
+[00:01:07] y pues estamos ya para el 2027, tenemos una inyección de liquidez que probablemente nos esté acercando a los 7.5 millones de dólares.
+[00:01:19] Así que va a ser un año muy interesante, un capital también muy interesante.
+[00:01:23] Al día de hoy puedo decir que siempre es importante ir peldaño tras peldaño porque si nos pasamos de un punto a otro punto
+[00:01:32] muy probablemente sea la experiencia también pues va a variar porque puntualmente a veces señores
+[00:01:40] muchos quieren pasar a gestionar cuentas como 100 mil dólares por ejemplo y no han pasado ni siquiera
+[00:01:46] por mil ni por dos mil ni por cinco mil las personas al día de hoy que entran en estos mercados
+[00:01:52] pues entran muy apalancados entran a un mercado donde ni siquiera de seguro entienden pues con
+[00:01:59] cuánto de riesgo estás entrando en estos mercados que son sumamente riesgosos no
+[00:02:04] hay que entender ello porque esto no es un mercado de renta fija si tú quieres
+[00:02:09] algo de como renta fija pues tienen los bonos del tesoro ahí que te puede pagar
+[00:02:12] anualmente tienen bonos de tres meses seis meses un año tienes hasta diez años
+[00:02:18] 20 y 30 años entonces para los que pues desean tener algo como una renta fija no
+[00:02:26] Pero esto es una renta variable, es un mercado volátil, es un mercado donde puntualmente no hay una utilidad fija, ¿ok?
+[00:02:37] Entonces, por ello, lo hace un mercado bastante, bastante peligroso y pues la data lo dice, ¿no?
+[00:02:46] El 95% de las personas pierden en estos mercados y ¿qué más?
+[00:02:51] La gran mayoría que son intraday pierden en estos mercados.
+[00:02:56] Ya con una estadística, por estar todos los días, te expone más al peligro de un mercado volátil.
+[00:03:06] Entonces, vamos a ver, señores, lo que hemos visto esta semana.
+[00:03:10] Ya de los que han visto la masterclass anterior, han podido ver un poco la postura de qué alarmas deberíamos tener
+[00:03:18] para podernos mostrar de un perfil bajista ante un mercado que al día de hoy está corrigiendo.
+[00:03:26] Obviamente el punto aquí es tener en cuenta ciertos factores para nosotros decir
+[00:03:32] ok, probablemente, siempre son probabilidades, pero tenga una mayor estadística de que estemos entrando en un mercado bajista.
+[00:03:41] Y ya les había mencionado que para hablar sobre ello tenía que activarse lo que es el CLI, el G7, ya me deben entender las personas que estuvieron, las más de 500 personas que estuvieron conectados, también los del VIP, pues se tiene que activar el CLI, el CLI basado en el G7, no en el G20.
+[00:04:03] Y eso nos va a permitir activar esa alarma de decir, ok, ya esto estadísticamente tendría que ser un mercado bajista.
+[00:04:14] ok entonces señores bienvenidos para los que son nuevos ya no vengo a decirte si vas a comprar si
+[00:04:24] vas a vender si no te vengo a enseñar ya lo que realmente puedes ver en el mercado para tomar
+[00:04:33] una decisión esta semana fue una semana de manual señores hemos visto que el s p500 ha caído un 12
+[00:04:42] por ciento desde su máximo histórico y qué bien o sea el lunes hemos visto que tuvo su mejor día
+[00:04:50] desde abril del 2025 pero así es muy puntual aún no creía que sería un piso pero va a haber varias
+[00:05:00] capas para que nosotros podamos descifrar si este rebote nos puede llevar tal vez a máximos
+[00:05:07] históricos ya o probablemente sea simplemente un retroceso de una tendencia bajista ok entonces
+[00:05:17] hay que diferenciar entre un rebote y un piso es puntualmente que uno tiene que saber ver en
+[00:05:24] las cotizaciones de los mercados pero vamos a ver tres capas y un tablero que ya es el famoso
+[00:05:32] tablero que todos han visto que uso y que también he visto ya muchos mentores enseñar ese tablero
+[00:05:38] porque cada vez que lanzó algo lo veo en una mentoría diferente por eso siempre digo el
+[00:05:44] mentor de tu mentor pero qué más feliz de ver más personas interesarse pues del lado macroeconómico
+[00:05:52] así que vamos a iniciar esta clase se llama el rebote trampa cómo se ve un techo antes que caiga
+[00:06:01] Así que vamos a iniciar. ¿Cómo distingues un rebote de un piso? Ese es algo que probablemente muchos se pregunten. ¿Cómo yo puedo diferenciar entre un rebote y un piso?
+[00:06:21] Eso es clave. Eso es clave para que nosotros podamos tomar una decisión y tomar una postura ante tus inversiones.
+[00:06:33] Primero, la idea es leer las tres capas.
+[00:06:39] ¿Por qué el mercado reacciona al revés de la noticia?
+[00:06:43] Eso es algo puntual, muchos piensan que el mercado solamente reacciona a ciertas noticias, en realidad va a haber épocas donde un mercado puede reaccionar muy fuerte ante un PBI,
+[00:07:01] Puede haber épocas donde no reaccione de la misma manera, va a haber épocas donde va a reaccionar de una manera la inflación, otras épocas pues no va a funcionar de la misma manera, va a haber épocas donde la parte laboral, va a haber NFPs que no mueva, como también va a haber NFPs que van a mover mucho más.
+[00:07:23] va a haber sentimiento del consumidor que muchas veces va a mover muy fuerte
+[00:07:28] y también va a haber épocas donde el sentimiento del consumidor no va a mover.
+[00:07:35] Entonces, la tarea es reconocer al día de hoy qué es lo que el mercado está haciendo sensible,
+[00:07:45] a qué noticias está haciendo sensible.
+[00:07:47] ¿Por qué? Porque eso te va a ayudar a determinar qué es lo que está el mercado al día de hoy poniendo en primer lugar.
+[00:07:57] Si tú ves que ante una noticia laboral el mercado no reacciona, quiere decir que por este ciclo, porque hay que llamarlos así, los mercados funcionan cíclicamente, en este ciclo el mercado no está teniendo como prioridad o no está viendo como un peligro ese sector.
+[00:08:17] Entonces, muchas veces hay que entender que el mercado, al tener estos ciclos, va a funcionar de una manera u otra con ciertas noticias.
+[00:08:27] Por ello, es muy importante también entender que hay épocas donde el mercado reacciona de una manera negativa a una noticia positiva.
+[00:08:38] va a haber épocas donde el mercado a una noticia negativa
+[00:08:43] va a funcionar para el mercado como algo positivo
+[00:08:47] y lo positivo va a funcionar como algo negativo
+[00:08:50] y también pues normalmente son las épocas tranquilas
+[00:08:55] donde lo positivo es positivo y lo negativo es negativo
+[00:08:59] por lo general estas épocas donde lo positivo es negativo
+[00:09:05] y lo negativo es positivo, pues son épocas de corto plazo, no son épocas a largo plazo.
+[00:09:14] Y vamos a entender eso, por qué pasa en los mercados financieros,
+[00:09:19] porque muchas veces una noticia positiva como un PBI puede funcionar de algo negativo para el mercado,
+[00:09:27] porque esas épocas donde vamos a ver un crecimiento laboral no le va a gustar al mercado.
+[00:09:34] Entonces, por eso las tres capas son muy importantes, que es el número uno. ¿Por qué el mercado reacciona al revés de la noticia? Eso es puntualmente uno tiene que entender y verlo. Entonces vamos a ver la parte macro, posicionamiento y narrativa. Vamos a ver esos tres puntos.
+[00:09:55] ¿Qué es lo que nos dan estos tres puntos? La parte macro, la parte posicionamiento y la parte narrativa.
+[00:10:03] La parte número dos, la historia. Es muy importante comparar la historia.
+[00:10:10] ¿Qué hicieron en los rebotes violentos en los tiempos pasados?
+[00:10:15] Los techos que hemos visto, por ejemplo, en el año 2000, 2007 y 2021.
+[00:10:21] Sin forzar la comparación, es puntualmente, ante todo esto, entender en la historia qué es lo que pasó anteriormente en el año 2000, 2007 y 2021.
+[00:10:36] En la parte número 3 es ver el tablero que ya les enseñé anteriormente, son seis luces para sumar evidencias y saber qué nivel cambiaría tu lectura.
+[00:10:48] Ya, entonces eso es muy importante señores, ¿por qué? Porque si tú inicias a entender ciertas evidencias, pues en realidad hay que saber qué nivel puede cambiar tu lectura ante un mercado si está siendo alcista o bajista, puntualmente señores.
+[00:11:07] Entonces, la idea es adaptarte ante los sectores que te van a mencionar cada uno de estos resultados.
+[00:11:20] Entonces, hoy no te voy a decir qué recomendaciones hay, pero detrás hay un método que todos lo han visto, los que están en el VIP, más de 500 personas que están dentro.
+[00:11:32] ya como lo aplicamos semana a semana y como lo que hemos estado viendo la evolución de todo esto ok
+[00:11:39] entonces es muy importante tener estos tres factores para que para que nosotros podamos
+[00:11:45] tener este avance hacia los mercados financieros al día de hoy que nos encontramos pues ante una
+[00:11:53] volatilidad muy grande ok así que avancemos el martes 24 de noviembre ya hemos visto algo muy
+[00:12:05] puntual, una de las noticias que para mí tiene una importancia clave ante todo lo que
+[00:12:14] nosotros podemos ver. Entonces, ¿cuál es esa importancia clave, señores? ¿Cuál es
+[00:12:20] esa importancia clave? La confianza del consumidor. La confianza del consumidor, señores. Para
+[00:12:27] mí la confianza de consumidor es una de las noticias principales ante una época donde estamos
+[00:12:35] al día de hoy que es la debilidad del mercado ok entonces como esta parte de la debilidad del
+[00:12:41] mercado es muy importante darle seguimientos ya que ahora teniendo alta volatilidad porque
+[00:12:49] la volatilidad es la parte de la cobertura como siempre digo si nosotros conocemos el
+[00:12:54] vix ya el bxx ya pero estos son coberturas o sea son coberturas como un seguro ante pues a lo que
+[00:13:03] estamos viendo al día de hoy por eso tenemos esas subidas muy fuertes porque se cubren en base a
+[00:13:08] ello y también esos seguros llegan momentos donde se vuelven caros entonces cuando ya se vuelven
+[00:13:16] caros, ahí es el punto que nosotros tenemos que entender ya puntualmente si es momento
+[00:13:25] de seguir comprando coberturas o tener ese giro en el mercado. Entonces nos basamos en
+[00:13:34] qué? En la confianza del consumidor. ¿Por qué es importante la confianza del consumidor
+[00:13:39] señores ya la confianza del consumidor chicos ya es muy importante ya que pues sale cada cierto
+[00:13:52] tiempo y nos muestra ya y nos muestra cómo está el sector del consumidor que es una parte muy clave
+[00:14:00] que nos puede ayudar por ejemplo para mercados como los mercados que pueden ser el dow jones
+[00:14:07] que es la parte más cíclica, disculpen, la parte más defensiva, porque en la parte cíclica es todo lo que tiene como mismo dice su nombre, cíclico, así que en ese punto podemos ver que muchas veces vamos a tener ese giro,
+[00:14:26] que puede ser XLI y XLP, pero puntualmente entendiendo hacia dónde está yendo la confianza.
+[00:14:35] Entonces, si esta confianza inicia a bajar en épocas donde podemos tener tranquilidad,
+[00:14:44] vamos a poner donde la volatilidad es baja y es tranquila, por lo general cuando el VIX está por debajo,
+[00:14:51] Vamos a ver épocas alcistas en los mercados porque no hay, digamos, esa presión de comprar seguros. Pues ahí es donde viene que una noticia buena como confianza del consumidor refuerza a un mercado más sano, un mercado creciente, un mercado que puede seguir teniendo ese punto de expansión en la economía.
+[00:15:21] Pero ¿qué ha pasado al día de hoy? El 24 de noviembre, hace poco, el martes puntualmente, hace dos días, hemos visto ya que la confianza del consumidor sale en su nivel más alto en casi dos años.
+[00:15:40] Entonces, de lo que teníamos una confianza del consumidor mala en los meses pasados
+[00:15:48] Pues en este último hemos tenido una confianza del consumidor muy pero muy buena
+[00:15:54] Entonces, ¿qué ha pasado con la bolsa teniendo un resultado tan bueno como la confianza del consumidor?
+[00:16:01] Lo que yo les recomiendo, cuando hablamos por ejemplo de estas noticias
+[00:16:04] Pues puedes abrir ahí tu página de noticias
+[00:16:08] puede ser un investing, por ejemplo, que es el más usado, pueden ir a ver cómo salió la confianza del consumidor,
+[00:16:18] vayan, revisen, tomen su tiempo, para los que están en el VIP pueden ir a ver, revisen, por ejemplo, el martes,
+[00:16:25] pueden ir en el calendario y ver el martes 24 cómo salió la confianza del consumidor.
+[00:16:30] Y ahí tú puedes ver, entender cómo está la confianza del consumidor, el mes pasado estuvo por debajo de 50,
+[00:16:38] ¿Y cómo salió el martes?
+[00:16:42] A ver si alguien que está conectado me puede comentar
+[00:16:45] ¿Cómo salió este martes la confianza del consumidor?
+[00:16:50] Lo que está en el VIP, vamos a leerlo
+[00:16:52] 103.3
+[00:16:58] Muy bien, entonces
+[00:17:00] Recuerden, tenemos dos confianzas del consumidor
+[00:17:03] Tenemos la de Michigan
+[00:17:04] Y esta confianza del consumidor, ¿de cuál fue?
+[00:17:09] Tenemos dos, ojo, tenemos la de Michigan y esta cuál fue, ¿qué me dice?
+[00:17:20] Recuerden que tenemos dos tipos de confianza del consumidor, tenemos la del Instituto de Michigan, que son dos instituciones, y esta de cuál fue.
+[00:17:28] Muy bien, muy bien, muy bien, muy bien, The Conference Board, muy bien señores, ahí, muy bien, muy bien, exacto Julio César Romero.
+[00:17:38] Entonces, por ejemplo, la de Michigan se va de 50 para arriba es bueno
+[00:17:44] Y de 50 para abajo no es bueno
+[00:17:47] En vez de la de Conference Board
+[00:17:51] Es de 100 para arriba es bueno
+[00:17:53] Y de 100 para abajo es malo
+[00:17:55] Entonces en este caso estuvo de 100 para abajo
+[00:17:59] Creo que estuvo entre 93, 92, no mal recuerdo
+[00:18:03] Y en esta salió por arriba de 100
+[00:18:05] Tuvo una recuperación muy, pero muy fuerte. Ahí lo pueden ver, tuvo una recuperación muy fuerte. Entonces, por lo general, en un mercado sano, señores, pues vamos a ver que en estas subidas de confianza de consumidor, el mercado tiende a subir ante esos resultados.
+[00:18:31] Pero, ¿qué hizo la bolsa teniendo estos resultados? En realidad la bolsa no reaccionó bien hacia ahí. ¿Qué es lo que pasó? La bolsa bajó, el S&P 500 puntualmente bajó un 0.50%.
+[00:18:47] Fue la octava baja de 9 sesiones y el Nasdaq bajó un 1.48%
+[00:18:54] La buena noticia no alcanzó y en este caso el mercado lo tomó de una forma negativa
+[00:19:02] Entonces, por eso es muy importante que si solo miras el titular, esto no tiene sentido
+[00:19:10] Ya no tiene sentido, por eso es muy importante entender cómo el mercado reacciona a ciertos resultados, en este caso la confianza del consumidor.
+[00:19:20] Que tuvimos el miércoles 25, o sea ayer tuvimos una inflación que es el PCE, la subyacente salió un 3,3% más caliente que el 3,2% esperado.
+[00:19:38] Entonces tuvo una subida de un 0.1%
+[00:19:42] ¿Qué hizo el SP500?
+[00:19:46] Pues ante la noticia
+[00:19:48] Es más, subí el video
+[00:19:51] Para los que también están en el VIP
+[00:19:53] Vieron que ante la noticia
+[00:19:55] Lo primero que hizo es bajar con fuerza
+[00:19:57] Después subir con fuerza
+[00:20:01] Y después volver a llenar la mecha
+[00:20:04] Y es donde ganamos como 300 puntos
+[00:20:06] por ejemplo en el, ¿cómo se llama? En el Nasdaq, ¿no? Y en el S&P ganamos como 50 puntos
+[00:20:12] y en el S&P eran de 705 a 700, ¿no? Y también mencionamos que el precio 7000 en el S&P
+[00:20:22] y en el S&P 700, pues planteamos que era un punto muy fuerte de reversión.
+[00:20:30] Entonces, si el mercado paraba en ese precio y la volatilidad iniciaba a bajar, era muy probablemente un rebote interesante en ese precio. Y claro está que lo vimos, pues, el miércoles, después de la caída que tuvo frente a la noticia, el mercado terminó subiendo.
+[00:20:51] Entonces, ¿qué vimos? Que primero, pues, bajó el mercado ante la noticia
+[00:20:58] Lo tomó como es, ¿no? Negativamente
+[00:21:02] Y es más, ahí les mencionaba, les decía, va a caer con fuerza
+[00:21:06] Va a absorber a todos los que han vendido en base a esa noticia
+[00:21:10] Y vamos a vender cuando ya realmente termina esa euforia
+[00:21:16] Euphoria, vendemos y tenemos el margen final, era entre, en SPI, si no me recuerdo, era 695 y 700.
+[00:21:31] Esos eran los puntos claves que teníamos en el SPI. Por ende, en el SP500 era 6950 y 7000.
+[00:21:39] Y 7000 puntualmente fue donde tuvo el mercado la reversión que vimos.
+[00:21:43] Pero, ¿qué pasó? En los primeros 20 minutos cayó 3.2%, rebotó y cerró 0.25. El piso del día ya estaba marcado antes de la apertura. O sea, literalmente después de la noticia vimos un mercado subir con fuerza.
+[00:22:08] Entonces, si uno no puede explicar estas dos reacciones
+[00:22:13] Estamos operando solamente con titulares
+[00:22:15] Y eso es puntualmente que nosotros tenemos que ir a ver en estas capas
+[00:22:20] Estas capas nos van a enseñar qué
+[00:22:23] Nos van a enseñar cómo está funcionando el dinero
+[00:22:26] Quién está obligado a comprar o a vender
+[00:22:29] Y el mercado, qué narrativa se está llevando detrás de todo esto
+[00:22:35] Entonces, en esas tres capas lo que vamos a ver
+[00:22:40] en estas tres capas del sistema, ya en la parte macro, el precio del dinero, puntualmente
+[00:22:46] el precio del dinero. ¿Qué es lo que nos muestra el precio del dinero? Primero es ¿qué
+[00:22:54] le hace esta noticia al afecto? Estamos en una época donde tenemos crecimiento, que
+[00:23:01] salió un PBI para esto muy fuerte, por arriba de 4%, y una inflación que no baja.
+[00:23:10] Entonces, ¿qué le puede decir estos resultados a la FED?
+[00:23:18] Entonces, esa es la pregunta que tienes que hacer para entender la parte macro, ¿no?
+[00:23:24] Para que tú puedas entender realmente qué hace la noticia de la FED.
+[00:23:30] Segundo, ¿qué tienes que mirar?
+[00:23:33] La inflación, uno, el empleo, el ISM y la curva de tasas.
+[00:23:45] Puntualmente en estas épocas donde de por medio está la FED, son las cosas que tienes que mirar y darle seguimiento y armar tu tesis.
+[00:23:55] porque obviamente los mercados pues siempre tienes que tener, así como analizas si esto rompe aquí mi estructura y esto,
+[00:24:02] tienes que tener una tesis de cuál de todos estos factores tiene mayor probabilidad.
+[00:24:08] Entonces, estas noticias, ¿qué puede llevarle a, o qué postura le puede llevar a tener a la FED?
+[00:24:16] Teniendo una inflación por arriba, no cerca para nada al objetivo, viendo un empleo mucho más fuerte,
+[00:24:24] porque hemos visto que el empleo, en este caso, subsidio por desempleo bajó,
+[00:24:29] ¿esto qué quiere decir? Que hay menos desempleo.
+[00:24:32] Entender el DSM, que todavía sigue fuerte, está por arriba de 50.
+[00:24:37] Y la curva de tasas.
+[00:24:39] Siempre hay que entender la curva de tasas.
+[00:24:41] La tasa, por ejemplo, los bonos de dos años.
+[00:24:44] ¿Cómo funcionan los bonos de dos años?
+[00:24:46] No la de 10, porque la de 10 es a muy largo plazo.
+[00:24:49] La de 10 puede interesar, por ejemplo, para entender las tasas de las hipotecas.
+[00:24:53] Si tú quieres comprar una casa, por ejemplo, al día de hoy, lo que te interesa es ver un poco cómo se están moviendo los bonos a largo plazo, que son puntualmente las de 10 y 20.
+[00:25:03] Pero si quieres entender un poco en el corto plazo cuánto o cuánto hay posibilidad de que siga subiendo, por ejemplo, el dólar o siga bajando el dólar, lo que te tienes que guiar en este caso son a los bonos de dos años.
+[00:25:19] Una de las entrevistas que se pueden ir a ver
+[00:25:22] Y seguro lo van a encontrar en Google
+[00:25:24] Pueden preguntar cuando le hicieron la pregunta a Walsh
+[00:25:29] Y le dijeron
+[00:25:30] ¿Qué es lo que guía realmente los tipos de interés?
+[00:25:34] ¿La fe o el mercado?
+[00:25:36] No sé si alguien se acuerda de esa entrevista
+[00:25:38] Donde le preguntan a Walsh y le dicen
+[00:25:40] ¿Qué es lo que al día de hoy decide los tipos de interés?
+[00:25:47] el mercado o la FED
+[00:25:49] ¿por qué?
+[00:25:51] porque el precio que le pone
+[00:25:53] a los bonos es el mercado
+[00:25:55] en base a la oferta y la demanda
+[00:25:58] ¿quién es el que le pone las tasas
+[00:26:01] de interés?
+[00:26:02] pues en este caso la FED
+[00:26:04] pero si ustedes se dan cuenta
+[00:26:07] en una de las masterclass
+[00:26:08] que ustedes lo pueden tener
+[00:26:10] en el VIP
+[00:26:12] que está ahí en las masterclass
+[00:26:14] es donde les enseño
+[00:26:16] cómo los bonos de dos años son bonos que te indican o te muestran
+[00:26:22] que son indicadores adelantados para los tipos de interés.
+[00:26:27] Entonces, al día de hoy, por ejemplo, los bonos del tesoro de dos años,
+[00:26:31] ¿cuánto está la cotización?
+[00:26:35] ¿Cuánto está la cotización al día de hoy los bonos de dos años?
+[00:26:38] Está 4.6 aproximadamente.
+[00:26:41] ¿Cuánto están las tasas de interés de la FED?
+[00:26:43] ¿cuánto están las tasas de interés
+[00:26:46] de la FED al día de hoy?
+[00:26:50] a ver, señores, si son traders
+[00:26:52] tienen que saber esto
+[00:26:53] ni siquiera para decirles si son traders
+[00:26:56] señores, si eres empresario tienes que saber
+[00:26:58] esto y al final, si eres persona
+[00:27:00] al día de hoy, viviendo
+[00:27:02] pues en un mundo donde se basa
+[00:27:04] a inflación y tipo de interés y no sepas
+[00:27:06] cuánto vale tu dinero porque todos
+[00:27:08] los mercados son dolarizados, pues
+[00:27:10] es una pena señores, es una pena
+[00:27:12] que realmente un poco
+[00:27:13] va desde ahí, que no sepas
+[00:27:16] realmente hacia dónde se está
+[00:27:18] yendo la inflación también
+[00:27:19] o sea, por eso muchos se quejan al día de hoy
+[00:27:22] dicen, no me puedo comprar una casa, porque no sé
+[00:27:24] no saben en qué ciclo estás
+[00:27:26] no saben ni hacia dónde se está dirigiendo
+[00:27:28] la inflación, entonces muchos
+[00:27:30] piensan que por ganar 100 mil dólares
+[00:27:32] este mes, están ganando lo mismo de los
+[00:27:34] 100 mil dólares que eran hace 10 años
+[00:27:35] al día de hoy, señores, para ser millonarios
+[00:27:38] un millón de dólares no sirve
+[00:27:39] o sea, al día de hoy, un millón de dólares
+[00:27:42] es como tener 100 mil, 200 mil
+[00:27:44] hace 20, 30 años señores
+[00:27:46] al día de hoy para ser millonario
+[00:27:47] y decir llegué al millón
+[00:27:49] tienes que tener de 7 millones a 10 millones
+[00:27:51] ahora date cuenta cuánto te falta
+[00:27:53] para llegar a decirse eres millonario
+[00:27:55] 7 millones, 10 millones al día de hoy
+[00:27:57] ya no es lo mismo de
+[00:27:58] pues que estábamos hablando hace mucho tiempo
+[00:28:00] entonces por eso es muy importante
+[00:28:02] saber esto
+[00:28:04] no es necesariamente para un mercado
+[00:28:06] es para tu vida
+[00:28:07] entonces si tienes unos bonos
+[00:28:09] de dos años
+[00:28:10] cotizando a un 4.6
+[00:28:12] y tienes unos bonos
+[00:28:14] de la FED a 4
+[00:28:15] disculpen, tienes los tipos de la FED a 4
+[00:28:18] ¿cuánto hay de diferencia ahí?
+[00:28:21] si los bonos de 2 años
+[00:28:22] están a 4.6
+[00:28:24] y la FED
+[00:28:26] está a 4
+[00:28:27] son 0.6 puntos básicos señores
+[00:28:30] entonces
+[00:28:31] si son 0.6 puntos básicos
+[00:28:34] ya
+[00:28:35] ¿a la FED
+[00:28:37] va a parar de subir tipo de interés
+[00:28:40] o creen que va a seguir
+[00:28:42] subiendo, ustedes que creen
+[00:28:46] señores
+[00:28:47] si los bonos de dos años
+[00:28:50] son lo que realmente
+[00:28:52] pues al día de hoy por eso yo les
+[00:28:54] decía, si ustedes
+[00:28:56] se van, como se llama
+[00:28:58] se van
+[00:28:59] ustedes se van
+[00:29:01] a ver en este caso
+[00:29:05] los bonos de dos años y los tipos
+[00:29:08] de interés lo sigue señores, o sea lo sigue y el primero que se adelanta son los bonos
+[00:29:13] de dos años, los bonos de dos años son los que primero se adelantan respecto a la tasa
+[00:29:18] de interés, entonces si vemos unos bonos a 4.6 y vemos la FED en 4 señores, pues estamos
+[00:29:27] 0.6 puntos básicos, o sea aún tiene para subir, aún tiene para subir, por eso para
+[00:29:34] Para los que son nuevos en el grupo, señores del VIP, hay un apartado en el Discord donde dice documentos bancarios y es ahí donde les estoy pasando los documentos que tengo de la parte de Bloomberg de los bancos para que puedan ver todas las posiciones de los bancos y qué es lo que están especulando.
+[00:29:55] En una de ellas, les pasé de UBS también, también se lo pasé a los que están en el diario ya, que tienen una subida muy probablemente enero y marzo.
+[00:30:11] Aparte de diciembre ven dos subidas más, estamos hablando de tres subidas más de tipo de interés.
+[00:30:18] Entonces eso es algo que nosotros tenemos que entender en base al precio del dinero, eso es puntual.
+[00:30:25] Ahora, segundo, ¿cuál es la parte del posicionamiento? ¿Quién está obligado? Porque recuerden señores que uno de los mercados más grandes que tenemos al día de hoy, tenemos el tema de opciones.
+[00:30:47] Bueno, los mercados mucho más grandes realmente. Al día de hoy, las opciones son los que están llevando la dirección del mercado. Entonces, la pregunta es, ¿quién tiene que comprar o vender, quiera o no?
+[00:31:03] quiero no alguien tiene que comprar o vender que es lo que tiene que ver al día de hoy su
+[00:31:10] gama de opciones el apalancamiento y los flujos de fin de mes eso es clave señores para que para
+[00:31:20] que puedas entender por qué ciertas aceleraciones de precio se dan al día de hoy bien ahí está sin
+[00:31:26] efe 18 y lo acaba de decir no entonces me da mucho gusto porque hay mucha gente que ya está
+[00:31:32] aprendiendo de esto no incluido yo también porque eso es lo que me ha enseñado pues una y aplicando
+[00:31:39] la macroeconomía lo que me está dando pues resulta mucho más grande y la parte número 3 que es en que
+[00:31:46] cree el mercado al día de hoy y la pregunta es el líder del ciclo sigue liderando es algo clave
+[00:31:54] señores y quién ha sido el líder de este ciclo hemos visto que sigue siendo aún la parte de los
+[00:32:02] chips en la inteligencia artificial y si las buenas noticias todavía lo hacen subir hemos
+[00:32:10] visto pues con un regreso del cío de nvidia el mercado ha subido pero después nuevamente van a
+[00:32:19] ver las acciones de NVIDIA, volvió a bajar casi al punto donde se dio la noticia. Entonces
+[00:32:25] también hay que darle seguimiento desde aquí. Y es ahí donde primero vamos a ir punto por
+[00:32:34] punto para que puedan entender en estas tres facetas. Primero, en la parte macro, el precio
+[00:32:43] del dinero. ¿Qué le hace la noticia a la FED? ¿Qué es lo que le hace la noticia a
+[00:32:50] Ese es muy importante. ¿Por qué? Porque es el valor de tu dinero, señores. Si tú no sabes el valor de tu dinero al día de hoy y hacia dónde se está destinando, obviamente estás entrando no solamente a un mercado financiero donde muchos piensan que no saber la parte macroeconómica, hasta muchos dicen, no funciona, no sirve.
+[00:33:14] Pues mira a Ray Dalio, mira a Soros, gente que han hecho historia en todo esto usando la macroeconomía.
+[00:33:27] Y para esto vamos a los cuatro cuadrantes.
+[00:33:30] Y esto es lo que ya a muchos les he enseñado, los cuadrantes de crecimiento e inflación.
+[00:33:36] Es muy importante entre estos dos ejes porque obviamente cuando hay crecimiento en épocas inflacionarias,
+[00:33:43] ese que es ese crecimiento se tiene que mantener forzadamente para que en algún momento pues eso
+[00:33:51] es lo que pasa cuando llamamos se pincha el globo no porque porque la inflación para que
+[00:33:58] tú sigas ganando cuando hay inflación que es lo que te obliga tener en tu empresa por ejemplo no
+[00:34:05] sé si hay empresarios aquí o tienen por ejemplo a una algún negocio pero la inflación señores cada
+[00:34:12] es que va subiendo que te obliga a ti como empresario a tener mayor utilidad muy bien
+[00:34:18] diego muy bien digo eso es lo que te pide la inflación señores cuando sube la inflación lo
+[00:34:25] que te pide es para que tú no estés realmente en negativo para que tú no estés en déficit lo
+[00:34:35] que te pide la inflación, que hablando de si tienes una empresa, lo que te dice es tienes
+[00:34:43] que tener mayor facturación, porque si no, yo como inflación, si te gano, vas a iniciar
+[00:34:50] a estar, tal vez no en pérdida, pero vas a iniciar a ganar menos, vas a iniciar a ganar
+[00:34:55] menos, y si te gano por un buen margen, puedes entrar en un momento de pérdida, ¿me entienden?
+[00:35:03] Puedes entrar en un momento de pérdida si la inflación se aleja del crecimiento, pero mientras estos dos suban entre inflación y crecimiento y sigan subiendo, mientras estos dos vayan de la mano, aún vamos a ver un mercado seguir subiendo.
+[00:35:23] ¿Cuándo se rompe esto? Cuando la inflación inicia a superar y cada mes vamos viendo que la inflación inicia a hacer ganar menos, menos, menos y menos a las empresas hasta llegar a un punto donde realmente la empresa inicia ya no a ganar.
+[00:35:44] no está tal vez un pan con pan inicia a tener ya pérdidas y es ahí donde pasas
+[00:35:51] al otro ciclo donde tienes mayor inflación y menor crecimiento para lo
+[00:35:56] que ha llevado pues la masterclass pues ahí lo pueden entender entonces en este
+[00:36:00] caso pueden ver tenemos inflación baja ya en un cuadrante inflación alta en el
+[00:36:07] otro cuadrante como en colombia muy bien o sea si usted ya lo han vivido lo han
+[00:36:11] vive en Colombia, lo vive en Argentina, ¿no? Pues para que puedan entender realmente cuando
+[00:36:17] hablamos de inflación, señores, ¿ya? Entonces, si nosotros, por ejemplo, en este caso, no
+[00:36:25] sé si ven ahí para los que están ahí, voy a poner mi lapicero aquí para que lo puedan
+[00:36:30] ver. Entonces, si por ejemplo, señores, tenemos una inflación baja, ¿ya? Este es un cuadrante
+[00:36:38] para que lo puedan ver y tenemos crecimiento cuando tenemos estos dos por ende nos situamos
+[00:36:46] en este cuadrante ya la expansión es lo principal que va a tener el mercado financiero como la
+[00:36:54] expansión pues es porque uno porque la fe está tranquila la fe te está tranquila porque la
+[00:37:03] tecnología inicia a ganar y hay crecimiento porque porque tenemos crecimiento y una inflación baja
+[00:37:11] qué pasa si no hay crecimiento y en la misma vez la inflación está baja o sea no crece pero
+[00:37:23] también la inflación está baja cuando tengamos estos dos ámbitos que va a pasar tenemos la
+[00:37:30] desaceleración la fed baja tasas pero quienes ganan ganan los bonos y todos los defensivos
+[00:37:40] los cíclicos son los que en ese momento son los menos menos pues los son lo menos que tienen
+[00:37:47] demanda y cuando hablamos de cíclicos por lo general es lo que favorece pues en este caso a
+[00:37:54] la bolsa americana ahora qué pasa si tenemos pues tenemos crecimiento y tenemos inflación alta si
+[00:38:07] tenemos crecimiento y inflación alta que tenemos hoy tenemos eso o no que hemos visto en la noticia
+[00:38:17] del PBI
+[00:38:18] que ha subido
+[00:38:20] que hemos visto con la inflación
+[00:38:23] que en la subyacente se ha mantenido
+[00:38:26] y en la otra
+[00:38:27] ha subido
+[00:38:28] entonces, ¿en qué ciclo estamos?
+[00:38:31] donde hay crecimiento
+[00:38:32] y hay inflación alta
+[00:38:34] entonces nos encontramos en un momento
+[00:38:39] de sobrecalentamiento
+[00:38:42] por eso le digo
+[00:38:45] no necesariamente
+[00:38:47] por estar en un crecimiento y inflación alta
+[00:38:49] la bolsa va a caer
+[00:38:50] No necesariamente, pero se vuelve mucho más sensible. Y eso es lo que les decía. Al haber inflación alta, lo que te obliga es seguir facturando. ¿Por qué? Si no, pues, señor, tu ganancia no va a ser lo mismo. ¿Me entienden?
+[00:39:10] Entonces, si nosotros estamos, aquí lo dice grandísimo, hoy, ya, la FED, ¿qué es lo que inicia a ser en estas épocas donde tenemos crecimiento y inflación alta?
+[00:39:24] Tenemos que la FED inicia, ¿qué? A subir los tipos de interés, ya, inician a subir los tipos de interés, que sufren las acciones que están caras.
+[00:39:46] sufren esas acciones que están caras.
+[00:39:50] O sea, ¿cuáles acciones? Se han podido ver.
+[00:39:53] Todo lo que hemos venido viendo por parte de la inteligencia artificial y tecnología,
+[00:40:00] las acciones estaban caras.
+[00:40:04] Y cuando tenemos sobrecalentamiento, pues la FED inicia a subir los tipos.
+[00:40:09] Y ¿quiénes son los afectados? Son las acciones caras.
+[00:40:14] Y eso es donde estamos al día de hoy.
+[00:40:18] Ahora, si tenemos un ciclo donde no hay crecimiento, o sea, se frenan y tenemos en este caso la parte de inflación alta,
+[00:40:34] O sea, aquí señores, miren, tenemos, no tenemos crecimiento, tenemos inflación alta, ¿qué vamos a tener? Estanflación.
+[00:40:46] En las épocas de estanflación, en esos ciclos de estanflación, señores, es lo peor. Eso es lo que no le auguro a ningún país, o sea, no le deseo a ningún país porque es el punto literalmente peor de lo que puede pasar a un país.
+[00:41:10] Es estar en un ciclo de estanflación
+[00:41:13] ¿Por qué un ciclo de estanflación es mala?
+[00:41:18] Porque tienes inflación alta
+[00:41:20] Y encima no crece tu PBI
+[00:41:21] Por eso yo les decía
+[00:41:25] Es muy importante
+[00:41:27] Seguir para este ciclo
+[00:41:29] Entender el CLI
+[00:41:31] ¿Por qué el CLI?
+[00:41:33] Ya les he explicado
+[00:41:34] Pueden ir a ver nuevamente para los que están en el VIP
+[00:41:37] En esa masterclass que fue de hace unos días
+[00:41:39] Donde les digo
+[00:41:40] El CLI es muy importante
+[00:41:42] Porque si el G7, que está dentro del CLI, ya, eso, inicia a caer y a quebrar a la baja, o sea, ya no hay crecimiento, y vemos la inflación arriba, nos acercamos más a una estanflación, cosa que hasta el día de hoy aún no vemos ello, porque recuerden que esos datos salen cada 9 de cada mes, ¿ok?
+[00:42:06] Entonces, es muy importante ver si todavía hay crecimiento, ¿no? Entonces, por ello, la estanflación, cuando estamos en la parte de estanflación, la fe inicia a quedar, pues, atrapada, ¿ya? Inicia a quedar atrapada y lo peor, señores, es el momento más feo, ¿para cuál? Para las acciones.
+[00:42:32] ¿Estamos ahí? No estamos aún ahí
+[00:42:35] Por eso, en esos ciclos que yo les he dicho
+[00:42:39] Vamos a ver la rotación entre defensivo y cíclico
+[00:42:44] Vamos a ver la profundidad de mercado
+[00:42:47] Ya hemos visto que ya nos ha advertido que ya ahí hay una caída
+[00:42:51] Y ahora lo que estamos esperando
+[00:42:53] Que es si aún hay crecimiento o ya paró de crecer
+[00:42:58] ¿Ok? Por eso es muy importante
+[00:43:02] Que es lo que vamos a ver
+[00:43:04] ¿Ok chicos?
+[00:43:06] Así que para los que están en el VIP
+[00:43:07] Pueden hacer su pregunta, todo lo que ustedes quieran
+[00:43:10] Señores, siempre voy a estar atento
+[00:43:12] Lo que el cuadrante
+[00:43:16] Predice, el mercado lo hizo
+[00:43:18] ¿Por qué? Porque no es adivinar
+[00:43:20] Señores, sino es entender
+[00:43:22] Ya
+[00:43:23] Es entender
+[00:43:25] En este cuadrante, que pasa
+[00:43:28] Si tengo esto y esto
+[00:43:29] ¿Cuál de estos tiene mayor
+[00:43:32] Probabilidad de que suceda?
+[00:43:34] A ver, Malfrin
+[00:43:36] Calderón dice, ¿Puede dar un ejemplo
+[00:43:38] Sobre la feta atrapada?
+[00:43:39] Ok, por ejemplo
+[00:43:41] Muy buena pregunta, vamos a ir atrás
+[00:43:43] Me da gusto cuando pregunta
+[00:43:45] Malfrin, tú eres nueva, ¿verdad?
+[00:43:49] No, no, no me acuerdo
+[00:43:50] Después no me vas a decir como la otra vez
+[00:43:53] Había un alumno y me decía, no, yo ya llevo 3 meses
+[00:43:56] Pero bueno
+[00:43:57] Una feta atrapada
+[00:43:59] Malfrin
+[00:44:00] Un ejemplo puntual
+[00:44:02] Es
+[00:44:04] Cuando tú tienes
+[00:44:06] Una inflación alta
+[00:44:08] Y no hay crecimiento
+[00:44:10] ¿Por qué la FED está atrapada?
+[00:44:12] Porque para bajar la inflación
+[00:44:15] ¿Qué necesita?
+[00:44:17] ¿Qué es lo que hace la FED
+[00:44:18] Cuando hay inflación?
+[00:44:23] ¿Qué es lo que hace cuando hay inflación?
+[00:44:27] Subir tipos, muy bien
+[00:44:29] Sube los tipos de interés
+[00:44:31] Pero
+[00:44:33] Si sube tipos
+[00:44:34] porque recuerda que estamos
+[00:44:36] inflación alta y crecimiento
+[00:44:39] o sea no hay crecimiento
+[00:44:40] por eso se frena
+[00:44:41] si suben los tipos va a ir a castigar
+[00:44:44] la inflación
+[00:44:46] pero también a quien va a castigar
+[00:44:49] subiendo los tipos si no hay crecimiento
+[00:44:51] a quien va a castigar
+[00:44:52] a las empresas
+[00:44:54] muy bien Diego
+[00:44:56] entonces subiendo los tipos
+[00:44:59] que a quien más va a castigar
+[00:45:01] hacia la inflación
+[00:45:02] y hacia las empresas
+[00:45:04] tú como FED lo último que quieres es castigar a las empresas
+[00:45:10] o sea a tu economía
+[00:45:12] entonces o decides
+[00:45:15] subo los tipos para bajar la inflación
+[00:45:21] pero a la misma vez voy a dañar la economía
+[00:45:25] porque ya la economía no crece
+[00:45:28] con esto voy a hacer que ya no crezca más
+[00:45:30] o sea con esto lo voy a castigar
+[00:45:31] o me mantengo firme
+[00:45:35] no subo los tipos para que no lo afecte no afecte a la economía o sea las empresas
+[00:45:43] pero si no subo los tipos la inflación va a seguir subiendo por eso no sé si me entiendes
+[00:45:51] que la red se pone un punto que está atrapada porque si subo afecto a la economía y si no subo
+[00:45:59] la inflación va a seguir subiendo entonces por lo general en esas épocas pues qué es lo que pasa
+[00:46:06] ya sucede la recesión y en la recesión pues es el risa entonces espero que te haya ayudado me
+[00:46:15] creo manfrín no sé si es mujer o hombre manfrín calderón espero de haberte aclarado entonces soy
+[00:46:28] grande hermano entonces ahí espero de haberte ayudado lo que el cuadrante predice el mercado
+[00:46:36] lo hizo como bien les repito es muy importante saber en qué cuadrante estás y cómo puede ejecutarse
+[00:46:42] o cómo se puede mover el mercado ya entonces lo que dice el cuadrante por ejemplo sale el
+[00:46:51] crecimiento caro en este caso el crecimiento hemos visto que cuánto ha salido el pb y de
+[00:47:00] 3 que se que se especulaba que iba a salir 3 salió 4 salió por arriba además creo que vi
+[00:47:07] un titular de trump estuve ahí por equis estaba viendo algunos titulares y dije trump estaba como
+[00:47:13] denunciando ya porque dice que es ese datos están malos no y por qué creen que dice que están malos
+[00:47:22] porque si él va hacia el crecimiento si él quiere que el mercado crezca y el de más él estaba
+[00:47:29] diciendo que tenía una economía fuerte y pues la misma manera lo dijo watch en varias en varias
+[00:47:36] conferencias no es muy importante darle seguimiento entonces si vemos que sale el
+[00:47:41] crecimiento caro el índice de chips cayó 12.25 el 5 de noviembre el 5 de noviembre vemos que
+[00:47:53] sale el crecimiento caro vemos que los chips caen 12.25 el nasdaq perdió 10% en la semana del 16 al
+[00:48:03] 20 entonces un crecimiento en una época inflacionaria apoya a que la fed siga que
+[00:48:12] subiendo los tipos de interés porque porque subir los tipos de interés lo que busca la
+[00:48:21] fed es que se enfríe no de golpe la economía sino que se enfríe puntualmente lo que busca
+[00:48:31] es un soft landing es un soft landing que no afecte a la economía pero si ves que hay
+[00:48:40] más subidas o sea hay más crecimiento hay más dinero si hay más dinero la gente sigue
+[00:48:48] consumiendo y si hay más consumo la inflación va a seguir siendo un problema entonces ahí
+[00:48:56] vimos los resultados no entra lo cíclico y el valor vemos que el dow cerró sobre 50.000 el
+[00:49:04] martes 24 y el mismo día el nasdaq cayó 148 eso es la rotación entre dao y nasdaq porque
+[00:49:16] dao se mantuvo arriba y nasdaq cayó porque dao tiene más dentro de dao hay empresas más defensivas
+[00:49:26] que cíclicas, entonces por eso vemos esa rotación de liquidez que al final pues la idea como bien les mencionaba en la masterclass anterior es que la parte de la inteligencia artificial o toda la parte tecnológica no contagia a los otros mercados y ya lo hemos visto que al DAO se lo ha terminado jalando también con estas últimas caídas,
+[00:49:52] Entonces cuando un mercado contagia al otro es donde todos lo que buscan que es tener liquidez y cuando todos buscan tener liquidez todos los mercados caen, hemos visto caer Nasdaq, S&P, Dow Jones, Oro, Bitcoin y hacia donde se va y esa es la palabra que muchos dicen.
+[00:50:17] ¿Hacia dónde se va el dinero? Pues se va a la parte defensiva. Obviamente porque nosotros estamos acostumbrados, me incluyo porque yo recién hace dos años he iniciado a ver ya otros mercados, pero obviamente al día de hoy, como bien les menciono, la pregunta que muchos hacen es hacia dónde se va.
+[00:50:44] Entonces, si nos vamos a la parte defensiva, nos estamos yendo, por ejemplo, a un XLP.
+[00:50:52] Entonces, si nos vamos a un punto de XLP, que es un mundo, por ejemplo, ustedes pueden ver, salud subió.
+[00:51:00] Los defensivos son, por lo general, esos mercados que sí o sí necesitan o necesitamos sí o sí.
+[00:51:09] tú no dejas de comer si estás mal vas a ir al hospital sí o sí son cosas que no vas a dejar
+[00:51:18] así estés o sea así una persona gane un dólar ese dólar en que lo usa bueno sacando a los que
+[00:51:28] ya pues se vuelven zombies hablando de las personas que se vuelven drogadictas tal vez
+[00:51:35] ese término pero por lo general una persona es que ganas y gane un dólar cinco dólares que lo
+[00:51:42] primero que hace con esa ganancia es comer es alimentarse entonces es algo que no vas a dejar
+[00:51:51] de hacer así venga una recesión vas a tener vas a seguir buscando de alimentarte no entonces eso es
+[00:51:59] muy importante señores que lo otro es la fed sube qué es la tasa de 3.75 a 4 desde septiembre y
+[00:52:11] hemos visto pues como jp morgan bofa esperan pues aquí es justo lo que yo les estaba mencionando que
+[00:52:18] jp morgan y bank of america ya que es el bofa esperan una subida hasta 4.50 y 4.75 a marzo de
+[00:52:28] 2027 y esto ya rima algo no entonces esto ya rima a algo similar que ya hemos pasado alguien aquí
+[00:52:38] ya traería desde el 2019 alguien ya que traería desde 2019 2018 2019 todos son son como nosotros
+[00:52:49] llevamos en perú pulpines pulpines y ahí hay varios que están de 2020 2018 muy bien
+[00:52:58] Muy bien, muy bien.
+[00:53:00] Marfrin dice, te sigo desde el 2018.
+[00:53:02] Grande, hermano.
+[00:53:03] Ya mil, perfecto.
+[00:53:04] Entonces, todos ustedes que están desde el 2018, 2020, 2015, 2016,
+[00:53:08] antes de COVID,
+[00:53:11] de seguro, yo personalmente inicie en el 2019,
+[00:53:14] pero 2020 también pasé mi época de COVID viendo el mercado
+[00:53:19] y 2021 sí vi la época de subida de tipo de interés.
+[00:53:24] Pero justo es algo que yo le comentaba a Floppy, ¿no?
+[00:53:27] yo le decía obviamente en el 2021 no sé todo lo que sea el día de hoy entonces al día de hoy si
+[00:53:35] veo una subida de tipos de interés voy a verle con otros ojos con ojos con mucho más experiencia
+[00:53:41] respecto como lo vi en el 2021 por eso fue mi pregunta hacia ustedes cuántos están de aquí
+[00:53:47] desde el 2016 2018 2019 hacen trading entonces qué es lo que yo les digo señores ante todo esto
+[00:53:55] porque fue mi pregunta, porque ¿no les rima la época donde subían tipos de interés?
+[00:54:02] ¿Se acuerdan o no? Cuando iniciaron a subir los tipos, todo tranquilo los primeros,
+[00:54:07] pero cuando ya se especulaba a que iban a subir 0.50, 0.75, ¿cómo estaba realmente, señores,
+[00:54:17] cómo estaba el mercado, cómo funcionaba el mercado?
+[00:54:23] ¿Se acuerdan o no? Para los que están desde el 2016, 2017, 2020, entonces inicia a rimar muy similar ciertas cosas y obviamente, señores, pues como vuelvo y les digo al inicio, las cosas pueden parecer, pueden rimar similar, pero siempre va a haber un contexto diferente en cada ciclo.
+[00:54:51] Pero eso no quita, ya no quita, eso no quita de lo que ya aprendiste en ese momento. Por eso yo le digo, la experiencia muchas veces te ayuda a entender ciertos mercados.
+[00:55:05] vamos a ver, ahí que dice en el chat
+[00:55:08] dice, a ver, a los VIP
+[00:55:10] dice, master, el mercado puede tener
+[00:55:12] ciclos económicos de corto y largo plazo
+[00:55:14] pregunto porque
+[00:55:15] por ejemplo la FED está buscando lograr la
+[00:55:18] meta de
+[00:55:19] inflación desde 2022, exacto
+[00:55:22] producto por pandemia, sin embargo la bolsa
+[00:55:24] ha subido y ha tenido bajadas
+[00:55:26] como las tarifas de Trump
+[00:55:28] la guerra de Irán, etcétera
+[00:55:29] pero dentro de este intento de bajar
+[00:55:32] a tasas del 2.0, ya, ahí te respondo
+[00:55:34] Por ejemplo, ¿por qué? Porque la bolsa inició a subir desde, primero, la bolsa subió post pandemia porque tenía un tipo de interés a cero. Eso fue una de las inyecciones de liquidez más grande de la historia, señores. Más grande de la historia porque estaba cero, en esa época si ustedes buscan en Google, era el free money.
+[00:56:00] Tú vas a decir, ¿cómo dinero gratis si no me han regalado?
+[00:56:02] No, si era la época donde el banco literalmente te prestaba, por no decirlo, literal a 0% de interés.
+[00:56:11] Pero ahora yo te pregunto, en pandemia, ¿quién carajo quería sacar dinero del banco?
+[00:56:17] Ahora, al día de hoy, ustedes ya sabiendo cómo funcionan los tipos de interés,
+[00:56:24] ¿ustedes se animarían a sacar del banco a 0% de tipo de interés al día de hoy?
+[00:56:29] Si tuvieras 0% de tipo de interés o 1 o 2% de tipo de interés, ¿sacarían o no? Sabiendo ya toda la teoría que sabemos al día de hoy de macroeconomía.
+[00:56:39] Entonces, así como nosotros al día de hoy sabemos que en esas épocas donde tuvimos 0% de tipo de interés, señores, había gente que también como nosotros al día de hoy que sabemos, en esa época también había gente que sabía los tipos de interés.
+[00:57:03] Entonces, en esa época de pandemia, si ustedes buscan, fue la época donde más dinero hicieron muchas personas, señores. Muchísimas personas hicieron mucho dinero.
+[00:57:16] Y aparte de eso, aparte de ellos señores, pues aparte de los 0% de tipo de interés, pues también muchos países lanzaron bonos, por ejemplo, o reactiva Perú, por ejemplo.
+[00:57:39] No sé si alguien de aquí, del VIP es de Perú, pero no sé si se acuerdan, salieron esos estímulos a los empresarios que se llamaba, no sé si, Yoni, ahí está Yoni, reactiva Perú, no sé si te acuerdas, en esa época lanzaron estos para reactivar a los empresarios, ¿no Yoni? No sé si se acuerdan.
+[00:58:00] Sí, a mí me dieron, dice. Entonces, por ello, ya, como bien te das cuenta, en esa época hubo muchos incentivos para muchas empresas, pues, que en otros países también iniciaron a dar esos, digamos, esos, nosotros lo llamábamos, pues, esos incentivos para poder mover la economía, ¿no?
+[00:58:26] Que puntualmente si lo llamamos con su nombre clave es una época de QE, ¿ya? De QE, señores, ¿ya? Es una época de QE.
+[00:58:41] Entonces, si ustedes van a buscar qué es una época de QE, ¿ya? Porque existen épocas de QE y de QT, las épocas de QE son una época expansiva.
+[00:58:51] Entonces, por ello, ya, por ello, señores, es muy importante entender para la pregunta que me hizo, en este caso, Melflow, hubo mucha liquidez, Melflow, hubo mucha liquidez y desde ahí partió el gran rally de los mercados desde 2020 hasta el máximo que hizo del 2026.
+[00:59:19] por eso en el 2022 cuando subieron los tipos de interés agresivamente
+[00:59:25] porque fue el de la subida de tipo de interés más rápido de la historia de Estados Unidos
+[00:59:29] todos hablaban de una recesión
+[00:59:32] todos hablaban de una recesión, no sé si se recuerda
+[00:59:36] 2022 y 2023 todos hablaban de la famosa recesión
+[00:59:41] por eso se llama que era la recesión más esperada del ciclo
+[00:59:46] todos decían que iba a venir una recesión
+[00:59:49] incluía yo mismo, porque tú decías la teoría
+[00:59:53] la teoría dice esto, más subida de tipos
+[00:59:55] y esto y esto, esto es recesión
+[00:59:57] pero al avanzar del tiempo me di cuenta
+[01:00:00] porque obviamente ahí también conocí mentores de macroeconomía
+[01:00:04] y cada vez más aprendí más con otros
+[01:00:07] entendí por qué no hubo recesión
+[01:00:09] porque era todo otro ciclo con el tema de la liquidez
+[01:00:15] Y no solamente ello, teníamos otros factores que ayudaron a elevar ese mercado que hemos visto al alza después de pandemia.
+[01:00:28] Entonces, espero de haberte respondido ahí mi querido Mel Flow.
+[01:00:33] Espero de haberte respondido ahí mi querido Mel Flow.
+[01:00:37] Y Amil dice, a diferencia de la pandemia donde la Fed bajó tasas a cero e impulsó el crecimiento caro,
+[01:00:45] Hoy estamos en un cuadrante opuesto de subida de tasas. ¿Qué lección de aquel ciclo debemos evitar repetir para quedar atrapados en el sector sobrevalorados? Muy bien, Yamil, muy bien, muy buena pregunta.
+[01:00:59] Yo, en este caso, lo que vería puntualmente es hacia dónde está girando la postura respecto en esa época que teníamos, por ejemplo, la FETA a cero,
+[01:01:15] y impulsó todo lo que vimos en su momento, pero el día de hoy vemos que lo que se está poniendo en mesa es subida de tipos,
+[01:01:26] pero lo que yo al día de hoy no apostaría mucho con mucho apalancamiento al alza de los mercados
+[01:01:35] ¿por qué? porque lo que decía en el slide anterior
+[01:01:39] teniendo tipos de interés alto por en general dinero caro y una proyección a subir más el costo del dinero
+[01:01:48] yo no estaría adentro de, apalancadamente hablo, de mercados donde ya están caros.
+[01:01:58] Super, ¿no? Que es lo que precio, super, hacia dónde se está proyectando, por cuánto tiene su proyección
+[01:02:07] y si está caro, porque hay que entender que también de caro tú puedes vender mucho más caro, ¿ya?
+[01:02:14] pero si en este caso por ejemplo algunas tecnológicas ya están por arriba
+[01:02:18] si compraría, compraría con una proyección de 1 a 2 años como máximo
+[01:02:25] pero entendiendo que el apalancamiento debe ser lo mínimo
+[01:02:28] ¿por qué? porque ya lo hemos visto en la época del 2021
+[01:02:34] donde todo ya estaba subiendo
+[01:02:36] obviamente la tasa de ahí partió de 0 hacia arriba
+[01:02:40] Al día de hoy estaríamos partiendo de cuatro hacia arriba. Te recomiendo, Yamil, que en este caso puedas darle una lectura a la historia de los años 80 y 85. En los años 80 y 85, cómo estuvieron las tasas y cómo estuvo la inflación.
+[01:02:59] Y ahí vas a entender de por qué, por ejemplo, Powell no se dignaba en bajar los tipos de interés, porque lo que tenía miedo Powell era que se repita el ciclo de los años 80 y 85.
+[01:03:14] ¿Por qué? Porque en el 80 y 85, cuando bajó la inflación, ¿qué hizo la Fed? A la misma vez bajó los tipos de interés. Se descuidó y la inflación ¿qué hizo?
+[01:03:25] Ah, gracias por bajar. Subió más de la primera vez. Por ende, la FED tuvo que subir hasta un 12 o un 15%, señores. O sea, literalmente hasta esos puntos de interés subió para bajar la inflación.
+[01:03:41] Por ello, eso sería un poco mi punto de respuesta
+[01:03:45] De entrar al tema cíclico estaría muy pero muy precavido
+[01:03:51] Entraría más a los defensivos
+[01:03:54] Un XLP, un XLS, estaría más puntualmente a esos sectores
+[01:03:59] ¿Para qué?
+[01:04:00] Porque justo te recomiendo, no sé si eres nuevo
+[01:04:02] Te recomiendo que vayas al Discord
+[01:04:04] Hice una clase de ETFs
+[01:04:08] En estos ciclos yo abriría más mi portafolio un 25-25-25 y ahí me vas a entender por qué te hablo un portafolio de 25-25-25-25 porque eso te va a coberturar ante cualquier situación de este ciclo que estamos al día de hoy.
+[01:04:26] entonces esa sería mi respuesta
+[01:04:29] eso quiere decir
+[01:04:33] que aún se está drenando la liquidez
+[01:04:35] de pospandemia, pero ya no es
+[01:04:37] la misma que teníamos
+[01:04:39] ya no es la misma Julio, ya literalmente
+[01:04:42] estaríamos hablando que
+[01:04:43] para mí personalmente
+[01:04:46] ya si tú lo ves en el M1
+[01:04:47] ya que es
+[01:04:49] que también puedes buscarlo ahí
+[01:04:51] en Fred, en el M1 puedes ver
+[01:04:53] cuánto está el cash, o sea ya no es
+[01:04:55] lo mismo, pero tampoco es que estemos en los mínimos, todavía hay cash, pero ahora
+[01:05:04] si siguen subiendo los tipos de interés, ¿qué van a hacer? Van a seguir recortando
+[01:05:09] ese dinero. El flow dice, todo me quedó claro, pero solo una duda, un ciclo del ciclo
+[01:05:18] anónimo de largo plazo, por ejemplo el que estamos ahora desde pandemia, puede tener
+[01:05:24] varios ciclos económicos de corto plazo?
+[01:05:26] Sí, en el flow.
+[01:05:29] Puedes pasar,
+[01:05:31] y lo hemos visto, hemos pasado
+[01:05:32] de un ciclo
+[01:05:33] inflación baja, que eso fue
+[01:05:36] pandemia, porque obviamente pandemia
+[01:05:38] pues la inflación estaba abajo,
+[01:05:40] inflación baja, ya.
+[01:05:43] Y
+[01:05:43] inflación baja y crecimiento.
+[01:05:46] Y después de ahí pasamos a cuál?
+[01:05:48] A inflación arriba y crecimiento.
+[01:05:51] ¿No?
+[01:05:52] Pero de ahí no hemos pasado a menos
+[01:05:54] crecimiento y más tipo de interés
+[01:05:56] no hemos pasado a ello todavía
+[01:05:57] si te percatas, el PBI
+[01:06:00] ha sido manteniendo
+[01:06:01] en fase constante de crecimiento
+[01:06:03] y por no decirlo, en el último año
+[01:06:05] el que ha llevado, y eso vamos a ver ahora
+[01:06:07] para que lo puedas ver, pero hacia donde
+[01:06:09] nos ha llevado el crecimiento
+[01:06:11] del PBI
+[01:06:13] entonces ahí para poder
+[01:06:15] mostrarte, justo la
+[01:06:18] pregunta que tú me acabas de hacer
+[01:06:19] lo vamos a ver en breve
+[01:06:20] entonces señores, pues
+[01:06:26] en un segundo
+[01:06:29] voy a revisar aquí
+[01:06:30] para todo lo que está
+[01:06:32] en el Instagram señores
+[01:06:35] yo solamente
+[01:06:37] estoy respondiendo al chat del VIP
+[01:06:38] ya, ustedes pueden ver
+[01:06:41] este a Masterclass pero
+[01:06:42] las preguntas es netamente
+[01:06:44] pues
+[01:06:45] a los alumnos
+[01:06:48] que están en el VIP
+[01:06:50] ok
+[01:06:52] en si no estoy leyendo
+[01:06:54] los comentarios
+[01:06:56] A ver, el PUD de la FED tiene precio, eso es algo muy importante de saber, el PUD de la FED tiene precio.
+[01:07:07] Por ejemplo, la inflación, que en este caso vamos a coger el PCE subyacente, en el 2018 la meta era 2%, esa era la meta.
+[01:07:22] La inflación en el 2022, teníamos 5% muy sobre la meta, o sea, estaba de 2% muy por arriba.
+[01:07:35] En el 2026, estábamos un 3.3%, o sea, estamos sobre la meta.
+[01:07:43] O sea, respecto a 2026, disculpen, respecto a 2022, que estaba muy alejado, que la meta es el 2%, señores,
+[01:07:53] Ya, de la FED, si no mal se recuerda, es el objetivo de donde quieren llegar.
+[01:07:58] Pues en el 2022 estábamos muy alejados y al día de hoy estamos por arriba de la meta,
+[01:08:04] pero tampoco estamos al igual que el 2022.
+[01:08:06] Por eso es muy importante darle seguimiento al PCE.
+[01:08:11] ¿Qué pasó en el 2018?
+[01:08:13] Vimos caídas del menos 19.8%.
+[01:08:17] por ciento ya el 2022 vimos menos 25.4 por ciento ya y en el 2026 estamos viendo menos 11.6 por
+[01:08:31] ciento al cierre que hemos acabado de ver en el 20 de noviembre ok que hizo la fed aquí subió
+[01:08:40] en diciembre y giró el 4 de enero qué es lo que hizo la fer respecto con lo que estamos teniendo
+[01:08:47] en el 2022 que hizo subió 4.25 puntos con la bolsa cayendo ya y el 2026 sube desde septiembre y se
+[01:09:04] esperan tres subidas más y es lo que les decía, Bank of America ya nos habla de tres subidas
+[01:09:11] más, ¿no? ¿Y eso qué lleva? Si aún hay más subidas de tipo de interés, ¿qué pasaría
+[01:09:17] con el dólar, señores? ¿Qué pasaría con el dólar? Si aún se proyecta más subidas
+[01:09:23] de tipo de interés, pues se fortalece y es lo que hemos estado viendo pues ante el dólar
+[01:09:30] Y no solamente ello, pues el oro no es atractivo, porque como bien les repito, el oro no paga intereses, eso tienen que entender.
+[01:09:43] Rescate, el 2018, sí, el piso de 24 de septiembre, en el 2022 no, ya su piso recién fue en octubre, y el 2026, ¿qué está pasando al día de hoy?
+[01:09:57] Está difícil porque la inflación no llega a su objetivo. No está llegando a su objetivo la inflación. Entonces ahí dice, Rualmi dice, ¿Quién? ¿Usted ve realista la meta inflacionaria?
+[01:10:11] Buena pregunta
+[01:10:13] Para llegar a esa meta
+[01:10:15] Realmente yo diría que tendría que ser
+[01:10:18] Más agresiva la FED
+[01:10:19] Pero
+[01:10:21] Como bien les repito
+[01:10:23] No quiere ser agresiva
+[01:10:25] Por no dañar
+[01:10:27] La economía
+[01:10:29] Y ahí es donde voy y les digo
+[01:10:31] Si se vuelve agresiva
+[01:10:34] Y daña más a las tecnológicas
+[01:10:37] Porque recuerden las tecnológicas
+[01:10:38] Al ser un mercado
+[01:10:40] ahí es donde yo le digo, tienen que diferenciar
+[01:10:42] entre growth
+[01:10:43] y value
+[01:10:45] lo que es todo tecnológica, es value
+[01:10:49] o es growth, a que pertenece
+[01:10:53] la parte tecnológica
+[01:10:55] al growth o al value
+[01:10:57] vamos a enseñar, recuerden
+[01:11:03] y Dow Jones
+[01:11:05] vamos a poner, Dow Jones hacia donde va
+[01:11:07] Dow Jones
+[01:11:09] va más hacia el
+[01:11:10] hacia donde va más el Dow Jones
+[01:11:13] Dow Jones va más hacia el value
+[01:11:17] ya
+[01:11:19] Y la tecnológica se va más al growth, y el growth se basa en expectativas, se basa en expectativas, por ende, si en su expectativa, o sea, no vamos al futuro, el dinero está más caro, al día de hoy, imaginemos que son los tipos de interés más, su expectativa al futuro no va a ser buena.
+[01:11:46] entonces que es lo que va a preferir
+[01:11:49] poner el dinero del inversionista
+[01:11:51] a un bono
+[01:11:53] pero es muy importante
+[01:11:55] entender
+[01:11:57] que hacia donde va
+[01:11:59] la subida de tipos de interés en caso pase
+[01:12:01] por eso respondiendo
+[01:12:03] un poco a la pregunta
+[01:12:05] para llegar a 2 deberíamos
+[01:12:07] tener nuevamente una recesión
+[01:12:10] probablemente
+[01:12:10] para llegar ahí
+[01:12:12] porque tendrías que desinflar todo
+[01:12:15] Yo lo veo bien difícil y aparte con toda esta subida de petróleo pues lo veo un poco difícil llegar porque ya llevamos literalmente casi seis años llevamos ya con ese objetivo de lograr el 2% y es bastante señores y es bastante tiempo que se está buscando llegar a ese punto.
+[01:12:36] entonces es muy importante darle seguimiento
+[01:12:40] ¿por qué al día de hoy una buena noticia hunde la bolsa señores?
+[01:12:48] ¿por qué? porque un consumidor fuerte y ahí donde les hablo el tema de sentimiento de consumidor
+[01:12:55] gasta más en servicios, los servicios sostienen la inflación
+[01:13:01] y cuando sostienen la inflación la FED sube pero no baja
+[01:13:06] Y cuando suben los tipos, ¿qué viene? Caen las acciones más caras, o sea, todo lo que está caro cae, porque ya inicias a tener caro también el dinero.
+[01:13:17] Entonces, la confianza del consumidor, vimos que el 24 de noviembre subió, ¿qué es lo que vio el mercado?
+[01:13:25] A. Hay más confianza, hay más demanda, hay más inflación de servicios en este caso.
+[01:13:32] B. Hay más razones para que la FED siga subiendo los tipos de interés.
+[01:13:38] Los resultados, vimos un S&P 500 menos 50%, Nasdaq menos 1.48% y el Dow, ligado a la economía, subió.
+[01:13:48] ¿Por qué? Porque, les vuelvo a decir, les repito, el Dow Jones, pues, tiene más defensivo que cíclico, ¿no? Entonces, por eso es muy importante, pues, es muy importante llevarnos hacia eso, ¿no?
+[01:14:06] Entonces, por ello, al día de hoy, señores, teniendo pues todo esto,
+[01:14:14] diciembre está más que obvio que van a subir los tipos de interés, ¿no?
+[01:14:18] Diciembre ya ténganlo por seguro que van a subir los tipos de interés.
+[01:14:21] Y les vuelvo y les repito, no es especulación, sino miren los bonos de dos años.
+[01:14:27] Miren los bonos de dos años, señores.
+[01:14:30] O sea, ustedes tienen que ver los bonos de diez años.
+[01:14:32] Muchas veces no vamos solamente a las noticias, pero tienes que ver cómo está el dato. Los bonos de dos años están 0.6 por arriba de los tipos de interés. Eso es lo que tienes que ver. No adivinar qué va a pasar, si va a haber esto, no va a haber esto, si vienen los OVNIs, si viene esto, no. Ver al día de hoy qué es lo que está pasando, señores.
+[01:14:59] Si ahorita ves los bonos de dos años
+[01:15:02] Está 0.60
+[01:15:04] Punto básico por arriba
+[01:15:06] Recorte no lo veo por ningún lugar
+[01:15:08] O sea, tiene más
+[01:15:10] Un 90% de subir, y es más
+[01:15:12] Cada vez que se aleja más
+[01:15:14] Los bonos de dos años, tienes más subida
+[01:15:16] De tipo de interés a largo plazo, señores
+[01:15:18] Entonces, eso es algo
+[01:15:21] Muy puntual
+[01:15:22] Ahora me preguntarán, pero puede haber
+[01:15:27] Subida de tipos
+[01:15:29] Crecimiento y inflación, los tres a la vez
+[01:15:32] si puede haber
+[01:15:34] si puede haber los tres
+[01:15:36] puede haber tipo de interés
+[01:15:38] subida de los mercados
+[01:15:40] y inflación
+[01:15:41] pero eso que le hace al mercado
+[01:15:44] le hace más sensible
+[01:15:45] a que le hace más sensible
+[01:15:48] a que si no inicia
+[01:15:50] a cubrir las expectativas
+[01:15:52] que pasa
+[01:15:54] lo vuelve
+[01:15:56] mucho más sensible respecto
+[01:15:58] a que no cumpla las expectativas
+[01:16:00] en un mercado que hay bajo
+[01:16:02] tipo de interés, baja inflación y no cumpla las expectativas. Ahí va a funcionar de una
+[01:16:09] manera diferente. Pero si tú tienes tipo de interés alto, tienes inflación subiendo
+[01:16:14] o que no llega a la meta, lo que le obliga a la empresa, ¿qué es? Y es lo que repito
+[01:16:22] al inicio, seguir ganando más, eso es uno. Y si eres growth en la parte tecnológica,
+[01:16:30] lo que le obliga es tener perspectivas positivas de crecimiento, porque si no hay esas perspectivas, ya lo acabamos de ver, cómo ha sido así de sensible que ha caído toda la parte tecnológica, no ha sido algo que ha sumado señores, entonces por ello es muy importante y es por ello señores que es lo que estamos viendo al día de hoy.
+[01:16:58] Entonces, siempre uno tiene que estar, uno siempre, señores, tiene que estar puntualmente viendo qué es lo que está pasando, ¿no?
+[01:17:06] Qué es lo que está pasando.
+[01:17:09] Y a mí dicen, estuve revisando, tuvo que volver a subir las tasas para frenar el rebote inflacionario,
+[01:17:15] muy parecido a lo que está proyectando Yepi Morgan y Gofa en el año 27.
+[01:17:19] En ese entorno de la segunda subida, si hoy la Fed vuelve a subir las tasas hacia 4.75,
+[01:17:25] estamos hablando 0.75 puntos más, ¿ok?
+[01:17:28] En 2027, ¿crees que el oro enfrentará ese mismo castigo hoy?
+[01:17:32] ¿Tiene soporte distinto como compras del Banco Central y el Cerebro Fiscal?
+[01:17:37] Sí, Yamil.
+[01:17:38] O sea, yo creería que si pasa ello, pues va a pasar lo mismo.
+[01:17:42] Lo último que tú buscas es coberturarte ahí.
+[01:17:45] ¿Por qué?
+[01:17:45] Porque, vuelvo y repito, no tienes intereses.
+[01:17:48] El oro no te va a pagar intereses ahí.
+[01:17:52] No te va a pagar intereses ahí.
+[01:17:57] Entonces, posicionamiento, ¿quién está obligado?
+[01:18:01] Es algo muy puntual.
+[01:18:03] Entonces algo rápido ya para que puedan entender que es un put wall y por qué frena las caídas ya. Uno, el seguro puntualmente y eso es lo que les decía, cuando el seguro está barato inician a comprar, pero cuando está caro también obliga, ya está caro.
+[01:18:24] Entonces, ahí hay que entender esa teoría.
+[01:18:26] Por eso les estoy explicando aquí.
+[01:18:29] El seguro.
+[01:18:31] Miles de inversores compran puts en 7.000.
+[01:18:35] Compran puts en 7.000.
+[01:18:37] Seguros que pagan si el SP500 cae bajo ese precio.
+[01:18:45] Ojo, ahí lo pueden leer para que puedan entender.
+[01:18:50] La cobertura.
+[01:18:51] Ahora, los dealers que venden esos seguros se cubren vendiendo futuros a medida que el precio baja.
+[01:19:00] Y eso es lo que les decía, están en una gama negativa.
+[01:19:04] El cobro, cerca de 7 mil, y es lo que hemos visto el día de ayer, muchos cobran su seguro y los dealers recompran sus coberturas.
+[01:19:14] Entonces, esa compra que hemos visto, y lo vimos en vivo todos en la mañana, esa compra frena la caída. Punto, el aviso. No es un muro garantizado, si se perfora con fuerza, las coberturas aceleran la caída. Por eso, les vuelvo y les repito, es una gama negativa.
+[01:19:38] el put wall es el precio con más seguros contra caídas
+[01:19:44] por eso vemos rebotes en el call wall, en el put wall
+[01:19:49] para todo lo que vemos en las mañanas con la data
+[01:19:51] y se ve antes de que el precio llegue
+[01:19:55] por ende el posicionamiento no opina sino obliga si pasan ciertas cosas
+[01:20:02] Jordán dice
+[01:20:06] ¿Qué has escuchado sobre la tokenización?
+[01:20:08] Eso no es el tema de hoy
+[01:20:09] Sería para la siguiente
+[01:20:11] Pero si he visto un poco
+[01:20:15] Lo que están haciendo muchos bancos
+[01:20:17] Llevando toda la tokenización
+[01:20:19] Eso probablemente hablemos en la siguiente
+[01:20:21] Masterclass porque si es muy importante
+[01:20:23] Hacia donde están llevando la liquidez
+[01:20:25] Pero es bien amplio
+[01:20:27] Yo entiendo que tu si entiendes sobre ello
+[01:20:29] Pero en la siguiente Masterclass
+[01:20:31] Justo quería hablar de ello porque sobre eso
+[01:20:33] se va a basar la fluidez
+[01:20:35] de liquidez, de seguro la has
+[01:20:37] escuchado ya
+[01:20:37] de seguro ya la has escuchado ya
+[01:20:41] pero es toda la liquidez que probablemente
+[01:20:43] entre por ahí
+[01:20:44] y eso es lo que vamos a hablar
+[01:20:46] en la siguiente masterclass
+[01:20:48] que es la de diciembre
+[01:20:50] el piso
+[01:21:10] invisible del miércoles
+[01:21:12] 25
+[01:21:13] eso es lo que hemos acabado de ver
+[01:21:16] el día de ayer
+[01:21:17] eso es muy importante
+[01:21:19] Entonces, el día de ayer, ¿qué es lo que hemos visto? El piso que tocó, justo es un, pueden ir a ver en Dreamers, grabé el live y ahí un poco vimos en vivo, ¿no? De los 7.000 y vio cómo vino pues el precio de 7.200 hasta 6.970, tuvimos un fútbol en 7.000 que pues llevó a un 7.182, hablando de opciones, ¿no?
+[01:21:44] Y ahí es donde vimos el fútbol y es lo que les explicaba, el fútbol estaba en 7.000 desde antes de la apertura, llegó a un mínimo de 6.970 en los primeros 20 minutos, es donde vimos la noticia que llegó a las 8, y posterior a ello vimos el rebote que llevó al precio que estamos viendo el día de hoy, el SP500.
+[01:22:07] y ahí tuvimos más de 10 mil millones de delta comprador entre las 10 y las 12 o sea entre esa
+[01:22:17] hora entraron entre 10 mil millones de delta comprador entre las 10 y las 12 y justo yo me
+[01:22:23] acuerdo que yo ya me había ido porque habíamos ya ganado en la mañana porque fue rapidísimo la
+[01:22:30] venta como 350 puntos en el nasdaq por ejemplo 50 puntos en el s&p y en el s&p y 5 puntos para
+[01:22:38] estos 5 puntos en contratos ya y vimos pues toda esta data lo vimos en cuanto en la mañana que más
+[01:22:49] hemos visto señores la deuda en este caso puntualmente el apalancamiento ya la deuda
+[01:22:55] de margen hizo techo antes que el índice. Eso es clave, darle seguimiento a ello.
+[01:23:01] Puntualmente, en junio de este año, tuvimos un récord de 1.5 billones, 4 meses antes
+[01:23:16] del récord que hizo el SP500, o sea, ese máximo que llegó a cubrir. En octubre,
+[01:23:24] vimos 1.448.000 billones, señores, ya, solo el 3.6% bajó el récord, o sea, la limpieza no empezó en ese punto, y el 2021 hizo techo dos meses antes que el SP, o sea, tenemos que ver, señores, la deuda, y eso es algo puntual que al día de hoy yo también estoy agregando a mi análisis,
+[01:23:51] ¿Por qué? Porque es lo que nos puede ayudar a entender hacia dónde podría tener mayor probabilidad la tendencia que vayamos viendo.
+[01:24:02] Y en el 2007, señores, pues hizo 3.
+[01:24:07] Entonces, en esta puntualidad que estamos viendo, al día de hoy, la deuda de margen hizo techo antes de lo que hemos visto en el SP.
+[01:24:20] Por ende, ¿qué está empujando el rebote y cuándo podría vencer ese rebote?
+[01:24:29] Por ahora, hay que ver ciertos puntos.
+[01:24:32] Por ejemplo, las pensiones, ya recuerden quién está detrás de las pensiones, ya.
+[01:24:38] Pues hemos visto que compraron 27 mil millones, señores, ya, de rebalanceo, en este caso, en las opciones.
+[01:24:49] ¿Y esto qué es, señores? Es el percentil 93 y eso se ha visto en el año 2000.
+[01:24:58] ¿Esa compra cuándo va a vencer? El 30 de noviembre.
+[01:25:02] O sea, de aquí cuatro días vence esa compra.
+[01:25:07] Cortos más 19%, ya, subieron los cortos en ETF la semana pasada y eso pues dio combustible para un apretón.
+[01:25:18] Entonces, ¿qué pasa a ello?
+[01:25:21] Cuando vence, al cubrirse
+[01:25:23] Vimos una volatilidad que pasó de 38 a 28
+[01:25:28] Ya, hemos visto que en los máximos que llegó fue 38
+[01:25:32] Y cerró en 28.3
+[01:25:36] Si cede, los dealers recompran sus coberturas
+[01:25:41] Y cuando vence ello, vence el 18 de diciembre
+[01:25:45] Para mí diciembre va a ser muy clave, señores
+[01:25:48] diciembre tienes todo
+[01:25:50] tienes el 9, tienes el CLI
+[01:25:52] el reporte del CLI que para ver
+[01:25:54] como si hay crecimiento o se ha frenado
+[01:25:57] ya el 9 tienes el CLI
+[01:25:59] tienes la subida
+[01:26:01] de tipos de interés que creo que es el 9
+[01:26:03] también
+[01:26:03] tienes vencimiento
+[01:26:06] de opciones el 18
+[01:26:09] de diciembre y el 18 de diciembre
+[01:26:11] es el vencimiento también
+[01:26:12] el OPEX ya
+[01:26:14] del último trimestre del año
+[01:26:16] Por eso digo, para mí diciembre es clave. Diciembre es lo que nos va a decir, bienvenido, seguimos comprando o bienvenido mercado a la baja. Por ello, diciembre es un mes muy clave para detectar la siguiente tendencia que nos puede estar esperando este 2027.
+[01:26:41] Y los apalancados, señores, 1 de 4 dólares operados en ETF apalancados, pues estamos viendo realmente récords, récords en todo el mercado, señores, ¿ya?
+[01:26:56] Y eso que hace que los movimientos sean mucho más fuertes.
+[01:27:00] Y ustedes lo han visto, cae duro, sube duro, cae duro y sube duro.
+[01:27:07] En estos ciclos tener tres puntos de stop loss, en estos ciclos donde tenemos esta volatilidad, donde mueren son los que quieren ser snipers, ¿no? Es lo que le llaman, ¿no? Y no solamente lo digo yo, también yo sigo bastante a Josewin, muchos me siguen por él, ya, y él también lo dice, ¿no?
+[01:27:32] en esta época castiga todo lo que están
+[01:27:34] con sus toblos pequeñitos
+[01:27:36] y ahí es donde
+[01:27:38] ahí es donde los saca
+[01:27:39] y quedan pocos
+[01:27:42] los que están en el mercado
+[01:27:44] entonces
+[01:27:46] esos flujos que tienen vencimiento
+[01:27:48] empujan al precio
+[01:27:50] pero no cambia lo macro
+[01:27:52] y eso es muy importante
+[01:27:55] diferenciar entre esos dos
+[01:27:56] parte 3 señores
+[01:27:59] la narrativa en que cree
+[01:28:02] el mercado al día de hoy y los habrá apalancado muy bien ley en este caso lo vimos en la master
+[01:28:13] class anterior ya no la está sino la penúltima donde hablamos que el nivel clave era de los
+[01:28:22] semiconductores cuál era en los que se habían conectado deben saber cuál fue el precio de
+[01:28:28] dijimos rompe ese precio es muy probablemente que caigan todas las tecnológicas muy bien le hablamos
+[01:28:37] de los 10.500 y eso está en la masterclass que hablamos en ese momento dijimos rompe 10.500
+[01:28:45] rompe 10.500 va a venir un flujo de caída muy interesante no entonces al día de hoy lo que yo
+[01:28:54] buscaría es si aún se mantiene por debajo de 10.500 porque si logramos llegar a 10.500 y montarnos por
+[01:29:03] arriba de ello probablemente estemos nuevamente ante una tendencia que va a seguir subiendo pero
+[01:29:09] si se mantiene por debajo de 10.500 el sox aún podríamos estar viendo un mercado que todavía
+[01:29:18] va a sufrir en la parte tecnológica, que al día de hoy está en 9.000. ¿Qué otro
+[01:29:25] punto? La IA también sostiene el PIB o el PBI. Eso es muy puntual. Y aquí les he puesto
+[01:29:35] cuánto es el peso, pues que hemos visto en estos crecimientos de estos últimos, cuál
+[01:29:43] es el peso de la inteligencia artificial de por medio del Producto Bruto Interno.
+[01:29:49] Eso es muy importante. ¿Por qué? Porque si tú inicias a entender la inteligencia artificial,
+[01:29:54] cuánto está aportando al Producto Bruto Interno, o sea, al PBI, te vas a dar cuenta que si de los 3.4
+[01:30:05] que han subido 1 o 1.1 ha sido gracias a la subida de los índices, disculpen, de la
+[01:30:15] IA, quiere decir que el PBI está unido a ello. Entonces, ¿qué puede pasar si la IA
+[01:30:24] inicia a caer? O sea, toda la parte tecnológica inicia a no tener ya esa perspectiva de crecimiento.
+[01:30:33] Si vemos que por ejemplo, aquí podemos ver, en el 2025 la IA sumaba en el PBI un 0.38, en el cuarto trimestre sumaba un 0.72, miren, en el inicio de 2026, miren cuánto sumaba la IA al PBI, 1.39 señores.
+[01:30:58] eso fue al inicio del año, que barbaridad, el primer trimestre, por eso ustedes vieron toda esa subida que se dio Nasdaq al inicio del año
+[01:31:05] posterior a la corrección que tuvo en abril, en marzo disculpen, para después en abril tener todo ese despegue
+[01:31:12] segundo trimestre de 2026 solamente 0.52 y en el tercer trimestre hemos visto que ha sumado un 1.09
+[01:31:25] ya, entonces
+[01:31:27] el peso en este tercer trimestre
+[01:31:30] hemos visto que las computadoras
+[01:31:31] y software aportaron
+[01:31:33] 1.09
+[01:31:35] de 3.4
+[01:31:37] señores, o sea, estamos hablando
+[01:31:39] que ha aportado
+[01:31:40] miren, de 3.4
+[01:31:43] ha aportado 1.1 señores
+[01:31:45] estamos hablando
+[01:31:47] de que gran parte
+[01:31:49] del PBI ha venido, ¿por qué?
+[01:31:52] por la inteligencia artificial
+[01:31:53] ¿Y quién le conviene y quién está empujando como sea la inteligencia artificial al día de hoy? ¿Quién es el que está como loquito ahí que no, no, no puede caer, no puede caer? ¿Y quién es el que está diciendo que, por ejemplo, los demócratas están en contra?
+[01:32:13] Muy bien, Lenin, muy bien. ¿Por qué? Porque él es el que entendamos, no por rumor, sino por data, señores, porque aquí ustedes lo están viendo, que un gran porcentaje del PBI viene de la inteligencia artificial.
+[01:32:33] Y si la inteligencia artificial decepciona, ¿qué creen que puede pasar con el PBI? ¿Qué creen que puede pasar con el PBI? Si la inteligencia artificial decepciona, baja.
+[01:32:52] Y ahora, y es lo que les decía, por eso es muy importante darle seguimiento al CLI, porque el CLI lo que nos va a representar es el crecimiento económico basado en el G7.
+[01:33:06] Y si vemos ello, es la primera, ni siquiera la primera, porque todas las alertas dicen mercado bajista. Eso sería la cereza del pastel para decir bienvenidos a un mercado bajista.
+[01:33:20] y es donde yo puntualmente les digo
+[01:33:25] qué es lo que viene detrás
+[01:33:27] los tipos de interés
+[01:33:28] porque los tipos de interés
+[01:33:29] ¿qué es lo que hace los tipos de interés?
+[01:33:31] sube el valor del dinero
+[01:33:32] por ende hace ganar menos las empresas
+[01:33:35] y si todo el tema de inteligencia artificial
+[01:33:38] se pone caro
+[01:33:39] lo caro si decepciona
+[01:33:41] inicia a caer mucho más rápido
+[01:33:43] la ganancia de las empresas ronda
+[01:33:46] y aquí pueden ver
+[01:33:47] el 12.4% del PBI señores, o sea ese es un montón, es un montón, tú dirás 12% es nada, es un montón, estamos hablando de producto bruto interno de un país
+[01:33:59] y un país desarrollado señores, ya no un país de tercer mundo, obviamente para los que viven pues en la town, incluido yo aquí, cuando vemos pues esos números
+[01:34:09] tú dices 15%, 20% de interés
+[01:34:12] en los bancos dices
+[01:34:13] estás acostumbrado
+[01:34:15] pero eso dile a un gringo
+[01:34:17] se asusta
+[01:34:18] y justo eso estaba escuchando un poco la conferencia
+[01:34:21] de nuestro
+[01:34:23] representante
+[01:34:25] el presidente del Banco Central de Reserva
+[01:34:27] cuando le preguntaron sobre ello, porque nuestras tasas son altas
+[01:34:30] en Perú
+[01:34:31] más allá de que
+[01:34:33] están conocidos porque no somos
+[01:34:36] pagadores
+[01:34:36] Por ende el seguro es mucho más caro
+[01:34:40] Por ende también no nos prestan dinero
+[01:34:42] Y esa es otra masterclass
+[01:34:44] Bueno, ya estamos casi llegando
+[01:34:48] Estamos ya casi llegando señores
+[01:34:50] Ya estamos casi llegando
+[01:34:51] La buena noticia
+[01:34:54] Porque hay que ver dos puntos
+[01:34:56] La buena noticia
+[01:34:57] El consumidor en su mejor nivel
+[01:35:00] En casi dos años
+[01:35:01] Se encuentra al día de hoy
+[01:35:03] La reacción, el SP500 cerró
+[01:35:06] Menos 0.50 ese mismo día del 24 de noviembre
+[01:35:09] O sea, estamos hablando que buena noticia
+[01:35:11] Reacciona mal el mercado
+[01:35:13] Nibiria, más 31.5%
+[01:35:17] Con el regreso de su CEO
+[01:35:19] Ya, su mejor día desde el 2003
+[01:35:22] Y luego, menos 5.9% el martes
+[01:35:26] Menos 3.9% el miércoles
+[01:35:29] Y Antropic sale en bolsa
+[01:35:34] Con 83 dólares
+[01:35:36] El martes 24 cerró por debajo de su precio en salida
+[01:35:40] O sea, literalmente señores
+[01:35:41] Space duró un poquito más arriba respecto a esto
+[01:35:45] Literalmente, duró un poco más arriba respecto a Antropic
+[01:35:49] Y eso que Antropic tuvo un muy buen FOMO para la salida
+[01:35:53] En un mercado sano señores
+[01:35:57] Y es lo que yo les decía
+[01:35:58] En un mercado sano, la buena noticia empuja
+[01:36:02] O sea, la buena noticia empuja
+[01:36:05] Cuando dejan de empujar es que alguien está vendiendo en la fuerza.
+[01:36:12] Cuatro señores, rebotes violentos y techos con el mismo ADN.
+[01:36:18] Quiere decir que la historia no te va a predecir, pero sí nos dice qué es normal y qué no es normal en estos mercados.
+[01:36:26] por ejemplo, nosotros llamamos también un poco, una vez les hacía el ejemplo con los pollitos
+[01:36:35] para el que me sigue, cuando hablábamos del cisne negro, yo les explicaba que es un cisne negro
+[01:36:42] y cómo funciona un cisne negro con el ejemplo del pollito
+[01:36:46] pero hoy vamos a hablar del pavo, ya que estamos cerca a fiestas navideñas y la fiesta de año nuevo
+[01:36:53] Entonces, un pavo, señores, come todos los días
+[01:37:00] Cada comida confirma su teoría de que el granjero le cuida
+[01:37:07] Nunca va a pensar que el granjero se lo va a comer
+[01:37:10] Porque obviamente todos los días le da de comer
+[01:37:12] Su confianza es máxima justo a la víspera de acción de gracias
+[01:37:20] O sea, al día de hoy
+[01:37:22] ¿Y qué pasa justo cuando su máxima confianza está en la víspera de acción de gracia?
+[01:37:29] ¿Qué pasó con el pavo?
+[01:37:32] Eso se llama cisne negro
+[01:37:34] Les recomiendo leerse ese libro
+[01:37:37] Muy bueno para nosotros que somos especuladores
+[01:37:41] Les recomiendo entender que es un cisne negro
+[01:37:44] Pero lo mismo aquí te estoy mostrando como el pavo
+[01:37:47] Nunca pensaría que el granjero
+[01:37:50] pues
+[01:37:51] se lo comería, ¿no?
+[01:37:54] entonces señores
+[01:37:55] pues ese día que se lo come
+[01:37:58] el granjero, justo a víspera
+[01:38:00] de acción de gracia, pues es su
+[01:38:02] cisne negro
+[01:38:04] mi lección
+[01:38:05] ¿qué pasa con esto?
+[01:38:07] cisne negro
+[01:38:08] mil días de datos
+[01:38:11] no avisan del día 1001
+[01:38:14] clave, frase sasa
+[01:38:16] para que se lo puedan llevar señores
+[01:38:18] mil días de datos
+[01:38:19] no avisan del día 1001, por eso les decía que el pasado describe el régimen anterior
+[01:38:28] pero no el cambio de régimen, se los recomiendo es un librazo señores que les va a abrir
+[01:38:36] la mente, los mejores días en los peores mercados, en mercados bajistas hemos visto
+[01:38:45] mejores días en los peores mercados. En los mercados bajistas casi el 48% de los mejores
+[01:38:52] días han sido en los peores mercados. En los dos primeros meses de un alcista casi
+[01:39:00] el 28% han sido mercados muy malos. En el resto de alcista un 24%. El lunes 23 de noviembre
+[01:39:10] Vimos más 4.73%, el mejor día del SP500 desde abril del 2025
+[01:39:19] Y el del abril del 2025 llegó en plena caída por los aranceles
+[01:39:25] Un rebote violento, no te dice la dirección, te dice que el mercado está nervioso
+[01:39:33] Y eso es lo que les decía, que todo si lo llevamos a data, lo llamamos gama negativa
+[01:39:39] pero si lo llevamos a la macroeconomía es un mercado que está sensible
+[01:39:44] y a eso es lo que les llamaba en los slides anteriores
+[01:39:48] tres techos, el mismo ADN señores
+[01:39:52] o sea que quiere decir que en estos tres techos hemos visto lo mismo
+[01:39:55] marzo del 2000
+[01:39:57] marzo del 2000 a la par señores se hizo el techo
+[01:40:01] el líder se rompió, o sea Nasdaq 10 de marzo
+[01:40:07] Y la FED subía un 6.5% hasta 6.5% en mayo, que vimos un 49% de descuento en los mercados.
+[01:40:21] Octubre de 2007, julio de 2007, tres meses antes, hizo el techo, que se rompió los bancos, siempre algo se tiene que romper para ver una caída señores.
+[01:40:35] desde febrero de 2007
+[01:40:38] la FED que hizo
+[01:40:40] empezó a bajar en septiembre
+[01:40:42] pero estaban bajando
+[01:40:44] los tipos de interés Gregory
+[01:40:45] vuelvo y les repito, miren las masterclass
+[01:40:48] hay bajadas
+[01:40:50] de tipo de interés
+[01:40:51] de emergencia y bajadas de tipo de interés
+[01:40:54] porque realmente están cumpliendo su meta
+[01:40:56] en las de emergencia es donde tenemos grandes
+[01:40:58] correcciones, como estuvo
+[01:41:00] la bolsa, menos 57%
+[01:41:02] enero de 2022
+[01:41:04] Después, octubre de 2021, dos meses antes, hizo techo, que se rompió ARK desde el febrero de 2021, todos deben saber, y después subió todo, o sea, la FED subió todo el 2022, ¿por qué? Por inflación, subió los tipos. ¿Cuánto cayó en el mercado? 25%.
+[01:41:24] Gregorio, ¿y por qué aquí cayó respecto menos a los otros?
+[01:41:28] Porque había más liquidez, les recuerdo, porque venía de un QE, de una inyección de tipo de interés cero.
+[01:41:34] Entonces había mucho dinero.
+[01:41:37] Octubre de 2026, cuatro meses antes, el líder se rompió.
+[01:41:42] ¿Qué se rompió en ese momento, señores?
+[01:41:45] ¿Qué se rompió? Los chips.
+[01:41:50] Desde el 6 de octubre.
+[01:41:53] La FED sube desde septiembre.
+[01:41:56] Hasta ahorita vamos a un 10% en caída aproximadamente.
+[01:42:01] Las señales de los techos anteriores ya aparecieron, señores.
+[01:42:06] Muy similar.
+[01:42:08] Falta la confirmación.
+[01:42:10] ¿Qué es?
+[01:42:11] Que el margen se desarme.
+[01:42:13] ¿Ya?
+[01:42:14] Ok.
+[01:42:15] ¿Ya llegó el taxisto?
+[01:42:16] ¿Ya llegó el taxisto?
+[01:42:17] Ya pidan, pidan.
+[01:42:19] No, no, ya me como algo allá.
+[01:42:26] Nueve rebotes como el del lunes, señores, hemos tenido.
+[01:42:29] Nueve rebotes como lo que hemos visto el lunes.
+[01:42:31] O sea, el dato en contra que tenemos al día de hoy.
+[01:42:35] Marcaron el piso cero, en este caso, señores, ya, marcaron el piso de seis de nueve.
+[01:42:45] Eso lo dice la historia, ya, 1997, 1998, el 2010, el 2011, el 2018 y el 2025.
+[01:42:56] En los 6, la FED estaba quieta o bajando tasas en los meses siguientes.
+[01:43:05] 3 de 9 terminaron bajista.
+[01:43:09] O sea, 6 marcaron el piso y 3 de 9 fueron bajista.
+[01:43:15] ¿Cuándo? En el 2001, en el 2008 y en el 2020.
+[01:43:20] La FED bajaba las tasas, pero se rompieron las ganancias, el crédito o la economía.
+[01:43:28] En ninguno de los nueve, la FETE estaba subiendo tasas en los siguientes meses.
+[01:43:34] El 2026 sería el primero.
+[01:43:38] Esa es la gran diferencia de todos estos ciclos de qué es lo que estaba haciendo la FETE.
+[01:43:44] Es muy, pero muy importante.
+[01:43:49] Para las personas que están en el Instagram, el Discord es el Discord a pago.
+[01:43:55] Les recuerdo que cuesta 150 dólares mensuales
+[01:43:59] Y si quieres pagar el anual
+[01:44:00] ¿Quedan todavía cupos, Mili?
+[01:44:04] Quedan dos
+[01:44:04] Tienen dos cupos a 50% de descuento
+[01:44:07] Que les saldría 900 dólares el año
+[01:44:10] Ahí tienen en la parte del link
+[01:44:13] Pero en el Discord Free no se envían
+[01:44:19] Y atentos ahí a los Discord
+[01:44:21] Porque yo literalmente en mi Discord no
+[01:44:24] No, no, no. El caso alcista con datos. Esto es algo puntual para decir que esto podría ser, por eso les digo, hay que tener ambos escenarios para que cuando en ambos escenarios tengamos estos resultados, pues ejecutemos de una manera.
+[01:44:47] En este caso, por ejemplo, si nos vamos a un caso alcista, la mayoría de las correcciones no termina en bajista.
+[01:44:56] Desde 1974, solo 6 de 27 llegaron a menos 20%.
+[01:45:01] La liquidez sigue holgada.
+[01:45:04] El índice de condiciones financieras de la Fed de Chicago está en menos 0.46.
+[01:45:10] La economía acelera.
+[01:45:13] Vemos que el PBI todavía sigue fuerte.
+[01:45:15] Lo hemos visto a un 4.3% la semana pasada. No, ayer, disculpen. Y las empresas ganan como nunca. Eso es un caso alcista. Seguir viendo que las empresas sigan ganando. Pero, puntualmente, ya, ¿por qué no es mi escenario base?
+[01:45:36] En esas correcciones la FED casi nunca estaba subiendo tasas con inflación
+[01:45:43] O sea, todos estos escenarios son alcistas
+[01:45:45] Pero en esos escenarios la FED no estaba subiendo los tipos como lo está haciendo ahora
+[01:45:51] Y el tema de la inflación igual
+[01:45:54] El apalancamiento no se desarmó
+[01:45:59] Y el líder del ciclo está roto puntualmente
+[01:46:05] Ganancias en 12.4% del PBI contra un promedio histórico de 7.3
+[01:46:14] Hay más espacio para bajar que para subir
+[01:46:18] Puntualmente señores, cuando teníamos el tema de la burbuja del .com
+[01:46:23] La burbuja del .com en su promedio sumaba al PBI un 7.3
+[01:46:29] Al día de hoy suma un 12.4 del PBI
+[01:46:34] Miren esa subida, señores. Entonces, si ustedes se pueden percatar, aún hay un perfil de subida de tipo de interés. Y les vuelvo y repito, miren los bonos de dos años. No es una especulación en base a lo que piense, sino es en base a lo que ven qué es lo que hacen los tipos de interés basados en los bonos de dos años.
+[01:46:57] entonces si no puedes rebatir mejor argumento contrario todavía no tienes una tesis y eso es
+[01:47:06] muy importante en estos ciclos seis luces una regla y la mayoría siempre va a mandar por eso
+[01:47:15] digo de todos sus factores tienen que ver que tienen que rimar para que para que recién podamos
+[01:47:23] apretar el gatillo señores cuáles son esas seis luces 1 1 el precio el índice el índice y el
+[01:47:39] líder siguen en tendencia estamos en la parte roja o sea al día de hoy el precio está por debajo de
+[01:47:46] su media de 50 100 y 200 días o sea literalmente estamos hablando que está por debajo de sus medias
+[01:47:54] normalmente entonces el precio aún no nos dice que podríamos estar ante un mercado alcista 2 la
+[01:48:06] amplitud la caída es de pocos o de muchos entonces al día de hoy tenemos que revisar cuántas cuántas
+[01:48:16] empresas dentro de ese índice están cayendo y cuántas no están cayendo que recuerden que
+[01:48:23] Si ustedes operan S&P 500, Nasdaq 100, Dow Jones, son empresas dentro de una canasta.
+[01:48:29] Entonces, si tú operas Nasdaq 100, es entender de esos 100 cuántos están subiendo y cuántos están bajando.
+[01:48:37] Al día de hoy, 370 acciones, viendo lo que pasó ayer, están subiendo y 128 están bajando.
+[01:48:47] Y es un equipo onderado, o sea, todos están al mismo nivel.
+[01:48:50] entonces ahí hay una señal podríamos decir verde
+[01:48:54] pero recuerden que todavía tenemos que confirmar
+[01:48:59] en las siguientes sesiones
+[01:49:01] porque recuerden ya les he dicho en diciembre
+[01:49:03] tenemos el 9 tenemos un resultado basado en el CLI
+[01:49:08] que es el G7
+[01:49:09] que es lo que nos daría ya una ventana mucho más clara
+[01:49:12] defensivo
+[01:49:14] el dinero huye a lo seguro
+[01:49:16] y es lo que estamos viendo
+[01:49:17] En esta semana hemos visto más dinero entrar en salud y consumo básico. Y cuando vemos esa rotación son épocas donde ya, donde puntualmente te das cuenta que la liquidez inicia a preferir ciertos sectores y ya no exponenciarse a otros sectores.
+[01:49:37] Entonces exponerse a otros sectores. Entonces en este caso hemos visto una subida muy fuerte en salud y en consumo básico.
+[01:49:44] Bonos. La curva de las tasas muestran estrés. En este caso los bonos de 10 años baja de 5.15 a 4.86 mientras la FED inicia a subir.
+[01:50:01] Entonces, aquí hay que seguir dándole ojito, que todavía no está en rojo.
+[01:50:07] Para ahí pueden ver el split de bonos entre la de 10 y 2 años.
+[01:50:11] Esa es la que usan muchos fondos como indicador.
+[01:50:16] En lo macro, la economía sigue creciendo.
+[01:50:20] En este caso, vemos un ICM 55.5, pero con una inflación de 3.3.
+[01:50:27] Y eso es lo que digo, todavía estamos en un punto ámbar.
+[01:50:29] ¿Por qué? Porque hemos visto que el crecimiento, pues si mantenemos con una inflación alta, no da espacio a que la Fed haga recorte de tipos.
+[01:50:40] Veamos un apalancamiento. Solo el 3.6% bajó el récord. O sea, ¿qué quiere decir? Que hay mucho apalancamiento, señores.
+[01:50:49] Y eso cuando se caiga, ahí es clave. Ahí es clave porque justo en la masterclass anterior les mencionaba cuánta gente se ha endeudado para no perderse este gran rally de los mercados, cuando todo subió. Y ahí es cuando te das cuenta que la gente se endeuda por no perder oportunidades.
+[01:51:09] Entonces tenemos tres rojas, dos ámbar y uno verde
+[01:51:17] Y el gatillo del SOX activado
+[01:51:20] Que quiere decir que el tema de semiconductores sigue por debajo de 10.500
+[01:51:25] Entonces, para mí hay que entender puntualmente qué es lo que veo al día de hoy
+[01:51:32] Veo que aún probablemente no sea un piso
+[01:51:37] Hasta no confirmar ciertas cosas más
+[01:51:40] pero podemos ver que del récord que tuvo 7.813 como el máximo histórico en 6 de octubre
+[01:51:50] y el cierre del 20 de noviembre en 6.910 tuvimos un 11.6% por debajo
+[01:52:01] es la caída que hemos visto en el SP
+[01:52:04] En el intermedio, o sea, ahora vemos el rebote, los flujos con la fecha
+[01:52:10] Hemos visto que las pensiones han comprado hasta el 30 de noviembre
+[01:52:14] ¿Qué quiere decir? Que los cortos cubriéndose y la volatilidad puede iniciar a ceder
+[01:52:19] Y segundo tiempo, señores, que estamos hablando en diciembre del 2027
+[01:52:26] Si la FED sigue subiendo, muy probablemente el margen va a iniciar a desarmarse
+[01:52:33] Por eso nos espera, señores, nos espera un 2027 muy pero muy volátil. Si al día de hoy hemos visto volatilidad, pues 2027 nos recibe una volatilidad mucho más alta respecto a este año, el 2026.
+[01:52:54] Entonces, ¿qué es lo que yo estoy viendo? En este caso, para ya poder llegar al punto final, al día de hoy estamos en estos niveles, tenemos todavía un put wall en 7000, que fue el piso del miércoles, en 7300 es clave, ¿por qué?
+[01:53:17] Porque si respete 7300 y rebota a la baja, es muy probablemente que sigamos una tendencia bajista.
+[01:53:28] En 7350 estaríamos por la media de 200 días del Citibank, ya.
+[01:53:35] Y por arriba de 7474, ya, los CTA cubren cortos.
+[01:53:43] Por ende, por estos niveles ya estaríamos llegando a una gama neutral. ¿Qué pasaría en una gama neutral? Ya no habría mucha aceleración de precio, ¿ok? Entonces ya no habría mucha aceleración de precio, por eso es muy importante ver que si 7350 va a ser la primera resistencia, o sea, si están comprando ahí va a ser un, podríamos llamar como uno de los primeros take profits si estás comprando al día de hoy.
+[01:54:13] y si rompe yo pues estaríamos hablando de que probablemente inicia a buscar ya
+[01:54:20] niveles mucho más arriba porque de ahí como bien les digo ya la gama se pone
+[01:54:25] neutral ok y para mí es muy importante entre 7.300 y 7.350
+[01:54:34] por debajo de 7.000 señores ya por debajo de 7.000 si prueba nuevamente los
+[01:54:40] 7.000 para abajo, ya ahí sí muy probablemente nos vayamos buscando los 6.200, ¿no?
+[01:54:47] Ahí sí estaríamos viendo ya un mercado bajista.
+[01:54:51] Entonces, estos son los niveles que ustedes tienen que darle seguimiento los siguientes días, ¿no?
+[01:54:58] Entonces, eso que nos llevaría, ya nos estaría llevando, si rompe los 7.474, nos estaría llevando a los 7.800 probablemente,
+[01:55:09] pero si no rompe el 300 y 350 nos vamos para 6200 señores las fechas que deciden está este
+[01:55:22] ciclo señores por eso les decía a fin de mes tenemos el rebalanceo todo lo de las pensiones
+[01:55:27] que han entrado en compra termina el 30 de noviembre el 1 de diciembre hay que ver cómo
+[01:55:33] está el ISM, ya, si mejora o no mejora, el viernes 4 el empleo, recuerden, más empleo,
+[01:55:43] más difícil para la FED. Miércoles 9 de diciembre, la subida de tipos de interés,
+[01:55:49] literalmente el mercado ya lo descontó, o sea, ya el mercado, toda esta corrección
+[01:55:54] que hemos visto ya se la dio ya por descontada en esta subida de tipos de interés, es más,
+[01:55:58] si suben y dependiendo en qué precio está, muy probablemente, pues muchos busquen vender
+[01:56:03] caiga en las primeras horas y después tenga una subida no porque ya lo absorbió cuando se volvería
+[01:56:10] negativo en 9 diciembre si el 9 de diciembre suben 0.50 lo veo un poco difícil pero en caso pase eso
+[01:56:17] sí le daría pues un impulso mucho más a la baja a los mercados pero cosa que lo veo un poco
+[01:56:23] improbable de lo que sí veo es que sigan subiendo el próximo año más tipos de intereses en tres
+[01:56:31] semanas, o sea, la semana de diciembre, el margen de noviembre, en este caso la FINRA, empieza la
+[01:56:36] queda de 8% desde el récord, hay que darle seguimiento, ¿ya? Y el 18 de diciembre, señores,
+[01:56:44] es el vencimiento de opciones más grande, bueno, es el último del año, señores, y se termina el
+[01:56:52] soporte de la volatilidad, que se, y literalmente el 18 de diciembre es donde probablemente ya pues
+[01:57:00] es donde todo, todo, todo lo que hemos visto en el año, puntualmente ese día
+[01:57:04] veamos un movimiento muy interesante por el tema de opciones.
+[01:57:09] Y, ¿qué decirles? Enero inicia fuerte, ¿por qué?
+[01:57:13] ¿Por qué inician fuerte el 2027, el enero?
+[01:57:17] Porque nos va a poner, en este caso, la guía de las inversiones de la inteligencia artificial.
+[01:57:24] Si aumentan más personas en esta inversión o se inician a disminuir.
+[01:57:29] Si las personas inician a disminuir, pues señores, probablemente sea un 2027 a la baja, ¿no?
+[01:57:39] ¿Qué confirma cada camino? Como bien ahí le pueden tomar screen para que lo puedan ver, también los del VIP van a tener el video.
+[01:57:47] Cada una de estas cosas es muy importante para entender si nos vamos a la baja o si nos vamos a la alza.
+[01:57:56] Y puntualmente entre todo esto, yo estaría vigilando bastante semiconductores, señores, que es lo que realmente podría contagiar nuevamente a todo el sistema de tecnológicas.
+[01:58:10] Tres reglas para leer el próximo rebote. Uno, las capas, que es lo que les mencioné al inicio, cómo va a funcionar la noticia, porque por lo general lo bueno es bueno y lo malo es malo.
+[01:58:21] El régimen, un rebote violento te dice que el mercado está nervioso, pero no necesariamente que tocó piso.
+[01:58:29] Y la suma, la mayoría manda señores, si todas las evidencias nos llevan hacia una alza, pues nos vamos para arriba.
+[01:58:36] Y recordarles que Nasdaq ya cerró, fue el único que cerró GAAP y el que no cerró fue S&P 500 y Dow Jones.
+[01:58:44] Y eso ya lo hemos vivido este año en base a esos GAAPs.
+[01:58:47] Es muy importante darle seguimiento porque si sube sin cerrarlos, pues es una deuda que lo vamos a pagar más adelante. Esto no es un pronóstico, más si no es un mapa, señores.
+[01:59:01] Así que espero que les haya gustado señores, todo esto tiene literalmente para que entiendan, cada cosa tiene su forma de entender, su decisión y para armar una tesis.
+[01:59:15] Si tengo esto y esto, me baso hacia esta dirección. Si tengo esto y esto, me baso para la siguiente dirección. Señores de los que están en el VIP, si tienen preguntas, me lo pueden hacer. Si no, ya pues...
+
+[FIN]

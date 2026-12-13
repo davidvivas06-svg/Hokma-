@@ -26,6 +26,8 @@ Las reglas completas estan en `Estrategia Polanco/Estrategia Polanco.md`. Leelo 
 - **Capa A, tecnico y entradas**: zonas con precios exactos, donde entrar, stop y objetivos.
 No mezcles los niveles tecnicos con la lectura de direccion. Si la capa B de los mentores no coincide, dilo en una linea ("Erixon ve X, Yose ve Y").
 
+**Nota fija al marcar zonas (DAVID lo pidio):** debajo de las zonas escribe: "Recuerda: el Nasdaq suele manipular las zonas. A veces llega a la zona, la rompe como si fuera a seguir derecho, y luego vuelve a la zona, se monta en ella y ahi da el movimiento real. No te adelantes a la primera ruptura: espera a ver si recupera la zona." Yose y Erixon dicen lo mismo. Si el precio ya rompio una zona, di si la recupero o no.
+
 **Etiqueta de mentor (obligatoria):** cada zona y cada operacion lleva la etiqueta [Polanco], [Yose] o [Erixon] (o varias si coinciden, "[Polanco + Yose]"), con el nombre de la entrada (por ejemplo Yose "segundo golpe"). Una zona que dos mentores marcan igual vale mas: dilo. Lo que sale de las reglas de este archivo es [Polanco]. Si una regla de un mentor depende de algo que no tienes (barras de volumen, VWAP, indicador NCAT), dilo en vez de inventar el nivel. Son escenarios, no una orden.
 
 ## Datos

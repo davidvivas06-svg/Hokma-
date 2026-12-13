@@ -38,6 +38,11 @@ DAVID separa dos cosas muy diferentes y las dos van en el reporte, en este orden
 - **Capa A, tecnico y entradas** (punto 4): zonas, donde entrar, stop y objetivos.
 No mezcles los niveles tecnicos con la lectura de direccion. Si la capa B de los mentores no coincide, dilo en una linea ("Erixon ve X, Yose ve Y").
 
+## Nota fija cuando se marcan zonas (DAVID lo pidio, 2026-12-12)
+Cada vez que el reporte marque zonas, escribe esta nota debajo de ellas, tal cual:
+> **Recuerda:** el Nasdaq suele manipular las zonas. A veces llega a la zona, la rompe como si fuera a seguir derecho, y luego vuelve a la zona, se monta en ella y ahi da el movimiento real. No te adelantes a la primera ruptura: espera a ver si recupera la zona. (Pasó el viernes 2026-12-11.)
+Yose (el Nasdaq rompe la zona por pocos ticks y gira; se puede reentrar tras la ruptura, con el stop bajo la zona) y Erixon (barridos y falsos rompimientos antes del movimiento real) dicen lo mismo. Si el precio ya rompio una zona, di en el reporte si la recupero o no.
+
 ## Etiqueta de mentor (obligatoria)
 DAVID quiere saber con que estrategia se marco cada cosa. En el punto 4 del reporte:
 - Cada zona lleva precios exactos, marco y la etiqueta **[Polanco]**, **[Yose]** o **[Erixon]** (o varias si coinciden: "[Polanco + Yose]"). Una zona que dos mentores marcan igual vale mas: dilo.
