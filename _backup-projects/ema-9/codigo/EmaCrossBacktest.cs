@@ -26,6 +26,17 @@ namespace NinjaTrader.NinjaScript.Strategies
 
 	public class EmaCrossBacktest : Strategy
 	{
+		// Medios dias de MNQ 2019-05-27 a 2026-11-27: 66 fechas con su hora REAL de cierre NY (51 a 13:00, 15 a 13:15).
+		// Fuente: resultados/backtest-ema/early-close-days.csv (tarea 215, detectados en los datos). El plano sale de
+		// cierre - FlatMinutesBeforeClose: 12:00 en los de 13:00 y 12:15 en los de 13:15 (spec R10c).
+		// Un medio dia posterior a 2026-11-27 (p. ej. 2026-12-24) no esta aqui: agregarlo en el parametro "Medios dias".
+		private const string DefaultEarlyCloseDays =
+			"2019-05-27=13:00;2019-07-03=13:15;2019-07-04=13:00;2019-09-02=13:00;2019-11-28=13:00;2019-11-29=13:15;2019-12-24=13:15;2020-01-20=13:00;2020-02-17=13:00;2020-05-25=13:00;2020-07-03=13:00;2020-09-07=13:00;2020-11-26=13:00;2020-11-27=13:15;2020-12-24=13:15;"
+			+ "2021-01-18=13:00;2021-02-15=13:00;2021-05-31=13:00;2021-07-05=13:00;2021-09-06=13:00;2021-11-25=13:00;2021-11-26=13:15;2022-01-17=13:00;2022-02-21=13:00;2022-05-30=13:00;2022-06-20=13:00;2022-07-04=13:00;2022-09-05=13:00;2022-11-24=13:00;2022-11-25=13:15;"
+			+ "2023-01-16=13:00;2023-02-20=13:00;2023-05-29=13:00;2023-06-19=13:00;2023-07-03=13:15;2023-07-04=13:00;2023-09-04=13:00;2023-11-23=13:00;2023-11-24=13:15;2024-01-15=13:00;2024-02-19=13:00;2024-05-27=13:00;2024-06-19=13:00;2024-07-03=13:15;2024-07-04=13:00;"
+			+ "2024-09-02=13:00;2024-11-28=13:00;2024-11-29=13:15;2024-12-24=13:15;2025-01-20=13:00;2025-02-17=13:00;2025-05-26=13:00;2025-06-19=13:00;2025-07-03=13:15;2025-07-04=13:00;2025-09-01=13:00;2025-11-27=13:00;2025-11-28=13:15;"
+			+ "2026-01-19=13:00;2026-02-16=13:00;2026-05-25=13:00;2026-06-19=13:00;2026-07-03=13:00;2026-09-07=13:00;2026-11-26=13:00;2026-11-27=13:15";
+
 		#region Tipos internos
 		private class TradeRec
 		{
@@ -126,7 +137,8 @@ namespace NinjaTrader.NinjaScript.Strategies
 				EntryEndTime = "13:30";   // base provisional 4 h; variante "14:30" (spec decision 5)
 				ForceFlatTime = "15:00";
 				FlatMinutesBeforeClose = 60;   // solo para medios dias listados: plano = cierre - este margen
-				EarlyCloseDays = "";
+				EarlyCloseDays = DefaultEarlyCloseDays;   // 66 medios dias con hora real de cierre; vaciar el campo = sin medios dias
+				MaxGapMinutes = 4;   // hueco = minutos sin barra; 5 o mas seguidos es el criterio de hueco real de la auditoria (tarea 215)
 				PlatformTimeZoneId = "";
 				TickSizeParam = 0.25;
 				PointValueUSD = 2.0;
@@ -248,7 +260,7 @@ namespace NinjaTrader.NinjaScript.Strategies
 			return null;
 		}
 
-		// Formato: "2025-11-28=13:00;2025-12-24=13:00" (hora NY de cierre de la sesion anticipada). No hay lista por defecto: no se inventan fechas.
+		// Formato: "2025-11-28=13:15;2025-12-24=13:15" (hora NY REAL de cierre de la sesion anticipada). El defecto es DefaultEarlyCloseDays (datos de la tarea 215).
 		private bool ParseEarlyClose(out string err)
 		{
 			err = null;
@@ -387,7 +399,13 @@ namespace NinjaTrader.NinjaScript.Strategies
 
 			DateTime openNY = OpenNY(0);
 			DateTime nextOpenNY = ToNY(Time[0]);   // apertura de la barra siguiente si no hay hueco
-			bool gapped = hasPrev && openNY > lastNextOpenNY;
+			// Hueco = minutos sin barra entre el cierre de la barra anterior y la apertura de esta (0 si son contiguas).
+			// Solo cuenta como interrupcion de sesion si supera MaxGapMinutes o si cruza de dia NY (cruza el cierre de sesion).
+			// Un hueco corto (un minuto sin operaciones) no corta la posicion: se anota SHORT_GAP en flags y sigue la logica normal.
+			bool tzOk = openNY != DateTime.MinValue && lastNextOpenNY != DateTime.MinValue;
+			double gapMin = (hasPrev && tzOk) ? (openNY - lastNextOpenNY).TotalMinutes : 0.0;
+			bool gapped = hasPrev && tzOk && (gapMin > MaxGapMinutes || openNY.Date != lastNextOpenNY.Date);
+			bool shortGap = hasPrev && !gapped && gapMin > 0.0;
 			lastNextOpenNY = nextOpenNY; hasPrev = true;
 
 			ProcessFills(openNY);
@@ -417,11 +435,13 @@ namespace NinjaTrader.NinjaScript.Strategies
 			{
 				if (gapped)
 				{
-					// Posicion abierta a traves de un hueco de datos: el cierre real ya no es posible a precio de sesion.
+					// Posicion abierta a traves de un hueco largo o de un cambio de dia: el cierre a precio de sesion ya no es posible.
 					cur.Flags += "HELD_ACROSS_GAP;";
-					ExitCurrent("GAP_UNLISTED_EARLY_CLOSE");
+					ExitCurrent("DATA_GAP");
 					return;
 				}
+				if (shortGap && !cur.Flags.Contains("SHORT_GAP"))
+					cur.Flags += "SHORT_GAP;";
 				if (nextOpenNY.TimeOfDay >= flatT)
 				{   // R10c: plano en la primera apertura >= ForceFlatTime; la posicion vive entre EntryEndTime y ForceFlatTime
 					ExitCurrent(earlyClose.ContainsKey(nextOpenNY.Date) ? "EARLY_CLOSE" : "SESSION_END");
@@ -742,6 +762,11 @@ namespace NinjaTrader.NinjaScript.Strategies
 		[NinjaScriptProperty]
 		[Display(Name = "Medios dias (yyyy-MM-dd=HH:mm;...)", Order = 5, GroupName = "2 Sesion")]
 		public string EarlyCloseDays { get; set; }
+
+		[NinjaScriptProperty]
+		[Range(0, 1440)]
+		[Display(Name = "Hueco max. tolerado (min sin barra)", Order = 7, GroupName = "2 Sesion")]
+		public int MaxGapMinutes { get; set; }
 
 		[NinjaScriptProperty]
 		[Display(Name = "Zona de la plataforma (vacio = la de NT8)", Order = 6, GroupName = "2 Sesion")]
