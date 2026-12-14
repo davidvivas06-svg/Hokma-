@@ -1,0 +1,22 @@
+fecha;regla_feriado
+2019-12-25;25-dic
+2020-01-01;1-ene
+2020-04-10;Viernes Santo
+2020-12-25;25-dic
+2021-01-01;1-ene
+2021-12-24;25-dic cae en sabado (observado)
+2022-04-15;Viernes Santo
+2022-12-26;25-dic cae en domingo (observado)
+2023-01-02;1-ene cae en domingo (observado)
+2023-12-25;25-dic
+2024-01-01;1-ene
+2024-03-29;Viernes Santo
+2024-12-25;25-dic
+2025-01-01;1-ene
+2025-04-18;Viernes Santo
+2025-12-25;25-dic
+2025-12-26;sin regla de feriado: HUECO
+2025-12-29;sin regla de feriado: HUECO
+2025-12-30;sin regla de feriado: HUECO
+2025-12-31;sin regla de feriado: HUECO
+2026-01-01;1-ene

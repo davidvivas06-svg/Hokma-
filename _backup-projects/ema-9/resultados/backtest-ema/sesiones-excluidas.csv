@@ -1,0 +1,40 @@
+fecha;motivo;ultima_barra;barras_RTH;max_min_sin_barra_RTH
+2020-03-09;hueco_RTH_13min;2020-03-09 17:00:00;376;13
+2020-03-12;hueco_RTH_13min;2020-03-12 17:00:00;358;13
+2020-03-16;hueco_RTH_14min;2020-03-16 17:00:00;376;14
+2020-03-18;hueco_RTH_13min;2020-03-18 17:00:00;377;13
+2020-04-07;hueco_RTH_5min;2020-04-07 17:00:00;381;5
+2020-04-10;sin_barras_feriado:Viernes Santo;;0;
+2020-10-23;sin_RTH;2020-10-23 05:49:00;0;-1
+2020-11-23;hueco_RTH_9min;2020-11-23 17:00:00;381;9
+2020-12-25;sin_barras_feriado:25-dic;;0;
+2021-01-01;sin_barras_feriado:1-ene;;0;
+2021-04-02;sin_RTH;2021-04-02 09:15:00;0;-1
+2021-08-25;hueco_RTH_12min;2021-08-25 17:00:00;378;12
+2021-12-24;sin_barras_feriado:25-dic cae en sabado (observado);;0;
+2022-04-15;sin_barras_feriado:Viernes Santo;;0;
+2022-12-26;sin_barras_feriado:25-dic cae en domingo (observado);;0;
+2023-01-02;sin_barras_feriado:1-ene cae en domingo (observado);;0;
+2023-04-05;truncada_RTH;2023-04-05 14:03:00;273;0
+2023-04-07;sin_RTH;2023-04-07 09:15:00;0;-1
+2023-12-25;sin_barras_feriado:25-dic;;0;
+2024-01-01;sin_barras_feriado:1-ene;;0;
+2024-03-29;sin_barras_feriado:Viernes Santo;;0;
+2024-07-19;hueco_RTH_11min;2024-07-19 17:00:00;379;11
+2024-08-02;hueco_RTH_8min;2024-08-02 17:00:00;382;8
+2024-12-25;sin_barras_feriado:25-dic;;0;
+2025-01-01;sin_barras_feriado:1-ene;;0;
+2025-01-09;sin_RTH;2025-01-09 09:30:00;0;-1
+2025-04-18;sin_barras_feriado:Viernes Santo;;0;
+2025-10-31;sin_RTH;2025-10-31 09:08:00;0;-1
+2025-12-24;sin_RTH;2025-12-24 09:16:00;0;-1
+2025-12-25;sin_barras_feriado:25-dic;;0;
+2025-12-26;sin_barras_dia_laborable_HUECO;;0;
+2025-12-29;sin_barras_dia_laborable_HUECO;;0;
+2025-12-30;sin_barras_dia_laborable_HUECO;;0;
+2025-12-31;sin_barras_dia_laborable_HUECO;;0;
+2026-01-01;sin_barras_feriado:1-ene;;0;
+2026-04-03;sin_RTH;2026-04-03 09:15:00;0;-1
+2026-06-11;hueco_RTH_33min;2026-06-11 17:00:00;345;33
+2026-06-25;hueco_RTH_20min;2026-06-25 17:00:00;370;20
+2026-07-17;hueco_RTH_68min;2026-07-17 17:00:00;322;68

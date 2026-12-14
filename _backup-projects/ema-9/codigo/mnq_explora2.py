@@ -1,0 +1,12 @@
+import sys; sys.path.insert(0, r"C:\Users\DAVID VIVAS\Hokma\projects\ema-9\codigo")
+from mnq_carga import *
+a = carga("09-26"); b = carga("12-26")
+print(len(a), a.index[0], a.index[-1])
+com = a.index.intersection(b.index)
+print("comunes", len(com), "solo a", len(a.index.difference(b.index)), "solo b hasta fin de a", (b.index[b.index<=a.index[-1]].difference(a.index)).size)
+d = (b.loc[com,"close"]-a.loc[com,"close"])
+v = (b.loc[com,"volume"]==a.loc[com,"volume"])
+print(d.round(2).value_counts().head(8))
+s = pd.DataFrame({"d":d,"veq":v})
+s["m"]=s.index.to_period("M")
+print(s.groupby("m").agg(dmin=("d","min"),dmax=("d","max"),dn=("d",lambda x:x.round(2).nunique()),veq=("veq","mean")).tail(14))
