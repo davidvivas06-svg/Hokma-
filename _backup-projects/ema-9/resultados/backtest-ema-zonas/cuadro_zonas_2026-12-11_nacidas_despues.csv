@@ -1,0 +1,5 @@
+zona_id;fuente;operacion;borde_bajo;borde_alto;nace;donde_se_acumulo;vol_salida;toques;distancia_930_pts;estado;momento
+S60-014846;S60;VENTAS;26522.75;26532.75;2026-12-11 15:00;nivel: swing high 60m barra 2026-12-11 12:00;n/a (nivel);0;480.25;fresca;nacidas_despues
+S60-014842;S60;VENTAS;26194.0;26204.0;2026-12-11 10:00;nivel: swing high 60m barra 2026-12-11 07:00;n/a (nivel);1;151.5;con toques;nacidas_despues
+S60-014843;S60;COMPRAS;25952.25;25962.25;2026-12-11 14:00;nivel: swing low 60m barra 2026-12-11 11:00;n/a (nivel);0;80.25;fresca;nacidas_despues
+S4H-004273;S4H;COMPRAS;25632.5;25642.5;2026-12-11 17:00;nivel: swing low 240m barra 2026-12-11 06:00;n/a (nivel);0;400.0;fresca;nacidas_despues

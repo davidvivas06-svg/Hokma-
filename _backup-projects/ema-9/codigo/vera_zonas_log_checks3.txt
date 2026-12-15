@@ -1,0 +1,35 @@
+=== 3a. TOQUES: 10 zonas con maquina de estados minuto a minuto (otro algoritmo) ===
+  PD-001128 VENTAS 2021-04-29 09:30 toques Joel 2, mios (minuto a minuto) 2, eventos en ventana en CSV 0, recuperada_n 0 -> OK
+  ON-003421 COMPRAS 2023-07-21 09:30 toques Joel 3, mios (minuto a minuto) 3, eventos en ventana en CSV 2, recuperada_n 0 -> OK
+  PW-001060 VENTAS 2025-09-01 09:30 toques Joel 2, mios (minuto a minuto) 2, eventos en ventana en CSV 0, recuperada_n 0 -> OK
+  S60-002684 VENTAS 2021-05-27 14:00 toques Joel 3, mios (minuto a minuto) 3, eventos en ventana en CSV 1, recuperada_n 0 -> OK
+  S60-006998 VENTAS 2023-04-23 19:00 toques Joel 3, mios (minuto a minuto) 3, eventos en ventana en CSV 3, recuperada_n 0 -> OK
+  S4H-003326 VENTAS 2025-05-22 02:00 toques Joel 2, mios (minuto a minuto) 2, eventos en ventana en CSV 1, recuperada_n 0 -> OK
+  S4H-000721 COMPRAS 2021-05-17 10:00 toques Joel 3, mios (minuto a minuto) 3, eventos en ventana en CSV 3, recuperada_n 0 -> OK
+  ACUM-000472 VENTAS 2023-10-03 07:30 toques Joel 2, mios (minuto a minuto) 2, eventos en ventana en CSV 2, recuperada_n 0 -> OK
+  S4H-000006 VENTAS 2020-03-04 10:00 toques Joel 2, mios (minuto a minuto) 2, eventos en ventana en CSV 0, recuperada_n 1 -> OK
+  S60-003033 COMPRAS 2021-07-22 02:00 toques Joel 1, mios (minuto a minuto) 1, eventos en ventana en CSV 0, recuperada_n 1 -> OK
+  10 de 10 iguales
+=== 3b. EVENTOS DE JOEL: cada uno es llegada real? ventana, dias excluidos, roll ===
+  filas 14364; violaciones: {'rango': 0, 'previo': 0, 'ventana': 0, 'dia': 0, 'flag': 0, 'roll': 0, 'antes_nace': 0, 'skip25': 0, 'gap': 0}
+  eventos por ventana: min hora 09:31, max hora 14:30
+  segmento coherente con fecha < 2024-11-25: True
+  primeros eventos OOS: 2024-11-25  ultimos IS: 2024-11-22
+  eventos 3a llegada en tabla propia (conteos llegada=3): 3291 valores llegada: ['1', '2', '3', '4+']
+=== 4. CONTEOS: reproducir cifras de conteos_zonas_eventos.csv ===
+  fuente x ventana x segmento x llegada(1-3): 72 de 72 celdas iguales
+  ejemplos: PD 13:30 IS ll1 = 1000; S60 13:30 OOS ll2 = 335; ACUM 13:30 IS ll1 = 213; ON 14:30 IS ll1 = 1594; S4H 13:30 IS ll3 = 105; PW 13:30 OOS ll1 = 88
+  DECISION 13:30 IS llegada 1: Joel 3669 mio 3669 OK
+  DECISION 13:30 IS llegada 2: Joel 1090 mio 1090 OK
+  DECISION 13:30 IS llegada 3: Joel 388 mio 388 OK
+  DECISION 13:30 OOS llegada 1: Joel 1614 mio 1614 OK
+  DECISION 13:30 OOS llegada 2: Joel 442 mio 442 OK
+  DECISION 13:30 OOS llegada 3: Joel 150 mio 150 OK
+  CIFRA 4759 (decision, IS, llegada 1 y 2, 13:30): mio = 4759
+  decision IS ll1-2 con fusion de eventos de UNA sola fuente (spec dice 'dos o mas fuentes'): 42 anclas, 42 eventos absorbidos
+=== SUPUESTOS que mueven conteos ===
+  solape ACUM 'min': ACUM zonas 939 (duplicadas 149 de 1088 candidatas)
+  solape ACUM 'union': ACUM zonas 995 (duplicadas 93 de 1088 candidatas)
+  solape ACUM 'nueva': ACUM zonas 951 (duplicadas 137 de 1088 candidatas)
+  solape ACUM 'max': ACUM zonas 967 (duplicadas 121 de 1088 candidatas)
+  SIN 'armada' (rota literal desde el nacimiento): eventos 13:30 = 12743 (Joel 12743); decision IS ll1-2 13:30 = 4763 (Joel 4759)

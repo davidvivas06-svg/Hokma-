@@ -1,0 +1,33 @@
+=== 2. NIVELES A MANO (datos crudos, ventana por cadena de texto) ===
+PD PD-000003 nace 2020-03-03 09:30 nivel Joel 12058.75 crudo 12058.75 (390 velas) Pv=2020-03-02 es_sesion_utilizable_previa=True -> OK
+PD PD-001691 nace 2021-11-19 09:30 nivel Joel 19985.50 crudo 19985.50 (390 velas) Pv=2021-11-18 es_sesion_utilizable_previa=True -> OK
+PD PD-003384 nace 2023-07-28 09:30 nivel Joel 19056.50 crudo 19056.50 (390 velas) Pv=2023-07-27 es_sesion_utilizable_previa=True -> OK
+PD PD-005071 nace 2025-04-01 09:30 nivel Joel 20488.75 crudo 20488.75 (390 velas) Pv=2025-03-31 es_sesion_utilizable_previa=True -> OK
+PD PD-006764 nace 2026-12-11 09:30 nivel Joel 27033.25 crudo 27033.25 (390 velas) Pv=2026-12-10 es_sesion_utilizable_previa=True -> OK
+PW PW-000003 nace 2020-03-10 09:30 semana 2020-03-02..2020-03-06 nivel Joel 11932.25 crudo 11932.25 primer dia semana=2020-03-10 -> OK
+PW PW-000327 nace 2021-11-15 09:30 semana 2021-11-08..2021-11-12 nivel Joel 19579.50 crudo 19579.50 primer dia semana=2021-11-15 -> OK
+PW PW-000651 nace 2023-07-24 09:30 semana 2023-07-17..2023-07-21 nivel Joel 18674.75 crudo 18674.75 primer dia semana=2023-07-24 -> OK
+PW PW-000980 nace 2025-04-07 09:30 semana 2025-03-31..2025-04-04 nivel Joel 21402.00 crudo 21402.00 primer dia semana=2025-04-07 -> OK
+PW PW-001304 nace 2026-12-07 09:30 semana 2026-11-30..2026-12-04 nivel Joel 27793.00 crudo 27793.00 primer dia semana=2026-12-07 -> OK
+ON ON-000003 nace 2020-03-02 09:30 nivel Joel 11864.00 crudo 11864.00 (930 velas, de 2020-02-28 18:01) -> OK
+ON ON-001719 nace 2021-11-18 09:30 nivel Joel 20001.75 crudo 20001.75 (930 velas, de 2021-11-17 18:01) -> OK
+ON ON-003440 nace 2023-07-27 09:30 nivel Joel 18998.75 crudo 18998.75 (930 velas, de 2023-07-26 18:01) -> OK
+ON ON-005155 nace 2025-03-31 09:30 nivel Joel 20630.25 crudo 20630.25 (930 velas, de 2025-03-28 18:01) -> OK
+ON ON-006876 nace 2026-12-11 09:30 nivel Joel 26199.00 crudo 26199.00 (930 velas, de 2026-12-10 18:01) -> OK
+PW: niveles que cambian si la semana previa incluye las sesiones no utilizables: 6 de 652
+S60 S60-000002 swing high 60m barra 2020-02-28 17:00 nivel Joel 12190.50 crudo 12190.50 swing_estricto_fuerza3=True nace Joel 2020-03-01 21:00 crudo(k+3) 2020-03-01 21:00 -> OK
+S60 S60-003712 swing low 60m barra 2021-11-08 21:00 nivel Joel 19963.75 crudo 19963.75 swing_estricto_fuerza3=True nace Joel 2021-11-09 00:00 crudo(k+3) 2021-11-09 00:00 -> OK
+S60 S60-007424 swing low 60m barra 2023-06-27 11:00 nivel Joel 18040.75 crudo 18040.75 swing_estricto_fuerza3=True nace Joel 2023-06-27 14:00 crudo(k+3) 2023-06-27 14:00 -> OK
+S60 S60-011134 swing high 60m barra 2025-03-12 09:00 nivel Joel 21505.00 crudo 21505.00 swing_estricto_fuerza3=True nace Joel 2025-03-12 12:00 crudo(k+3) 2025-03-12 12:00 -> OK
+S60 S60-014846 swing high 60m barra 2026-12-11 12:00 nivel Joel 26527.75 crudo 26527.75 swing_estricto_fuerza3=True nace Joel 2026-12-11 15:00 crudo(k+3) 2026-12-11 15:00 -> OK
+S4H S4H-000002 swing low 240m barra 2020-02-28 10:00 nivel Joel 11739.75 crudo 11739.75 swing_estricto_fuerza3=True nace Joel 2020-03-01 22:00 crudo(k+3) 2020-03-01 22:00 -> OK
+S4H S4H-001070 swing high 240m barra 2021-11-25 06:00 nivel Joel 20117.50 crudo 20117.50 swing_estricto_fuerza3=True nace Joel 2021-11-25 22:00 crudo(k+3) 2021-11-25 22:00 -> OK
+S4H S4H-002137 swing low 240m barra 2023-07-24 10:00 nivel Joel 18637.00 crudo 18637.00 swing_estricto_fuerza3=True nace Joel 2023-07-24 22:00 crudo(k+3) 2023-07-24 22:00 -> OK
+S4H S4H-003206 swing low 240m barra 2025-03-10 22:00 nivel Joel 20856.25 crudo 20856.25 swing_estricto_fuerza3=True nace Joel 2025-03-11 10:00 crudo(k+3) 2025-03-11 10:00 -> OK
+S4H S4H-004274 swing low 240m barra 2026-12-11 06:00 nivel Joel 25637.50 crudo 25637.50 swing_estricto_fuerza3=True nace Joel 2026-12-11 17:00 crudo(k+3) 2026-12-11 17:00 -> OK
+=== ACUM 5 zonas a mano ===
+ACUM ACUM-000001 2020-03-20 03:30 03-19 22:30 a 02:30: franja Joel [10875.25,11005.25] crudo [10875.25,11005.25]; n_base 8/8; ATR 105.615/105.615; ratio 1.584/1.584 (2 barras salida); lado COMPRAS/COMPRAS; desplaz 1.38 ATR; rango/ATR 1.23 -> OK
+ACUM ACUM-000235 2022-01-04 07:30 01-04 05:30 a 07:00: franja Joel [20214.25,20241.75] crudo [20214.25,20241.75]; n_base 3/3; ATR 22.173/22.173; ratio 1.770/1.770 (1 barras salida); lado VENTAS/VENTAS; desplaz 1.75 ATR; rango/ATR 1.24 -> OK
+ACUM ACUM-000470 2023-09-25 05:00 09-25 00:00 a 04:00: franja Joel [17863.25,17903.50] crudo [17863.25,17903.50]; n_base 8/8; ATR 26.820/26.820; ratio 2.727/2.727 (2 barras salida); lado VENTAS/VENTAS; desplaz 2.48 ATR; rango/ATR 1.50 -> OK
+ACUM ACUM-000704 2025-06-11 14:30 06-11 12:30 a 14:00: franja Joel [23422.50,23531.25] crudo [23422.50,23531.25]; n_base 3/3; ATR 55.379/55.379; ratio 2.934/2.934 (1 barras salida); lado VENTAS/VENTAS; desplaz 1.07 ATR; rango/ATR 1.96 -> OK
+ACUM ACUM-000939 2026-12-11 05:30 12-11 00:30 a 04:30: franja Joel [25637.50,25858.75] crudo [25637.50,25858.75]; n_base 8/8; ATR 114.268/114.268; ratio 1.994/1.994 (2 barras salida); lado COMPRAS/COMPRAS; desplaz 1.50 ATR; rango/ATR 1.94 -> OK

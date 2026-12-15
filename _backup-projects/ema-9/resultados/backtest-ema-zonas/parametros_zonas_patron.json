@@ -1,0 +1,119 @@
+{
+  "_estado": "BORRADOR_SIN_CONGELAR",
+  "_nota": "Borrador de la tarea 224 (E2-1). NO esta congelado: fecha_congelado y sha256 quedan vacios hasta que la tarea T3 (Diego) los escriba, ANTES del primer trades_*.csv del patron (R2). Valores [SUPUESTO] = propuesta de Diego, DAVID puede cambiarlos antes del congelado. Ningun valor esta fijo en el codigo: todo se lee de este archivo.",
+  "_fecha_borrador": "2026-12-14",
+  "_fecha_congelado": null,
+  "_sha256_congelado": null,
+  "_revision_compuerta_R10": null,
+  "origen": {
+    "spec": "specs/backtest-ema-zonas/spec.md seccion 6 (+ R3, R9, R9b, R16, R21 a R28)",
+    "tipo": "DAVID = decision cerrada de DAVID (seccion 3 de la spec); SUPUESTO = propuesta de Diego; ETAPA1 = heredado de la etapa 1; ESPEC = definicion de la spec sin cifra elegible; TECNICO = decision de Joel para poder codificar, marcada [SUPUESTO] en LEEME"
+  },
+  "datos": {
+    "SERIE_1MIN": {"valor": "projects/ema-9/resultados/backtest-ema/export/MNQ_12-26_hasta-2026-12-11.csv", "tipo": "ETAPA1"},
+    "SERIE_SHA256": {"valor": "646f9df7919141860a3659fda2e1d3c0b30f02b2ca8da73c2af177713b2256f9", "tipo": "ETAPA1", "nota": "Coincide con el archivo .sha256 de la etapa 1; el cargador compara al leer"},
+    "SERIE_N_FILAS": {"valor": 2670682, "tipo": "ETAPA1"},
+    "SERIE_ULTIMA_BARRA_NY": {"valor": "2026-12-11 17:00:00", "tipo": "ETAPA1"},
+    "USABLE_START": {"valor": "2020-03-02", "tipo": "ETAPA1", "nota": "inicio utilizable de split-explicacion.md (umbral de liquidez 500, SUPUESTO de la etapa 1)"},
+    "OOS_START": {"valor": "2024-11-25", "tipo": "DAVID", "nota": "split.json de la etapa 1; el codigo lo lee de split.json y comprueba que coincida"},
+    "TICK_SIZE": {"valor": 0.25, "tipo": "DAVID"},
+    "POINT_VALUE_USD": {"valor": 2.0, "tipo": "DAVID"}
+  },
+  "sesion": {
+    "SESSION_OPEN_NY": {"valor": "09:30", "tipo": "DAVID"},
+    "RTH_END_NY": {"valor": "16:00", "tipo": "ESPEC", "nota": "fin de la sesion regular para PD y PW (seccion 6)"},
+    "ENTRY_END": {"valor": "13:30", "tipo": "DAVID", "nota": "variante V1: 14:30"},
+    "ENTRY_END_V1": {"valor": "14:30", "tipo": "DAVID"},
+    "FLAT_TIME": {"valor": "15:00", "tipo": "DAVID"},
+    "EARLY_FLAT_BEFORE_CLOSE_MIN": {"valor": 60, "tipo": "DAVID", "nota": "medios dias: plano = cierre real - 60 min (12:00 si cierra 13:00; 12:15 si cierra 13:15)"},
+    "SESSION_START_NY": {"valor": "18:01", "tipo": "ETAPA1", "nota": "primera vela de la sesion de trading (hora de cierre de vela)"},
+    "SESSION_END_NY": {"valor": "17:00", "tipo": "ETAPA1"},
+    "ON_START_NY": {"valor": "18:01", "tipo": "ESPEC", "nota": "sesion nocturna: 18:01 NY del dia anterior (domingo si es lunes) a las 9:30 del dia D"},
+    "SKIP_FIRST_SES": {"valor": 25, "tipo": "SUPUESTO", "nota": "sesiones utilizables sin eventos (volumen normal de 20 sesiones + ATR)"},
+    "EXCLUIR_ROLL_DELGADO": {"valor": true, "tipo": "ESPEC", "nota": "R3: los 12 dias de roll con contrato delgado (roll-sesiones-solape.csv, contrato_delgado=True, dentro del rango utilizable y no ya excluidos)"}
+  },
+  "timeframes": {
+    "TF_PATRON_MIN": {"valor": [1, 2, 5], "tipo": "DAVID"},
+    "TF_ZONAS_MIN": {"valor": [30, 60, 240], "tipo": "SUPUESTO", "nota": "30 = ACUM; 60 = S60 y variante V3; 240 = S4H"},
+    "ANCLA_240_NY": {"valor": "18:00", "tipo": "SUPUESTO", "nota": "S4H alineada a 18:00, 22:00, 02:00, 06:00, 10:00, 14:00 (hora NY de reloj de pared). La ultima barra del dia (14:00-18:00) solo tiene datos hasta las 17:00 y queda marcada parcial"}
+  },
+  "indicadores": {
+    "EMA_PERIODOS": {"valor": [9, 20], "tipo": "DAVID"},
+    "EMA_ALFA": {"valor": "2/(n+1)", "tipo": "ETAPA1", "nota": "EMA estandar NinjaTrader sobre el cierre, primer valor = primer cierre"},
+    "EMA_WARMUP_BARS": {"valor": 200, "tipo": "ETAPA1"},
+    "SWING_STRENGTH": {"valor": 3, "tipo": "DAVID", "nota": "fuerza 3 estricto, confirmado al cierre de la barra k+3 (R8 etapa 1)"},
+    "ATR_N": {"valor": 14, "tipo": "SUPUESTO"},
+    "ATR_METODO": {"valor": "wilder_nt8", "tipo": "TECNICO", "nota": "[SUPUESTO] la spec dice 'ATR de verdadero rango' sin suavizado; se usa el de NinjaTrader 8 (Wilder; primeras barras = media acumulada). Alternativa: sma"},
+    "VOLNORM_SESSIONS": {"valor": 20, "tipo": "SUPUESTO", "nota": "ZB_VOL_NORMAL: mediana de la misma franja de 30 min en las 20 sesiones utilizables previas"},
+    "VOLNORM_SLOT_MIN": {"valor": 30, "tipo": "SUPUESTO", "nota": "franja = hora de cierre de la barra de 30 min en reloj NY"},
+    "VOLNORM_MIN_OBS": {"valor": 10, "tipo": "TECNICO", "nota": "[SUPUESTO] minimo de sesiones previas con dato en la franja (medios dias no tienen las franjas de la tarde); si hay menos, el volumen normal queda vacio (NaN) y la barra no puede ser salida de ACUM"}
+  },
+  "zonas_niveles": {
+    "ZN_BAND_PTS": {"valor": 5, "tipo": "SUPUESTO", "nota": "franja = nivel +/- 5 puntos"},
+    "ZN_LIFE_SES": {"valor": {"PD": 1, "PW": 5, "ON": 1, "S60": 10, "S4H": 20}, "tipo": "SUPUESTO", "nota": "vidas de la spec seccion 10"},
+    "PD": {"valor": "maximo y minimo de la sesion regular (9:30 a 16:00 NY) de la sesion utilizable anterior; dos niveles por dia; vigente solo el dia D", "tipo": "ESPEC"},
+    "PW": {"valor": "maximo y minimo de las sesiones regulares de la semana calendario anterior (lunes a viernes); vigente las sesiones de la semana en curso", "tipo": "ESPEC"},
+    "ON": {"valor": "maximo y minimo de la sesion nocturna (18:01 NY del dia anterior, domingo si es lunes, a las 9:30 del dia D); se fija a las 9:30 y no se actualiza", "tipo": "ESPEC"},
+    "S60": {"valor": "swing high/low confirmados de barras de 60 min, fuerza 3 estricto, confirmado al cierre de la barra k+3", "tipo": "ESPEC"},
+    "S4H": {"valor": "idem con barras de 4 h alineadas a las 18:00 NY", "tipo": "ESPEC"},
+    "ZN_MERGE_PTS": {"valor": 5, "tipo": "ESPEC", "nota": "R9: nivel de PD/PW/ON dentro de 5 puntos de otro de la misma fuente se funde"},
+    "ZN_BROKEN_TF_MIN": {"valor": 30, "tipo": "ESPEC", "nota": "rota = cierre de barra de 30 min mas alla del borde lejano"}
+  },
+  "zonas_acum": {
+    "ZB_TF_MIN": {"valor": 30, "tipo": "SUPUESTO", "nota": "variante V3: 60"},
+    "ZB_TF_MIN_V3": {"valor": 60, "tipo": "SUPUESTO"},
+    "ZB_ATR_N": {"valor": 14, "tipo": "ESPEC"},
+    "ZB_BASE_MIN": {"valor": 3, "tipo": "ESPEC"},
+    "ZB_BASE_MAX": {"valor": 8, "tipo": "ESPEC"},
+    "ZB_BASE_RANGE_ATR": {"valor": 2.0, "tipo": "SUPUESTO"},
+    "ZB_EXIT_BARS_MAX": {"valor": 2, "tipo": "ESPEC"},
+    "ZB_EXIT_DISP_ATR": {"valor": 1.0, "tipo": "SUPUESTO"},
+    "ZB_EXIT_VOL_RATIO": {"valor": 1.5, "tipo": "SUPUESTO"},
+    "ZB_VOL_NORMAL": {"valor": "mediana del volumen de la misma franja de 30 min (hora de cierre, reloj NY) en las 20 sesiones utilizables previas (parametros VOLNORM_*)", "tipo": "SUPUESTO"},
+    "ZB_MAX_AGE_SES": {"valor": 10, "tipo": "SUPUESTO"},
+    "ZB_TOUCH_GAP_MIN": {"valor": 30, "tipo": "ESPEC"},
+    "ZB_DEDUP_OVERLAP": {"valor": 0.5, "tipo": "ESPEC"},
+    "ZB_RECOVER_MIN": {"valor": 30, "tipo": "ESPEC"}
+  },
+  "eventos": {
+    "EV_TTL_MIN": {"valor": 180, "tipo": "SUPUESTO"},
+    "EV_MAIN_ARRIVALS": {"valor": [1, 2], "tipo": "SUPUESTO", "nota": "llegadas 1 y 2 = conjunto principal; 3 aparte; 4+ solo conteo (R14, pendiente 3 de DAVID)"},
+    "R9B_ARRIVAL_WINDOW_MIN": {"valor": 30, "tipo": "ESPEC"},
+    "R9B_OVERLAP": {"valor": 0.5, "tipo": "ESPEC"},
+    "R9B_PRIORIDAD_FRANJA": {"valor": ["ACUM", "S4H", "S60", "PW", "PD", "ON"], "tipo": "SUPUESTO"}
+  },
+  "patron": {
+    "AG_RECENT_BARS": {"valor": 3, "tipo": "SUPUESTO"},
+    "AG_PRIOR_BARS": {"valor": 6, "tipo": "SUPUESTO"},
+    "AG_RATIO": {"valor": 0.8, "tipo": "SUPUESTO"},
+    "AG_EXTREME_PCT": {"valor": 0.20, "tipo": "SUPUESTO"},
+    "ACC_MIN_MIN": {"valor": 15, "tipo": "SUPUESTO", "nota": "barras = ceil(15/T): 15, 8 y 3"},
+    "ACC_RANGE_ATR": {"valor": 0.75, "tipo": "SUPUESTO", "nota": "x ATR(30m)"},
+    "CONF_BARS_MAX": {"valor": 3, "tipo": "ESPEC"},
+    "STOP_BUFFER_TICKS": {"valor": 0, "tipo": "ESPEC"}
+  },
+  "costos": {
+    "SLIPPAGE_TICKS": {"valor": 1, "tipo": "DAVID", "nota": "por lado"},
+    "COMMISSION_PER_SIDE_USD": {"valor": null, "tipo": "DAVID", "nota": "vacio hasta que DAVID la de"}
+  },
+  "zonas_tarea225": {
+    "TOQUE_VARIANTE": {"valor": "rango", "tipo": "SUPUESTO", "nota": "[SUPUESTO] definicion de 'toque' pendiente de DAVID. 'rango' (literal R11): llegada = primer minuto cuyo rango [min,max] intersecta la franja viniendo de fuera por el lado de aproximacion. 'cierre': llegada = primer minuto que CIERRA dentro de la franja viniendo de fuera por el lado de aproximacion (una mecha sola no cuenta). En ambas: un toque nuevo exige >= ZB_TOUCH_GAP_MIN fuera (rango: ningun minuto con rango en la franja; cierre: ningun cierre dentro)"},
+    "TOQUE_VARIANTE_ALT": {"valor": "cierre", "tipo": "SUPUESTO", "nota": "la otra variante; solo se usa para el resumen comparativo de conteos"},
+    "ACUM_EXIT_VOL_AGREGADO": {"valor": "suma", "tipo": "TECNICO", "nota": "[SUPUESTO] razon de volumen de salida con 2 barras = suma de volumenes / suma de volumenes normales de esas dos franjas"},
+    "SESGO_EMA_N": {"valor": 20, "tipo": "ESPEC", "nota": "R15: EMA 20 diaria sobre el cierre de la sesion regular (16:00 NY) de cada sesion utilizable"},
+    "CUADRO_FECHA": {"valor": "2026-12-11", "tipo": "ESPEC", "nota": "R31: ultima sesion completa"},
+    "CUADRO_HORA_REF": {"valor": "09:30", "tipo": "ESPEC", "nota": "precio de referencia del cuadro: cierre del minuto de las 9:30 NY"},
+    "CUADRO_MD_MAX_PTS": {"valor": 300, "tipo": "TECNICO", "nota": "[SUPUESTO] el .md del cuadro muestra solo zonas a <= este numero de puntos del precio de las 9:30 (legibilidad); el CSV las trae todas"},
+    "CUADRO_RADIO_PTS": {"valor": 100, "tipo": "TECNICO", "nota": "[SUPUESTO] solo para la lectura corta del cuadro: zonas dentro de +/- este radio del precio de las 9:30"}
+  },
+  "estadistica": {
+    "MIN_TRADES": {"valor": 100, "tipo": "DAVID"},
+    "GATE_MIN_EVENTS_IS": {"valor": 300, "tipo": "SUPUESTO", "nota": "piso de planificacion de la compuerta R10"},
+    "GATE_MIN_EVENTS_SOURCE_IS": {"valor": 100, "tipo": "ESPEC"},
+    "BOOT_RESAMPLES": {"valor": 10000, "tipo": "ESPEC"},
+    "BOOT_SEED": {"valor": 20261214, "tipo": "TECNICO", "nota": "[SUPUESTO] la spec pide 'semilla fija' sin dar el numero; es arbitrario"},
+    "BASELINE_SEEDS": {"valor": 200, "tipo": "ESPEC"},
+    "STREAK_BLOCKS": {"valor": [50, 100, 250], "tipo": "ESPEC"},
+    "STOP_BUCKETS_PTS": {"valor": [25, 70], "tipo": "DAVID"}
+  }
+}

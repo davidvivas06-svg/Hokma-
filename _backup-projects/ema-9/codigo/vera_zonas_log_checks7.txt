@@ -1,0 +1,8 @@
+CON armada (Joel): eventos 13:30 = 12743, zonas = 35003, decision IS ll1-2 = 4759
+SIN armada (rota literal de la spec desde el nacimiento): eventos 13:30 = 10074, decision IS ll1-2 = 3912
+  PD    eventos 13:30 con armada  1749, sin armada  1637
+  PW    eventos 13:30 con armada   378, sin armada   307
+  ON    eventos 13:30 con armada  2524, sin armada  2377
+  S60   eventos 13:30 con armada  5555, sin armada  3790
+  S4H   eventos 13:30 con armada  1766, sin armada  1192
+  ACUM  eventos 13:30 con armada   771, sin armada   771

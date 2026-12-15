@@ -1,0 +1,13 @@
+pipeline completo 11s; zonas=35003 usables=1719
+ZONAS: Joel 35003, mias 35003, comunes 35003
+  PD    Joel   6764 mias   6764 solo_Joel    0 solo_mias    0
+  PW    Joel   1304 mias   1304 solo_Joel    0 solo_mias    0
+  ON    Joel   6876 mias   6876 solo_Joel    0 solo_mias    0
+  S60   Joel  14846 mias  14846 solo_Joel    0 solo_mias    0
+  S4H   Joel   4274 mias   4274 solo_Joel    0 solo_mias    0
+  ACUM  Joel    939 mias    939 solo_Joel    0 solo_mias    0
+EVENTOS (hasta 14:30): Joel 14364, mios 14364, comunes 14364, solo_Joel 0, solo_mios 0
+  ej solo Joel: []
+  ej solo mios: []
+eventos 13:30 mios: 12743  Joel: 12743
+DECISION anclas total 8775; en 13:30 7799; IS llegada 1-2 en 13:30: 4763 (Joel dice 4759)

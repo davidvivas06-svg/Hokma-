@@ -1,0 +1,29 @@
+full 8s
+rolls ej: ['2021-06-10', '2021-09-09', '2021-12-09', '2022-03-10', '2022-06-09', '2022-09-08']
+2021-06-14 en rolls? False ['2021-06-10', '2024-09-16']
+2022-11-25 early? True 2025-07-03 early? True
+{'corte': 'roll 2021-06-14 10:00', 'zonas_dif': 0, 'rotas_dif': 0, 'acum_dif': 0, 'eventos_dif': 0, 'decision_dif': 0, 'zonas_cmp': 6474, 'eventos_cmp': 2572}
+{'corte': 'roll 2024-09-16 14:00', 'zonas_dif': 0, 'rotas_dif': 0, 'acum_dif': 0, 'eventos_dif': 0, 'decision_dif': 0, 'zonas_cmp': 23573, 'eventos_cmp': 9916}
+{'corte': 'medio dia 13:00 2022-11-25 10:00', 'zonas_dif': 0, 'rotas_dif': 0, 'acum_dif': 0, 'eventos_dif': 0, 'decision_dif': 0, 'zonas_cmp': 14195, 'eventos_cmp': 5810}
+{'corte': 'medio dia 13:15 2025-07-03 10:00', 'zonas_dif': 0, 'rotas_dif': 0, 'acum_dif': 0, 'eventos_dif': 0, 'decision_dif': 0, 'zonas_cmp': 27724, 'eventos_cmp': 11595}
+{'corte': 'normal 2021-08-18 14:00', 'zonas_dif': 0, 'rotas_dif': 0, 'acum_dif': 0, 'eventos_dif': 0, 'decision_dif': 0, 'zonas_cmp': 7480, 'eventos_cmp': 3070}
+{'corte': 'normal 2026-03-10 10:00', 'zonas_dif': 0, 'rotas_dif': 0, 'acum_dif': 0, 'eventos_dif': 0, 'decision_dif': 0, 'zonas_cmp': 31152, 'eventos_cmp': 13083}
+CONTROLES NEGATIVOS (diferencias esperadas > 0)
+  mirar_3_barras_S60_S4H   corte 2021-06-14 10:00 -> zonas distintas 6
+  mirar_3_barras_S60_S4H   corte 2024-09-16 14:00 -> zonas distintas 2
+  mirar_3_barras_S60_S4H   corte 2022-11-25 10:00 -> zonas distintas 2
+  mirar_3_barras_S60_S4H   corte 2025-07-03 10:00 -> zonas distintas 0
+  mirar_3_barras_S60_S4H   corte 2021-08-18 14:00 -> zonas distintas 2
+  mirar_3_barras_S60_S4H   corte 2026-03-10 10:00 -> zonas distintas 0
+  ON_hasta_10:30           corte 2021-06-14 10:00 -> zonas distintas 0
+  ON_hasta_10:30           corte 2024-09-16 14:00 -> zonas distintas 0
+  ON_hasta_10:30           corte 2022-11-25 10:00 -> zonas distintas 0
+  ON_hasta_10:30           corte 2025-07-03 10:00 -> zonas distintas 4
+  ON_hasta_10:30           corte 2021-08-18 14:00 -> zonas distintas 0
+  ON_hasta_10:30           corte 2026-03-10 10:00 -> zonas distintas 0
+  vol_normal_futuro        corte 2021-06-14 10:00 -> zonas distintas 3
+  vol_normal_futuro        corte 2024-09-16 14:00 -> zonas distintas 6
+  vol_normal_futuro        corte 2022-11-25 10:00 -> zonas distintas 4
+  vol_normal_futuro        corte 2025-07-03 10:00 -> zonas distintas 10
+  vol_normal_futuro        corte 2021-08-18 14:00 -> zonas distintas 9
+  vol_normal_futuro        corte 2026-03-10 10:00 -> zonas distintas 7

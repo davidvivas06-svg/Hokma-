@@ -1,0 +1,18 @@
+=== 6. CUADRO 2026-12-11 recalculado ===
+precio 9:30 (cierre del minuto 9:30) = 26042.5
+filas mias 27; filas CSV Joel (vivas 9:30) 27
+iguales (fuente, lado, franja, toques, distancia): 27  solo Joel 0  solo mias 0
+  solo mias: []
+  solo Joel: []
+filas COMPRAS/VENTAS en el .md (ambas tablas): 10 ; zonas vivas en CSV: 27 ; lejos (>300 pts) no mostradas en el .md: 21
+  .md avisa de las omitidas? False
+  columnas md: Zona, Operacion, Fuente, Donde se acumulo, Salida con volumen, Toques, Distancia: nota Nasdaq: True | linea pesa mas: True
+  PD COMPRAS PD min 2026-12-10 lo/hi 25965.0 25975.0 rota []
+  PD VENTAS PD min 2026-12-10 lo/hi 25965.0 25975.0 rota []
+  PD COMPRAS PD max 2026-12-10 lo/hi 27028.25 27038.25 rota []
+  PD VENTAS PD max 2026-12-10 lo/hi 27028.25 27038.25 rota []
+  fila ON: crudo max noche 26199.00 (franja 26194.00-26204.00), min 25637.50
+  fila PD: crudo min RTH 12-10 25970.00 (franja 25965.00-25975.00) max 27033.25
+  fila S4H: barra 4h 2026-12-09 18:01-22:00 min crudo 26325.00 (franja 26320.00-26330.00)
+  fila S60 barra 2026-12-09 21:00 (20:01-21:00)? min crudo 26325.00
+  fila ACUM crudo:
