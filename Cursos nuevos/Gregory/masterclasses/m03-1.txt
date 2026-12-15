@@ -1,0 +1,1240 @@
+# GREGORY masterclass m03-1
+# archivo: 1.mp4
+# idioma detectado: es
+# duracion: 00:59:58
+
+[00:00:01] Bueno, señores, bienvenidos a este Masterclass.
+[00:00:08] Bueno, ¿cómo se llama? Vamos a iniciar el día de hoy.
+[00:00:11] Un poco todo lo que hemos podido estar viendo en el lazo de mis vacaciones.
+[00:00:17] Es normalmente lo que generan los ciclos de mercados.
+[00:00:19] Hay que entender, no es adivinar, sino es entender los ciclos.
+[00:00:23] Hay ciclos donde el mercado tiene mayor liquidez.
+[00:00:26] Hay ciclos donde el mercado ejecuta de una manera diferente.
+[00:00:30] personalmente decidí salirme
+[00:00:33] justo en las épocas donde la gran mayoría
+[00:00:35] de los bancos
+[00:00:36] se van de vacaciones, muchos gestores
+[00:00:39] están en Europa
+[00:00:40] por no decirle, Ray Dalio
+[00:00:42] hace dos semanas estuvo en
+[00:00:44] Ibiza, entonces
+[00:00:46] me hubiese gustado cruzármelo
+[00:00:48] pero son las fechas de
+[00:00:52] entonces
+[00:00:53] ahora
+[00:00:56] que ya termina agosto
+[00:00:58] Podemos decir un poco termina en las épocas
+[00:01:01] Donde
+[00:01:01] Ya el verano europeo
+[00:01:04] Inicia
+[00:01:05] Ya a terminar
+[00:01:07] Por no decir estuve en Miami
+[00:01:10] También Miami estaba un poco más vacío
+[00:01:12] Porque la gran mayoría se van a Europa
+[00:01:15] Son las ocasiones
+[00:01:16] Europeas
+[00:01:17] Entonces
+[00:01:19] Entonces como bien les comento
+[00:01:24] Pues hay que entender
+[00:01:25] Que estos ciclos de mercado
+[00:01:28] se ejecutan casi en la gran mayoría, no quiere decir que al 100% sea así,
+[00:01:33] va a haber meses donde julio o agosto sean meses muy fuertes,
+[00:01:38] pero en la gran mayoría son meses de lateralización, se mantienen entre rangos,
+[00:01:43] o ejecutan ciertos movimientos que después regresan a precios que estuvieron previos a esos movimientos bruscos.
+[00:01:53] entonces
+[00:01:55] vamos a ver un poco
+[00:01:58] por ejemplo SP500
+[00:02:00] Nasdaq, Dow Jones
+[00:02:02] tuvieron esos movimientos al alza
+[00:02:04] muy fuerte
+[00:02:04] ya ustedes bien saben
+[00:02:07] por qué pasó
+[00:02:08] esos movimientos fuertes
+[00:02:11] al alza
+[00:02:12] dejando unos gaps interesantes
+[00:02:15] los gaps por lo general
+[00:02:18] no es que siempre se cierren
+[00:02:19] pero
+[00:02:21] casi al 90%
+[00:02:24] tienen la tendencia a cerrarse
+[00:02:27] en algunos pueden
+[00:02:29] pasar una semana, un día
+[00:02:31] algunos en la misma sesión cierran
+[00:02:33] los gaps
+[00:02:33] y otros se demoran
+[00:02:36] meses por cerrar
+[00:02:38] no es que sea una estrategia
+[00:02:40] basado en que
+[00:02:42] hay que esperar o buscar
+[00:02:45] que se cierre sí o sí un gap
+[00:02:46] pero puede ser
+[00:02:48] una opción más
+[00:02:50] a una teoría que puedes ir buscando si ese mercado va a ir a buscar cerrarlo
+[00:02:56] o puede seguir la tendencia hacia donde se haya generado.
+[00:03:02] Los gaps por lo general se generan por la fuerza de volatilidad que se ha tenido,
+[00:03:08] por la fuerza de los movimientos que se han estado dando,
+[00:03:15] y eso genera pues estos vacíos o digamos estos espacios en los precios
+[00:03:24] entre apertura y cierre, o cierre-apertura.
+[00:03:29] Como bien saben, también señores, pues como bien les comentaba,
+[00:03:38] Ahora, los mercados al día de hoy siempre van a tener una dirección en la cual se tienen que fijar en algo, anteriormente se estaban fijando a la guerra, pero no es que el mercado se fije a la guerra, sino es esa guerra que va a afectar en la economía americana, que va a afectar en los precios del consumidor,
+[00:04:04] que es lo que va a afectar, digamos, en todo el tema del crecimiento de un país, ¿no?
+[00:04:13] Entonces, es muy importante darle seguimiento a qué ciclo estamos y es muy importante por qué.
+[00:04:24] Porque basado en ello vas a poder saber si es momento de comprar, de vender,
+[00:04:31] es momento de irnos más hacia los índices, o hacia capitales, o hacia los bonos, o mantener cash todavía sin movernos, y es válido tener cash porque tener cash lo que hace es que cuando se cree la oportunidad puedas usar ese dinero,
+[00:04:51] A diferencia de que tú, por ejemplo, hayas comprado, compres Nasdaq, ya se está ejecutando, pero se viene una gran oportunidad de comprar oro, que realmente los movimientos mucho más bonitos se van a dar en el oro.
+[00:05:06] Son ejemplos que estoy poniendo
+[00:05:07] Y por ejemplo, pongamos que en Nasdaq
+[00:05:10] Estés en drawdown
+[00:05:12] Más
+[00:05:13] Puedes estar en ganancia tal vez
+[00:05:16] Pero tu volumen
+[00:05:18] No te permita expandir de mucho
+[00:05:20] Pierdes esa oportunidad
+[00:05:22] Por ejemplo, de
+[00:05:23] Tal vez de entrar con mucho más fuerza
+[00:05:26] De inversión hacia un parque
+[00:05:28] Va a tener mucho más
+[00:05:30] Digamos, expansión
+[00:05:32] En el crecimiento
+[00:05:34] En este caso puede ser el oro, por ejemplo
+[00:05:36] Entonces, a veces tener cash es bueno para poder tener una inversión con mucho más, digamos, con mucho más, tal vez, si hablamos de CFD, mucho más lotaje, por ejemplo, mucho más porcentaje de riesgo que le puedes meter porque te permites, porque no has tenido ni pérdidas ni ganancias.
+[00:06:02] y eso es lo que genera un poco
+[00:06:04] el swing
+[00:06:05] el swing no es que
+[00:06:07] yo escucho y leo mucho
+[00:06:09] es porque es solamente
+[00:06:12] para capitales grandes
+[00:06:13] no es así
+[00:06:14] el swing tú lo puedes usar
+[00:06:17] a cuenta de 100 dólares
+[00:06:20] a cuenta
+[00:06:20] mucho más de millones de dólares
+[00:06:24] la idea que tú tienes
+[00:06:26] que entender es que cuando tú
+[00:06:27] estás en el mercado
+[00:06:29] tienes más riesgo
+[00:06:32] y al asumir mucho más riesgo
+[00:06:34] también asumes que puedes
+[00:06:36] si tienes una buena racha
+[00:06:38] si hay que llamarlo así
+[00:06:39] vas a ganar mucho más dinero
+[00:06:42] pero ahí viene
+[00:06:44] cuando viene la mala racha
+[00:06:45] en la mala racha es donde la gran mayoría
+[00:06:48] si no tienes una buena gestión
+[00:06:50] sea emocional, sea de plan de trading
+[00:06:52] sea de análisis
+[00:06:54] terminas quemando tu cuenta
+[00:06:55] de nada sirve haber
+[00:06:58] traído 30 días en un mes
+[00:07:00] hayas traído tus 20 días
+[00:07:02] de las cuales 15 hayas ganado
+[00:07:04] 15 días y las 5
+[00:07:06] que vengan te hayan hecho perder
+[00:07:08] todas las 15 que has ganado en el mes
+[00:07:10] y al final terminas
+[00:07:12] en el mes
+[00:07:13] ganando poco o perdiendo
+[00:07:16] entonces el swing
+[00:07:20] lo que te permite es ser más selectivo
+[00:07:22] lo que te permite
+[00:07:24] es en vez de yo
+[00:07:26] en el mes arriesgar
+[00:07:28] entre todos los trades
+[00:07:30] tener un 5 o 6% de riesgo
+[00:07:32] elige un trade
+[00:07:34] a un 5 o 6% de riesgo
+[00:07:36] si tú haces
+[00:07:38] un trade a un 5% y le buscas
+[00:07:40] un 1 o 2, ya te hiciste
+[00:07:42] 10%
+[00:07:43] y eso es lo que yo hago, yo busco
+[00:07:46] una buena inversión
+[00:07:47] busco
+[00:07:49] y al final
+[00:07:51] la idea es cubrir ese porcentaje
+[00:07:54] porque no he traído
+[00:07:55] vamos a decir que no he traído
+[00:07:57] casi todo agosto
+[00:07:59] No, cojo ese porcentaje y lo posiciono sobre una inversión.
+[00:08:06] Entonces es un poco para que puedan entender lo que es, digamos, este mundo mucho más largoplacista.
+[00:08:15] Ahora, con esto no quiere decir que el corto plazo en el intraday esté mal.
+[00:08:20] Yo vengo de un mundo del intraday en la cual sé, puedo entender cuál es la noción y visión de un trader que opera todos los días, pero ahí es donde voy, yo he buscado en el tiempo, tiempo es lo que te permite, lo que dicen que esta profesión te da, que es lo que es tiempo y libertad.
+[00:08:50] Pero, si tú mañana no abres tu computadora, ¿ganas dinero o no ganas dinero?
+[00:09:00] Yo les pregunto.
+[00:09:02] Si tú siendo intraday mañana decís, mañana no abres tu computadora, mañana no te conectas.
+[00:09:09] Mañana no abres tu MetaTrader o eso.
+[00:09:13] ¿Estarías ganando dinero?
+[00:09:16] ¿No?
+[00:09:16] Va a necesitar de ti.
+[00:09:20] Y el swing o las inversiones hacen esa magia.
+[00:09:26] Que mientras muchos han estado conectados todos estos días en el mercado,
+[00:09:30] yo metí cortos en el día que les mandé en el Discord.
+[00:09:34] Y yo les dije, gente, voy a entrar, no en la PAM, sino en mi cuenta personal,
+[00:09:39] en cortos en el Dow Jones y en los otros índices también,
+[00:09:43] porque estoy viendo una gran posibilidad de ventas.
+[00:09:48] ¿Por qué no entré en la PAM?
+[00:09:49] porque como bien les digo
+[00:09:50] yo el dinero de terceros
+[00:09:53] lo manejo con pinzas
+[00:09:54] y lo manejo de una manera
+[00:09:57] que es donde prefiero estar
+[00:09:59] sentado en mi oficina
+[00:10:00] y ver qué es lo que
+[00:10:02] está pasando
+[00:10:04] es una gran diferencia
+[00:10:06] entonces
+[00:10:07] y bueno, pueden ver
+[00:10:10] llevamos cortos desde arriba
+[00:10:12] es
+[00:10:14] mal
+[00:10:17] porque estamos buscando un poco
+[00:10:18] ese cierre de gap
+[00:10:20] pero
+[00:10:21] la idea aquí como bien les digo
+[00:10:24] es
+[00:10:26] de ahora
+[00:10:27] si eres nuevo
+[00:10:29] y si llevas tiempo ya debes saber la dinámica
+[00:10:31] si eres nuevo pues te lo explico
+[00:10:34] yo cada vez
+[00:10:36] que abra una posición en la PAM
+[00:10:38] lo voy a enviar al diario del King
+[00:10:40] siempre te pongo
+[00:10:42] mi Take Profit
+[00:10:44] y mi Stop Loss
+[00:10:44] no te vayas a sorprender que mi Stop Loss
+[00:10:47] sea gigante y meter profit
+[00:10:49] también, porque eso es lo que justo
+[00:10:51] les explicaba a un inicio
+[00:10:53] esos rangos
+[00:10:55] son gigantes
+[00:10:57] pero me permiten
+[00:10:59] dejar a que el mercado
+[00:11:03] haga sus movimientos
+[00:11:05] puedo tener
+[00:11:07] 1000 puntos o 2000 puntos
+[00:11:09] de stop loss en el
+[00:11:11] Dow Jones
+[00:11:12] puedo comprar, vamos a poner un ejemplo
+[00:11:15] en 51.000 con un stop loss
+[00:11:17] hasta 49.000
+[00:11:19] pero con un take profit hasta 57.000
+[00:11:22] ¿no?
+[00:11:24] entonces ahí yo me hago
+[00:11:25] casi un 1.3
+[00:11:26] entonces si a ese trade le estoy arriesgando 7%
+[00:11:30] va a ser un 21% apenas
+[00:11:31] toque el take profit
+[00:11:33] pero
+[00:11:34] no es que vaya a tocar mañana
+[00:11:37] que vaya a tocar en un mes
+[00:11:39] sino son mercados que les toman
+[00:11:41] tiempo para llegar a esos objetivos
+[00:11:44] es paciencia
+[00:11:46] es tranquilidad
+[00:11:49] es
+[00:11:50] tomarte el tiempo y las mañanas
+[00:11:52] no necesariamente hay que departarte
+[00:11:54] antes de las 8 y media de apertura
+[00:11:56] no tenés la necesidad
+[00:11:58] lo único que
+[00:12:00] tienes que ver es si el mercado
+[00:12:02] sigue manteniéndose en un régimen
+[00:12:04] alcista
+[00:12:05] es tu única tarea
+[00:12:08] para poder entender cómo se
+[00:12:10] va
+[00:12:10] es que yo no hago intraday
+[00:12:14] querido Zoom user
+[00:12:17] no hago intraday
+[00:12:18] yo les mando la data para que
+[00:12:21] ustedes jueguen en Zoom intraday
+[00:12:23] yo personalmente no hago
+[00:12:25] intraday
+[00:12:25] yo les mando la data para que ustedes puedan
+[00:12:29] aprovechar las direcciones
+[00:12:30] si yo les menciono por ejemplo
+[00:12:32] estamos en un régimen alcista
+[00:12:35] muy probablemente
+[00:12:36] sus movimientos al alza
+[00:12:39] tengan mayor probabilidad que
+[00:12:40] cortos
+[00:12:41] y si estamos en una
+[00:12:44] sección a la baja
+[00:12:46] por ejemplo como ahora que estamos buscando
+[00:12:48] que cierren los gaps
+[00:12:49] lo que más
+[00:12:52] fuerza van a tener son las posiciones
+[00:12:54] en corto
+[00:12:55] entonces
+[00:12:57] ese es el punto si ustedes quieren
+[00:13:00] entender un poco el intraday
+[00:13:02] personalmente yo ya no hago intraday
+[00:13:04] aleje del intraday
+[00:13:06] pero es una apuesta todos los días
+[00:13:08] estar viendo que va a ser el mercado
+[00:13:09] personalmente me interesa más
+[00:13:12] la tendencia a entender
+[00:13:14] como se llama la la tendencia para mí es principal hacia todo no entonces es el gab lo pueden ver
+[00:13:25] ustedes es metatrader yo no bajo de una hora para mí una sesión completa es de una hora señales
+[00:13:31] una hora o sea es una sesión de una hora por debajo de eso no lo veo ya pero para lo que
+[00:13:43] Ustedes lo deben ver en su MetaTrader
+[00:13:45] El GAP del Dow Jones
+[00:13:47] Todos los
+[00:13:49] Los indies han tenido GAP
+[00:13:52] Todos los indies
+[00:13:53] Han tenido GAP
+[00:13:54] No estoy mostrando mi pantalla
+[00:13:55] Pero sí, todos los indies han tenido GAP
+[00:13:59] Nasdaq
+[00:14:02] S&P 500
+[00:14:04] Todos han tenido GAP
+[00:14:05] El mismo día
+[00:14:06] Ustedes lo pueden ir a ver
+[00:14:09] Más o menos si no mal recuerdo
+[00:14:11] el gap ha sido
+[00:14:12] mostrarles por aquí
+[00:14:16] el gap
+[00:14:23] más o menos ha sido aquí, aquí está
+[00:14:25] el gap ha sido
+[00:14:27] exactamente apertura
+[00:14:29] el 3 de agosto
+[00:14:30] el 3 de agosto
+[00:14:33] hubo ese gap
+[00:14:35] apertura de ahí
+[00:14:37] no regresó más
+[00:14:38] debajo en el 3 de agosto
+[00:14:41] el mercado
+[00:14:43] abrió ahí y ahí este vacío
+[00:14:45] está aquí
+[00:14:47] está este vacío
+[00:14:58] personalmente
+[00:15:01] yo no veo que llegue ahí
+[00:15:03] un poquito más abajo
+[00:15:04] yo quería comprar
+[00:15:06] el 7250
+[00:15:08] es más, yo les dije en el grupo
+[00:15:10] todavía, 7250
+[00:15:12] va a ser
+[00:15:14] clave para comprar, ¿se acuerdan o no?
+[00:15:17] están ahí en el VIP
+[00:15:18] le dije
+[00:15:19] 7250 vamos a comprar duro
+[00:15:23] por unos cuantos
+[00:15:24] ¿Cuánto digo? 7.150 puntos faltaban
+[00:15:27] 50 puntos
+[00:15:29] Justo los había marcado, los había mandado
+[00:15:31] Y dije, ahí vamos a comprar
+[00:15:33] Pues ha sido una buena jugada, sí
+[00:15:36] Bien, pero ahora
+[00:15:38] Lo que me gustaría es que este venga aquí, pues, ¿no?
+[00:15:41] Por aquí
+[00:15:41] Se sitúe y por aquí
+[00:15:44] Comprar y ahí llegue finalmente
+[00:15:46] A nuestro take profit que eran los 8.000
+[00:15:48] El primer swing compramos aquí
+[00:15:51] Soltamos aquí
+[00:15:52] Y ahí cayó
+[00:15:54] se mantuvo, como bien les dije
+[00:15:56] aquí como se llama
+[00:15:57] marcó un nuevo alto
+[00:16:00] hubiese sido bueno, hubiésemos seguido ganando
+[00:16:03] pero imagínense
+[00:16:04] si lo hubiese dejado
+[00:16:05] imagínense lo hubiese dejado
+[00:16:07] para todo lo que hemos comprado ahí
+[00:16:10] en el swing
+[00:16:11] para los que compraron conmigo
+[00:16:14] aquí, soltamos más o menos por aquí
+[00:16:16] aquí soltamos, 8 de julio
+[00:16:18] cerré la pampa, aquí cerramos
+[00:16:20] imagínense
+[00:16:23] toda esta caída
+[00:16:26] y hubiese comido
+[00:16:28] en vacaciones
+[00:16:31] y después se disparó
+[00:16:35] así en el mismo régimen
+[00:16:37] por eso como bien les digo
+[00:16:38] para mí personalmente
+[00:16:40] me gustaría que SP
+[00:16:42] venga por aquí, cierre este gap
+[00:16:45] e ir buscando compras por aquí
+[00:16:47] para irnos a los
+[00:16:49] a los 8.000
+[00:16:51] 8.000, 8.100
+[00:16:53] del SP
+[00:16:54] y ahora les voy a explicar por qué
+[00:16:57] cuáles son las razones y todo ello
+[00:17:00] pero un poco viendo la data que hemos mandado
+[00:17:02] hoy día, ya está llegando
+[00:17:04] a los puntos, hoy ya más o menos
+[00:17:06] le dije a 7700
+[00:17:07] mandé el punto, le dije
+[00:17:09] atentos a los 5 puntos porque
+[00:17:11] por lo general 5 puntos a veces llega
+[00:17:14] y se voltea
+[00:17:15] y llegó a 7695
+[00:17:18] como pueden ver ahí
+[00:17:19] 5 puntos
+[00:17:22] y de ahí el mercado siguió cayendo
+[00:17:24] con un objetivo de 7.660
+[00:17:26] ese es lo que
+[00:17:28] se va a mantener hoy día
+[00:17:30] en ese rango se va a mantener
+[00:17:31] después el Dow Jones
+[00:17:34] si está bien bonito
+[00:17:36] el Dow Jones estuvo en este régimen
+[00:17:38] como aquí también por ejemplo
+[00:17:40] estuvo en 7.336
+[00:17:43] a veces
+[00:17:44] tienen que ver 5 puntos
+[00:17:46] a veces los 5 puntos
+[00:17:48] pero en Dow Jones
+[00:17:50] es diferente porque está echando presión más entera diferencia al otro en el otro son cinco
+[00:17:56] puntos en 2.5 por ahí es por aquí por aquí 2.5 por aquí por ejemplo aquí le mandé una data en
+[00:18:09] 538
+[00:18:13] Más o menos 2.5
+[00:18:16] Que es más o menos por aquí
+[00:18:18] Igual
+[00:18:22] Teníamos 5.35
+[00:18:24] Eso más o menos
+[00:18:25] Va a llegar a buscar a 530
+[00:18:28] Y si rompe 530
+[00:18:31] Hasta 525
+[00:18:32] La data que aún marca hoy
+[00:18:34] También el VIX
+[00:18:36] Frenó muy bien en 1550
+[00:18:38] Les mandé la data
+[00:18:39] Ahí ha tenido una buena frenada
+[00:18:41] Nasdaq
+[00:18:45] Bueno, ya hemos visto Nasdaq
+[00:18:47] Pero no, no, Nasdaq creo que no hemos visto
+[00:18:49] Lo mismo, ¿no? Nasdaq también
+[00:18:51] Ahí tocó y tiene como objetivo
+[00:18:53] 7.800
+[00:18:54] 708, disculpen
+[00:18:57] Y como el siguiente objetivo
+[00:18:59] Como 705
+[00:19:00] Que va a estar
+[00:19:02] Entonces
+[00:19:03] Están interesantes
+[00:19:07] ¿No? Como bien también
+[00:19:09] vemos un poco el
+[00:19:10] aquí
+[00:19:13] el DBC
+[00:19:14] vemos que cumplió
+[00:19:17] al régimen de
+[00:19:18] ver la inflación
+[00:19:20] en lo que justo
+[00:19:22] les estaba mencionando
+[00:19:24] de ver cómo se llama
+[00:19:27] la
+[00:19:28] inflación, ¿por qué? porque la
+[00:19:31] inflación
+[00:19:31] es importante
+[00:19:34] ver al día de hoy
+[00:19:36] porque todavía estamos en un régimen
+[00:19:38] bastante
+[00:19:40] ese tema del petróleo y todo
+[00:19:43] pero como ustedes pueden ver
+[00:19:45] el
+[00:19:46] el DBC
+[00:19:48] ya está nuevamente en máximos
+[00:19:50] anteriores
+[00:19:53] ¿no? Anticipa bastante
+[00:19:55] el movimiento del petróleo, el movimiento
+[00:19:56] del
+[00:19:57] ese de abajo, por ejemplo,
+[00:20:00] ese IPC
+[00:20:01] y no me sorprendería
+[00:20:04] que IPC vuelven a
+[00:20:06] por aquí, ¿no? Porque
+[00:20:07] es retrasado IPC, IPC
+[00:20:09] siempre es retrasado respecto a lo que hace
+[00:20:11] el DBC
+[00:20:12] el DBC sube antes
+[00:20:15] y eso se pone plano, recién
+[00:20:17] tiene esa subida
+[00:20:18] lo mismo, el DBC inicia a caer
+[00:20:21] recién inicia a caer
+[00:20:22] el IPC
+[00:20:27] y aquí estamos en retraso
+[00:20:29] y ya el DBC inicia a subir
+[00:20:30] un IPC al alza
+[00:20:34] muy probablemente
+[00:20:35] pues eso sigue ayudando a que el mercado
+[00:20:37] caiga. Ahora, ojo, no es que el mercado
+[00:20:40] espere a que
+[00:20:41] suceda eso, y eso es lo que también trato
+[00:20:43] de enseñarles, ¿no? Les digo,
+[00:20:46] no es que el mercado vaya a esperar
+[00:20:47] a que salgan los datos
+[00:20:49] del IPC
+[00:20:51] para que recién caiga.
+[00:20:54] La magia de la...
+[00:20:56] Y eso podrían estudiarlo tranquilamente,
+[00:20:59] eso está en el
+[00:21:01] Room Map,
+[00:21:02] para lo que lleva el Room Map de Dreamers,
+[00:21:05] ahí es donde explico un poco con la
+[00:21:07] teoría del Dow Jones, ya, para que puedan ver, y lo que van a estar en el curso de fines de este mes, pues qué decirles, es un cursazo lo que van a llevar, ya, la idea siempre, porque ahorita vamos a iniciar con el PDF, porque me estoy alargando un poco con esto, porque quiero enseñarles ciertas cosas, para que puedan ir interiorizando, pero la idea siempre es saber en tu cuadrante en qué parte está,
+[00:21:35] En una parte esto puede ser inflación y esto puede ser crecimiento.
+[00:21:41] Tú puedes tener una inflación a la alza, una inflación a la baja,
+[00:21:45] puedes tener un crecimiento a la alza y un crecimiento a la baja.
+[00:21:50] Tú, como trader, tienes que saber en qué punto del mercado estás,
+[00:21:53] porque si tú tienes un crecimiento a la alza y tienes una inflación a la alza,
+[00:22:01] O sea, aquí ciertas inversiones van a funcionar de forma buena en ese ciclo.
+[00:22:14] Cuando tú tengas una inflación al alza y un crecimiento a la baja,
+[00:22:20] vas a tener ciertas cosas que van a favorecer a ese ciclo.
+[00:22:28] Cuando tengas un crecimiento a la baja y una inflación a la baja
+[00:22:35] Ya vas a tener ciertas inversiones que van a rendir mejor en esa época
+[00:22:43] Y cuando tengas inflación a la baja y crecimiento al alza
+[00:22:48] Uff, esa es mi época favorita porque ahí es donde realmente uno tiene que invertir
+[00:22:55] Y ahí es una época donde ciertas cosas funcionan diferente
+[00:23:03] En cada ciclo funcionan diferentes los bonos, los índices, el real estate, el cash, las acciones, los metales
+[00:23:19] En cada ciclo actúan de forma diferente
+[00:23:23] En cada ciclo es una función muy diferente en cada ciclo.
+[00:23:32] Y eso es un punto clave, ¿por qué?
+[00:23:36] Porque realmente, ahí como bien les digo,
+[00:23:44] es importante darle seguimiento, ¿por qué?
+[00:23:52] Porque ahí, señores, ¿no? Ahí es donde, por ejemplo, al día de hoy, ¿qué hemos tenido?
+[00:24:01] Hemos tenido un PCE, que es inflación, al alza, ligeramente, y hemos tenido un PBI a la baja.
+[00:24:19] Entonces, eso quiere decir que estamos en un ciclo muy parecido aquí.
+[00:24:26] donde la inflación va más para arriba y el crecimiento va más para abajo.
+[00:24:33] En esta época, los mercados funcionan de forma diferente.
+[00:24:39] En esa época, los metales funcionan diferente, el cash funciona diferente,
+[00:24:47] la real estate funciona diferente.
+[00:24:49] Entonces, en esa época, que tú tienes al día de hoy que han salido dos datos interesantes,
+[00:24:55] PC al alza
+[00:24:56] Pero ahí a la baja
+[00:24:59] Y ahora hay que entender
+[00:25:02] Y PC que también va a salir al alza
+[00:25:05] En esta zona que estamos
+[00:25:08] Los mercados funcionan
+[00:25:11] De una forma muy diferente
+[00:25:13] Vamos a poner un ejemplo
+[00:25:16] Por ejemplo
+[00:25:18] Te sale un PC
+[00:25:20] Alto
+[00:25:21] El mercado siempre lo primero que hace
+[00:25:24] Es reaccionar
+[00:25:25] Y eso se llama fundamental
+[00:25:27] Por eso, fundamental
+[00:25:30] Fundamenta el movimiento
+[00:25:32] Del mercado
+[00:25:33] Macroeconómico o macroeconomía
+[00:25:36] Indica en lo general
+[00:25:38] Hacia dónde sigue su tendencia
+[00:25:40] Lo fundamental te puede ayudar
+[00:25:42] En un intraday
+[00:25:43] Lo macroeconómico te puede ayudar en un swing
+[00:25:45] No es que sean iguales
+[00:25:47] Fundamental, fundamente el movimiento
+[00:25:50] De lo que va a darse el día
+[00:25:51] Después de una noticia
+[00:25:54] Por ejemplo, un PCE alto, que es inflación, ¿el mercado cómo va a reaccionar?
+[00:25:59] A la baja, ¿no es cierto?
+[00:26:01] Entonces, siempre reacciona a su primera, digamos, sección en qué sección está.
+[00:26:09] Por ejemplo, si estás aquí, ya, una inflación al alza es malo, por el mercado lo que hace es esto.
+[00:26:19] reacciona primero
+[00:26:20] ligeramente sus primeros minutos
+[00:26:23] reacciona
+[00:26:24] a lo que es realmente la noticia
+[00:26:27] que es negativa
+[00:26:27] y después hace todo lo contrario
+[00:26:31] sube
+[00:26:32] aquí es donde entran
+[00:26:35] los que realmente
+[00:26:38] son novatos
+[00:26:39] lo llamo por así por lo general
+[00:26:42] entran, venden, venden
+[00:26:44] después el mercado se da la vuelta
+[00:26:46] y deja
+[00:26:48] que su clímax pase
+[00:26:50] y cuando su clima pasa,
+[00:26:52] hace esto.
+[00:26:56] Y Gregory,
+[00:26:57] ¿cómo yo sé que su clima pasa?
+[00:26:59] Te vas a dar cuenta
+[00:27:00] que el mercado se agota literalmente.
+[00:27:02] Se agota.
+[00:27:03] O sea,
+[00:27:03] todos los que han estado vendiendo,
+[00:27:04] vendiendo, vendiendo, vendiendo,
+[00:27:05] el mercado sube, sube, sube, sube, sube,
+[00:27:07] hasta que lo sacan.
+[00:27:09] Y hoy ya han tocado,
+[00:27:10] muchos han tocado esta prosa hoy día.
+[00:27:12] Que aplican SMC,
+[00:27:14] no sé qué más que aplican.
+[00:27:17] Han buscado cortos
+[00:27:18] y no han estado mal en su dirección.
+[00:27:22] Pero,
+[00:27:22] esto es lo que aplica
+[00:27:25] en un ciclo cuando estás en estas
+[00:27:27] épocas, y ahora
+[00:27:31] hay épocas, como por ejemplo
+[00:27:33] puede ser
+[00:27:35] aquí
+[00:27:37] en esto donde la inflación
+[00:27:39] crece
+[00:27:40] y también
+[00:27:43] el crecimiento económico también crece
+[00:27:45] ahí es totalmente diferente
+[00:27:47] ahí es totalmente diferente
+[00:27:49] sale la inflación al alza
+[00:27:51] el mercado sube
+[00:27:53] y la gente dice, ¿por qué sube?
+[00:27:55] si ya salió negativo
+[00:27:56] y después les hace vender aquí arriba
+[00:27:59] y después el mercado hace esto
+[00:28:03] y la gente dice, ¿pero por qué?
+[00:28:06] si la inflación es alta, si es negativo
+[00:28:08] por el mercado, ¿por qué?
+[00:28:10] ¿por qué está haciendo eso?
+[00:28:11] ¿por qué se va al alza el mercado?
+[00:28:13] ¿por qué? porque una inflación
+[00:28:15] no es mala dependiendo en qué ciclo estás
+[00:28:19] por eso cuando tú hablas
+[00:28:22] de inflación, tienes que entender en qué ciclo
+[00:28:24] Porque hay ciclos donde lo bueno es malo y lo bueno es bueno, ¿me entienden?
+[00:28:33] Entonces, hay ciclos donde una noticia mala favorece al mercado
+[00:28:38] y hay épocas donde la noticia mala es mala, ¿no?
+[00:28:45] Entonces, Gregory, ¿cómo voy a determinar todo esto?
+[00:28:49] Todo esto está aquí, ¿no? No es de un mes, llevo siete años sin esto, ¿no?
+[00:28:54] Entonces, he podido ver épocas de subida de tipos de interés con Powell,
+[00:28:59] cómo el mercado funcionaba con el IPC,
+[00:29:02] y cómo en un día nosotros le podíamos sacar 2.000 puntos al Dow Jones.
+[00:29:07] No en un solo movimiento, sino porque ya habíamos entendido.
+[00:29:10] Metíamos cortos, cerrábamos, metíamos compras, cerrábamos, metíamos ventas, cerrábamos.
+[00:29:15] Y nos íbamos con 1.500 puntos.
+[00:29:18] El que me sigue desde el 2020, 2021, puede confirmar eso.
+[00:29:21] porque yo hacía hedging
+[00:29:23] ¿qué era hedging?
+[00:29:25] yo vendía, compraba
+[00:29:27] vendía y lo dejaba
+[00:29:29] hacer al mercado
+[00:29:30] y podías hacer coberturas
+[00:29:34] y encima les enseñé
+[00:29:37] cómo hacer coberturas con volatilidad
+[00:29:39] entonces es amplio
+[00:29:42] por eso cuando yo les digo
+[00:29:43] si tú quieres entrar a esos fundos
+[00:29:46] es bastante amplio
+[00:29:47] los movimientos en épocas
+[00:29:49] en estos ciclos lo hacen muy
+[00:29:51] diferente, el mercado juega muy diferente
+[00:29:55] en cada ciclo, entonces Mateo dice
+[00:29:58] confirmo esos movimientos de 2021 con la
+[00:30:00] inflación subiendo como loca, entonces
+[00:30:02] esas eran épocas donde el mercado movía
+[00:30:05] muchísimo, un IPC, un IPC te movía
+[00:30:08] muchos puntos en un día, al día de hoy
+[00:30:11] un IPC no te mueve, ya te mueve hace
+[00:30:13] tiempo, ¿por qué? porque los ciclos cambian
+[00:30:16] y como bien dije, tú te das cuenta el
+[00:30:20] mercado que le está, el mercado, ¿a qué
+[00:30:26] noticia se vuelve sensible?
+[00:30:28] Entonces, entonces el mercado va a seguir
+[00:30:32] subiendo porque hay crecimiento con
+[00:30:34] inflación. ¿Ves, José, que no entiendes?
+[00:30:36] Por eso les digo, estudien. ¿Cómo vas a decir
+[00:30:42] que el mercado va a seguir creciendo porque
+[00:30:43] hay crecimiento? Si hoy día PBI ya salió
+[00:30:46] por debajo. Por eso les digo, presten
+[00:30:51] atención, no es
+[00:30:54] leer por leer, la gran mayoría
+[00:30:56] que ven allá afuera
+[00:30:58] enseñando macroeconomía fundamental
+[00:31:00] sanción mis alumnos
+[00:31:01] por eso siempre a veces digo, no, soy el mentor
+[00:31:06] de tu mentor
+[00:31:06] porque la gran mayoría que ha entrado ha aprendido
+[00:31:10] conmigo y la gran mayoría
+[00:31:11] no se actualiza porque el mercado
+[00:31:14] va cambiando
+[00:31:17] las teorías van mejorando
+[00:31:19] porque un economista
+[00:31:20] de los años 80
+[00:31:21] no te va a funcionar
+[00:31:23] como las teorías que hay al día de hoy
+[00:31:25] entonces no van a funcionar
+[00:31:33] igual, ¿por qué? porque también
+[00:31:35] los regímenes cambian
+[00:31:37] pero ojo, la teoría no
+[00:31:39] cambia, lo que tú tienes que
+[00:31:41] agregar son los puntos
+[00:31:43] claves
+[00:31:45] Master, ¿qué indicador ha adelantado
+[00:31:49] por el PBI como adelantado de saber que está
+[00:31:51] Es que el PBI, por lo general, es atrasado, ¿no?
+[00:31:55] O sea, un PBI como crecimiento es un poco difícil medir
+[00:31:59] porque lo que lo puedes medir es en la demanda, ¿no?
+[00:32:06] En la demanda lo puedes medir.
+[00:32:09] ¿Cómo así?
+[00:32:09] O sea, un producto que tenga una alta demanda
+[00:32:14] es coherente que va a tener un mejor rendimiento ese mes.
+[00:32:18] es que la confianza del consumidor
+[00:32:22] también es retrasado
+[00:32:23] es que la confianza del consumidor
+[00:32:26] es que eso lo he ido ganando
+[00:32:28] si tú ves un Gregory 2023
+[00:32:30] a un Gregory
+[00:32:32] 2026
+[00:32:33] he cambiado muchas teorías porque
+[00:32:36] no porque las cosas
+[00:32:38] sean diferentes, sino porque
+[00:32:40] hay cosas que al día de hoy
+[00:32:42] siento que no es que sean
+[00:32:44] banales, sino que
+[00:32:45] pasa a un segundo plano cuando
+[00:32:48] inicia a saber hacia dónde nos estamos
+[00:32:50] dirigiendo, ¿no?
+[00:32:53] Entonces, si hablamos de crecimiento,
+[00:32:57] obviamente va a basarse bastante en la
+[00:33:01] demanda, ¿ya? Pero también en el gasto,
+[00:33:07] ¿entienden? Puede haber crecimiento, pero si
+[00:33:09] el gasto es mayor que el crecimiento, no
+[00:33:13] ha habido entradas.
+[00:33:14] Por ejemplo, este mes tú normalmente ganas mil dólares en tu casa. Ya, perfecto. Ganas mil dólares normalmente en tu casa. Y este mes ganaste, vamos a poner un ejemplo, dos mil dólares ganaste este mes.
+[00:33:29] pero este mes justo
+[00:33:31] se te rompió
+[00:33:33] el carro
+[00:33:35] se te rompió, no sé
+[00:33:37] te chocaste
+[00:33:39] y el carro pues tienes que reparar
+[00:33:42] y te sale 4 mil dólares
+[00:33:44] el costo del gasto del carro
+[00:33:46] ganaste 2 mil
+[00:33:48] pero gastaste 4 mil
+[00:33:50] hubo crecimiento
+[00:33:52] no
+[00:33:53] por eso es muy importante
+[00:33:56] lo que vamos a ver el día de hoy
+[00:33:58] lo que les voy a mostrar entonces esta es una pequeña introducción ya de lo que pueden aprender
+[00:34:06] en el rumbo que es el que cuesta 160 dólares mensuales ya y lo que van a ver pues a este
+[00:34:13] fin de mes con el curso de data y cuantitativo con una entonces vamos a iniciar esta master
+[00:34:21] clase el día de hoy. Vamos a ponernos aquí. A ver, confíenme si lo ven, por favor. Confíenme si se ve, ¿sí? Ya. Entonces, vamos por aquí, a ver. Bueno, es muy importante, señores, reconocer un poco qué es lo que al día de hoy hay en juego, ya. Así como tuvimos la guerra, así como tuvimos las épocas de aranceles,
+[00:35:16] Así como tuvimos toda la época, supuestamente la burbuja tecnológica, lo digo supuestamente porque obviamente no se declaró como burbuja aún, no sé qué llamarlo de esa manera.
+[00:35:33] Pero es muy importante entender al día de hoy cuál es la preocupación
+[00:35:48] O digamos puntualmente qué es lo que el mercado se vuelve más sensible con resultados de qué
+[00:35:59] como bien mencioné el año pasado
+[00:36:02] muy importante iba a ser
+[00:36:04] qué presidente
+[00:36:05] del Banco Central
+[00:36:08] se iba a poner
+[00:36:09] porque ya se sabía que Powell
+[00:36:11] iba a seguir
+[00:36:13] en esto
+[00:36:15] entonces era muy importante
+[00:36:18] conocer
+[00:36:19] quién iba a estar
+[00:36:21] en este puesto muy importante
+[00:36:24] que al día de hoy
+[00:36:27] todos los traders seguimos
+[00:36:30] porque es la Reserva Federal
+[00:36:32] o la FED
+[00:36:33] en este caso WARS
+[00:36:35] es muy importante
+[00:36:38] saber
+[00:36:39] la postura de estas
+[00:36:42] personas
+[00:36:43] entonces
+[00:36:45] cuando uno inicia a invertir
+[00:36:50] en estos mercados
+[00:36:51] por eso yo creo que entiendan algo
+[00:36:55] si tú estás iniciando
+[00:36:57] trellando con una cuenta de fundeo
+[00:37:00] no está mal
+[00:37:02] pero inicia a entrenar tu cabeza
+[00:37:04] porque en algún momento me imagino
+[00:37:06] que vas a querer gestionar
+[00:37:07] capitales mucho más grandes de lo que estás teniendo
+[00:37:10] ¿no?
+[00:37:11] y eso es importante señores
+[00:37:13] el mindset no hacia
+[00:37:15] cómo trellar
+[00:37:17] sino el
+[00:37:19] mindset hacia dónde te quieres
+[00:37:21] dirigir
+[00:37:22] porque
+[00:37:24] es muy importante que sepan eso
+[00:37:27] antes de que
+[00:37:29] ustedes inicien este mundo
+[00:37:31] porque en realidad
+[00:37:34] les va a ayudar a saber qué tipo de
+[00:37:36] trader eres, ¿no? Entonces
+[00:37:38] si tú me preguntas
+[00:37:40] hacia dónde tú estás yendo
+[00:37:43] cuál es tu objetivo, para mí
+[00:37:44] es gestionar portafolios
+[00:37:46] de family office, ¿no?
+[00:37:50] Y ahí
+[00:37:51] estamos hablando pues
+[00:37:51] de unos
+[00:37:53] buenos millones de dólares, ¿no?
+[00:37:55] Si tú estás trayendo con una visión de vivir toda tu vida con una cuenta de fondeo, pues yo creería que las estrategias técnicas te van a seguir ayudando, ¿no?
+[00:38:09] Pero esta es la idea que siempre les voy a mencionar, si no, si quieren ir y dirigir.
+[00:38:15] El punto en esto es ustedes que tienen que saber cómo el mercado está actuando al día de hoy.
+[00:38:22] Al día de hoy el mercado lo que le interesa son los tipos de interés
+[00:38:28] Al día de hoy el mercado se está fijando en el valor del dinero
+[00:38:34] ¿Qué son los tipos de interés? Pues me imagino que a todos lo saben
+[00:38:40] Es algo básico de la economía
+[00:38:43] Y es muy importante entender por qué al día de hoy el mercado
+[00:38:51] el gobierno
+[00:38:54] se está fijando
+[00:38:56] bastante en los tipos de interés
+[00:38:58] número uno
+[00:39:00] hay que entender que Estados Unidos
+[00:39:02] es un país
+[00:39:03] de primer mundo
+[00:39:06] un país desarrollado
+[00:39:09] donde pues
+[00:39:10] obviamente la subida de tipos
+[00:39:12] de interés los afecta
+[00:39:14] un montón
+[00:39:15] al día de hoy estamos con un tipo de interés
+[00:39:18] alrededor de 4.5
+[00:39:20] ¿no?
+[00:39:21] Que si tú dices, pucha, 4.5 es un tipo de interés bajísimo, ¿no? Si tú lo ves de esa manera, tú dices, ¿no? Es bajísimo, obviamente. Si tú te vienes a la TAM, tú por primera vez abres tu cuenta en un banco y pides un préstamo, por primera vez cuando tú salgas un préstamo aquí en la TAM, personalmente aquí en Perú, si no tienes una historia de crediticio, tu tasa es 40, 45%.
+[00:39:50] No sé si hay algún peruano aquí
+[00:39:52] Que lo puede confirmar
+[00:39:53] Y no sé si hay algunos que son de la TAM
+[00:39:55] Y si en su país también es igual
+[00:39:58] No sé, pero por ejemplo aquí en Perú
+[00:40:00] Si tú abres
+[00:40:02] Por primera vez
+[00:40:03] Estoy hablando por primera vez
+[00:40:06] Estoy hablando
+[00:40:07] No que hayas tenido
+[00:40:09] O como se llama
+[00:40:10] Ya ahorita
+[00:40:13] Tienes un historial
+[00:40:14] Como se llama
+[00:40:16] Tengas un historial
+[00:40:19] vas y sacas, no te digo
+[00:40:21] que por primera vez cuando sacas
+[00:40:23] tu préstamo
+[00:40:25] en Perú
+[00:40:26] tienes bancos que te cobran hasta un 40
+[00:40:29] 45%
+[00:40:30] de interés
+[00:40:33] ojo, de interés
+[00:40:35] entonces, yo le pregunto
+[00:40:37] a usted, no sé si en su país
+[00:40:39] sea igual, sea menor
+[00:40:41] sea mayor
+[00:40:43] entonces, como se llama
+[00:40:45] ello
+[00:40:47] claro, emprendedor, pero yo estoy hablando
+[00:40:50] no estoy hablando de emprendedor
+[00:40:52] estoy hablando de alguien
+[00:40:54] que recién
+[00:40:56] abre su cuenta
+[00:40:58] en ese banco
+[00:41:00] y recién saca
+[00:41:02] entonces
+[00:41:06] esas son las tasas
+[00:41:09] esas son las tasas, por ejemplo ahí leo
+[00:41:10] tasas de 21, de 25
+[00:41:13] otros dicen de 16
+[00:41:14] pero ten en cuenta
+[00:41:16] esas tasas
+[00:41:17] Entonces, claro, pero tú cómo tienes un score si no tienes historial. Por eso les digo, o sea, los nuevos, no uno que tenga un score. Hasta para eso tengo que gritarles, o sea, uno que no tenga score, estoy hablando, estoy hablando de uno que tenga cero, es por uno que reciben, va al banco y saca su cuenta y dice, quiero un préstamo y te dicen, ok, ¿cuánto quieres?
+[00:41:46] O sea, vayan al banco, mándenle a tu sobrinito o sobrinita que recién va a cumplir 18 años y 19 y pregunten cuánto le cobran los tasas de interés a uno nuevo.
+[00:41:57] ¿Por qué es alto? Hay varios factores de por qué son altos los intereses cuando recién salgas por primera vez.
+[00:42:04] O sea, es porque tú tienes o el banco corre mucho riesgo al prestar bono.
+[00:42:12] Exacto.
+[00:42:13] entonces
+[00:42:15] ya cuando vas mejorando
+[00:42:17] ya teniendo tu score, pues vas bajando
+[00:42:19] a 35, a 30
+[00:42:21] a 25, a 20, a 15
+[00:42:23] pero igual, ten en cuenta
+[00:42:25] estamos lejos porque ellos
+[00:42:27] están 4
+[00:42:29] 4.5, o sea
+[00:42:30] estamos lejísimos de lo que
+[00:42:33] a ellos le dan, por eso se habla
+[00:42:35] no sé si han escuchado la frase
+[00:42:37] dicen, en Estados Unidos sacarte
+[00:42:39] un carro, cualquiera
+[00:42:40] ¿me escuchaste esa frase o no?
+[00:42:43] En Estados Unidos cualquiera se compra una casa.
+[00:42:46] En Estados Unidos cualquiera se compra un carro.
+[00:42:48] ¿Han escuchado esa frase o no?
+[00:42:50] Entonces ya, el día de hoy, con esta masterclass,
+[00:42:54] ya sabes por qué en Estados Unidos la gran mayoría tiene carro.
+[00:43:00] ¿Ven?
+[00:43:01] Ahora ya tienen, ya entienden por qué la gran mayoría en Estados Unidos
+[00:43:05] tiene su carro, la gran mayoría tiene su casa.
+[00:43:08] Porque el crédito es barato.
+[00:43:11] Ya, el crédito es barato.
+[00:43:13] obviamente
+[00:43:14] como se llama
+[00:43:16] el crédito es mucho más barato
+[00:43:19] es mucho más fácil
+[00:43:23] con eso
+[00:43:25] pero también terminas
+[00:43:27] pagando tres veces más
+[00:43:28] ¿por qué terminarías pagando tres veces más?
+[00:43:33] a ver, ¿por qué terminarías pagando tres veces más?
+[00:43:36] si tu tasa
+[00:43:37] es bajísimo
+[00:43:39] para que tú
+[00:43:41] entiendas que si tu tasa es un 5%
+[00:43:44] vamos a poner en el año
+[00:43:46] o sea
+[00:43:47] tienen que pasar 20 años
+[00:43:50] todavía para que tú digas
+[00:43:51] estoy pagando el doble
+[00:43:54] y es un montón
+[00:43:56] de tiempo, o sea
+[00:43:56] 20 años es un montón señores
+[00:43:59] o sea, claro
+[00:44:05] entonces por eso como bien les digo
+[00:44:06] la comparación
+[00:44:09] de tasa y eso lo digo
+[00:44:11] ya más allá de que cada uno
+[00:44:13] tenga en su país una tasa
+[00:44:15] diferente
+[00:44:16] la tasa a un país
+[00:44:19] es de
+[00:44:21] primera, como Estados Unidos
+[00:44:23] pues le afecta un montón
+[00:44:25] si se hace un 0.51
+[00:44:27] le afecta un montón
+[00:44:28] ya, entonces
+[00:44:31] eso es un punto clave
+[00:44:33] que ustedes tienen que entender
+[00:44:34] al día de hoy
+[00:44:35] al mercado
+[00:44:38] Trump que está en el tema de
+[00:44:41] la política
+[00:44:42] les interesa que los tipos estén bajos.
+[00:44:46] ¿Por qué?
+[00:44:48] Porque los tipos bajos ayudan a que el empresario puede financiar a una tasa barata
+[00:44:58] y cuando un empresario financia a una tasa barata, ¿qué pasa?
+[00:45:06] Si un empresario tiene la posibilidad de tener la tasa baratísima,
+[00:45:11] Que genera, va a generar expansión
+[00:45:14] ¿Por qué? Porque va a generar crecimiento
+[00:45:19] Si un empresario tiene un dinero
+[00:45:22] O sea, puede tener dinero más barato
+[00:45:25] Puede crear más puestos de trabajo
+[00:45:29] Más expansión, más crecimiento
+[00:45:32] Y eso ayuda a lo que a un inicio le dije
+[00:45:36] Crecimiento
+[00:45:37] Eso es lo que se busca
+[00:45:41] Crecimiento
+[00:45:42] ahora, ¿qué pasa
+[00:45:45] si la tasa está
+[00:45:47] alta? el empresario
+[00:45:49] lo último que
+[00:45:51] quiere es prestarse dinero
+[00:45:53] el empresario lo último
+[00:45:55] que va a querer es endeudarse
+[00:45:57] y peor aún
+[00:45:59] peor aún
+[00:46:00] si en lo general
+[00:46:03] el país también no está
+[00:46:05] creciendo
+[00:46:06] peor aún ahí, ¿no? entonces
+[00:46:08] el
+[00:46:10] Y ahí es donde entra la importancia de los tipos de interés.
+[00:46:17] Personalmente siento que en los últimos, al día de hoy estamos a agosto, ya septiembre, dentro de poco, septiembre, octubre, noviembre, diciembre,
+[00:46:27] los últimos dos trimestres, si hay que llamarlo así, de este año, los últimos cuatro o cinco meses que quedan,
+[00:46:34] para mí el enfoque neutral va a ser los tipos de interés.
+[00:46:38] Para mí este ciclo económico de este año se va a cerrar basado en los tipos de interés
+[00:46:45] Entonces, si nos basamos a los tipos de interés
+[00:46:51] Hay que entender la curva del sistema
+[00:46:55] Y eso es lo que viene el día de hoy en esta masterclass
+[00:47:00] La curva del sistema
+[00:47:03] Y es muy importante saberlo leer
+[00:47:06] para poder saber qué es lo que podría pasar en los siguientes meses.
+[00:47:13] No es adivinar, sino es entender qué es lo que está pasando ahora.
+[00:47:18] Como dice Soros, ¿no?
+[00:47:21] Soros te dice la importancia no es saber si mañana va a llover,
+[00:47:25] sino si está lloviendo ahora.
+[00:47:30] Entonces eso es muy importante.
+[00:47:32] Muy importante, ¿por qué?
+[00:47:34] Porque la importancia es ahorita saber qué es lo que está afectando
+[00:47:37] para entender el mañana
+[00:47:39] qué es lo que podría pasar
+[00:47:41] ok
+[00:47:42] entonces
+[00:47:44] teniendo en cuenta
+[00:47:46] que
+[00:47:47] los tipos de interés
+[00:47:51] es importante
+[00:47:52] ¿por qué a Trump le interesa un tipo de interés
+[00:47:55] bajo?
+[00:47:57] y eso, si ustedes se han visto
+[00:47:59] todas las masterclass, si están en este
+[00:48:01] canal
+[00:48:01] si se han visto todas las masterclass
+[00:48:05] desde los primeros masterclass
+[00:48:07] yo les digo, Trump lo que quiere
+[00:48:09] es un dólar
+[00:48:10] barato
+[00:48:11] y para tener un dólar barato
+[00:48:14] necesitas unos tipos de interés
+[00:48:17] bajísimos
+[00:48:18] entonces
+[00:48:21] por ello, una de mis teorías
+[00:48:22] fueron las compras grandes en el oro
+[00:48:25] ¿no?
+[00:48:26] por eso fue una de mis teorías
+[00:48:28] ¿por qué compré oro el año pasado?
+[00:48:30] porque Trump necesita tener unos tipos de interés
+[00:48:33] un dólar barato
+[00:48:34] uno, que te genera
+[00:48:37] mayor crecimiento al área empresarial
+[00:48:39] y dos
+[00:48:40] lo que genera un dólar barato
+[00:48:43] es que también su
+[00:48:45] deuda que ellos tienen sea
+[00:48:47] mucho más
+[00:48:49] barata
+[00:48:50] ¿me entienden? porque
+[00:48:52] ya haciéndoles entender
+[00:48:55] un poco que el americano, el estadounidense
+[00:48:57] o el extranjero que va a
+[00:48:59] Estados Unidos con el sueño americano
+[00:49:01] como se habla
+[00:49:02] ese es uno de los factores
+[00:49:04] porque el dinero barato
+[00:49:06] ayuda al crecimiento rápido
+[00:49:09] por eso
+[00:49:11] tú vas a ver pues a
+[00:49:12] personas que se van a Estados Unidos
+[00:49:14] si la sabe hacer, regresa con dinero
+[00:49:16] a su país
+[00:49:18] quien no la sabe hacer pues
+[00:49:20] sigue siendo lo mismo
+[00:49:22] entonces ahí es donde llegamos
+[00:49:25] al sistema del endeudamiento
+[00:49:27] Estados Unidos es un país
+[00:49:28] que le gusta endeudarse
+[00:49:30] es un país que vive de deuda
+[00:49:32] es un país que
+[00:49:34] como los economistas
+[00:49:37] lo dicen, si tú sabes usar
+[00:49:39] la herramienta de la deuda
+[00:49:40] te vuelves millonario
+[00:49:43] y es muy
+[00:49:45] importante ir desde ese punto
+[00:49:47] si Estados Unidos
+[00:49:49] tiene una deuda
+[00:49:51] que al día de hoy
+[00:49:53] supera
+[00:49:54] su entrada
+[00:49:56] que estamos hablando de lo que les dije
+[00:49:59] a un inicio, cuando un país
+[00:50:01] puede tener crecimiento
+[00:50:03] Muchas gracias. Un país puede tener crecimiento, pero si su deuda es mucho más grande, ¿ya? Si su deuda es mucho más grande, eso va a llevar a un punto que se va a quebrar.
+[00:50:21] O sea, el destino para Estados Unidos no es tan bueno, pero no quiere decir que eso le va a llevar a la quiebra a Estados Unidos mañana, ¿no? Esa teoría de que Estados Unidos va a desaparecer o esto, no comparto mucho, pero muy probablemente en algún momento cuando les vaya mal, les va a ir muy mal, ¿entienden?
+[00:50:45] entonces ellos que hacen
+[00:50:47] por ejemplo con sus deudas
+[00:50:49] si tienen deuda, lo refinancia
+[00:50:51] su deuda y siguen deudándose
+[00:50:53] entonces es como que
+[00:50:55] tú imagínate sacas tu deuda en el banco
+[00:50:57] y le dices
+[00:50:59] te refinancio la deuda
+[00:51:01] entonces haces tu ruleteo, tu ruleteo
+[00:51:03] tu ruleteo y va a llegar un momento
+[00:51:05] si tú eres más pequeño
+[00:51:07] y tu deuda es mucho más grande
+[00:51:09] ahí va a ser el problema
+[00:51:10] entonces por eso es muy
+[00:51:13] importante el día de hoy
+[00:51:14] saber cuánto
+[00:51:16] va creciendo un país
+[00:51:18] en este caso el crecimiento de Estados Unidos
+[00:51:21] ahora
+[00:51:23] no es que el mercado
+[00:51:25] reaccione a un PBI
+[00:51:26] sino es que el mercado lo va a tener
+[00:51:29] como un factor clave
+[00:51:30] porque si un PBI
+[00:51:32] sube 2
+[00:51:34] y su inflación está en 3
+[00:51:36] o sea
+[00:51:38] no va a haber ese
+[00:51:40] ese crecimiento como bien les digo
+[00:51:42] pues, que se espera, ¿no? Entonces, Trump lo único que, pues, ha buscado y sigue buscando
+[00:51:51] es que el dólar esté barato, no le conviene un dólar alto. Entonces, ¿qué generaba
+[00:52:00] cuando él inició con el tema de aranceles, por ejemplo? Estoy haciendo todo un repaso,
+[00:52:05] señores, porque si no yo ya, yo paso este PDF y ya, ¿están activos o no? A ver, vamos
+[00:52:10] a ver, pongan, sí, sí, sí, sí, Gregorio, sí, estoy aquí, y si no me siento solito, pues, hablando, siete, siete, dice, ya, muy bien, señores, entonces, estoy haciendo un repaso para que podamos entender lo que va a venir, eso, entonces, como bien les digo,
+[00:52:37] ¿Qué generó Trump en abril del 2025 con los aranceles, por ejemplo?
+[00:52:45] Cuando los mercados se iniciaron a caer fuerte, corrieron casi un 30%, un 25%, ¿no?
+[00:52:53] Lo que trató de hacer con los aranceles, señores, ya en ese momento,
+[00:52:59] es bajarle la revolución a los mercados.
+[00:53:05] porque también un mercado que crezca, crezca, crezca, genera inflación, ¿me entienden?
+[00:53:12] Y lo primero que tenía que generar es una desaceleración en el sistema
+[00:53:17] porque para Trump, pues, la bolsa es igual a la economía.
+[00:53:21] Eso está en su mente para él.
+[00:53:23] O sea, para él, la economía es la bolsa.
+[00:53:26] O sea, si la bolsa sube, para él está perfecto.
+[00:53:29] O sea, para él, su termómetro es bolsa arriba, hice mi mejor trabajo como presidente.
+[00:53:35] ¿Me entienden? Entonces, la única manera de poder generar estos, digamos, estos cortos, eran de esta manera creando esa inestabilidad entre muchos países, subiendo los aranceles, subiendo todo esto, y llegó a que se generen conversaciones, ya, y astuto de su, de su, de su punto, y ¿saben quién estaba detrás de esos aranceles? Estaban Besant.
+[00:53:59] Por eso yo desde el año pasado
+[00:54:01] Yo les venía diciendo
+[00:54:02] Si ustedes tienen ahí los masterclass
+[00:54:05] Y también si me siguen
+[00:54:06] Yo les decía, ¿no?
+[00:54:07] Ustedes tienen que estar atentos
+[00:54:08] Porque detrás de esta
+[00:54:10] En este ciclo de Trump
+[00:54:12] Está Besant
+[00:54:13] ¿Quién es Besant?
+[00:54:14] Besant es, al día de hoy
+[00:54:16] Es el presidente de
+[00:54:17] Digamos, del bono del tesoro
+[00:54:21] El presidente del tesoro
+[00:54:23] Lo llaman americano
+[00:54:24] Pero Besant estuvo detrás
+[00:54:27] De la gran caída
+[00:54:29] de los bancos de Inglaterra
+[00:54:31] cuando Soros
+[00:54:32] y Trump Miller pues
+[00:54:34] quebraron el banco
+[00:54:36] en Inglaterra y en ese equipo
+[00:54:39] estaba Besson
+[00:54:40] Besson es un genio
+[00:54:42] para mí es un tipazo
+[00:54:45] o sea
+[00:54:45] obviamente cuando ya ustedes inician
+[00:54:49] a amar la macroeconomía
+[00:54:51] te vas a alocar porque
+[00:54:52] te vas a ir dando cuenta
+[00:54:55] que los personajes
+[00:54:56] que juegan en esta industria
+[00:54:59] tienen un carácter
+[00:55:01] ¿no? es como decirte
+[00:55:02] tú puedes decir, oye Gregory
+[00:55:04] es un payaso
+[00:55:06] cuando habla y ese es
+[00:55:08] su modo de ser ¿no?
+[00:55:10] entonces, lo mismo
+[00:55:12] Pensen casualmente ha estado metido
+[00:55:14] siempre en cosas muy puntuales
+[00:55:17] en colapsos
+[00:55:19] en eventos
+[00:55:21] donde han generado movimientos
+[00:55:23] muy grandes
+[00:55:24] ¿no?
+[00:55:25] y no es coincidencia
+[00:55:28] que él estuvo detrás de la subida
+[00:55:30] de los aranceles
+[00:55:32] del año pasado
+[00:55:33] no es coincidencia
+[00:55:35] porque él lo que genera es una estructura
+[00:55:38] de cómo puede mover
+[00:55:40] la situación
+[00:55:42] a su manera, indirectamente
+[00:55:44] ¿me entienden?
+[00:55:46] porque no es coincidencia
+[00:55:48] que este año sea el año más manipulado
+[00:55:50] donde Trump
+[00:55:51] se haya metido a las criptos
+[00:55:54] se haya metido a las
+[00:55:56] shitcoins, no sé cómo lo llaman
+[00:55:58] y que su
+[00:56:00] portafolio haya hecho muchos
+[00:56:02] trades al
+[00:56:04] día de hoy, no es coincidencia
+[00:56:06] ¿entienden? entonces, ¿qué es lo
+[00:56:08] que pasa con esto? ahora Pesin
+[00:56:10] estando en el podio
+[00:56:12] de entender
+[00:56:14] los
+[00:56:16] bonos del tesoro
+[00:56:18] estamos hablando que el tipo tiene
+[00:56:20] en su mano los bonos del tesoro
+[00:56:22] en su responsabilidad de Pesin
+[00:56:24] está la deuda
+[00:56:27] de Estados Unidos
+[00:56:28] entonces yo te pregunto
+[00:56:31] si
+[00:56:32] este tipo colapsó un banco
+[00:56:35] como Inglaterra, si este tipo
+[00:56:36] fue socio de Soros
+[00:56:38] si este tipo fue clave
+[00:56:41] con Drac Miller en su fondo
+[00:56:42] es un genio
+[00:56:44] este tipo
+[00:56:45] tiene la responsabilidad al día de hoy
+[00:56:49] los bonos del tesoro
+[00:56:50] ¿cuál creen que va a ser
+[00:56:53] su tarea al día de hoy
+[00:56:54] con los bonos del tesoro?
+[00:56:57] ¿Subir su
+[00:56:58] deuda o bajar su deuda?
+[00:57:05] ¿Cuál creen que
+[00:57:07] va a ser su tarea? ¿Cuál creen
+[00:57:09] que su tarea al día de hoy
+[00:57:10] debe ser
+[00:57:13] siendo presidente de los bonos del tesoro?
+[00:57:17] Igual a la deuda
+[00:57:18] de Estados Unidos.
+[00:57:20] ¿Cuál creen que es su tarea? ¿Subir
+[00:57:22] la deuda, o sea, que se endeude más
+[00:57:24] o bajar su deuda?
+[00:57:31] ¿Bajar el costo
+[00:57:32] de su deuda. Entonces, si va a querer
+[00:57:37] bajar su costo de su deuda, ¿qué es lo
+[00:57:40] que va a hacer? Y ahí es donde tú tienes
+[00:57:42] que iniciar a ponerte a pensar, ¿cuál va
+[00:57:44] a ser sus herramientas de esta
+[00:57:46] personita para que realmente se bajen
+[00:57:49] esa deuda? Y ahí todo vas a
+[00:57:54] conectar. Conectas porque Trump se está
+[00:57:57] fijando siempre, no es coincidencia que
+[00:58:00] cuando estaba Powell, Trump le
+[00:58:02] daba duro a a Powell diciendo
+[00:58:05] es un inútil, es un es un bueno
+[00:58:07] para nada, era un presidente
+[00:58:09] criticando al presidente del
+[00:58:10] Banco Central, o sea, era una
+[00:58:12] locura, diciendo, es un tonto,
+[00:58:14] ya lo deberían sacar, debería
+[00:58:15] bajar los tipos de interés, y
+[00:58:17] y todo esto, que detrás está
+[00:58:19] Pesen, empujando a que bajen los
+[00:58:21] tipos de interés. Ahora entró
+[00:58:24] Wars, entró Wars
+[00:58:27] y Wars entró
+[00:58:30] por petición de Trump
+[00:58:32] y ahora no crean que sea
+[00:58:36] coincidencia que ahorita pues no bajen
+[00:58:38] los tipos y Trump siga diciendo
+[00:58:40] y ahora le ves a Trump diciendo
+[00:58:43] el presidente
+[00:58:44] es un tonto, es un estúpido
+[00:58:46] debería bajar, no le escuchas ahora decirlo
+[00:58:49] lo único que dice ahorita es
+[00:58:50] la Reserva Federal debería bajar
+[00:58:52] los tipos de intereses
+[00:58:54] hace unos días dijo que
+[00:58:56] Su palabra que dijo en una declaración Bloomberg, dijo, Walsh está siendo acorralado por otros banqueros que no quieren bajar los tipos de interés.
+[00:59:07] Entonces, obviamente sería muy descarado, ya, de su parte, de que bajen los tipos de interés, que como se llama, porque Trump lo quiera, y van a llegar a ello.
+[00:59:25] Entonces
+[00:59:27] Eso es toda una teoría
+[00:59:30] Que se tiene que armar
+[00:59:32] Son personas muy inteligentes señores
+[00:59:34] O sea si Pesin te está
+[00:59:36] En esa mesa solamente te quiero decir
+[00:59:38] Que de una u otra manera
+[00:59:40] Los tipos lo van a bajar
+[00:59:42] De una u otra manera
+[00:59:45] Vas a tener que
+[00:59:46] Van a ver que sus tipos de interés
+[00:59:48] O se van a mantener o lo van a bajar
+[00:59:51] De una u otra manera
+[00:59:53] ¿Va a buscar la manera que lo haga?
+[00:59:56] Sí lo va a buscar.
+
+[FIN]

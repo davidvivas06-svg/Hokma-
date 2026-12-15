@@ -1,0 +1,41 @@
+id;archivo_fuente;salida;duracion_s;MB;estado
+m01;016744e3ef3446fd92d817758d2ffbda.mov;m01-016744e3ef3446fd92d817758d2ffbda.txt;11892;396;pendiente
+m02;1 (1).mp4;m02-1-1.txt;7200;616;pendiente
+m03;1.mp4;m03-1.txt;3598;306;pendiente
+m04;2 (1).mp4;m04-2-1.txt;8884;532;pendiente
+m05;2.mp4;m05-2.txt;3572;400;pendiente
+m06;76adfbc2ef8c4959b33169f8baa3dc44.mov;m06-76adfbc2ef8c4959b33169f8baa3dc44.txt;10084;184;pendiente
+m07;Analisis del Oro.mp4;m07-analisis-del-oro.txt;3566;209;pendiente
+m08;Analisis.mp4;m08-analisis.txt;4667;367;pendiente
+m09;El oro al Piso.mp4;m09-el-oro-al-piso.txt;8263;292;pendiente
+m10;Es hora de comprar Indices.mp4;m10-es-hora-de-comprar-indices.txt;3909;190;pendiente
+m11;Fin_de_la_bolsa_Americana.mp4;m11-fin-de-la-bolsa-americana.txt;5056;272;pendiente
+m12;GMT20260605-174707_Recording_2574x1000.mp4;m12-gmt20260605-174707-recording-2574x1000.txt;3721;170;pendiente
+m13;GMT20260714-174209_Recording_1920x994.mp4;m13-gmt20260714-174209-recording-1920x994.txt;3348;154;pendiente
+m14;La gran oportunidad del 2026.mp4;m14-la-gran-oportunidad-del-2026.txt;6137;143;pendiente
+m15;Llegamos_al_piso_del_oro_y_dow_jones_.mp4;m15-llegamos-al-piso-del-oro-y-dow-jones.txt;6100;129;pendiente
+m16;MASTERCLASS_DOWJONES_1.mp4;m16-masterclass-dowjones-1.txt;6729;190;pendiente
+m17;Master Class del Oro.mp4;m17-master-class-del-oro.txt;6662;441;pendiente
+m18;Masterclass del oro 3.mp4;m18-masterclass-del-oro-3.txt;6750;308;pendiente
+m19;Masterclass_Dowjones_2.0.mp4;m19-masterclass-dowjones-2-0.txt;3747;122;pendiente
+m20;Masterclass_oro_4.mp4;m20-masterclass-oro-4.txt;5233;266;pendiente
+m21;NUEVO_ORDEN_FINANCIERO_super_super_light_parte_01_.mp4;m21-nuevo-orden-financiero-super-super-light-parte-01.txt;1038;288;pendiente
+m22;NUEVO_ORDEN_FINANCIERO_super_super_light_parte_02_extracto_01_.mp4;m22-nuevo-orden-financiero-super-super-light-parte-02-extracto-0.txt;1015;320;pendiente
+m23;NUEVO_ORDEN_FINANCIERO_super_super_light_parte_02_extracto_02_.mp4;m23-nuevo-orden-financiero-super-super-light-parte-02-extracto-0.txt;1080;366;pendiente
+m24;NUEVO_ORDEN_FINANCIERO_super_super_light_parte_03_extracto_01_1.mp4;m24-nuevo-orden-financiero-super-super-light-parte-03-extracto-0.txt;1159;322;pendiente
+m25;NUEVO_ORDEN_FINANCIERO_super_super_light_parte_03_extracto_02_.mp4;m25-nuevo-orden-financiero-super-super-light-parte-03-extracto-0.txt;1385;359;pendiente
+m26;Que_paso_con_la_Pamm.mp4;m26-que-paso-con-la-pamm.txt;4207;251;pendiente
+m27;b860d8be6ed24155926d88231a439206.mov;m27-b860d8be6ed24155926d88231a439206.txt;12963;321;pendiente
+m28;parte_1.mp4;m28-parte-1.txt;3605;308;pendiente
+m29;parte_2a.mp4;m29-parte-2a.txt;2400;141;pendiente
+m30;parte_3b.mp4;m30-parte-3b.txt;1501;336;pendiente
+m31;video1209553986.mp4;m31-video1209553986.txt;4466;651;pendiente
+m32;video1390766526.mp4;m32-video1390766526.txt;6522;402;pendiente
+m33;video1410705539.mp4;m33-video1410705539.txt;4351;307;pendiente
+m34;video1428423679.mp4;m34-video1428423679.txt;10135;590;pendiente
+m35;video1540937547.mp4;m35-video1540937547.txt;9965;551;pendiente
+m36;video1570075770.mp4;m36-video1570075770.txt;4034;104;pendiente
+m37;video1716021636.mp4;m37-video1716021636.txt;4523;341;pendiente
+m38;video2209553986.mp4;m38-video2209553986.txt;3602;246;pendiente
+-;Que_paso_con_la_Pamm (1).mp4;;;;omitido: duplicado exacto (cmp) de Que_paso_con_la_Pamm.mp4
+-;video1486004431.mp4;;;;omitido: ya transcrito como clase-7-discord.txt
