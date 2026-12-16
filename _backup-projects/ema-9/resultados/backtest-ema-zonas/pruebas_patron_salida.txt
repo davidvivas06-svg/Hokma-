@@ -1,0 +1,26 @@
+PASS test_acumulacion_exige_rango_maximo_atr                                                                0.0s
+PASS test_agotamiento_exige_que_la_ultima_barra_no_cierre_en_el_extremo                                     0.0s
+PASS test_ca3_mismos_eventos_en_las_6_combinaciones_y_hash_de_la_tabla                                      4.1s
+PASS test_ca7_el_embudo_cuadra_y_el_control_negativo_lo_detecta                                             3.0s
+PASS test_ca8_una_operacion_por_evento_ventana_y_roll_y_control_negativo                                    0.1s
+PASS test_cruce_si_ya_esta_encima_espera_a_bajar_y_cruzar_otra_vez                                          0.0s
+PASS test_entrada_corto_es_el_espejo_exacto                                                                 0.0s
+PASS test_entrada_largo_y_horas_de_cada_etapa                                                               0.0s
+PASS test_fuera_de_ventana_si_la_entrada_cae_en_entry_end                                                   0.0s
+PASS test_la_ventana_empieza_en_la_primera_barra_con_cierre_mayor_o_igual_a_la_llegada                      0.0s
+PASS test_ningun_valor_de_la_spec_esta_fijo_en_patron_py                                                    0.0s
+PASS test_no_mira_al_futuro_y_el_control_negativo_si_cambia                                                 0.0s
+PASS test_no_valid_stop_sin_swing_o_del_lado_equivocado                                                     0.0s
+PASS test_parametros_del_json_con_hash_y_supuestos_pendientes                                               0.0s
+PASS test_recuperacion_a_los_31_minutos_ya_es_rota                                                          0.0s
+PASS test_reproduce_las_filas_escritas                                                                      5.5s
+PASS test_rota_sin_recuperar                                                                                0.0s
+PASS test_rota_y_recuperada_reanuda_en_acumulacion_con_cuenta_cero                                          0.0s
+PASS test_si_un_supuesto_cambia_el_patron_se_niega_a_correr_y_si_el_hash_no_coincide_tambien                0.0s
+PASS test_sin_acumulacion                                                                                   0.0s
+PASS test_sin_agotamiento_por_entry_end_y_ttl_por_reloj                                                     0.0s
+PASS test_sin_confirmacion_tras_tres_barras_y_en_la_tercera_si_confirma                                     0.0s
+PASS test_sin_retesteo_y_vuelta_a_cruce_si_cierra_debajo                                                    0.0s
+PASS test_toda_fila_tiene_un_solo_estado_final_de_la_lista_y_horas_ordenadas                                0.1s
+PASS test_variante_v1_incluye_los_eventos_de_p_y_mas                                                        0.5s
+25 pruebas, 0 fallos

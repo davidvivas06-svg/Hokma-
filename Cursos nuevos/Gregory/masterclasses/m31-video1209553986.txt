@@ -1,0 +1,1432 @@
+# GREGORY masterclass m31-video1209553986
+# archivo: video1209553986.mp4
+# idioma detectado: es
+# duracion: 01:14:25
+
+[00:00:00] listo entonces señores bienvenidos a esta a este día vamos a llamarlo mañaneros con
+[00:00:13] gregory trejo así va a ser este título de ahora en adelante
+[00:00:21] o traders en pijama
+[00:00:22] Entonces señores
+[00:00:29] Si
+[00:00:30] Todos los que son nuevos al día de hoy
+[00:00:33] Y todos los que
+[00:00:34] Van a acoger por primera vez
+[00:00:37] O ya están dentro del swing
+[00:00:39] Ya
+[00:00:40] Vamos a aclarar cierta cosa para que puedan
+[00:00:43] Entender el contexto
+[00:00:44] Entonces
+[00:00:47] Nosotros
+[00:00:48] Tenemos en Dreamers
+[00:00:51] al día de hoy en el diario, para lo que son nuevos, antes se llamaba diario o VIP, pero
+[00:00:58] solo tenía el diario, el diario y un canal de donde muchos de ustedes están y hablan
+[00:01:04] y hablan y ya, entonces lo que se hacía era, se enviaba las posiciones swing en el diario
+[00:01:11] y en el canal se debatía y una vez al mes teníamos pues, o cada quinceañera teníamos
+[00:01:19] una masterclass dependiendo cómo estaba el mercado, si estaba volátil obviamente, tratábamos
+[00:01:24] de hacer dos para ir a la mano del contexto, pero al día de hoy pues estamos en el mismo
+[00:01:30] lugar ya desde fines de junio aproximadamente, inicio de julio.
+[00:01:35] Entonces, al día de hoy, para que muchos de ustedes, apostadores que son, decidí abrir
+[00:01:48] pues el en la pestañita que es
+[00:01:53] quinte y no que es la parte donde enviamos zonas o precios donde el mercado
+[00:02:01] va a tener mayor exposición ya para que se pueda tener estas reacciones ok no sé
+[00:02:08] si alguno de ustedes aquí está en el curso que estamos brindando el día de
+[00:02:11] sea aquí su servidor y sea con mi socio una ya es donde más o menos como una vas a entender
+[00:02:20] realmente porque yo mando esa data ok y esa data que yo mando tiene una razón o sea no es que es
+[00:02:28] un bote y me diga oye mire tres precios son aquí aquí no no no es todo un ponderado que yo tengo
+[00:02:34] que abrir la data, ver estos flujos y ya, de acuerdo a ello, lo mando al grupo, ¿no?
+[00:02:42] Pero, ahí es donde voy, no quiere decir, señores, que eso sea una magia o algo así,
+[00:02:51] sino detrás hay un contexto.
+[00:02:55] Entonces, nosotros estamos usando, para que ustedes entiendan,
+[00:02:58] estamos usando la data del mundo de las opciones, ¿ya?
+[00:03:02] que es el principal, digamos, eje de todo este, si queremos llamarlo así, de todo este mundo financiero.
+[00:03:13] Es de donde parte todo.
+[00:03:16] El CFD es un derivado financiero, pero no es regulado en muchos países,
+[00:03:22] por no decirle, pues, en Estados Unidos, que es uno de los ejes principales, ¿no?
+[00:03:26] Pero sí podemos ver la data porque obviamente uno puede saber mediante ciertos convenios de quién te va a brindar esta data, entender dónde están expuestos los market makers, los brokers, los traders y eso nosotros podemos brindar.
+[00:03:52] Entonces, no sé si han llegado ya a esa clase, pero más o menos les explico.
+[00:03:57] Por ejemplo, en opciones, tú puedes ganar dinero haciendo tipo un straddle,
+[00:04:07] que es un straddle, que es una compra o una venta, ¿ya?
+[00:04:11] Pero en este caso, tú puedes ganar dinero diciéndole al mercado, ¿no?
+[00:04:16] Tú no vas a pasar de este precio y de este precio.
+[00:04:19] tu vas a fructar
+[00:04:21] dentro de estos rangos
+[00:04:23] no se si han escuchado el collar de JP Morgan
+[00:04:26] no se si lo han escuchado
+[00:04:28] si han escuchado el collar de JP Morgan
+[00:04:30] y si no lo han escuchado
+[00:04:32] les recomiendo que vayan a buscar
+[00:04:34] y profundicen
+[00:04:36] que es el collar de JP Morgan
+[00:04:38] si no lo saben
+[00:04:41] que es
+[00:04:41] pueden ir a averiguar
+[00:04:44] que es el collar de JP Morgan
+[00:04:46] pero yo te lo voy a decir aquí un poco
+[00:04:47] en que consta
+[00:04:49] el collar de JP Morgan
+[00:04:51] pero puedes averiguar
+[00:04:52] y darte el tiempo y expandir
+[00:04:54] lo que hace el collar de JP Morgan
+[00:04:56] entonces
+[00:04:57] en el collar de JP Morgan
+[00:05:00] por ejemplo, ellos
+[00:05:03] dicen, de este nivel y de este nivel
+[00:05:06] el mercado no va a pasar
+[00:05:07] se va a mantener
+[00:05:09] cada ciertos trimestres
+[00:05:12] se va a mantener de este nivel
+[00:05:13] entonces
+[00:05:14] esto le paga a JP Morgan
+[00:05:17] es loquísimo
+[00:05:20] porque yo al día de hoy mentoreándome personalmente con Juna
+[00:05:24] y ayer vinieron nuestros otros socios que pronto les voy a presentar
+[00:05:29] si son de Medellín, están más que invitados en el lanzamiento del lunes
+[00:05:33] ellos son ingenieros financieros
+[00:05:36] ingenieros financieros, financieros de bancos, de startups
+[00:05:42] lo van a conocer, son genios, son genios, genios
+[00:05:46] ni bien lo ves te vas a dar cuenta
+[00:05:48] y ayer me estaban explicando un poco
+[00:05:51] esta estrategia
+[00:05:52] de cómo el mercado te puede pagar
+[00:05:55] por tú decirle de este rango a este rango
+[00:05:58] no te vas a mover, o sea, vas a ir en ese rango
+[00:06:00] y te paga una
+[00:06:01] prima, te paga
+[00:06:03] un porcentaje como que puedes
+[00:06:06] generar mensualmente
+[00:06:08] solamente haciendo ello
+[00:06:09] entonces
+[00:06:11] ¿qué hace
+[00:06:14] el collar? por ejemplo tú le dices
+[00:06:15] mira, de este precio a este precio
+[00:06:17] por este trimestre no va a pasar. Cuando más se acorte ese collar, o sea, cuando esos
+[00:06:24] rangos sean más cercanos al precio, te paga más. Cuando más grande lo hagas, te paga
+[00:06:31] menos. ¿Me entienden? No sé si me logras entender. O sea, cada trimestre ellos te dicen
+[00:06:36] de este precio a este precio, no va a pasar. Entonces, lo que hace, el precio fluctúa
+[00:06:41] ahí, ¿no? Cuanto más grande sea el collar, menos le pagan, cuanto más cerrado sea el
+[00:06:48] collar, pues más le van a pagar porque corre ese riesgo que una de esas rompa el nivel,
+[00:06:54] ¿no? Entonces, cuando yo le mando la data en las exposiciones que de seguro han visto
+[00:07:01] la línea blanca y la línea, pierdes lo que estás puesto dentro, pero también ahí hay
+[00:07:09] otra cosa, Miguel, el mundo de las opciones
+[00:07:11] me está rompiendo la cabeza, porque yo
+[00:07:12] el próximo año siento que voy a hacer
+[00:07:15] solamente opciones, porque
+[00:07:17] me explicó que
+[00:07:19] cuando llega ahí, hasta puedes
+[00:07:20] coberturar y quedar en break-even
+[00:07:22] una locura
+[00:07:25] o ya me explicaron y me dijeron, tú sabes que
+[00:07:27] esos 80 mil dólares que perdiste
+[00:07:29] en el CFD, podías haberlo
+[00:07:31] coberturado y quedar en break-even
+[00:07:33] y dije, ¿cómo? y me explicaron
+[00:07:35] esto podías entrar aquí, esto
+[00:07:37] hacías esto, y ya estabas
+[00:07:38] cubierto tus 80 mil, no los perdías
+[00:07:41] dije no
+[00:07:42] y ya estoy aprendiendo
+[00:07:44] porque ayer me enseñaron, ayer nos quedamos
+[00:07:46] aquí hasta las 3 de la mañana
+[00:07:48] 4 de la mañana
+[00:07:50] aquí en mi sala
+[00:07:52] vinimos hasta las 4, por eso estoy
+[00:07:54] un poco ojeroso, mil disculpas
+[00:07:56] y me estaban
+[00:07:59] enseñando, y yo por eso se los comparto
+[00:08:00] a ustedes, me estaban enseñando
+[00:08:03] las opciones como por ejemplo
+[00:08:05] si yo puedo
+[00:08:07] poner un contrato entendiendo de que fecha
+[00:08:09] que fecha puedo ver esa inversión
+[00:08:11] o sea, vamos a poner un ejemplo
+[00:08:13] yo veo que el Dow Jones
+[00:08:15] ahorita hemos comprado, no, compramos
+[00:08:17] contratos ahorita con un vencimiento
+[00:08:20] a como se llama
+[00:08:21] hasta quincenas
+[00:08:25] de diciembre
+[00:08:26] ya, entonces
+[00:08:29] ahí ya
+[00:08:31] yo puedo decirle, ya voy a comprar opciones
+[00:08:33] desde ahora hasta
+[00:08:35] quincenas de diciembre va a subir
+[00:08:37] a este precio
+[00:08:38] y me dijo, tú puedes hacer
+[00:08:41] un 200, 300%, yo dije
+[00:08:43] wow, o sea
+[00:08:45] literalmente me estaba mostrando
+[00:08:47] cuánto yo podría ganar realmente
+[00:08:49] o sea
+[00:08:51] es una locura señores, yo ahorita
+[00:08:53] literalmente me desperté
+[00:08:55] dije voy a hacer mi masterclass y voy a seguir
+[00:08:57] averiguando y viendo las cosas que me han
+[00:08:59] dicho para ver
+[00:09:00] vamos a llegar ahí, yo espero que las
+[00:09:05] personas que estén en el VIP
+[00:09:07] de próximo año estemos haciendo opciones, o sea, es una locura, me han enseñado como
+[00:09:13] literalmente comprando ciertas opciones con volatilidad y esto puedes generar mensualmente
+[00:09:19] 3, 4% a la segura, me dijo si puedes tener tu riesgo pero es casi el 95% que te puedes
+[00:09:29] hacer un 2, 3% haciendo esto, entonces, pero primero quiero aprender, entonces ya yo había
+[00:09:37] he quedado con mi equipo, que yo formo parte de Quantium, para los que no saben, he comprado
+[00:09:42] las acciones de Quantium, ya me he comprado, inversionista, he comprado las acciones de
+[00:09:48] Quantium y ahora con estos chicos, con estos jóvenes que son de Bolivia, no todos, una
+[00:09:56] parte de ellos son de Bolivia, hemos quedado en que voy a subir a IBKR, Interactive Broker,
+[00:10:03] ya que es Interactive Broker
+[00:10:05] o sea señores, ahí no hay manipulación
+[00:10:07] no hay nada, o sea Interactive Broker
+[00:10:09] si tú eres rentable en Interactive Broker
+[00:10:11] eres rentable y callas la boca a todos
+[00:10:13] me dijeron, o sea, si tú lo que estás haciendo
+[00:10:15] en CFDs lo llevas
+[00:10:17] a
+[00:10:18] lo llevas a opciones
+[00:10:21] y eres rentable en opciones
+[00:10:23] me explicaban que
+[00:10:25] todas las puertas que se me
+[00:10:27] podría abrir
+[00:10:29] siendo rentable en opciones
+[00:10:30] entonces voy a llevar una mentoría con ellos
+[00:10:33] no sobre cómo analizar
+[00:10:35] sino cómo puedo invertir
+[00:10:37] o sea, cuáles son esos ganchos
+[00:10:39] para poder coberturar
+[00:10:42] para poder, no, una locura
+[00:10:43] me mostraron un alumno
+[00:10:44] que inició con
+[00:10:47] con 200 mil
+[00:10:49] o 100 mil dólares, que es un cirujano en Perú
+[00:10:51] que ha hecho 500 mil
+[00:10:53] o sea, yo dije, ¿qué?
+[00:10:55] 500 mil dólares en Interactive Broker
+[00:10:57] después me mostraron un señor
+[00:10:59] que es trailero, creo que también
+[00:11:02] está en la mentoría
+[00:11:03] de nosotros
+[00:11:04] que está en la mía porque ya
+[00:11:07] él ya ha llevado de Junab
+[00:11:08] la capacidad de sacarle
+[00:11:11] dinero, obviamente yo digo
+[00:11:13] ok, pues ahí
+[00:11:15] es donde tenemos que ir
+[00:11:16] toda la gente que está en VIP
+[00:11:19] tenemos que ir a opciones
+[00:11:20] y tenemos que llevar a otro
+[00:11:23] nivel nuestro
+[00:11:24] conocimiento
+[00:11:27] porque realmente
+[00:11:28] me he quedado impresionado
+[00:11:30] ayer los conocí, porque los he conocido
+[00:11:32] una vez nomás en Bolivia
+[00:11:34] tratamos en un restaurante
+[00:11:36] pero ayer puse
+[00:11:38] mi proyector
+[00:11:40] y le dije explíqueme porque
+[00:11:42] esto es una locura, es una locura
+[00:11:44] literalmente, entonces por ejemplo
+[00:11:46] hay muchas personas que hablan de opciones
+[00:11:48] por ejemplo hay Mariela y dice
+[00:11:49] llevo rato tratando de aprender opciones pero no he dado
+[00:11:52] con un buen mentor
+[00:11:53] Hunap, Hunap
+[00:11:55] muy bueno, muy bueno
+[00:11:57] entonces porque les cuento estos chicos porque la data que nosotros usamos al
+[00:12:04] día de hoy para el cfd es la de opciones o sea lo que ustedes están viendo en la
+[00:12:12] data que les estoy mandando es de opciones
+[00:12:15] y dense cuenta cuánto es preciso o sea de los 100% que habrá enviado 2 habrán
+[00:12:24] roto los parámetros. Los que están allá de tiempo no me van a dejar mentir. De todo
+[00:12:30] eso, pucha, les digo, o sea, exagerando un 10% de 100 habrá roto, pero el 90% llegaba
+[00:12:43] y ¡boom! O sea, si ustedes podían poner un riesgo de 0.25 con un margen de, no sé, yo
+[00:12:52] estaba testeando lo no voy a llevar un margen de 050 arriba un 050 abajo era
+[00:12:57] como haces hacerte todos los días 050 ping 050 para
+[00:13:04] y muy buenos señores ahorita hay mucha gente que estaba está haciendo en el
+[00:13:14] curso que estoy llevando ahorita con una él les está enseñando no sé si aquí hay
+[00:13:19] alguno que está llevando el curso pero les puede comentar un poco lo que está
+[00:13:25] aprendiendo con jornada es una locura no lo cura no sé ahí está walter por ejemplo
+[00:13:30] puede comentar o adrián que es lo que están aprendiendo
+[00:13:36] un genio entonces y él es full day trading de 30 vas a pensar señores
+[00:13:44] ustedes saben que yo yo soy es un poco un poco irreal conocer un
+[00:13:51] trader que diga no a la ss3 me rompe la cabeza no yo soy yo sí soy de esas no
+[00:13:57] digo ese es ese de ahí me parece un genio en esto no entonces hace de
+[00:14:03] trading y es lo que la gran mayoría hace y dense cuenta mire
+[00:14:08] vayan a hacer el back testing de todo lo que les mandan el day trading ya en el
+[00:14:14] king day si ustedes hubiesen abierto donde llegaba y cerraban en lo más
+[00:14:22] próximo de la línea amarilla, casi todos eran ganancias, señores, casi todos, por
+[00:14:28] no decirte que casi todas. O sea, si tú llevabas a este punto y a esta exposición, y después
+[00:14:35] no sé si han visto, llevaba a esta exposición y había varias exposiciones, si tú llegabas
+[00:14:40] aquí y cerrabas, casi el 90%, 95% se ha dado. Las otras exposiciones que iban más
+[00:14:47] abajo te puedo decir un 70% y las que se terminaban dando como la expansión más
+[00:14:53] larga un 60% pero si tú manejas una gestión de riesgo te la comes a la gente
+[00:15:00] o sea por eso entendí cuando Hunap hacía sus masterclass conmigo yo he ido con él
+[00:15:06] a Bolivia y a varios lugares ya o sea le admiran porque yo escucho no me gusta
+[00:15:13] escuchar porque todos dicen, me has cambiado la vida, yo era esto, ahora hago esto, gracias a ti
+[00:15:19] gané esto y es difícil encontrar una comunidad que te alague tanto por ello y ya, eso fue uno
+[00:15:26] de los motivos por decir, ok Kunal, vamos a hacer algo juntos, porque ya al día de hoy no me quiero
+[00:15:33] juntar con cualquier persona que ya ha pasado, pero ya pues, entonces eso es un poco lo que les
+[00:15:39] comento sobre el diario de King para los que son nuevos. El diario de King está especializado
+[00:15:45] en el swing, en lo macro, en las tendencias, donde lo que ya al día de hoy lo están viendo.
+[00:15:52] El King Day está especializado de mandarte data donde el mercado va a tener mayor exposición
+[00:15:59] sea para comprar y sea para vender. Yo ahí no te mando estos blogs y esto porque yo no
+[00:16:03] o intraday, señores. Pero sí he hecho que las personas que son intraday puedan gozar
+[00:16:09] de esas oportunidades, ¿no? Y qué más decirles, ahora se va a lanzar el precio, se va a lanzar
+[00:16:16] la plataforma y no solamente con la plataforma, pues conmigo tienen los niveles de lo que
+[00:16:22] yo te muestro, pero teniendo la plataforma tienes todo el mundo para poder explorar,
+[00:16:27] vas a tener, tienes las herramientas para hacer swing, tienes las herramientas de, o
+[00:16:32] O sea, cuando vean la plataforma, van a volar.
+[00:16:38] Y todos los que están en el VIP van a tener un 50% de descuento.
+[00:16:41] Solamente los del VIP, solamente los que están en la comunidad,
+[00:16:45] van a tener el precio del 50% de descuento.
+[00:16:48] Porque afuera, el más barato tiene un 25% de descuento.
+[00:16:58] Pero les digo barato en el mensual.
+[00:17:00] pero ustedes van a tener un 50%, un 50% para que lo vean, para que lo testeen y ya.
+[00:17:07] El precio es de 300 dólares mensuales, pero ustedes lo van a tener a un 50%.
+[00:17:13] Precio para la gente que está afuera, pues, precio regular.
+[00:17:18] Pero eso es justo lo que hablamos ayer.
+[00:17:20] Yo debatí y les dije, no, señores, porque somos casi cinco socios.
+[00:17:25] somos uno, dos, tres
+[00:17:28] cuatro, no, seis socios
+[00:17:29] somos en esta empresa
+[00:17:31] y yo puse
+[00:17:33] en cuestión de
+[00:17:35] que las personas que ya forman
+[00:17:38] nuestra comunidad pues tengan
+[00:17:39] un precio
+[00:17:40] un precio diferente
+[00:17:43] y tú dirás ¿por qué 300?
+[00:17:47] vas a ver
+[00:17:48] que no
+[00:17:49] no tenemos nada que enviar
+[00:17:52] a SpotGam
+[00:17:53] solamente te diré esto
+[00:17:54] no tengo nada que envidiar a SpotGama
+[00:17:57] y solamente
+[00:17:58] ¿cómo se llama? les digo, no tengo nada que envidiar
+[00:18:01] a SpotGama y SpotGama no tiene
+[00:18:03] mis indicadores macroeconómicos
+[00:18:05] en la plataforma, no lo tiene
+[00:18:07] no lo tiene
+[00:18:08] entonces para ustedes va a costar
+[00:18:15] un 50% de descuento
+[00:18:16] y señores, ustedes saben
+[00:18:19] yo les mando pues
+[00:18:20] les mando
+[00:18:22] cuando yo me despierto literal
+[00:18:26] disculpen la sinceridad pero
+[00:18:28] a mí me cuesta volver a estar todos los días
+[00:18:31] nuevamente en las mañanas
+[00:18:33] ¿me entienden? o sea, me cuesta
+[00:18:35] pero yo al ser swing
+[00:18:37] yo ya era como que
+[00:18:38] la gente que está desde el año pasado
+[00:18:40] saben señores, cuando yo era swing
+[00:18:42] yo ponía la posición y aparecía
+[00:18:44] cada dos, tres días en el grupo
+[00:18:46] poner señores, calma
+[00:18:48] eso sigue para arriba
+[00:18:49] y yo no estaba en el grupo, yo dejaba que se peleen
+[00:18:52] es más
+[00:18:53] cuando la gente decía
+[00:18:55] eso se está cayendo, se está cayendo
+[00:18:58] y yo decía, ah bueno
+[00:19:00] entonces, es bueno para comprar
+[00:19:02] le decía, iniciamos
+[00:19:04] una nueva compra en el swing
+[00:19:06] otra, una recompra
+[00:19:08] ¿por qué? porque la gente se paniqueaba cuando caía
+[00:19:10] y decía, bueno, ya estamos nuevamente
+[00:19:12] otra oportunidad de compra, entonces
+[00:19:13] eso es muy bueno
+[00:19:16] en los indicadores favoritos
+[00:19:18] exacto
+[00:19:19] es muy tarde para tomar
+[00:19:22] el curso que tienes
+[00:19:23] termina este 27 de octubre
+[00:19:26] ya hemos pasado todo
+[00:19:28] septiembre
+[00:19:29] pero lo tienen ahí grabado
+[00:19:32] o sea, pueden ver el grabado
+[00:19:35] y retomar las que estamos
+[00:19:36] dando ahorita en vivo
+[00:19:37] obviamente los grabados pues
+[00:19:40] es solamente grabado por un tiempo
+[00:19:42] pero van a poderlo ver
+[00:19:44] por un tiempo
+[00:19:45] pero te puedes poner al día
+[00:19:47] eso
+[00:19:49] profe, una pregunta, ahora que anda aquí en Colombia
+[00:19:55] podría en un punto de esta master
+[00:19:57] darnos una buena introducción
+[00:19:59] de lo que he averiguado
+[00:20:01] y estudiado con Floppy
+[00:20:02] sobre la economía de Colombia
+[00:20:03] con esa subida de tasas
+[00:20:05] ah ya, está en el link
+[00:20:10] donde nosotros estamos subiendo
+[00:20:12] todas las mentorías de Floppy
+[00:20:13] igual, de igual manera
+[00:20:16] voy a hacer un live
+[00:20:20] próximamente
+[00:20:21] analizando la economía colombiana
+[00:20:23] eso si estaba pensando hacerlo
+[00:20:26] pero bueno señores
+[00:20:27] vamos a iniciar esto
+[00:20:30] hace un pequeño introducción para que ustedes entiendan
+[00:20:32] para las personas que todos dicen
+[00:20:34] ¿qué es línea amarilla y línea blanca?
+[00:20:36] ya te expliqué, las amarillas son del día anterior
+[00:20:39] que no las borro
+[00:20:40] porque trato de entender
+[00:20:41] si algunos precios respetan del día anterior
+[00:20:44] por eso no los borro
+[00:20:45] pero las que son activas en el día
+[00:20:48] son las amarillas
+[00:20:49] son las amarillas
+[00:20:51] Entonces, para los que son, ¿cómo se llama? Claro, o sea, las líneas amarillas son intraday. Como les vuelvo a repetir, es como se llama, en el diario yo les mando el swing, en el diario del king yo les mando el swing y en el day, en el king day, ahí mando lo que te va a hacer en el día.
+[00:21:16] O sea, si tú quieres mezclar estos dos, ¿ya? Si tú quieres mezclar estos dos, podrías, ¿no? Podrías, pero yo las ventas que hice y mantuve era por un sesgo bajista, ¿me entienden?
+[00:21:31] Pero la gente ya me conoce, yo no soy swing en ventas. Ya, o sea, si tú eres nuevo, yo no soy swing en ventas. Yo en ventas soy cortoplacista.
+[00:21:42] O sea, y les vuelvo a repetir, para mí las ventas es adivinar un techo de un mercado que no para de subir.
+[00:21:49] Y les he explicado a los que están en el curso también, por qué las compras tienen mayor probabilidad respecto a las ventas.
+[00:21:56] Y por qué esperar un ciclo económico para llegar a eso te puede hacer mucho dinero.
+[00:22:03] Entonces, las amarillas son las activas y las blancas son de los días anteriores.
+[00:22:08] por qué no las borro
+[00:22:11] porque quiero yo en mi personal
+[00:22:12] como Gregory
+[00:22:14] quiero ver
+[00:22:15] por qué
+[00:22:17] esos niveles están ahí
+[00:22:20] y si al día anterior los respeta
+[00:22:23] o se vuelve a activar
+[00:22:24] entonces es un modo de yo
+[00:22:26] hacer como un pequeño
+[00:22:28] y por eso
+[00:22:31] después ya los borro
+[00:22:32] ya los borro
+[00:22:34] y cuando veo que ya está muy lleno
+[00:22:36] pero sí
+[00:22:38] los dejo ahí para poder ver qué pasó un día anterior no
+[00:22:44] hay líneas amigas arriba y abajo del precio la dirección que deberíamos tomar
+[00:22:47] dependiendo de nuestro propio análisis soy una iluminación que nos puede dar en
+[00:22:51] pista de cual tenga una probabilidad es que lo que pasa mira cuando nos va a
+[00:22:57] mostrar vamos a hacer una introducción sobre eso
+[00:23:00] para que después chicos cuando llegan los nuevos le mandan para que vean este
+[00:23:06] vídeo por favor que edita que es eso que es eso es un favor vamos a mostrar vamos a poner por
+[00:23:30] ejemplo suponiendo como ejemplo vamos a poner esto como ejemplo vamos a poner este ejemplo
+[00:23:47] tomando esto y vamos a poner aquí el VIX, entonces las equivalencias es mediante la
+[00:24:03] estructura nada más, no es que los precios van a ser iguales pero la estructura si, vamos
+[00:24:10] a poner un ejemplo nasdaq o qqq, este qqq ayer, este qqq ayer, por ejemplo, más o menos
+[00:24:28] yo les mandé la data por aquí, 8 y media por ahí, y les mandé la data del VIX también
+[00:24:36] más o menos por ahí, 8 y media, entonces miren, cuando yo te mando esto, recuerden
+[00:24:46] las blancas no es que estén ahí aburritas, sino es para mí más que nada, o sea es para
+[00:24:54] yo darle un seguimiento al precio, pero las que son amarillas son las del día, o sea
+[00:25:00] son las frescas, son las que te estoy mandando las fresquitas, para que tú veas, entonces
+[00:25:07] ahorita estamos viendo QQQ, por ejemplo, ¿no? Estamos viendo QQQ, yo siempre les mando
+[00:25:13] en una hora, ojo, siempre les mando en una hora, ya, pero tienen que mostrarles QQQ
+[00:25:21] o ese pequeño, QQQ es bien ajustado, por eso a veces yo les digo, miren chicos, está
+[00:25:26] bien ajustado el precio, porque si se dan cuenta, en apertura hizo esto y esto, por
+[00:25:31] eso yo les digo, está bien ajustado, por eso a veces en el oro no les mando, porque
+[00:25:36] está ajustado, o sea, literalmente
+[00:25:39] es lateralización, ¿no?
+[00:25:41] pero vamos a leer ese pequeñito
+[00:25:42] que es el que respeta a Bello
+[00:25:44] y aquí está
+[00:25:49] por ejemplo, ayer yo les mandé
+[00:25:52] esto, ¿no? 7-7-50 y 7-7-700
+[00:25:55] ¿no?
+[00:25:57] y a veces yo les mando así
+[00:25:59] otro número arriba, ¿no?
+[00:26:03] por ejemplo, vamos a poner
+[00:26:04] 7-7-60, no sé si se han dado
+[00:26:07] cuenta, a veces les mando así
+[00:26:09] Algo así les mando
+[00:26:16] No sé si han visto
+[00:26:17] A veces les mando así
+[00:26:18] Después les mando algo así
+[00:26:20] 7, 7, pues
+[00:26:24] 23
+[00:26:25] Algo así les mando a veces
+[00:26:29] ¿No es cierto?
+[00:26:30] Entonces
+[00:26:31] Y también les mando el VIX
+[00:26:32] ¿Por qué les mando el VIX?
+[00:26:34] Porque recuerda
+[00:26:35] Ya recuerda que al casi 90%
+[00:26:38] Cuando los índices suben
+[00:26:40] El VIX ¿Qué hace?
+[00:26:43] Cae
+[00:26:43] Cuando los índices caen
+[00:26:47] ¿Qué hace el VIX?
+[00:26:50] Sube
+[00:26:50] Ahora que tú me digas
+[00:26:55] ¿Por qué pasa esto?
+[00:26:57] En lo más simple esto es volatilidad
+[00:26:58] Y en la volatilidad
+[00:27:01] Los mercados se cubren
+[00:27:03] Cubren su riesgo
+[00:27:05] Respecto al mercado
+[00:27:07] O sea, a mayor volatilidad
+[00:27:09] Cuando sube mayor la volatilidad
+[00:27:12] Es porque los
+[00:27:13] Digamos, en el mercado
+[00:27:15] los inversionistas, están comprando mayor cobertura,
+[00:27:19] que es una cobertura respecto al mercado, en este caso, de los índices.
+[00:27:25] Entonces, cuando compran, compran, obviamente sube el precio
+[00:27:28] y se cubren respecto a lo que podría pasar en los índices.
+[00:27:35] No es que sea adelantado, sino que en la gran mayoría son casi consecuentes en el tiempo.
+[00:27:45] en la gran mayoría si uno está
+[00:27:48] cayendo
+[00:27:50] el otro está subiendo
+[00:27:52] muchas veces también ha pasado
+[00:27:55] que a veces
+[00:27:56] el big si ya está haciendo y el mercado
+[00:27:59] todavía no
+[00:27:59] pero es cuestión de tiempo que lo hace
+[00:28:02] ya
+[00:28:03] y eso estamos hablando en el intraday, ojo
+[00:28:06] en el swing son todos otros
+[00:28:08] en el swing señores
+[00:28:10] en swing pues no tiene
+[00:28:13] nada que ver con lo que
+[00:28:14] porque en el fin lo que estamos viendo
+[00:28:16] es netamente tendencias
+[00:28:18] no estamos viendo
+[00:28:19] precios, porque aquí lo que vemos es precios
+[00:28:22] porque es en el corto plazo, estamos hablando
+[00:28:25] en el intraday
+[00:28:27] ¿no es cierto?
+[00:28:28] entonces, ¿qué es lo que yo les quiero
+[00:28:31] decir con esto?
+[00:28:33] que realmente
+[00:28:34] cuando tú
+[00:28:37] inicias a confluenciar
+[00:28:38] en el CFD, lo estoy hablando, ¿no?
+[00:28:40] porque la gran mayoría son de CFD aquí
+[00:28:42] Cuando tú inicias a confluenciar
+[00:28:44] VIX
+[00:28:45] Volatilidad que está aquí al costado
+[00:28:49] Con SP500
+[00:28:51] Es una joya
+[00:28:54] ¿Por qué?
+[00:28:55] Porque miren esto
+[00:28:56] Vamos a ver aquí
+[00:28:58] Vamos a ponerle en 15 minutos
+[00:29:00] Como para ir
+[00:29:03] Más al minuto y minuto
+[00:29:06] Que ha pasado ese día
+[00:29:07] Pongo que yo te mando esto
+[00:29:09] Primero, regla número uno
+[00:29:11] Si yo te mando dos
+[00:29:12] No es porque yo quiera
+[00:29:14] Sino es porque en lo que estoy viendo
+[00:29:17] Porque por eso está la plataforma
+[00:29:19] Y si ustedes quieren aprender más
+[00:29:23] Pues obviamente tienen que estudiar
+[00:29:24] Pero yo estoy viendo dos precios
+[00:29:27] Donde el mercado puede tener una exposición muy fuerte
+[00:29:30] Entonces, el mercado como puede reaccionar aquí
+[00:29:33] Como puede reaccionar aquí
+[00:29:36] ¿Reaccionar hacia qué?
+[00:29:38] A que si el mercado está subiendo
+[00:29:40] El mercado
+[00:29:42] Pues en estos precios
+[00:29:45] Va a rebotar a la baja
+[00:29:47] Son las exposiciones más fuertes
+[00:29:49] Donde el mercado
+[00:29:50] Va a soltar sus posiciones
+[00:29:52] ¿Ok?
+[00:29:55] Entonces, ¿qué son los precios de abajo?
+[00:29:58] Son los otros precios
+[00:29:59] Donde el mercado
+[00:30:00] Va a llegar ahí y va a hacer lo contrario
+[00:30:03] O sea, llega a este precio
+[00:30:05] De aquí
+[00:30:07] O al precio de aquí
+[00:30:10] El mercado va a buscar
+[00:30:13] De
+[00:30:14] Comprar ahí
+[00:30:15] Pero la idea no es que tú
+[00:30:19] Vendas aquí, compres aquí
+[00:30:20] No, o sea, tu estrategia tiene que estar
+[00:30:22] Alineado a un
+[00:30:24] A una dirección y punto
+[00:30:27] O sea, no exponerte
+[00:30:29] Mucho
+[00:30:30] Lo que te va a ayudar esto es
+[00:30:32] Por ejemplo, vamos a poner un ejemplo
+[00:30:34] Lo voy a mencionar
+[00:30:36] Si, puedes seguir respetando
+[00:30:41] Por eso los mantengo yo
+[00:30:44] Los mantengo, las líneas, y al día siguiente veo qué precios siguen.
+[00:30:49] Por eso no sé si han visto en el intraday, les digo, seguimos con los mismos precios de ayer,
+[00:30:53] porque no se han movido los niveles.
+[00:30:55] No sé si han visto, pero si lo deben ver, en el intraday les mando.
+[00:31:01] La data está igual que ayer.
+[00:31:03] Por ejemplo, lo que se mantuvo bastante con la misma data fue el oro.
+[00:31:07] El oro se mantuvo en ese rango toda esa semana, literal.
+[00:31:12] Llegaba al rango de arriba, liquidaba, caía. Llegaba al rango de abajo, llegaba, ¡pum!, compraba.
+[00:31:18] Claro, es que es el intraday, ¿entienden? Eso es lo que les llego a decir. No es un swing.
+[00:31:28] Esa es la diferencia. O sea, por eso lo que les decía en un inicio. Yo con esto no busco,
+[00:31:35] ¿cómo se llama? Irme a un swing. Recuerden, por eso se llama king day. ¿Qué es el intraday? Entra
+[00:31:45] y sale donde tiene que salir tiene entonces si yo te muestro esta data vayan a ver vayan a ver
+[00:31:53] a testear en el intraday de estos niveles no sale el mercado es una locura en todo lo que les he
+[00:32:00] mandado la data diaria que les he mandado en la data del día el mercado llega aquí llega aquí y
+[00:32:07] después se queda ahí no hace nada más en el día o sea no sale ni para allá ni para abajo se queda
+[00:32:14] en el medio ahora qué pasa si rompe estos niveles qué pasa si rompe sus niveles pues si rompe sus
+[00:32:23] niveles pues si lo que hace ya el market maker es seguir expuesto hacia eso y siguen vendiendo
+[00:32:30] no pero es pocas veces que pase eso son pocas veces que pasa cuando hay alguna un movimiento
+[00:32:37] duro si lo hace pues no lo que queremos estar en un swing podemos obviar esa data o bueno una
+[00:32:44] es montado en el swing, se puede usar uno como una de sus posiciones, eso ya depende
+[00:32:49] de cada uno, o sea, yo en el swing les mando mis posiciones, lo que está en la PAM, literal,
+[00:32:57] o sea, yo entro, por eso le dije, en el grupo le dije, yo entro y probablemente como en
+[00:33:05] broma le dije, olvídense de mí ya todo este mes, porque yo no busco posiciones cada semana
+[00:33:12] en el swing, o sea, no lo busco, yo cuando soy swing, dejo que corra, o sea, dejo que
+[00:33:20] el mercado haga sus niveles y pongo mis alertas en ciertos niveles para poder estar atento
+[00:33:26] y basta. Cuando busco una reentrada, cuando pues el mercado termina dándome o mostrándome
+[00:33:34] una oportunidad en base al sentimiento. Normalmente usted envía a Kukuku que da el movimiento
+[00:33:42] del NASA y envíese P500
+[00:33:44] para revisar el movimiento del Dow
+[00:33:45] con el día
+[00:33:47] y todo eso está explicado
+[00:33:50] en lo que yo les mando
+[00:33:51] en el día
+[00:33:52] ¿piensas entrar en swing en el oro este año?
+[00:33:59] es más, yo estoy pensando ya comprar
+[00:34:01] estoy pensando ya comprar
+[00:34:04] estoy pensando
+[00:34:07] comprar pero con una perspectiva
+[00:34:09] y eso es donde yo también quiero que entiendan
+[00:34:12] No es que yo arriesgue un montón de dinero en cada posición.
+[00:34:24] Ya es último trimestre, es un trimestre bastante incierto.
+[00:34:32] Vamos a poner peor de los casos que los Nasdaq, S&P y Dow Jones vayan al stop loss.
+[00:34:38] Vamos a poner peor de los casos.
+[00:34:39] Yo estaría perdiendo casi un 4%, nada más, 4%.
+[00:34:46] De la súper arriesgada, estaría arriesgando casi un 7%, 7%.
+[00:34:54] Pero ya sé cómo coberturar, o sea, al día de hoy estoy aprendiendo que si eso pasa, voy a coberturar con algo.
+[00:35:01] Y va a ser una locura, porque cada trimestre que hemos avanzado en el portafolio de la PAM, que ustedes lo han podido ver en el swing,
+[00:35:08] He podido salirme al momento ideal
+[00:35:12] Y dejar al mercado
+[00:35:14] O sea, muy buen timing hemos tenido
+[00:35:17] Y esta vez
+[00:35:19] Siempre me tengo que poner una tesis
+[00:35:23] Que es, ya, ok, estamos comprando
+[00:35:25] Y es lo que vamos a ver hoy día
+[00:35:26] Por esto, esto, esto
+[00:35:27] Pero qué pasa si se quiebra lo que estoy viendo
+[00:35:30] Entonces lo que voy a buscar
+[00:35:33] Que cuando se quiebra lo que estoy viendo
+[00:35:35] Es entrar en coberturas
+[00:35:36] como va a entrar en coberturas
+[00:35:38] ya lo van a ver
+[00:35:39] pues como se llama
+[00:35:41] ahora que vayamos avanzando
+[00:35:43] ¿en qué consiste coberturando?
+[00:35:48] ustedes ya quieren
+[00:35:49] aprender más cosas, pero no señores
+[00:35:51] está el curso del RUMBA
+[00:36:01] señores, ahí está, el curso del RUMBA
+[00:36:04] o sea, en el curso del RUMBA
+[00:36:05] está todo macroeconomía
+[00:36:07] o sea, está literalmente
+[00:36:09] desde básico está macroeconomía
+[00:36:11] Greg, algunos indicadores
+[00:36:14] de que has hablado mostraron una fragilidad
+[00:36:16] en el mercado de ganancias únicamente de empresas grandes
+[00:36:18] la mayoría en mínimo, pero ¿qué nos
+[00:36:20] podrías guiar en entender si la dirección puede
+[00:36:22] irse en caída o cómo sucedió
+[00:36:24] ayer la subida fuerte? Ya, por eso les digo
+[00:36:26] tú tienes
+[00:36:29] tú tienes
+[00:36:31] vamos a, ya lo voy a enseñar
+[00:36:34] ya, ay Dios mío
+[00:36:37] ay, pobre de mí
+[00:36:40] Zoraida, antes de entrar en eso
+[00:36:45] Voy a terminar esto, ¿les parece? Para explicarles un poco lo que ya les estaba explicando, si no, me voy a olvidar y les explico lo de la cobertura ya, para que puedan entender.
+[00:36:57] Miren, ya les expliqué que estos niveles amarillos que les mando son niveles del día, o sea, no del laullón, sino del día, de ese día, ¿no?
+[00:37:09] Son niveles frescos que ustedes reciben.
+[00:37:13] Entonces, ¿qué hace cada nivel?
+[00:37:15] Es una exposición de rebote donde hay mucha exposición
+[00:37:18] y por eso los mercados en ciertos puntos dejan de comprar
+[00:37:22] y en ciertos puntos compran.
+[00:37:26] Entonces, ¿qué es lo que sucede con esto?
+[00:37:29] ¿De dónde jalo esta data?
+[00:37:31] Esta data la jalamos de nuestra plataforma.
+[00:37:34] Tienen que saberlo leer y todo ello, por eso les digo.
+[00:37:36] pero esa data viene del mundo de opciones
+[00:37:40] el mundo
+[00:37:41] el inicio de todo el mercado
+[00:37:44] para que ustedes entiendan
+[00:37:46] que operan CFDs
+[00:37:47] es un derivado más
+[00:37:49] que para esto
+[00:37:52] en ciertos países no es
+[00:37:53] no es regulado
+[00:37:54] entonces cuando nosotros vemos
+[00:37:57] estas líneas
+[00:37:59] ya que yo les mando
+[00:38:00] ya depende de ti si deseas coger
+[00:38:03] esta línea hacia arriba
+[00:38:05] o si deseas coger esta línea
+[00:38:08] hacia abajo
+[00:38:09] ya depende de ti
+[00:38:11] por eso le digo, ya depende
+[00:38:14] de cada uno, por eso yo no soy intraday
+[00:38:16] o sea, al día de hoy no soy intraday
+[00:38:18] porque para mí es realmente
+[00:38:19] ya pasé por eso
+[00:38:24] o sea, ya no
+[00:38:25] no digo que sea malo
+[00:38:28] pero ya pasé por eso
+[00:38:29] al día de hoy mi tiempo trato de dedicarle
+[00:38:32] a otros modelos de negocio
+[00:38:34] para que también pueda rendir
+[00:38:36] por eso migré al swing
+[00:38:37] pero, tú que estás todos los días
+[00:38:40] metidos en el mercado
+[00:38:41] vamos a poner un ejemplo
+[00:38:44] vamos a poner que
+[00:38:46] aquí, miren
+[00:38:47] vamos a ir aquí
+[00:38:49] vamos a ir aquí
+[00:38:50] no me acuerdo, este viernes
+[00:38:54] si, viernes, ya
+[00:38:55] 7 y media, 8
+[00:38:58] 7 y 45, ya, yo les mandé aquí
+[00:39:00] yo me acuerdo que les mandé por aquí
+[00:39:02] o en 7 y media creo
+[00:39:03] pero les mandé aquí, literalmente en estos precios les mandé, ya, les mandé estos precios, les mandé esto, este no les mandé, esto recién les puse, les puse una idea, ya lo dijiste tú Cristian, tú mismo lo dijiste, creo que ya es algo puntual,
+[00:39:26] Si yo estoy en ventas
+[00:39:28] En un swing
+[00:39:30] Vamos para abajo
+[00:39:31] O si tengo
+[00:39:32] No mandé 7, 7, 80
+[00:39:38] Mandé 7, 7, 50
+[00:39:40] Ah, el de arriba
+[00:39:50] Tú estás hablando
+[00:39:52] De ese de ahí, el expuesto
+[00:39:54] No, estaba hablando
+[00:39:56] Con un ejemplo de aquí
+[00:39:57] La segunda línea es la de arriba
+[00:39:59] Por eso ahí vamos
+[00:40:03] Entonces
+[00:40:04] Vamos a poner
+[00:40:06] Ese ejemplo mismo
+[00:40:08] Porque no había visto la línea de arriba
+[00:40:11] Por eso había agregado esta línea
+[00:40:13] Les puse esta línea de ejemplo
+[00:40:15] Cuando mando
+[00:40:16] Ahí ahora está
+[00:40:17] Entonces
+[00:40:20] Este 7723
+[00:40:22] También les he puesto
+[00:40:24] Como sea el ejemplo
+[00:40:26] Esta de aquí y la de aquí
+[00:40:28] Les puse como ejemplo
+[00:40:29] Pero como ya me estoy dando cuenta que envié esto
+[00:40:32] Pero
+[00:40:33] Le estoy poniendo también este 7723
+[00:40:36] De ejemplo
+[00:40:37] ya para que entiendan
+[00:40:39] ok, entonces
+[00:40:40] miren
+[00:40:42] cuando
+[00:40:44] por ejemplo, yo lo mandé
+[00:40:46] por aquí, cuando estaba en el mercado
+[00:40:50] 8 y media entre estos
+[00:40:52] vamos a ponerlo
+[00:40:53] 10 minutos, para que se vea bien
+[00:40:56] 10 minutos
+[00:40:58] y esto si les mandé, pues así
+[00:41:02] entonces miren
+[00:41:04] vamos a poner, yo les mandé
+[00:41:06] la data, más o menos 8 y media
+[00:41:08] por aquí
+[00:41:09] y el VIX estaba 8,5
+[00:41:12] miren, el VIX que yo le mandé
+[00:41:21] y que yo le mandé el de
+[00:41:23] ¿cómo se llama? el del SP
+[00:41:24] entonces
+[00:41:26] si yo tengo una
+[00:41:28] un sesgo
+[00:41:30] no sé qué llamarlo así
+[00:41:32] ahora que estamos entrando en compras
+[00:41:34] tengo un sesgo alcista
+[00:41:36] pero desde inicios de
+[00:41:39] septiembre o fines de agosto
+[00:41:41] cogí la postura
+[00:41:43] de bajista
+[00:41:45] pero ojo, un bajista
+[00:41:47] en el corto plazo
+[00:41:49] no un bajista en el largo plazo
+[00:41:52] un bajista en el corto plazo
+[00:41:54] por eso ustedes tienen que saber escuchar
+[00:41:56] porque a veces la otra vez un chico dijo
+[00:41:58] muchos se pueden estresar
+[00:42:00] es que tienen que saber escuchar
+[00:42:01] una cosa es decirte bajista en corto plazo
+[00:42:04] y sabes que eso puede durar una semana
+[00:42:06] dos semanas
+[00:42:07] o hasta un mes
+[00:42:09] y otra cosa es decirte
+[00:42:11] soy bajista en largo plazo
+[00:42:13] te puedo estar hablando de que voy a estar
+[00:42:15] uno, dos, tres meses
+[00:42:18] corto, mediano plazo
+[00:42:22] quince, veinte días
+[00:42:24] ¿me entienden?
+[00:42:27] entonces tienen que saber escuchar
+[00:42:30] desde ese punto
+[00:42:31] no tienes por qué estresarte
+[00:42:32] porque si te estoy diciendo en el corto plazo estoy vendiendo
+[00:42:35] y en el largo plazo
+[00:42:37] ya
+[00:42:37] el swing da ocho años en el largo plazo
+[00:42:41] hermano
+[00:42:43] dime que es una pregunta
+[00:42:44] que me estás molestando el swing que es hermano el simple de por sí ya que es el swing
+[00:42:52] el swing de por sí ya es en largo plazo pero bueno ya el swing por eso por eso tú tienes
+[00:43:00] scalping intraday y swing corto plazo mediano plazo y largo plazo entonces
+[00:43:16] ese es el punto que tiene que saber escuchar ya ahora yo le mando ahí y le
+[00:43:22] mandé estos niveles y ahí lo tiene vamos a poner que están los niveles y
+[00:43:27] que lo que yo veo aquí por ejemplo veo un un cómo se llama de un mercado del
+[00:43:34] vix con ganas de subir si usted se dan cuenta inicia subir entonces qué es lo
+[00:43:41] lo que está haciendo la volatilidad es con ganas de poder llegar pues a un
+[00:43:46] punto vamos a poner aquí de que llevar a este objetivo de aquí entonces si la
+[00:43:56] volatilidad quiere llegar a ese objetivo que es 16
+[00:44:01] qué es lo que va a querer hacer
+[00:44:06] el mercado de los índices hace todo lo contrario
+[00:44:11] ok
+[00:44:14] Entonces, si ustedes se dan cuenta, ni bien toca este nivel, el mercado, ¿a qué te das cuenta?
+[00:44:19] Que está con opciones de llegar a 16, ya, ese es el precio que quiere llegar.
+[00:44:27] Y te das cuenta, pues, que el mercado ahí a las 8.50, y aquí, ¿qué hora habrán sido estos de aquí?
+[00:44:34] 8.50 cuando llega aquí arriba, miran, 8.40, 8.50 cuando llega en su pico aquí, aquí a las 8.50 ya inicia a caer.
+[00:44:44] entonces tú sabes que esta opción es para ventas y cuando éste inicia a
+[00:44:51] reaccionar porque aquí vengo un punto el vix es un poco muy impreciso
+[00:44:59] por eso tiene que jugarte con 0.5 de niveles aproximadamente 0.05 o sea 16.95
+[00:45:08] son 16.90, son los niveles
+[00:45:10] que puede
+[00:45:12] fluctuar esa indiferencia
+[00:45:14] entonces
+[00:45:16] cuando llega ahí señores
+[00:45:18] y tú ves que el VIX
+[00:45:20] está con opción de querer llegar ahí
+[00:45:22] pues
+[00:45:23] tú sabes que la
+[00:45:26] volatilidad lo que está buscando ahorita
+[00:45:28] es llegar a un precio de 16
+[00:45:29] para poder después caer
+[00:45:31] por ende
+[00:45:33] lo que está aquí en los índices lo que va a buscar
+[00:45:36] es hacer todo lo contrario
+[00:45:37] porque ya te estoy poniendo los precios
+[00:45:40] y obviamente aquí no llegó al 16
+[00:45:42] pero miren
+[00:45:43] el precio se atrae a llegar a ese precio
+[00:45:46] y este precio
+[00:45:48] se atrae de llegar al siguiente precio
+[00:45:50] eso es lo opuesto
+[00:45:52] eso es lo opuesto
+[00:45:54] entonces me dirás pero Gregory
+[00:45:56] ¿y cómo yo hago ahí? ya depende de tu estrategia
+[00:45:58] por ejemplo
+[00:46:00] yo que estaba testeando
+[00:46:02] la otra vez, estaba testeando
+[00:46:03] voy a poner por ejemplo una entrada ahí
+[00:46:06] en el mismo precio
+[00:46:08] y voy a calcular
+[00:46:10] cuánto es de ahí hasta el siguiente
+[00:46:12] objetivo, ahí por ejemplo es
+[00:46:14] es casi
+[00:46:17] vamos a ponerle
+[00:46:18] que son casi 27 puntos
+[00:46:20] ¿no es cierto?
+[00:46:22] y estaba testeando que si busco
+[00:46:24] un 1 a 1
+[00:46:26] o sea que quiere decir que
+[00:46:27] por ejemplo
+[00:46:28] si ahí tengo ello
+[00:46:31] aquí le voy a dar lo mismo
+[00:46:33] ¿no?
+[00:46:34] y aquí le doy un riesgo de
+[00:46:38] vamos a poner un 0.50
+[00:46:41] ya
+[00:46:42] me di cuenta que
+[00:46:44] todo lo que hemos estado mandando
+[00:46:46] todo se han dado
+[00:46:47] y ha habido hasta algunos que ha roto ese nivel
+[00:46:51] con fuerza el mismo día, o sea
+[00:46:52] literalmente de aquí para llegar aquí
+[00:46:54] lo hacía rapidísimo
+[00:46:56] ¿no? entonces
+[00:46:58] dice yo de todas las semanas
+[00:47:00] desde que entré operaba solo uno a uno
+[00:47:02] todos los días salí profe, ¿ven?
+[00:47:04] o sea, yo he visto que eso
+[00:47:08] me ha funcionado
+[00:47:08] ahora, Gregory, pero yo quiero
+[00:47:12] ganarle un 1 o 2
+[00:47:13] entonces, si esta distancia
+[00:47:15] de aquí, aquí, hay un 1 o 2
+[00:47:18] ¿no?
+[00:47:20] vamos a ponerle ahí
+[00:47:21] tú dices, ya, ok
+[00:47:23] quiero correrle el riesgo
+[00:47:25] pero también soy consciente
+[00:47:27] que va a aumentar mi ganancia
+[00:47:29] entonces, ¿qué busco? si quiero buscar un 1 o 2
+[00:47:31] ahí está tu establos, miren
+[00:47:33] 1 o 2
+[00:47:34] Ahí estuvo 1, 2
+[00:47:37] Quiere buscar
+[00:47:40] 1, 3
+[00:47:41] Baja más y busca 1, 3
+[00:47:45] Y de seguro en 1, 3
+[00:47:47] Si tú querías ganar arriesgando
+[00:47:49] X para ganar 3X
+[00:47:52] Obviamente es una buena ganancia
+[00:47:54] Pero corres más a riesgo
+[00:47:56] Aquí te hubieses sacado
+[00:47:57] Aquí te hubieses sacado
+[00:47:59] O sea, te hubieses sacado
+[00:48:01] Tocando tu stop loss
+[00:48:04] Y se hubiese ido
+[00:48:04] Ahora
+[00:48:06] Ahora, ¿qué es lo que yo haría aquí, señores? Cuando yo a veces, y ustedes de seguro se han dado cuenta, a veces mando, por ejemplo, estas exposiciones han estado largas, esta de aquí ha estado larga, por eso a veces les digo, esperen porque todavía no me da, no me da todavía las posiciones más claras.
+[00:48:25] Pero este es un ejemplo cuando es larga, pero en todo el grupo yo les he mandado, realmente les he mandado posiciones que han sido así, dos precios cercanos les he mandado y a veces les he mandado así, que ni siquiera había una exposición más arriba, o sea les mandaba la exposición y basta, no había más exposición arriba.
+[00:48:50] entonces cuando no hay más exposición arriba
+[00:48:53] tienes casi mayor probabilidad
+[00:48:55] que ese precio donde está va a tener
+[00:48:56] una reversión sin buscar un precio más arriba
+[00:48:59] ¿me entienden?
+[00:49:01] entonces
+[00:49:02] por eso les digo
+[00:49:05] ya depende
+[00:49:06] de la estrategia que usted, lo pueden moldear
+[00:49:09] con lo que ustedes quieren señores
+[00:49:10] o sea, es data, es dato
+[00:49:12] es como decirte
+[00:49:13] que de aquí, de tu casa
+[00:49:16] para ir a
+[00:49:17] ir al restaurante
+[00:49:20] es de aquí
+[00:49:22] hacia allá
+[00:49:23] tienes estos muros, este otro muro
+[00:49:26] y este muro
+[00:49:27] ya depende de ti si te quieres dar la vuelta
+[00:49:30] por allá y llegar ahí
+[00:49:31] depende de ti si tú quieres ir de frente
+[00:49:34] depende de ti si tú quieres ir con bicicleta
+[00:49:37] con avión, lo que tú quieras
+[00:49:38] pero ya tienes la data
+[00:49:39] sabes que de aquí a ese destino es el objetivo
+[00:49:42] ¿me entienden?
+[00:49:44] sabes que de aquí hacia allá
+[00:49:45] es tu destino
+[00:49:47] entonces
+[00:49:49] Entonces, por eso les digo, depende ya del modelo, o sea, con data, señores, ustedes pueden crear el modelo que quieran.
+[00:49:58] Hay uno de los compañeros que dice que ha hecho un 1-1, listo, perfecto, preciso, ¿me entienden?
+[00:50:07] Por ejemplo, ahí dice, creo que Sabine un 1-3 y le da, ¿ven?
+[00:50:14] y no está mal
+[00:50:17] porque de acuerdo a lo que dice
+[00:50:19] Hunab, 10 puntos es suficiente
+[00:50:21] cuando llega a un nivel obviamente que va de acuerdo
+[00:50:23] a tu apetito de cada uno a su riesgo, ¿ven?
+[00:50:26] entonces
+[00:50:27] y señores, ha habido data
+[00:50:29] que ha sido muy precisa
+[00:50:31] muy pero muy precisa
+[00:50:33] tú puedes ir ahí al diario
+[00:50:34] ha habido data donde
+[00:50:35] era 0% de drawdown
+[00:50:39] o sea, literalmente llegaba
+[00:50:41] y pum
+[00:50:42] al siguiente nivel
+[00:50:44] O sea, ya por eso les digo y les comento, si tú te apalancas eso más una volatilidad, tienes un intraday para romperla, tienes para romperla, o sea, tienes para romperla.
+[00:50:59] Entonces, cuando yo mando esas datas, señores, es literalmente, ¿hacia dónde está buscando el mercado? Para mí lo he visto así. ¿Hacia dónde está buscando el mercado llegar? Porque si yo te mando la data, aquí, vamos a poner un ejemplo, una data ahí, y te mando este nivel, y te mando este nivel, si el mercado está yendo a buscar este nivel, es porque ¿qué es lo que quiere buscar?
+[00:51:26] Si está lleno hacia arriba, ¿qué es lo que quiere buscar?
+[00:51:31] ¿Liquidez para qué?
+[00:51:33] Para caer.
+[00:51:37] Y después viene ahí.
+[00:51:38] Y cuando llega aquí, ¿qué hace?
+[00:51:41] Literalmente, lo que su operación de su puto, de que hizo aquí, ¿qué va a hacer aquí?
+[00:51:48] Lo va a vender su puto aquí.
+[00:51:52] O sea, señores, recuerden, aquí lo que alguien, alguien para comprar, alguien tiene que vender.
+[00:51:56] y alguien para vender, alguien tiene que comprar
+[00:51:59] recuerden eso
+[00:52:01] siempre es así
+[00:52:02] la cuestión es que en el CFD
+[00:52:05] es tan manipulado
+[00:52:07] es un mercado tan irregular
+[00:52:08] que por eso ya el día de hoy
+[00:52:11] este año va a ser mi último año
+[00:52:13] de CFD
+[00:52:15] no quiere decir que dejen la pan
+[00:52:17] pero no le voy a
+[00:52:19] dedicar pues
+[00:52:20] no le voy a dedicar
+[00:52:22] grandes cantidades
+[00:52:27] prefiero realmente
+[00:52:29] al cliente llevarle ya opciones
+[00:52:31] porque en opciones no hay manipulación
+[00:52:34] señores
+[00:52:34] en opciones, ayer estaba viendo
+[00:52:37] me estaba mostrando, en opciones no hay manipulación
+[00:52:40] no hay manipulación
+[00:52:42] no hay eso que te tiran
+[00:52:44] para arriba, te tiran para abajo
+[00:52:46] no, es netamente el mercado
+[00:52:48] y ahí Caro dice
+[00:52:50] hace opciones
+[00:52:50] y ella puede confirmar
+[00:52:52] que yo soy nuevo en este mercado
+[00:52:54] y siempre voy a ser humilde en una parte
+[00:52:57] donde yo no tengo mucho tiempo
+[00:52:58] pero me emociona saber sobre eso
+[00:53:00] entonces
+[00:53:02] ahora
+[00:53:04] y futuros también
+[00:53:06] o sea, futuros tenés un mercado
+[00:53:08] muy bueno, pero tienes que saber
+[00:53:10] usar la data que tienen aquí
+[00:53:12] ¿me entienden? entonces
+[00:53:14] que es lo que yo voy con esto
+[00:53:16] es que si tú
+[00:53:18] encuentras, por eso le digo
+[00:53:20] el mercado cuando tú
+[00:53:22] viene de aquí, miren, vamos a ponerlo así
+[00:53:24] cuando el mercado viene
+[00:53:28] y yo les mando la data aquí
+[00:53:30] y te mando
+[00:53:31] data de aquí y te mando esta data
+[00:53:34] yo me he dado cuenta de lo siguiente
+[00:53:36] el mercado va a buscar
+[00:53:38] y
+[00:53:40] la volatilidad va a buscar
+[00:53:42] su data más cercana, que es esta
+[00:53:44] ¿no?
+[00:53:46] pero en este caso por eso le digo
+[00:53:49] son todos contrarios
+[00:53:50] entonces cuando va a buscar
+[00:53:53] esa data
+[00:53:54] el mercado que va a hacer cuando apenas llega aquí
+[00:53:57] va a hacer lo contrario
+[00:53:59] entonces
+[00:54:01] cuando aquí
+[00:54:02] cuando aquí tiene los puts
+[00:54:05] cuando llega aquí
+[00:54:07] esos puts que va a hacer
+[00:54:08] pongamos que tu
+[00:54:10] David
+[00:54:12] le metiste puts aquí porque recuerden puts son ventas
+[00:54:15] y call son compras, le metiste los puts
+[00:54:18] aquí, para que tú
+[00:54:19] que esto que tienes puts aquí
+[00:54:21] aquí tú lo puedas liquidar
+[00:54:23] ¿qué tienes que hacer aquí?
+[00:54:26] o sea, tu contrato de
+[00:54:28] puts que tengas, ¿qué vas a
+[00:54:29] tener que hacerlo aquí?
+[00:54:37] pero para tomar ganancias, ¿qué tienes que hacer?
+[00:54:43] exacto, Cristian
+[00:54:44] vender tu put
+[00:54:47] y tú cuando vendes tu put
+[00:54:50] aquí, ¿ya?
+[00:54:52] alguien va a tener que
+[00:54:54] que comprarte tu put
+[00:54:56] ¿me entiendes? alguien va a venir
+[00:54:58] y te dice yo te compro tu put
+[00:54:59] no
+[00:55:00] y ya, y así como tú
+[00:55:04] puedes ver, va a haber alguien que te va a comprar
+[00:55:06] tu put, o sea, en realidad
+[00:55:08] aquí alguien te va a venir, te compra
+[00:55:10] tu put
+[00:55:11] y el mercado ¿qué hace? vuelve a subir
+[00:55:16] ¿se dan cuenta?
+[00:55:19] por eso es muy importante
+[00:55:21] leer esto
+[00:55:23] con la volatilidad
+[00:55:25] y señores, le he dado desde
+[00:55:27] Desde que he iniciado a usar la data
+[00:55:29] Literalmente
+[00:55:31] 10 de 10
+[00:55:34] Y en opciones hay muchas
+[00:55:37] Sí, ayer me quedé
+[00:55:40] Anodado con todas las opciones
+[00:55:42] En opciones todos los modelos de inversión
+[00:55:44] Que le puedes dar
+[00:55:45] Sí, claro
+[00:55:47] Te puedo decir que
+[00:55:49] Si ya tú llevas tiempo ahí
+[00:55:51] Gracias por estar en este servicio
+[00:55:54] Porque yo siempre digo
+[00:55:55] Realmente para mí es un honor
+[00:56:00] Tener gente que ya está en opciones
+[00:56:01] Y que venga aquí
+[00:56:03] A uno que hace dinero en CFD
+[00:56:06] ¿No?
+[00:56:07] Pero sí, ¿cómo se llama?
+[00:56:10] Admiración total
+[00:56:11] Porque todo lo que he podido
+[00:56:13] ¿Cómo se llama?
+[00:56:15] Gracias Daniela
+[00:56:17] Todo lo que he podido
+[00:56:18] Ver al día de hoy
+[00:56:21] Opciones es el mundo, señores
+[00:56:22] y me gustaría pues que la comunidad
+[00:56:25] que tengo vaya realmente
+[00:56:27] a un mundo que es el mundo
+[00:56:29] real, el mundo donde
+[00:56:31] realmente
+[00:56:32] es el mundo
+[00:56:34] y yo voy a ser uno de ellos
+[00:56:37] o sea, no me da
+[00:56:38] vergüenza decirte pues que
+[00:56:42] voy a migrar de algo irregular
+[00:56:45] a algo regulado
+[00:56:47] a algo que es profesional
+[00:56:48] entonces
+[00:56:49] eso espero que muchos de aquí
+[00:56:54] podamos llegar allá
+[00:56:55] entonces
+[00:56:57] nada señores
+[00:56:59] eso es lo que hace la data
+[00:57:02] nos ibas a explicar
+[00:57:07] algo cuando mencioné Greg
+[00:57:09] algunos indicadores de los que has hablado
+[00:57:11] mostraron una fragilidad en el mercado de ganancias
+[00:57:13] una empresa grande, la mayoría mínimo
+[00:57:15] pero que nos podía guiar a entender
+[00:57:17] si la dirección puede irse en caída
+[00:57:19] o como sucedió ayer
+[00:57:20] claro, o sea, esos son
+[00:57:23] mi data que están
+[00:57:24] a los alumnos que les he enseñado
+[00:57:26] con mi data, Cristian
+[00:57:28] en realidad pues
+[00:57:30] yo respeto a las personas que me han pagado
+[00:57:33] para poderles mostrar
+[00:57:34] esa data en realidad
+[00:57:36] decirte ahorita
+[00:57:40] que data son los que veo
+[00:57:41] es mostrarte lo que mucha gente
+[00:57:43] ha tenido acceso a eso por pagar
+[00:57:45] pero si te puedo decir
+[00:57:47] que algunos indicadores
+[00:57:49] están quebrando a la baja
+[00:57:51] o sea, literalmente
+[00:57:53] diciendo
+[00:57:56] que el mercado puede
+[00:57:57] tener una corrección
+[00:57:59] pero algo que te puedo
+[00:58:01] acotar sí, es que no me baso
+[00:58:03] solo en una data, lo que busco es
+[00:58:05] que de todos mis
+[00:58:07] análisis macroeconómicos
+[00:58:09] al menos tres rimen de la misma
+[00:58:11] manera, o sea
+[00:58:13] si veo tres de mis
+[00:58:15] indicadores que dicen
+[00:58:16] esto se va para abajo
+[00:58:19] porque se va
+[00:58:21] y tienes estos tres factores
+[00:58:22] yo me vuelvo
+[00:58:24] ya un bajista
+[00:58:26] permanente
+[00:58:29] un bajista swing
+[00:58:30] pero no
+[00:58:33] tomaría posiciones en cortos
+[00:58:35] yo no tomaría posiciones
+[00:58:37] en cortos, lo que haría es
+[00:58:39] sí, podría
+[00:58:41] entrar en cortos pero con un riesgo
+[00:58:43] muy moderado
+[00:58:44] ¿me entienden?
+[00:58:47] muy moderado, no sería
+[00:58:48] unas ventas
+[00:58:50] con fuerza, sino
+[00:58:52] sería muy cauteloso
+[00:58:53] muy cauteloso
+[00:58:55] DBC es un indicador
+[00:58:58] muy bueno para el mercado
+[00:59:00] para la salud
+[00:59:01] para la salud económica
+[00:59:04] o sea
+[00:59:05] el DBC te habla muy
+[00:59:08] claramente
+[00:59:08] el tema inflacionario en realidad
+[00:59:12] es muy bueno
+[00:59:13] es muy bueno, entonces
+[00:59:15] pero bueno
+[00:59:17] Bueno, señores, creo que ahora sí lo de la data quedó claro, ¿verdad? Creo que ahora sí lo de la data quedó más que claro. Entonces, lo pueden apoyar con la volatilidad, mientras la volatilidad inicia a subir, buscar la data de arriba, por ende el mercado va a estar buscando la data de abajo.
+[00:59:41] y cuando conlleve que el VIX
+[00:59:44] llegue a su data o esté cercano
+[00:59:46] a su data y el otro en la data donde está
+[00:59:48] buscando, todo lo contrario
+[00:59:50] vas a tener una gran posibilidad de que esto
+[00:59:52] suba y esto caiga, obviamente volatilidad
+[00:59:54] no lo operamos
+[00:59:55] y eso es lo bonito de opciones que
+[00:59:58] en volatilidad le vamos a meter
+[00:59:59] podemos hablar de los swings profe
+[01:00:02] eso para eso hemos hecho esta masterclass
+[01:00:04] ustedes son bien prematuros
+[01:00:06] es más
+[01:00:08] yo tenía que iniciar con el swing directamente
+[01:00:10] la cuestión es que traté de explicarles
+[01:00:13] en el intraday
+[01:00:13] ahí debió me tomar
+[01:00:23] el tiempo para explicarles
+[01:00:25] de las líneas, porque hay mucha gente
+[01:00:27] que me dice de las líneas
+[01:00:29] pero es uno de los
+[01:00:32] pocos que me dice
+[01:00:33] Gregory, del swing, explícame del swing
+[01:00:35] cuando la mayoría dice
+[01:00:37] hay data del día a día
+[01:00:39] entonces
+[01:00:40] ah, de las coberturas
+[01:00:42] las coberturas por ejemplo
+[01:00:46] ¿Qué son coberturas?
+[01:00:47] Vamos a poner un ejemplo
+[01:00:49] Vamos a poner un ejemplo
+[01:00:51] Que ahorita estamos comprando
+[01:00:54] Vamos a poner los Dow Jones
+[01:00:56] Dow Jones
+[01:00:57] Tenemos una compra
+[01:00:58] Con objetivo, creo que el objetivo es 55
+[01:01:02] ¿55?
+[01:01:04] Creo que sí, ¿no?
+[01:01:05] Aproximadamente, 55 mil
+[01:01:07] Es el objetivo, pero ya, irrelevante
+[01:01:09] ¿Ya?
+[01:01:10] Entonces, vamos a poner que
+[01:01:12] Este mercado ha venido así
+[01:01:14] del DAO
+[01:01:16] tenemos
+[01:01:34] esto por ejemplo
+[01:01:36] vamos a poner que estamos posicionándonos
+[01:01:42] algo así en el DAO
+[01:01:43] entonces, más o menos
+[01:01:45] lo que estamos viendo
+[01:01:48] ahorita, pues es que
+[01:01:50] es esto lo que ha hecho el DAO
+[01:01:52] venir de un pico
+[01:01:54] y caer
+[01:01:55] caer, caer, caer
+[01:01:57] nosotros ahorita estamos aquí
+[01:02:00] ¿no es cierto?
+[01:02:03] Entonces, nosotros estamos en esta parte
+[01:02:06] Puede llegar a 50.000
+[01:02:09] Por eso
+[01:02:09] El, el, el, ¿cómo se llama?
+[01:02:12] Mi riesgo, si ustedes se han dado cuenta
+[01:02:14] Está por debajo de 50.000
+[01:02:15] Está en 48.500, creo
+[01:02:17] Voy a ver luego mismo
+[01:02:19] Ni, no me acuerdo
+[01:02:21] Eh, aquí está, aquí está
+[01:02:25] ¿Cuál es?
+[01:02:31] SP
+[01:02:31] Aquí está
+[01:02:38] El estolo está en
+[01:02:41] 49.800
+[01:02:42] 49.800
+[01:02:45] 49.600, pero ustedes se pueden guiar
+[01:02:47] del MT
+[01:02:48] que les he pasado
+[01:02:50] ahí está, 49.600
+[01:02:52] entonces
+[01:02:54] a ver, dice, profe, hablando de SWIM
+[01:02:59] ¿va a sostener hasta alguna fecha específica?
+[01:03:00] y pregunto porque usted sabe que va a haber
+[01:03:02] sí, hasta que
+[01:03:04] ahí es donde veo, Camilo
+[01:03:06] yo cambio, no tengo una fecha
+[01:03:09] pero sí cuando mis
+[01:03:11] indicadores se vuelvan
+[01:03:13] lo que les vuelvo a repetir
+[01:03:14] cuando veo que mis indicadores se vuelven pobres
+[01:03:17] ya no veo ese crecimiento
+[01:03:19] y ya es lo que yo hice
+[01:03:21] en julio, mis indicadores
+[01:03:23] estaban bonitos, iniciaron a estancarse
+[01:03:25] y tres
+[01:03:27] de ellos iniciaron a estancarse
+[01:03:28] no caer, sino a estancarse
+[01:03:31] dije ya, aquí me tengo que salir
+[01:03:33] y me salí preciso
+[01:03:35] ustedes han visto, me salí
+[01:03:37] preciso donde el mercado de ahí ya no volvió
+[01:03:39] a subir más, creo que
+[01:03:41] Nasdaq fue el único que volvió a subir
+[01:03:42] Pero si hubiese mantenido hasta ahorita, hubiese pagado más swap que otra cosa.
+[01:03:50] Ahora cuando tomé las ventas, fue preciso, porque también vendimos en Dow Jones desde arriba,
+[01:03:58] pero no quiere decir que yo sepa los tiempos, ya, no quiere decir que yo sepa de estos tiempos.
+[01:04:04] Pero, como bien te repito, yo me baso, de acuerdo a mis indicadores,
+[01:04:12] cómo van en el día a día.
+[01:04:14] Algo que sí hago en el día a día es algún momento del día
+[01:04:19] revisar cómo están mis indicadores. Eso sí.
+[01:04:23] Y tú me vas a preguntar, pero Gregor, ¿esos indicadores un día pueden quebrarse de la nada?
+[01:04:27] Tendría que suceder un lunes negro o un cisne negro.
+[01:04:32] Tendría que pasar un cisne negro para que eso cambie en un día.
+[01:04:36] Si no, pues no.
+[01:04:39] Ya salió la data del CLI
+[01:04:46] El CLI del G7 o
+[01:04:48] G7
+[01:05:06] No, ahora lo que estamos viendo es
+[01:05:17] El G7, Walter
+[01:05:18] El G20 si tuvo una curva
+[01:05:21] Pero el G7 si
+[01:05:23] Lo tiene ahí, lo tiene bien
+[01:05:25] Ahí lo puedes revisar
+[01:05:26] Pero bueno, vayamos a esto chicos
+[01:05:28] Para avanzar porque a las
+[01:05:30] A las 10, 10 y media
+[01:05:32] Me tengo que retirar ya
+[01:05:33] Bueno
+[01:05:36] ahí te estamos en un DAO, algo así
+[01:05:38] cuando yo hablo de coberturas
+[01:05:40] ya, cuando yo hablo de
+[01:05:43] coberturas, señores, y más o menos
+[01:05:45] para lo que dijo Sabin, por ejemplo
+[01:05:46] los 50.000 están por aquí
+[01:05:49] y yo lo he puesto en
+[01:05:51] 49.600, 48.600
+[01:05:53] bueno, ya ustedes lo dijeron
+[01:05:55] ¿por qué lo pongo ahí?
+[01:05:57] porque tengo el riesgo que llegue ahí
+[01:05:58] y también fluctúe y de ahí vuelva a salir
+[01:06:00] para los que han estado en el swing
+[01:06:02] saben que nos ha pasado eso
+[01:06:04] nos ha pasado eso, creo que fue en euro dólar
+[01:06:07] si no mal recuerdo
+[01:06:08] si hubiese dejado de euro dólar
+[01:06:11] hubiese cerrado casi en breakeven
+[01:06:12] o hasta en profit tal vez
+[01:06:14] pero ya es parte de ello
+[01:06:16] cuando hablamos de cobertura
+[01:06:19] señores, si nosotros estamos aquí
+[01:06:20] en US30
+[01:06:21] cayendo
+[01:06:26] ¿por qué está cayendo? ahí es la pregunta principal
+[01:06:30] que tienes que hacer, ¿qué es lo que está
+[01:06:32] haciendo caer ahí
+[01:06:33] el US30? ahí son las preguntas
+[01:06:36] principales de la macroeconomía
+[01:06:38] entonces una de las principales al día de hoy es el petróleo
+[01:06:42] que lleva a que las tasas de interés se mantengan en el largo plazo
+[01:06:47] por ende las tasas de interés en el corto plazo
+[01:06:52] en el corto plazo es negativo
+[01:06:54] pero después el mercado se adapta
+[01:06:57] pero hay que vivir en ello en su momento de que se va a adaptar
+[01:07:01] entonces ahorita si tenemos un petróleo en problemática
+[01:07:07] vamos a poner que, no sé, vamos a hacer un ejemplo
+[01:07:10] Trump sigue presionando con el tema
+[01:07:12] y no hay paz
+[01:07:14] y esto sigue cayendo, vamos a ponerlo así
+[01:07:16] cuando yo te hablo de cobertura
+[01:07:20] es que yo no voy a entrar
+[01:07:22] a vender aquí
+[01:07:23] Dow Jones
+[01:07:24] sino en mi teoría sería
+[01:07:28] que por ejemplo
+[01:07:29] si esto sigue siendo
+[01:07:31] un problema
+[01:07:32] basado en petróleo
+[01:07:35] el que también va a sufrir
+[01:07:37] es un oro
+[01:07:40] entonces lo que haría es
+[01:07:43] poner un corto en oro
+[01:07:45] el oro está viniendo así
+[01:07:50] y ha hecho esto
+[01:07:54] ahora está aquí
+[01:07:55] entonces yo iría
+[01:07:59] aquí
+[01:08:00] apostando a que este oro va a caer
+[01:08:03] ¿por qué?
+[01:08:05] porque si tengo un régimen basado en petróleo
+[01:08:07] el petróleo
+[01:08:11] va a castigar la inflación
+[01:08:14] por ende
+[01:08:15] más subida de tipos
+[01:08:17] y por ende
+[01:08:18] si sigue subiendo
+[01:08:20] va a haber más subida de tipos
+[01:08:22] que va a encarecer la moneda
+[01:08:23] por ende el oro también inicia a caer
+[01:08:26] entonces
+[01:08:28] esto es una cobertura
+[01:08:30] esto sería mi cobertura
+[01:08:33] entrar en ventas
+[01:08:36] en algo
+[01:08:37] que estoy yendo en contra
+[01:08:40] en el otro activo
+[01:08:42] ¿qué otra cobertura más podría
+[01:08:44] entrar, por ejemplo podría entrar en, podría sumarme en compras de petróleo, esa es otra
+[01:08:59] cobertura, podría entrar en compras en petróleo, petróleo que vino de esta manera y ahora
+[01:09:10] está algo aquí, algo así está, ya, podría entrar en coberturas con petróleo, ya les
+[01:09:19] dije ya, muchos de ahí, Natalia
+[01:09:21] también ya lo están diciendo, ya, entonces
+[01:09:23] esa es la cobertura, señores
+[01:09:25] eso es coberturar
+[01:09:27] lo que el otro puede pasar
+[01:09:29] ¿me entienden?
+[01:09:31] ya, esa es cobertura, no sé
+[01:09:33] quién me preguntó, no sé
+[01:09:35] si tienen una pregunta, pero esa es
+[01:09:37] cobertura, no, no, no
+[01:09:45] en mi cobertura, vamos a poner
+[01:09:47] un ejemplo, y ustedes quieren saber
+[01:09:49] mi estrategia, todo, ¿no?
+[01:09:51] vamos a poner aquí
+[01:09:54] Por ejemplo, es matemática literalmente. Si yo aquí, por ejemplo, he corrido un riesgo de 1%, vamos a ponerle, tiene un riesgo esto de 1%, vamos a poner un ejemplo.
+[01:10:06] si yo aquí tengo
+[01:10:10] 1% de riesgo
+[01:10:11] en esta zona
+[01:10:14] mi cobertura
+[01:10:16] lo que voy a hacer es
+[01:10:18] ponerle
+[01:10:22] mi recuperación a esto
+[01:10:25] no hacia ganar
+[01:10:27] sino coberturar
+[01:10:29] este riesgo que estoy haciendo
+[01:10:30] por ende, cuál sería
+[01:10:33] mi objetivo
+[01:10:34] sería arriesgar aquí cuánto
+[01:10:37] vamos a poner que
+[01:10:38] Aquí hay dos puntos, si veo que la extensión hacia donde puedo llegar con mi visión es un 1 a 1, si es un 1 a 1, vamos a ponerla ahí, podría entrar con 1%, si es un 1 a 1.
+[01:10:52] Pero si busco por ejemplo reducir ese riesgo, tendría que buscar mayor recorrido, por ende mi recorrido sería ahí y mi riesgo sería menor, o sea un 0.50.
+[01:11:10] ¿Ven? Todo depende del riesgo que tú deseas tomar ahí.
+[01:11:15] Un 0.50 te lleva a un recorrido mayor o un 1.00 te lleva a un recorrido más corto.
+[01:11:21] La protección del riesgo de tu otro capital, Cristian.
+[01:11:28] La protección del riesgo del otro capital.
+[01:11:34] ¿Ya? Entonces, eso sería.
+[01:11:38] Entonces, por eso les digo, ¿cómo se llama?
+[01:11:42] No es, la idea es siempre cuestionar limpio señores, es limpio, o sea a que pierdan los dos es un poco imposible, por eso se llama coberturas, porque el mercado giraría un petróleo, vamos a poner que estamos ahí, y un petróleo inicia a caer aquí, ya, el Dow Jones va a iniciar a subir aquí, va a ser todo lo contrario.
+[01:12:12] Por eso, cuando yo juego en el swing, jugarlo de una manera categórica, señores, no de que juego, sino cuando yo juego en estos dos mundos, si ustedes se han dado cuenta, mis estolos son gigantes, señores, y matemáticamente, en el mercado, para hacer esos movimientos que al día de hoy le he puesto como zonas de rechazos, tiene que pasar algo mucho más fuerte para que llegue a esas zonas.
+[01:12:44] ¿Y no lo harías con la data intraday?
+[01:12:48] Lo estuve pensando, Sabin, lo estuve pensando.
+[01:12:52] Pero sería regresar nuevamente a un sesgo diario.
+[01:12:57] Y entrar a un sesgo diario mientras estoy en un swing no me ayuda mentalmente.
+[01:13:02] No, no me ayuda mentalmente.
+[01:13:05] O sea, lo que yo más busco cuando ya entro a un swing es no dejarme guiar de una visión diaria.
+[01:13:13] Eso sí.
+[01:13:13] Por eso yo les dije, yo sí les voy a seguir mandando la data, les voy a seguir mandando data, pero no voy a estar como al día de hoy un poco muy pegado.
+[01:13:24] Entonces, porque estar todos los días viendo una visión no me ayuda.
+[01:13:34] Prefiero seguir fiel a mi data macroeconómica y esperar si se quiebra y eso quiebrese que le toma tiempo para llegar a ella.
+[01:13:40] no sé si me llegan a entender
+[01:13:44] señores
+[01:13:44] bueno señores
+[01:14:00] entonces voy a parar
+[01:14:02] la grabación
+[01:14:03] para tener dos
+[01:14:06] dos videos
+[01:14:08] este video ha sido especialmente
+[01:14:10] explicando literalmente la data
+[01:14:12] un poco el king day y todo
+[01:14:14] para que entiendan y la siguiente grabación
+[01:14:16] es lo que vamos a hablar del swing
+[01:14:18] ok, voy a parar esto
+[01:14:20] que entiendan
+
+[FIN]

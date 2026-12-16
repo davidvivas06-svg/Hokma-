@@ -1,10 +1,17 @@
 {
-  "_estado": "BORRADOR_SIN_CONGELAR",
-  "_nota": "Borrador de la tarea 224 (E2-1). NO esta congelado: fecha_congelado y sha256 quedan vacios hasta que la tarea T3 (Diego) los escriba, ANTES del primer trades_*.csv del patron (R2). Valores [SUPUESTO] = propuesta de Diego, DAVID puede cambiarlos antes del congelado. Ningun valor esta fijo en el codigo: todo se lee de este archivo.",
+  "_estado": "CONGELADO_2026-12-15_VER_ARCHIVO_SHA256",
+  "_nota": "Congelado por Diego en la tarea 227 (E2-3) el 2026-12-15, antes de cualquier trades_*.csv del patron (R2). El SHA256 de ESTE archivo no va aqui dentro (cambiaria el hash): esta en parametros_zonas_patron.json.sha256, al lado. Los valores por defecto del borrador se conservan sin cambios. Cuatro valores son SUPUESTOS PENDIENTES DE DAVID (ver supuestos_pendientes_DAVID): se congelan con el valor por defecto y DAVID puede cambiarlos; un cambio exige nuevo congelado con fecha y hash nuevos, no reescribir nada mas.",
   "_fecha_borrador": "2026-12-14",
-  "_fecha_congelado": null,
-  "_sha256_congelado": null,
-  "_revision_compuerta_R10": null,
+  "_fecha_congelado": "2026-12-15",
+  "_sha256_congelado": "ver parametros_zonas_patron.json.sha256 (archivo aparte)",
+  "_revision_compuerta_R10": {"usada": false, "fecha": "2026-12-15", "motivo": "No hizo falta: eventos IS llegadas 1 y 2 del conjunto de decision = 4759 (piso 300) y ninguna fuente por debajo de 100. Umbrales de zona sin cambios."},
+  "supuestos_pendientes_DAVID": {
+    "_nota": "SUPUESTOS PENDIENTES DE DAVID. Diego NO decide por DAVID. Se congela el valor por defecto. Conteo = eventos de llegada 1 y 2 del conjunto de decision en IS, ventana 13:30 (zonas para el solape de ACUM). Fuente de los conteos: zonas_B_resumen.md y revision-vera-zonas.md seccion 4. Los parametros ZONA_ARMADA, CLASIF_EVENTO_FUNDIDO y ACUM_SOLAPE_DENOMINADOR deben ser leidos por el codigo (Joel, T5); si hoy estan fijos en el codigo, Joel debe moverlos aqui sin cambiar el valor por defecto. TOQUE_VARIANTE ya existe en zonas_tarea225.",
+    "ZONA_ARMADA": {"valor": "si", "alternativa": "no (rota literal desde el nacimiento)", "conteo_defecto": 4759, "conteo_alternativa": 3912, "efecto": "-18 % en decision IS ll.1 y 2; eventos totales 13:30: 12743 contra 10074 (-21 %); S60 5555 a 3790; S4H 1766 a 1192; ACUM sin cambio", "estado": "PENDIENTE_DAVID"},
+    "TOQUE_VARIANTE": {"valor": "rango", "alternativa": "cierre", "conteo_defecto": 4759, "conteo_alternativa": 4466, "efecto": "-293 eventos (-6 %); la definicion vive en zonas_tarea225.TOQUE_VARIANTE", "estado": "PENDIENTE_DAVID"},
+    "ACUM_SOLAPE_DENOMINADOR": {"valor": "franja_mas_angosta", "alternativas": ["nueva", "mas_ancha", "union"], "conteo_defecto": 939, "conteo_alternativas": {"nueva": 951, "mas_ancha": 967, "union": 995}, "efecto": "cuenta de zonas ACUM, de 939 a 995 (+6 %); toca tambien el solape >= 50 % de R9b", "estado": "PENDIENTE_DAVID"},
+    "CLASIF_EVENTO_FUNDIDO": {"valor": "llegada_del_ancla", "alternativa": "menor_llegada_del_grupo", "conteo_defecto": 4759, "conteo_alternativa": 4916, "efecto": "+157 eventos (157 anclas IS de llegada 3 o mas tienen un fundido de llegada 1 o 2)", "estado": "PENDIENTE_DAVID"}
+  },
   "origen": {
     "spec": "specs/backtest-ema-zonas/spec.md seccion 6 (+ R3, R9, R9b, R16, R21 a R28)",
     "tipo": "DAVID = decision cerrada de DAVID (seccion 3 de la spec); SUPUESTO = propuesta de Diego; ETAPA1 = heredado de la etapa 1; ESPEC = definicion de la spec sin cifra elegible; TECNICO = decision de Joel para poder codificar, marcada [SUPUESTO] en LEEME"
@@ -22,7 +29,7 @@
   "sesion": {
     "SESSION_OPEN_NY": {"valor": "09:30", "tipo": "DAVID"},
     "RTH_END_NY": {"valor": "16:00", "tipo": "ESPEC", "nota": "fin de la sesion regular para PD y PW (seccion 6)"},
-    "ENTRY_END": {"valor": "13:30", "tipo": "DAVID", "nota": "variante V1: 14:30"},
+    "ENTRY_END": {"valor": "13:00", "tipo": "DAVID", "nota": "RE-CONGELADO 2026-12-15 por orden de DAVID: entradas desde la apertura de NY (9:30 NY) hasta las 13:00 NY (10:00 hora California). Antes 13:30. Los conteos 4759/3912/4466/4916 eran con 13:30 y deben recalcularse. Variante V1: 14:30."},
     "ENTRY_END_V1": {"valor": "14:30", "tipo": "DAVID"},
     "FLAT_TIME": {"valor": "15:00", "tipo": "DAVID"},
     "EARLY_FLAT_BEFORE_CLOSE_MIN": {"valor": 60, "tipo": "DAVID", "nota": "medios dias: plano = cierre real - 60 min (12:00 si cierra 13:00; 12:15 si cierra 13:15)"},

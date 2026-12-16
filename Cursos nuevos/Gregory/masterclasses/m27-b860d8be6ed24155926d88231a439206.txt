@@ -1,0 +1,3328 @@
+# GREGORY masterclass m27-b860d8be6ed24155926d88231a439206
+# archivo: b860d8be6ed24155926d88231a439206.mov
+# idioma detectado: es
+# duracion: 03:36:02
+
+[00:00:00] Muchas gracias por tu tiempo, tanto para mí como lo que haces por LATAM.
+[00:00:05] Yo también llevo mucho tiempo detrás de los gráficos y si estoy acá contigo es porque sabemos que esto no existe en Latinoamérica.
+[00:00:13] Y es por eso que este espacio es bueno porque yo te voy a hacer...
+[00:00:17] Gregory, ¿cómo estás mi mentor?
+[00:01:06] Cansado.
+[00:01:07] Gregory, ¿cómo estás mi mentor?
+[00:01:09] Cansado, hermano.
+[00:01:11] Mucho trabajo.
+[00:01:13] Hermanito, vamos a darle.
+[00:01:14] me alegro mucho
+[00:01:16] estar acá compartiendo contigo
+[00:01:19] muchas gracias por tu tiempo
+[00:01:21] tanto para mí como
+[00:01:22] lo que haces por LATAM
+[00:01:24] yo también llevo mucho tiempo detrás de los gráficos
+[00:01:27] y si estoy acá contigo
+[00:01:28] es porque sabemos
+[00:01:31] que esto no existe en Latinoamérica
+[00:01:33] y es por eso que este espacio
+[00:01:35] es bueno porque yo te voy a hacer
+[00:01:37] preguntas de dudas que se me van
+[00:01:39] ocurriendo en la clase y como dudas
+[00:01:41] que tienen las personas que nos están viendo
+[00:01:43] y te llevan viendo a ti hace tanto tiempo, así como probablemente a mí.
+[00:01:47] Entonces, respecto a la clase, hoy vimos el ISM manufacturero, ¿verdad?
+[00:01:53] Sí, hoy lo analizamos juntos.
+[00:01:56] En el ciclo en el que nos encontramos, sabemos que el dato no fue agresivo el día de hoy.
+[00:02:03] Sin embargo, fue bueno.
+[00:02:06] Vimos los bonos moverse, que cayeron levemente, y el Dow Jones subió.
+[00:02:12] Ahí es donde probablemente yo y muchos nos confundimos, aún no profundizamos en macroeconomía o no tienen la oportunidad como lo estoy haciendo yo en este instante.
+[00:02:23] Si los bonos bajaron y en este caso el Dow Jones subió, ¿qué hubiese significado que los bonos subieran junto con el Dow Jones?
+[00:02:33] Sí, mira, lo que muchos tienen que entender es que los ciclos económicos son diferentes
+[00:02:41] Cada ciclo contempla un movimiento, una fórmula diferente
+[00:02:47] Y por ello en ciertas épocas, ciertas noticias van a funcionar de una manera u otra
+[00:02:55] Pues diferente, porque la reacción del mercado, como bien lo vimos en la clase
+[00:03:01] entre fundamental y macro, pues el fundamental está en el corto plazo,
+[00:03:06] el fundamento de ese movimiento que se va a dar,
+[00:03:09] y en el largo plazo, pues la macroeconomía, que es la tendencia principal.
+[00:03:16] En realidad, uno no tiene que ver tanto qué es lo que termina siendo el mercado,
+[00:03:22] sino cómo reacciona al dato.
+[00:03:26] Eso es algo muy puntual.
+[00:03:27] Por ejemplo, hemos visto con la noticia un Dow Jones caer y unos bonos a dos años caer y las de largo plazo subir, ¿no?
+[00:03:40] Entonces, lo que pasa es que eso va primero entendiendo de cómo salió la noticia.
+[00:03:49] No salió por arriba de lo que se esperaba, pero tampoco bajó, ¿no?
+[00:03:55] Podemos decir que se mantuvo normal. Entonces, esa parte de, digamos, de leve, conlleva que, pues, el mercado sobreentienda que al día de hoy teniendo la problemática de un petróleo, que no es por temas, pues, de consumo, sino es por temas de petróleo, ¿no?
+[00:04:19] que al día de hoy que es lo de Irán, pues lo conlleva a una primera instancia negativa
+[00:04:26] en respuesta de que probablemente las tasas lo mantengan arriba, como está el día de hoy,
+[00:04:33] pues a un tiempo todavía, digamos, discreto.
+[00:04:39] Y es por eso que el de corto plazo, que viene a ser el de dos años, cae,
+[00:04:44] porque no ve una subida de tipo de interés probablemente en este mes que viene.
+[00:04:53] Por eso tiende a caer.
+[00:04:56] Pero, como bien digo, todo está apalancado ahora o todo cuelga respecto al petróleo.
+[00:05:04] Entonces, si el petróleo al día de hoy se mantiene arriba o vemos un reapunte,
+[00:05:11] se va a reavivar esa parte de una subida más
+[00:05:16] entonces pues esta noticia de que todavía hay producción
+[00:05:21] es bueno porque aún digamos que hay entrada de dinero
+[00:05:27] se está haciendo
+[00:05:29] pero como bien siempre voy a decir va a depender en qué ciclo estamos
+[00:05:35] porque es justo lo que te mencionaba en la clase
+[00:05:37] que si esto hubiese pasado en una época donde la inflación era controlada
+[00:05:41] Eso era para arriba. Producción, para arriba.
+[00:05:45] ¿Para arriba sería qué? ¿Los bonos?
+[00:05:47] No, no, no. Los índices.
+[00:05:49] Los índices.
+[00:05:50] Recuerda que los bonos son métricas, ¿no? Métricas de lo que le pone el precio a, digamos, a ese préstamo que le da la gente al Estado, ¿no?
+[00:06:00] Y la de dos años, principalmente al ser corto plazo, es lo que más reacciona a los tipos de interés, ¿no?
+[00:06:06] Que es lo que más reacciona a los tipos de interés de la FED.
+[00:06:09] a cambio las de largo plazo que son las de 10, 20, 30 años
+[00:06:13] pues sufren menos a eso
+[00:06:15] que no sabemos que va a pasar aquí 10, 30 años
+[00:06:18] entonces es por ello que el día de hoy
+[00:06:22] ves una respuesta de un mercado en caída
+[00:06:26] porque todavía hay una percepción de mantener los tipos arriba
+[00:06:30] no hay un horizonte de recortes
+[00:06:32] pero después se recupera porque vemos una visión
+[00:06:37] de crecimiento
+[00:06:39] entonces
+[00:06:40] sube, pero esa es una respuesta
+[00:06:43] en base a una noticia
+[00:06:45] no es, el ISM
+[00:06:47] no te va a medir lo que va a pasar
+[00:06:49] en la próxima semana
+[00:06:52] es una respuesta de lo que está pasando
+[00:06:55] ahora
+[00:06:55] con esa noticia
+[00:06:58] pero como funciona esto en lo macro
+[00:07:01] por ejemplo, en lo macro tú dices
+[00:07:03] ah ok, hay una producción
+[00:07:05] tenemos en el mundo
+[00:07:07] tenemos el tema todavía inflacionario, entonces por ende aún podríamos estar viendo
+[00:07:17] que los mercados no crezcan de una manera fuerte, que todavía se mantengan lateral.
+[00:07:24] Entonces, ¿qué es lo que nos dice lo macro? Nos menciona y nos muestra no solamente ello,
+[00:07:30] sino hay que ir a ver por ejemplo el área laboral, si el área laboral que mañana
+[00:07:35] a tener un CNFP, sale por arriba de lo esperado o mucho más, pues el mercado lo va a tomar
+[00:07:42] no bueno porque alargaría ese tema todavía de la percepción de mantener a los tipos
+[00:07:50] arriba. Pero al final es creación de trabajo, es salud económica y esto pues, como vengo
+[00:07:58] diciendo, tal vez esta caída pueda ser sistemática en el corto plazo, corto o mediano plazo.
+[00:08:05] para después sumarnos a una compra en los índices a largo plazo, pero la cuestión va a cambiar cuando realmente la problemática se vuelve,
+[00:08:21] pongamos en la cuestión de que Irán sigue con el tema del petróleo, que la guerra no termine, o sea suspendida por lo menos,
+[00:08:31] Exacto, o sea, se alargue, ¿no? Y el petróleo se mantenga arriba y que no haya crecimiento.
+[00:08:38] Eso ya es una señal negativa de que sí podríamos decir que estamos frente a probablemente un cambio de tendencia.
+[00:08:46] Y un cambio de ciclo.
+[00:08:47] Entonces, un cambio de ciclo.
+[00:08:49] Y esos cambios de tendencia traen oportunidades a largo plazo, no en el corto plazo.
+[00:08:55] Pero si esto se arregla rápido, pues como bien te mencionaba en las primeras clases,
+[00:09:01] El petróleo se ajusta, la visión de la inflación se va a ajustar más rápido, hay crecimiento y ahí es donde vamos a ver unos mercados subir.
+[00:09:17] Pero al día de hoy, con estos datos que tenemos y aún con un petróleo arriba, es un problema.
+[00:09:23] Pero en el largo plazo, tener trabajo, tener salud económica es buena.
+[00:09:30] Pero, como bien repito, si esto se mantiene con el tema del petróleo arriba y encima tienes crecimiento, pues ahí va a chocar.
+[00:09:40] Y cuando choca, termina en un punto, el crecimiento termina lleno hacia la baja
+[00:09:49] Y la inflación hacia arriba
+[00:09:52] Entonces ahí ya es rotación de ciclo
+[00:09:56] Y para llegar a eso todavía toma tiempo
+[00:09:58] Entonces lo que al día de hoy vemos esta noticia como algo en el corto plazo negativo
+[00:10:05] Pero en el largo plazo es positivo
+[00:10:07] El crecimiento se podría deteriorar si sigue de esta manera
+[00:10:12] Si la inflación está alta por el hecho de que las cosas son más costosas
+[00:10:17] Y tiene que haber un ajuste por parte de las empresas, por parte del productor
+[00:10:20] O de dónde provendría ese deterioro del crecimiento
+[00:10:25] El deterioro del crecimiento viene en base al costo del dinero
+[00:10:31] el costo de dinero es importante
+[00:10:35] porque es una fórmula
+[00:10:37] que tú tienes que entender
+[00:10:38] cuánto vale tu dinero de aquí a un futuro
+[00:10:40] y cuánto te va a rendir esa empresa a un futuro
+[00:10:42] el rendimiento menos la inflación
+[00:10:44] o sea, la inflación es un eje
+[00:10:47] y el rendimiento
+[00:10:49] pues que te va a dar
+[00:10:51] una empresa
+[00:10:53] justo lo publiqué en un libro
+[00:10:55] que es de Gregorio
+[00:10:56] donde te muestra
+[00:10:57] es un economista chileno
+[00:11:00] donde te muestra como el tema del precio de una acción
+[00:11:06] pues en base a la política monetaria que son los tipos de interés
+[00:11:10] es importante saber si va a crecer o no
+[00:11:13] porque si tienes una empresa que te va a crecer 10%
+[00:11:18] pero estás corriendo un riesgo inflacionario
+[00:11:21] y tienes unas tasas que te están pagando en dos años
+[00:11:25] te están pagando casi un 4.8
+[00:11:28] vas a preferir meterlo en los bonos
+[00:11:34] ahora, por eso los bonos es una herramienta
+[00:11:40] para poder saber si ese país está teniendo confianza
+[00:11:44] cuando suben los intereses de los bonos
+[00:11:47] es porque no hay confianza
+[00:11:49] porque al final el precio de los bonos y el rendimiento
+[00:11:53] son contrastantes
+[00:11:56] Si el precio cae, el rendimiento sube porque no hay demanda sobre el bono y tratan de ofrecer más el interés para que se vuelva atractivo.
+[00:12:05] Para que lo compren.
+[00:12:06] Pero si esto sigue en ese eje, pues va a ser una problemática.
+[00:12:12] Ahora, el tema, como bien me dices, ¿cómo nosotros podríamos decidir o ver tal vez que no va a haber crecimiento?
+[00:12:20] También date cuenta que al día de hoy muchos de esos factores, muchos de esos crecimientos es por la inversión en la inteligencia artificial, que al día de hoy al ser un growth, visionando hacia un beneficio futuro, pues todos apuestan que en algún momento va a rendir mucho dinero.
+[00:12:40] Pero si vemos que al día de hoy las tasas se ponen caras y mi dinero a un futuro, ¿cuánto va a rendir? Esa es la pregunta. Por eso es entender si la empresa está siendo buena para comprar o no. Por eso se estancan ciertas inversiones y eso hace que el mercado no crezca o crezca lento. Es una parte puntual.
+[00:13:08] Buenísimo, claro. Una última pregunta antes de cerrar y es, estaba leyendo a Rey Dalio, como me lo dijiste, y Rey Dalio habla un poco acerca de que todo el ciclo económico tarda alrededor de 80 años,
+[00:13:26] pero también estaba leyendo que puede que este ciclo
+[00:13:30] o sea que cada vez el ciclo pueda ser un poco más rápido
+[00:13:34] no tarde 80 años como lo ha estudiado Ray Dalio en su backtesting
+[00:13:38] sino que podría llegar a ser más rápido
+[00:13:40] en tu experiencia con lo que tú llevas estudiando macroeconomía
+[00:13:43] haciendo trading detrás de la bolsa, los mercados
+[00:13:46] ¿cuánto ha sido la media que tú has visto que para ti ha durado cada ciclo promedio?
+[00:13:52] hay varios tipos de ciclos
+[00:13:57] por ejemplo hay uno de los que te hablan
+[00:13:59] de los ciclos de los imperios
+[00:14:02] que te hablan que duran entre 200 y 250 años
+[00:14:05] para que quiebre un imperio
+[00:14:07] ciclo por ejemplo del imperio romano
+[00:14:10] duraron por medio de esos ciclos
+[00:14:12] o como también otros imperios
+[00:14:14] que estuvieron en la tierra
+[00:14:19] pero también hay
+[00:14:22] esos ciclos
+[00:14:23] como por ejemplo
+[00:14:24] que son más
+[00:14:28] cortos
+[00:14:30] que pueden durar entre 4 o 8 años
+[00:14:33] siempre va a ser en ese ciclo
+[00:14:35] por ejemplo podemos ver los años
+[00:14:37] 85
+[00:14:38] 92, 2000
+[00:14:41] 2008, 2012
+[00:14:43] 2016, 2020
+[00:14:45] 2004
+[00:14:47] aproximadamente con el inicio del rally
+[00:14:49] después de estar estancado
+[00:14:50] 2022-2023
+[00:14:52] y podríamos estar hablando
+[00:14:55] de un 2028 o un 2030
+[00:14:57] una oportunidad nueva
+[00:14:59] que se pueda presentar
+[00:15:00] ahí si hablamos de una oportunidad nueva
+[00:15:03] con un descuento interesante
+[00:15:05] al día de hoy
+[00:15:07] aún mantengo que estamos
+[00:15:09] en una corrección sana
+[00:15:11] para sumarnos
+[00:15:13] pero si mis indicadores macroeconómicos
+[00:15:15] rotan ya de una manera diferente pues podríamos estar hablando de
+[00:15:22] ya de un cambio de tendencia pero al momento aún no uno de ellos pues como
+[00:15:27] bien te mencionaba el día de hoy en la mañana
+[00:15:31] yo tengo un mentor que es muy bueno es más su portafolio acaba de abrir un
+[00:15:37] portafolio un fondo de inversiones y gracias a él aprendí muchas de mis
+[00:15:44] estrategias ya y él pues hasta hace una semana mantenía la tesis alcista en su
+[00:15:51] portafolio y yo estaba en cortos y obviamente es donde entendí que cada uno
+[00:15:59] puede ver de la manera diferente hasta el que hasta el propio que ejecuta o
+[00:16:04] tiene una estrategia puede ir a veces en contra de su estrategia no 100% claro
+[00:16:09] entonces esta semana yo estuve en cortos tú sabes venimos en cortos de hace una
+[00:16:16] semana en los mercados y porque tenía cientos indicadores que están dándonos esa señal no
+[00:16:23] pero aún no hay pues esa rotación porque todavía necesitamos algunas cosas más para decir ya esto
+[00:16:30] es cambio de tendencia total y una de esas son el crecimiento pero ayer en la madrugada te mostré
+[00:16:39] que me llegó un email de su cartera
+[00:16:40] y pasó de
+[00:16:43] tener renta variable
+[00:16:45] de
+[00:16:46] 65, 70%, 80
+[00:16:49] de su portafolio a tenerlo a 30
+[00:16:51] es una reducción
+[00:16:53] de más de un 60%
+[00:16:55] o sea, y para que tú
+[00:16:57] reduzcas tu exposición
+[00:16:59] a la renta variable, es porque
+[00:17:01] estás viendo algo
+[00:17:03] entonces yo me sorprendí
+[00:17:05] porque para mí era como
+[00:17:06] un lujo, decir
+[00:17:08] yo mantuve la tesis
+[00:17:10] y tú cambiaste un momento y ahora estás aquí
+[00:17:13] entonces, eso es
+[00:17:15] el mercado, el mercado siempre va a haber
+[00:17:17] oferta y demanda, siempre va a haber el que ve
+[00:17:19] que va a subir y el otro que va a bajar
+[00:17:21] si no, no hubiese demanda ni oferta
+[00:17:22] la curva de la oferta y la demanda
+[00:17:25] sería plana, por eso está la curva
+[00:17:27] donde hay compradores y vendedores
+[00:17:29] entonces, eso lo vamos a ver
+[00:17:31] en las próximas clases
+[00:17:32] podríamos decir que recientemente vimos
+[00:17:34] que el estudiante superó al mentor en una tesis
+[00:17:37] en tu caso
+[00:17:39] quiero todavía ver
+[00:17:41] este mes como va a ser
+[00:17:43] pero si, si este mes rinde
+[00:17:46] lo que estoy viendo pues es probablemente
+[00:17:48] que podríamos decir
+[00:17:49] que tal vez no
+[00:17:52] lo haya ganado pero tal vez
+[00:17:53] haya sido fiel a su propia
+[00:17:56] estrategia de él
+[00:17:57] porque yo he aprendido su estrategia
+[00:17:59] entonces puedo decir que he sido fiel a su estrategia
+[00:18:02] de él
+[00:18:02] y me ha pasado, me han pasado épocas
+[00:18:06] donde he visto ciertas cosas y he tratado
+[00:18:08] de ir en contra de ello
+[00:18:09] y
+[00:18:11] y a veces ganas
+[00:18:13] porque dices ok
+[00:18:15] hay otro factor que
+[00:18:17] todavía no me contempla, es lo que te decía
+[00:18:20] en la mañana, te puedo mostrar
+[00:18:22] el día de hoy más de 10 indicadores
+[00:18:24] que nos va a decir compra
+[00:18:25] también te puedo mostrar más de 10
+[00:18:28] indicadores que te va a decir venta, cuando yo hablo de
+[00:18:29] indicadores, yo creo que a veces la
+[00:18:31] comunidad o las personas del día de hoy
+[00:18:33] Ya piensan que son osciladores
+[00:18:36] Indicadores son
+[00:18:38] Su mismo nombre dice
+[00:18:40] Indican a resultado en base de
+[00:18:42] Que o algo
+[00:18:43] En este caso un indicador macroeconómico
+[00:18:46] Es un tipo de interés
+[00:18:47] Un indicador macroeconómico es una inflación
+[00:18:50] Un indicador macroeconómico
+[00:18:53] Es el trabajo
+[00:18:54] Entonces eso se llaman indicadores
+[00:18:56] Porque tiene una media
+[00:18:57] Y te indica hacia donde está yendo
+[00:18:59] Entonces no es algo que tú dices
+[00:19:02] ah, eso va a decir comprar o vender
+[00:19:04] pásame el indicador
+[00:19:05] exacto, no es minutos
+[00:19:07] no es segundos
+[00:19:08] no es un intraday
+[00:19:11] o sea, es swing
+[00:19:12] y el swing toma tiempo para ver
+[00:19:15] una conclusión
+[00:19:16] y uno no se vuelve
+[00:19:19] como se llama
+[00:19:20] no se vuelve contrarian
+[00:19:25] a su tesis
+[00:19:27] y no ve realmente algo que tiene que rotar
+[00:19:29] muchas personas me dicen, pero tú arriesgas
+[00:19:33] mil puntos, dos mil puntos
+[00:19:35] en los índices para tener
+[00:19:37] estas ganancias, pero lo que pasa es
+[00:19:39] la menta de un retrógrada
+[00:19:41] para mí es un mono
+[00:19:43] concebular aún
+[00:19:44] si tú ves puntos al día de hoy
+[00:19:47] pues estás
+[00:19:48] con las monedas
+[00:19:50] al día de hoy yo siempre digo
+[00:19:53] no son los puntos, son
+[00:19:54] cuánto de porcentaje
+[00:19:57] estás en adversión al riesgo
+[00:19:59] de tu capital ahí, si yo arriesgo
+[00:20:00] tres mil puntos
+[00:20:03] o 4 mil puntos
+[00:20:04] y sé que me va a dar 8 mil puntos
+[00:20:06] y esos 8 mil puntos me lo va a dar en 4 meses
+[00:20:09] o 6 meses
+[00:20:10] esos 4 mil puntos yo puedo decirle
+[00:20:13] a mi portafolio, a mi capital
+[00:20:15] esos 4 mil puntos
+[00:20:17] lo puedo arriesgar un 5%
+[00:20:19] y voy a ganar un 10%
+[00:20:21] cuando llegue al target
+[00:20:23] ¿no?
+[00:20:25] pero yo sé que estadísticamente
+[00:20:27] esos 5 mil puntos
+[00:20:29] no me lo va a dar
+[00:20:30] porque estaríamos hablando de un cambio de tendencia
+[00:20:32] Y tiene menos probabilidad que suceda, por ende, me voy al favor de la tendencia.
+[00:20:39] Ahora, ¿qué pasa? Y ahí es donde viene mi estrategia que aprendí en las épocas que era técnico, ¿no?
+[00:20:49] Si yo ya sé que estoy en esa tendencia a favor, trato de sumarme en esa tendencia, pero ya teniendo un colchón abajo corriendo.
+[00:20:58] entonces, no sé, trato de
+[00:21:00] convertirme en un intraday swing
+[00:21:02] o sea, ¿qué hago? por ejemplo
+[00:21:04] si aquí ya metí un 5
+[00:21:05] y aquí estoy subiendo, estoy teniendo colchón
+[00:21:08] aquí ya le meto 1
+[00:21:10] trato de buscar una posición
+[00:21:12] con 1%
+[00:21:13] con un buen punto
+[00:21:17] y ese 1% puede convertirse
+[00:21:20] a lo que usted
+[00:21:22] busca, ¿no? 1.10, 1.50
+[00:21:25] yo no, yo no
+[00:21:25] Pero no tú, o sea, los que están ahí.
+[00:21:29] Los del chocho.
+[00:21:30] Los del chocho, pero es lo que justo te decía hoy.
+[00:21:34] Si tú ves que eso tiene más probabilidad de subir y te montas.
+[00:21:38] Claro, 100%.
+[00:21:39] Tienes mayor probabilidad de ganar.
+[00:21:40] Entonces, ¿qué hago yo?
+[00:21:42] Ni bien se dispara, yo pongo break even y dejo.
+[00:21:46] Se regresa, sé que esa tendencia es salsista, vuelvo a comprar.
+[00:21:51] Pero tú me dirás, pero entonces te vuelves a entregar.
+[00:21:54] No, porque mi swing está corriendo y busco sobre posiciones que no sean muy riesgosas y que estas me puedan cubrir, ¿no?
+[00:22:06] Pero ese, ojo, no quiere decir que ese 1% va a valer 5 puntos en el Dow Jones, no es que busque eso.
+[00:22:12] Busco más o menos unos 400, 700 puntos de margen, pero ya no son 4 mil.
+[00:22:20] Claro, porque ya tienes un colchón.
+[00:22:22] Exacto. Y tú sabes, igual, en el día, si no hay mucha volatilidad, pues 400, 700 puntos no te mueve. Te mueve 250 por ahí. Y vas sumando. Entonces ya ese es un tema más estratégico en sumar posiciones. Pero bueno, eso lo vamos a ver más adelante.
+[00:22:42] Algo que aprendí yo para terminar, que les quiero compartir a ustedes de lo que yo he aprendido,
+[00:22:46] es que el swing y el análisis macroeconómico te da la oportunidad de esperar.
+[00:22:56] Es decir, te da la oportunidad de esperar el momento preciso para ejecutar la posición.
+[00:23:01] Es como que no se te va.
+[00:23:03] A diferencia que en un scalp, se te fue, se te fue la posición.
+[00:23:07] Para que un swing se te vaya, puedes entrar hoy.
+[00:23:10] si no entraste hoy igual, si la tesis
+[00:23:12] está vigente, puedes entrar mañana
+[00:23:13] va a ser una diferencia de unos puntos
+[00:23:15] exacto, pero tuviste la posición
+[00:23:18] o sea, no te va a dejar irte, te puede esperar
+[00:23:20] el swing te espera
+[00:23:21] un scalp tienes que ser más
+[00:23:23] tienes que ser experto en estar con los ojos
+[00:23:26] ahí cuadrados, y ahora por ejemplo
+[00:23:27] tú mismo
+[00:23:29] has visto conmigo que
+[00:23:31] yo me sumé en las posiciones de venta de Nasdaq
+[00:23:34] Dow Jones, Dow Jones no
+[00:23:35] Dow Jones recién me sumé hoy
+[00:23:37] nasdaq y s&p 500 y esa posición estuvieron hasta incluso antes que tus posiciones porque tú ya
+[00:23:47] entraste cuando yo ya estaba adentro así entonces yo ya llevaba casi casi aproximadamente serán pues
+[00:23:54] 10 días aprox vendiendo y tú has visto hemos estado momentos negativos momentos positivos
+[00:24:03] momentos positivos, negativos
+[00:24:05] o sea
+[00:24:06] y si tú estás todos los días
+[00:24:09] te has dado cuenta como que te estresas
+[00:24:11] claro, total
+[00:24:13] ahora date cuenta que
+[00:24:14] todos estos 7 días que hemos estado
+[00:24:17] tranquilamente yo podía haber estado
+[00:24:19] en otro lugar, haciendo cosas
+[00:24:21] diferentes y al día de hoy abría mi celular
+[00:24:23] y iba a tener 150 mil dólares corriendo
+[00:24:25] y ya lo has hecho, yo lo he visto
+[00:24:27] exacto, entonces
+[00:24:28] y ahí es donde yo hablo a las personas
+[00:24:30] esa es libertad financiera porque tú sabes que
+[00:24:33] tu tesis está ahí. Tienes un estólogo, tienes un
+[00:24:35] T-Profit. Tratar
+[00:24:37] de estar todos los días viendo, es como
+[00:24:39] darle adrenalina
+[00:24:40] a tu cerebro
+[00:24:43] y se vuelve una droga.
+[00:24:44] Y nos puede llevar, porque
+[00:24:47] a mí me ha pasado, y creo que a muchos
+[00:24:49] que nos ven en este instante probablemente, y es que
+[00:24:51] nos puede llevar a cambiar el sesgo.
+[00:24:53] Sí, 100%. A cometer un error.
+[00:24:55] Y todas estas semanas he visto cómo he estado.
+[00:24:57] Tomar una posición como que no es, como que
+[00:24:59] dudas ahora por estar viendo.
+[00:25:01] Y ayer, antes de ayer, te dije, hermano,
+[00:25:02] no voy a cambiarte
+[00:25:05] esa vaina por estar viendo
+[00:25:08] todos los días, es más me estaba estresando
+[00:25:10] por estar todos los días pegado
+[00:25:11] porque al día de hoy pues
+[00:25:13] lo he estresado
+[00:25:15] lo he tenido ahí en la pantalla
+[00:25:17] al día de hoy
+[00:25:20] pues es como que posiciono
+[00:25:21] y pongo mis alertas en niveles
+[00:25:24] claves para decir
+[00:25:26] ok, estamos corriendo bien
+[00:25:27] no estoy siempre pendiente pero
+[00:25:29] yo te mostraría
+[00:25:31] mis horarios de ver mi trading view
+[00:25:34] y mi metatrader
+[00:25:35] tal vez hablándote
+[00:25:37] de hace unas, cuando iniciaron la mentoría
+[00:25:39] antes de esa mentoría, tú vas a ver
+[00:25:41] que al día entro una vez
+[00:25:43] dos veces
+[00:25:44] pero en esta semana he estado
+[00:25:46] y ya me estaba recorrando
+[00:25:50] entonces
+[00:25:50] algo que llevé con, justo me junté
+[00:25:53] con un inversionista que tengo
+[00:25:55] que está metido en la inteligencia artificial
+[00:25:57] me decía que también invierte en bolsa
+[00:25:59] ya
+[00:26:00] Me decía, al final eso es alimentar tu, ¿cómo me dijo? Eso es alimentar tu, es darle adrenalina a tu mente, ¿cómo lo dice? ¿Cómo se llama cuando tú le das este?
+[00:26:16] Dopamina.
+[00:26:17] Dopamina.
+[00:26:17] Ya.
+[00:26:19] Y me decía, al final la gente busca dopamina en estar viendo, y el mercado va a hacer lo mismo, dijo.
+[00:26:25] así tú abres
+[00:26:26] no es que vaya a cambiar
+[00:26:28] y busca dopamina
+[00:26:30] es como las redes sociales
+[00:26:32] cada cuanto tiempo entras
+[00:26:34] a recibir dopamina
+[00:26:36] a Instagram, a TikTok
+[00:26:37] y lo mismo se convierte en mercado
+[00:26:40] entonces ahí tú te das cuenta
+[00:26:42] si estás haciendo
+[00:26:43] y algo que ahí me dijo
+[00:26:44] ahí tú te das cuenta si eres un apostador o un inversionista
+[00:26:47] es una línea muy delgada
+[00:26:50] es muy delgada
+[00:26:51] eso lo he aprendido yo totalmente
+[00:26:53] Porque si tú abres un negocio, imagínate que abres tu restaurante o X, cualquier negocio, tú abres hoy, decides invertir en ese proyecto, negocio, lo que sea, pues tú no vas a estar viendo cada rato si entra o no entra un cliente.
+[00:27:15] Te vas a estresar.
+[00:27:16] Y no porque hoy no vino ningún cliente, hoy en la noche vas a decidir cerrar tu empresa.
+[00:27:22] entonces
+[00:27:25] ahí te das cuenta que nivel de
+[00:27:27] inversión tienes en el mercado
+[00:27:29] porque si no tienes esa mentalidad
+[00:27:31] eres un apostador más
+[00:27:32] porque al final si tú lo ves
+[00:27:35] esto que te duele por perder
+[00:27:37] y esto pues
+[00:27:38] señores, yo creo que
+[00:27:40] es un mercado para adultos, no para niños
+[00:27:42] y es un proceso igual
+[00:27:44] es un proceso, empezamos siendo niños
+[00:27:46] empezamos gateando
+[00:27:48] y hoy lo que están viendo
+[00:27:50] y lo que yo estoy aprendiendo
+[00:27:52] es la etapa de maduración 100% la etapa de maduración y ahí es donde yo siempre un consejo
+[00:27:59] les doy a las personas le digo no evalúate con un psicólogo no con un coach no con un mentor
+[00:28:07] disculpen pero yo creo que zapatero a su zapato no y el que te va a ayudar realmente a conocerte
+[00:28:15] o entender esos puntos claves es un psicólogo no necesariamente de trading o sea porque el
+[00:28:21] Al final, tu representación como persona va a ser en cualquier ámbito,
+[00:28:29] no solamente en el trading, en tu vida en general.
+[00:28:32] Si eres una persona de un cierto carácter o así, lo eres en muchos ámbitos.
+[00:28:38] Tal vez también cambias en algunas situaciones,
+[00:28:40] pero al final, si muchos de aquí tienen miedo en perder,
+[00:28:46] ese miedo en perder, dense cuenta el día que ustedes caminaron,
+[00:28:51] por primera vez, ni siquiera te vas a recordar
+[00:28:53] porque eras bebé
+[00:28:54] date cuenta que te aventaste
+[00:28:57] a caminar
+[00:28:58] y no es que no te hayas caído nunca
+[00:29:01] y de esas caídas
+[00:29:02] date cuenta, por haberte caído
+[00:29:05] una vez, ahorita sigues gateando
+[00:29:06] no creo, ya no te caes
+[00:29:08] exacto, entonces ahora caminas, corres
+[00:29:10] haces todo lo que ustedes
+[00:29:12] hacen al día de hoy, lo mismo es
+[00:29:14] en el mercado, o sea, no porque
+[00:29:16] te estás cayendo ahora, a un futuro
+[00:29:18] vas a seguir pues ahí abajo
+[00:29:21] ahora obviamente tienes que entender
+[00:29:23] que
+[00:29:24] que estás haciendo en este mercado
+[00:29:28] y que
+[00:29:29] estás haciendo de diferente
+[00:29:31] porque al final yo creo que
+[00:29:33] el intraday es bueno
+[00:29:35] yo creo que el scalping
+[00:29:37] también es bueno
+[00:29:38] el swing también es bueno
+[00:29:40] lo que no es bueno
+[00:29:43] es no saber si cuánto tiempo
+[00:29:45] estás yendo mal
+[00:29:46] y si tú no sabes
+[00:29:49] cuánto tiempo está yendo mal
+[00:29:51] pues
+[00:29:54] simplemente vas a irte a la bancarrota
+[00:29:57] a la quiebra
+[00:29:59] tienes que saber decir
+[00:30:01] a veces basta
+[00:30:02] y ese basta a veces es cerrar tu computadora
+[00:30:06] y dedicarte
+[00:30:07] no te digo otra cosa
+[00:30:09] porque va a sonar muy duro
+[00:30:10] que suene
+[00:30:13] pero tal vez es
+[00:30:17] a veces es bueno autoevaluarse
+[00:30:19] porque
+[00:30:21] hay que ser a veces también frío
+[00:30:26] lo leí en un libro
+[00:30:28] y también mi psicóloga me dijo
+[00:30:29] a veces uno nace
+[00:30:33] y quiere ser algo
+[00:30:36] y lo vas a ser
+[00:30:38] tomándote de verdad
+[00:30:42] y en serio
+[00:30:43] y lo logras ser
+[00:30:46] pero a veces
+[00:30:50] como se llama, uno quiere entrar a este mundo
+[00:30:53] haciendo poco
+[00:30:55] entonces
+[00:30:56] con el mínimo esfuerzo
+[00:31:00] imagina que tú seas
+[00:31:02] nosotros en Perú le llamamos
+[00:31:03] chueco en las piernas
+[00:31:05] vas a tener menos
+[00:31:07] ventaja
+[00:31:08] ah, torcido
+[00:31:10] es un modo de decir
+[00:31:12] cuando
+[00:31:14] estás más seguro que te va a dar el fútbol
+[00:31:17] o no
+[00:31:18] sin duda no
+[00:31:20] no vas a hacer deporte
+[00:31:22] yo les pregunto
+[00:31:24] Pero si tú no eres bueno con los sabores, los paladares, ¿vas a ser un buen chef?
+[00:31:34] O sea, date cuenta en que eres bueno.
+[00:31:38] 100%.
+[00:31:39] Y sácale el jugo a ello.
+[00:31:42] Ahora, si tú crees en la parte donde dice, ¿no?
+[00:31:46] Hay un libro de Bill Gates que te dice, las 10.000 horas, si tú haces 10.000 horas una cosa, te vuelves bueno.
+[00:31:53] Sí te vas a volver bueno.
+[00:31:55] O sea, el chueco puede volverse bueno, pero esas 10.000 horas las vas a dedicar, ¿entiendes?
+[00:32:04] La disciplina.
+[00:32:04] Pónganse a pensar cuánto tiempo llevan en el trading.
+[00:32:08] No es, muchos dicen, yo llevo 5, 6, 7, 8 años, ¿no?
+[00:32:12] Pero ¿cuánto tiempo le has dedicado de calidad, no?
+[00:32:15] O sea, hacer trading o esto no quiere decir estar sentado en tu computadora
+[00:32:20] y ya estás sumando horas para ser bueno en el trading, ¿no?
+[00:32:23] O sea, las horas, como te dice Bill Gates, es estar haciéndolas, estar estudiando, estar metido en ello, ¿no? Para mí, cuando ustedes dicen, no, yo llevo ya 5, 10 años en esto y no soy rentable, es porque ponte a pensar cuánto tiempo de calidad le has dedicado, cuánto tiempo has estudiado, cuánto tiempo le has hecho backtasting, cuánto tiempo le has dedicado al mercado de verdad, ¿no?
+[00:32:46] Yo puedo decir algo importante
+[00:32:50] En mi vida ha sido que
+[00:32:51] Fue en el 2020
+[00:32:52] Yo inicié en el training
+[00:32:55] En el 2018
+[00:32:57] Llegará un momento en un podcast
+[00:32:59] Que queremos hacer los viernes para poderles contar
+[00:33:01] Un poco eso
+[00:33:02] Pero a mí fue, pandemia fue clave
+[00:33:05] Porque yo le metía
+[00:33:07] Casi
+[00:33:09] 24 horas al día
+[00:33:10] Porque uno paraba en la casa
+[00:33:14] Tenías energía
+[00:33:15] hasta por las puras, para dormir tenías que
+[00:33:17] trasnochar para que al día siguiente duermas
+[00:33:19] porque si no, no hacías nada
+[00:33:21] no gastabas energía
+[00:33:22] y yo le dedicaba
+[00:33:26] en ver
+[00:33:27] ver el mercado y leer libros
+[00:33:29] ver el mercado y leer libros
+[00:33:31] y me dedicaba a ver
+[00:33:33] cada palabra que decía Trump
+[00:33:35] por eso yo hago ya fundamentales
+[00:33:37] desde el 2020 y macroeconomía
+[00:33:39] desde el 2021
+[00:33:40] cada vez que hablaba Trump
+[00:33:43] me ponía mi línea y decía
+[00:33:45] Trump dijo esto, pa, reacciona esto
+[00:33:48] Trump dijo esto, pa
+[00:33:49] y me ponía a pensar a veces
+[00:33:51] decía, pero si aquí dijo lo mismo y aquí dijo
+[00:33:53] lo mismo y ha hecho otra cosa el mercado
+[00:33:55] y decía, ¿por qué?
+[00:33:57] en esa época no había hecho GPT
+[00:33:58] entonces, ¿qué es lo que yo decía?
+[00:34:02] yo preguntaba en Google y ponía
+[00:34:03] Trump dijo esto y ¿por qué el mercado caía?
+[00:34:06] y no salía nada
+[00:34:07] era imposible porque no tenías inteligencia
+[00:34:09] artificial, pero si te daba
+[00:34:11] ¿qué te daba? te daba
+[00:34:13] foros, sitios web
+[00:34:15] foros donde mucha gente decía
+[00:34:17] ah, el mercado está cayendo
+[00:34:19] aunque Trump haya
+[00:34:21] dicho esto, pero estamos en un ciclo así
+[00:34:23] ah, yo decía, ah, ciclo
+[00:34:25] de bajos tipos
+[00:34:27] de interés y Trump dice esto y hace
+[00:34:29] esto el mercado, y después
+[00:34:30] ciclos, el mercado hace esto
+[00:34:33] y después hace esto, y por qué
+[00:34:35] hace el mercado
+[00:34:35] ¿me entiendes? entonces
+[00:34:38] iba al mercado
+[00:34:41] a ver por qué hacía
+[00:34:42] entonces ese tiempo aplicaba
+[00:34:45] como el que te dicen
+[00:34:46] en la cancha
+[00:34:47] en la cancha aprendes más
+[00:34:49] en la batalla
+[00:34:53] es donde aprendes
+[00:34:54] y ahí iniciaba a buscar
+[00:34:57] y a libros, entender por qué pasaba
+[00:34:59] por qué entendía
+[00:35:00] me descargué mi primer libro de economía
+[00:35:02] y justo fue de una editorial
+[00:35:05] de colombiana
+[00:35:05] y eso lo tengo en mi biblioteca
+[00:35:08] fue una editorial colombiana
+[00:35:10] la edición 10 todavía
+[00:35:12] y ahí es donde aprendí
+[00:35:16] los tipos de interés
+[00:35:18] la inflación, inicié a estudiarlo
+[00:35:21] a testearlo y decía wow
+[00:35:22] inicié a aprender
+[00:35:24] 2021
+[00:35:25] y 2022 me vine para Colombia
+[00:35:28] para un viaje y compré mi primer libro
+[00:35:31] de macroeconomía aquí en Colombia
+[00:35:32] en Medellín
+[00:35:34] entonces ya tendremos
+[00:35:37] tendremos ya momentos
+[00:35:38] para poder hablar un poco de ello
+[00:35:40] pero como bien te decía, la macroeconomía es bello, creo que desde el día que iniciamos te dije, vas a ver cómo es un mundo macroeconómico,
+[00:35:52] y hermano, hoy podríamos estar en 150 mil, y más tarde podríamos estar en 10 mil, y eso es la macroeconomía,
+[00:36:03] porque tú entiendes la tendencia
+[00:36:04] pero en el corto plazo
+[00:36:07] es volátil
+[00:36:09] es volátil
+[00:36:09] y te viste que de milagros
+[00:36:12] es que yo protejo su capital
+[00:36:14] no tengo
+[00:36:16] a avanzar
+[00:36:19] muy con mis clientes
+[00:36:21] porque trato
+[00:36:23] de generarle
+[00:36:24] a milagros
+[00:36:25] pero viste que me tocó justo
+[00:36:29] en el punto de entrada
+[00:36:30] break even
+[00:36:32] Y muchos dirán, las personas dirán, pero a veces el mercado también a mí me hace así.
+[00:36:39] Y eso tiene una razón, no macroeconómica, pero sí una razón lógica en la oferta y la demanda.
+[00:36:45] Y eso lo vamos a ver la próxima vez.
+[00:36:46] Eso lo vamos a ver.
+[00:36:47] Hey, señores y señores, esto fue solo una introducción.
+[00:36:52] ¿Cuánto vamos, Henry?
+[00:36:55] Henry está detrás, señores.
+[00:36:56] Henry está detrás.
+[00:36:57] 30 minutos.
+[00:36:58] Eso ya fue un podcast.
+[00:36:59] Y esto lo van a ver, señores, muchos de ustedes, solamente lo van a tener en el grupo de WhatsApp, esto no sale por Instagram, nada, así que siéntanse bendecidos.
+[00:37:12] Y si usted no está en el grupo para que se vea todo esto completo, escriba grupo, para que entre al grupo y aprenda, inclusive lo que yo estoy aprendiendo acá con Gregorio, entonces, ahí nos vemos.
+[00:37:24] Ande, hermano, ande, gracias.
+[00:37:26] que tal señores
+[00:37:39] yo creo que
+[00:37:42] a ver
+[00:37:44] que tal señores
+[00:37:45] ahí estamos, muy bien
+[00:37:47] creo que ha sido algo
+[00:37:50] muy bueno, que me gustaría
+[00:37:52] replicar
+[00:37:53] ahí con
+[00:37:55] Floppy
+[00:37:56] realmente pues
+[00:38:00] es algo
+[00:38:02] que
+[00:38:03] creo que muchos están
+[00:38:06] viendo pues un mercado en el corto plazo cuando en realidad pues en el largo plazo
+[00:38:13] está dando muchas oportunidades muy interesantes
+[00:38:17] y eso creo que pues al día de hoy si no estamos cogiendo esas oportunidades
+[00:38:25] pues donde estamos, entonces creo al día de hoy que la macroeconomía
+[00:38:36] es lo que va a predominar al 100% de las cosas que no entendemos y sé que a veces es muy
+[00:38:52] pesado aprender cosas nuevas, pero eso ha hecho que al día de hoy creo que detectemos
+[00:39:03] de la mejor manera los movimientos de los índices, que obviamente la idea principal
+[00:39:13] a todo esto no es decir que uno adivina, sino es hablar netamente de lo que nosotros vemos
+[00:39:23] en un mercado tan amplio. Yo creo que la mayoría se enfoca mucho en algo que ya el 90% está
+[00:39:46] haciendo siempre lo mismo. Eso es lo que muchos no logran ver. Por ejemplo, algo que
+[00:39:56] les puedo compartir el día de hoy, vamos a ver si les puedo mostrar, le voy a compartir,
+[00:40:37] voy a ponerme aquí para que ustedes lo puedan ver, esto me hace recordar un poco mis épocas
+[00:40:53] de mis épocas
+[00:40:58] de transmitir hasta tarde
+[00:41:04] ¿no? listo
+[00:41:10] bueno
+[00:41:15] aquí ustedes pues por ejemplo
+[00:41:17] están viendo
+[00:41:20] que es el oro
+[00:41:21] ¿no?
+[00:41:22] pero aquí tengo creo que
+[00:41:25] si
+[00:41:27] voy a abrir en otra parte
+[00:41:28] para que
+[00:41:29] a ver si puedo abrir otro por aquí
+[00:41:41] vamos a ver aquí
+[00:41:43] vamos a agarrar
+[00:41:45] un gráfico
+[00:41:47] Ok, yo creo que si se ve, ahí vamos a agarrar un gráfico, ya, evidentemente es el euro dólar, varias cosas que ustedes pueden detectar, por ejemplo, si ustedes quieren ver un mercado de un nivel macroeconómico, pueden verlo de muchas maneras,
+[00:42:24] Al día de hoy, pues, la problemática o, digamos, el punto clave de que uno puede buscar es ver hacia dónde se van a ir los tipos de interés.
+[00:42:41] Entonces, cuando nosotros hablamos de qué es lo que nos puede mostrar en los tipos de interés, pues, es la base del costo del dinero en el tiempo.
+[00:42:52] Y siempre lo voy a repetir, ¿por qué es importante ello? ¿Por qué es importante saber el valor de tu dinero en el tiempo?
+[00:43:03] Porque es lo que va a determinar qué activo puedes comprar y cómo vas a contrastar con ese activo.
+[00:43:12] Entonces, la clave es entender al día de hoy si los tipos de interés van a subir, se van a mantener o van a reducirlos.
+[00:43:30] entonces tú puedes trabajar con varios formatos
+[00:43:36] si hay que llamarlo así
+[00:43:37] que en realidad tú no puedas armar una tesis
+[00:43:41] pues desde la forma más digamos compleja
+[00:43:50] como también desde la forma más fácil
+[00:43:52] entonces si tú por ejemplo ves no sé
+[00:43:57] Y es lo que justo le mencionaba a Floppy en su mentoría, ¿no? ¿Qué pasa si tú ves que están llegando las nubes con los rayos, con un fuerte viento, está llegando pues cerca a tu ciudad, ¿no?
+[00:44:16] Y tú tienes que salir de tu casa a tu trabajo, cuando ves tú esas nubes, ese viento, esos truenos, lo primero que vas a pensar es, ¿qué hago si en caso llegue la tormenta o llueve?
+[00:44:37] Entonces lo que vas a querer es llevarte un paraguas
+[00:44:42] Llevarte un abrigo tal vez
+[00:44:46] Entonces no quiere decir que está lloviendo ya en ese momento
+[00:44:52] Pero estás viendo señales de que muy probablemente pase ello
+[00:44:58] Entonces pareces nerd
+[00:45:04] Soy nerd pues, ¿no?
+[00:45:05] En realidad era el alumno número uno del colegio, siempre con el librito.
+[00:45:14] entonces, como bien les digo
+[00:45:21] si tú ves estas nubes, este viento, estos truenos
+[00:45:27] no es necesario que tú esperes a que llueva
+[00:45:33] para que tú saques tu paraguas
+[00:45:37] o no es necesariamente que inicie a llover
+[00:45:40] para que digas que va a llover
+[00:45:43] Entonces, ¿tú qué estás viendo ahí? Estás viendo las nubes, estás viendo el viento, estás escuchando los sonidos tal vez de los truenos y todo ello, y esos son tus indicadores adelantados, esos son tus indicadores que te están diciendo, oye, está por llegar una lluvia, oye, estás escuchando los truenos,
+[00:46:12] es probablemente que llegue, como dicen en algunos lugares, un aguacero de agua, que se va a caer el cielo, te dicen.
+[00:46:24] Entonces, ahí es un punto donde ustedes se dan cuenta, es un punto clave en el cual hay indicadores,
+[00:46:40] en lo que te dicen, pues está por llegar una recesión, está por llegar una época
+[00:46:53] que el crecimiento va a ser plano, está llegando un momento en el cual el crecimiento económico
+[00:47:01] no va a ser favorable. Entonces hay indicadores que, por eso se llaman indicadores adelantados,
+[00:47:09] hay indicadores líderes adelantados, hay indicadores ponderados dentro de otros indicadores,
+[00:47:17] ¿qué te pueden decir? Oye, mira, está llegando la nube, está llegando el ventorrón,
+[00:47:25] ya lístate que si llueve te vas a mojar.
+[00:47:31] Entonces, no quiere decir que tú adivines en el mercado,
+[00:47:36] no quiere decir que tú trates de adivinar si el mercado va a subir o va a bajar
+[00:47:45] sino es entender tu contexto detrás de donde estás
+[00:47:48] para que puedas tener una mejor ventaja estadística
+[00:47:53] respecto a lo que la gran mayoría se va a llevar a una oferta y una demanda
+[00:47:59] entonces aquí hay que entender algo
+[00:48:03] La gran mayoría de estos traders, por no decirles casi todos, están acostumbrados a ver velas de una hora, de minutos, y no está mal, porque estrategia es estrategia.
+[00:48:24] Pero cuando hablamos de ciclos económicos, no es que un ciclo económico cambie por una vela, no es que un ciclo económico cambie por una noticia, no es que un ciclo económico cambie por un factor que puede ser, por ejemplo, un NFP, un tipo de interés.
+[00:48:48] Entonces lo que hay que entender es realmente el valor del costo de tu dinero
+[00:48:56] Respecto a eso va a girar todo
+[00:48:59] Respecto a ello vas a poder entender pues hacia dónde van los precios
+[00:49:05] Hacia dónde se pueden coberturar y todo ello
+[00:49:08] La tarea no es entender si la siguiente vela va a subir o va a bajar
+[00:49:16] La tarea es entender si la tendencia alcista se sigue manteniendo o no.
+[00:49:23] Por eso yo escucho mucho, dicen, pero si está cayendo, ¿por qué no vendemos?
+[00:49:31] Pero le digo, estás viendo en un minuto, estás viendo en cinco minutos, estás viendo en una hora.
+[00:49:39] Si hablas de tendencias macro, en el corto plazo, son volatilidades en el día a día.
+[00:49:48] Entonces, por eso siempre lo voy a decir, si tú quieres vivir el día a día, obviamente, pues sea un trader intraday, ¿no?
+[00:49:55] Si tú, ¿cómo se llama?, quieres vivir en el scalping, pues está bien, no hay ningún problema.
+[00:50:03] Pero yo creo que si alguien entra a un mercado como estos a buscar libertad financiera,
+[00:50:11] pues la libertad financiera no la tienes abriendo tu computadora todas las mañanas, ¿no?
+[00:50:15] La libertad financiera no lo tienes, en realidad como dice Warren Buffett, libertad financiera igual si duermes y sigues ganando dinero, ¿no?
+[00:50:25] Pero si tú duermes y no haces la computadora, no vas a facturar, ¿no?
+[00:50:33] Entonces ese es un punto pues que hay que entender en el caso hacia dónde o qué tipo de trade hay que formar, ¿no?
+[00:50:42] Mi tarea es determinar la tendencia, más que qué va a ser hoy, qué va a ser mañana, qué va a ser pasando mañana, no.
+[00:50:51] Mi tarea es detectar tendencias.
+[00:50:57] Entonces, por ello, hay que entender que la tendencia es tu amiga.
+[00:51:06] Entonces, ¿qué es lo que ustedes ven al día a día?
+[00:51:08] al día a día, pues, tú vas a ver muchos traders metidos todos los días en el mercado,
+[00:51:17] por ende, estadísticamente, siempre adversos al riesgo, ¿no?
+[00:51:22] Y es por ello que si uno no tiene un buen sistema, termina perdiendo muchísimo.
+[00:51:34] Ahora, ustedes están entrando a un mercado súper mega apalancado, o sea,
+[00:51:39] Es una barbaridad de escuchar uno mil, uno quinientos, uno cien, uno cincuenta, o sea, ya uno treinta podría decir que estamos, pues, ya menos riesgosos, ¿no?
+[00:51:57] Entonces, date cuenta que cuando alguien compra, por ejemplo, contratos en Dow Jones, que está a 50.000 aproximadamente, para que esa persona gane 1%, imaginemos que hoy día está a 50.000, para que gane 1%, ¿a cuánto debería subir el Dow Jones?
+[00:52:25] ¿A cuánto debería subir el Dow Jones para que una persona que compra un 1 a 1, ojo, un 1 a 1, un 1 a 1, ¿cuánto debería subir el Dow Jones para que gane 1% si está comprando al precio de 50 mil?
+[00:52:51] ¿Cuánto debería subir?
+[00:52:54] Debería subir 500 dólares.
+[00:52:57] ¿No es cierto?
+[00:52:57] entonces ese inversionista estaría ganando 500 dólares poniendo 50 mil dólares ahora imagínate
+[00:53:07] cuánto tú eres apalancado que con 500 puntos tú puedes hacer 500 dólares con mil dólares puedes
+[00:53:15] hacer cinco mil dólares le has puesto a cada punto que cueste pues 10 dólares y puedes tener
+[00:53:25] 10 mil dólares
+[00:53:25] y le estás diciendo que cada punto va a valer
+[00:53:29] 10 dólares
+[00:53:30] ¿entienden?
+[00:53:32] entonces date cuenta cuánto estás
+[00:53:35] apalancado
+[00:53:36] cuánto estás apalancado
+[00:53:39] en este mercado
+[00:53:40] y solamente la gran mayoría habla de ganancias
+[00:53:43] ¿no? porque dice sí, ganancias
+[00:53:45] grandes ganancias, pero date cuenta
+[00:53:47] cuánto está
+[00:53:48] en pérdida, cuánto es
+[00:53:51] tu riesgo adverso a la
+[00:53:53] pérdida
+[00:53:53] ahí. Entonces parte desde ahí cuánto es apalancado este mercado. Obviamente por eso
+[00:54:04] siempre digo a las personas, si tú estás entrando a un mercado en el cual es tan volátil,
+[00:54:09] es tan movido y tiene mucho apalancamiento, inicia aprendiendo con un riesgo moderado.
+[00:54:18] lo que la gran mayoría
+[00:54:20] entra a este mercado es
+[00:54:21] ¿qué renta le da el mercado?
+[00:54:24] la gran mayoría dice, no, le voy a sacar
+[00:54:25] con mis mil dólares le voy a hacer
+[00:54:28] pues cinco mil
+[00:54:30] diez mil, ¿no?
+[00:54:32] y eso no es la idea, ¿no?
+[00:54:34] la idea es que realmente ¿para qué te estás
+[00:54:36] formando en este mercado? si te estás formando
+[00:54:38] para gestionar toda tu vida cuentas de
+[00:54:40] fondeo o te estás formando
+[00:54:42] para armar un portafolio a largo
+[00:54:44] plazo y tener realmente lo que siempre
+[00:54:46] se habla, libertad financiera
+[00:54:48] Pero eso no vas a llevarlo, pues, si realmente no enseñas a tu mente a sostener cosas en el tiempo.
+[00:55:00] Como decía en la entrevista, ¿no?
+[00:55:02] Como decía en la entrevista, imagínate que hoy abras un negocio, ¿ya?
+[00:55:07] Y mañana lo estés cerrando.
+[00:55:09] No hay sentido.
+[00:55:12] Eso es un mundo en el cual tienes que aprender a invertir.
+[00:55:15] Es un mundo de inversiones, ¿no?
+[00:55:17] es un mundo de timba, de apuesta, y para ello tienes que tener a favor ciertos factores.
+[00:55:24] No por nada, pues George Soros es uno de los más reconocidos por la quiebra del Banco
+[00:55:34] de Inglaterra, Drac Miller, su socio, que con ellos estuvieron en la quiebra del Banco
+[00:55:43] de Inglaterra, disculpen. Después, no es coincidencia que Besant también formaba parte
+[00:55:51] del equipo en esta quiebra de este Banco de Inglaterra. Y no es coincidencia que al día
+[00:55:57] de hoy Besant, Besant, forme parte de ser el presidente, ¿ya? Y esa es una locura.
+[00:56:08] Bessent es el presidente
+[00:56:10] pues del tesoro de Estados Unidos
+[00:56:12] o sea
+[00:56:15] literalmente
+[00:56:17] date cuenta de donde viene
+[00:56:19] Bessent, o sea, viene de una
+[00:56:20] cultura y viene de una
+[00:56:22] o sea, viene realmente
+[00:56:24] pues de detrás
+[00:56:26] de entender
+[00:56:29] la macroeconomía en realidad
+[00:56:31] ¿no? ¿cómo jugar la macroeconomía?
+[00:56:36] y aunque no lo crean
+[00:56:37] Walsh también estuvo en ese
+[00:56:39] equipo ¿no?
+[00:56:40] ay Dios mío
+[00:56:42] y ahí te vas dando cuenta
+[00:56:44] cuántas cosas parecen ser coincidencias
+[00:56:46] pero
+[00:56:46] obviamente no te voy a decir
+[00:56:49] que está armado al 100%
+[00:56:51] porque quién soy yo para decirte
+[00:56:54] que yo sé
+[00:56:55] en realidad son probabilidades
+[00:56:57] creo que las personas
+[00:56:59] las únicas personas que pueden saber sobre eso
+[00:57:01] son los que están dentro
+[00:57:03] pero en sí
+[00:57:06] pues date cuenta quiénes están
+[00:57:07] detrás de todo esto
+[00:57:09] Después suma a Ray Dalio, suma a, ¿cómo se llama? Pues aparte de Ray Dalio, Jim Simon, ¿no? Jim Simon, un gran trader algorítmico, ¿no? Y, pues, son gente que, pues, señores, o sea, literalmente son gente que, el mismo Warren Buffett, ¿no?
+[00:57:39] O sea, son gente que han hecho historia en el mundo financiero y tú date cuenta que no tienes esa cultura, ¿no?
+[00:57:53] Y si tú no adquieres esa cultura, pues estás jugando a ciegas en el mercado.
+[00:58:01] O sea, si yo al día de hoy te pregunto, ¿en qué ciclo crees que estamos y qué crees que favorece en este ciclo?
+[00:58:07] Simple. O sea, para que agregues un poquito más de probabilidades a tus estrategias, es decirte en qué ciclo estás. Muchos me preguntan, ¿qué ves en el euro dólar?
+[00:58:22] Y yo digo, señores, o sea, las divisas, en este caso, son las épocas libres de las divisas.
+[00:58:31] Para que, no sé si hay alguien de las casi 400 personas que me conoce,
+[00:58:37] llevábamos vendiendo dólares en mi país desde el 4, 4.10, 4, 3.90, 3.80, 3.65
+[00:58:48] y la última venta fue 3.55
+[00:58:51] hasta 3.33
+[00:58:54] o sea
+[00:58:55] y no es adivinar, es saber política
+[00:59:00] monetaria
+[00:59:01] entonces la política monetaria
+[00:59:04] si tú no entiendes la política monetaria
+[00:59:06] ya
+[00:59:07] pues
+[00:59:09] lo que siempre vas a decir es
+[00:59:11] se compra, se vende
+[00:59:14] porque
+[00:59:16] si aplicas
+[00:59:18] una política monetaria sobre el dólar
+[00:59:20] ya
+[00:59:21] Vas a entender algo muy importante
+[00:59:26] Que son los tipos de interés
+[00:59:29] Entonces, si tú no entiendes el radar donde estás
+[00:59:35] Pues date cuenta, tú mismo te estás respondiendo ahorita
+[00:59:37] O sea, si tú no sabes, por ejemplo
+[00:59:40] Si tú no logras entender, por ejemplo
+[00:59:46] Un cuadrante tan fácil
+[00:59:50] Que obviamente detrás de ello tienes que tener
+[00:59:54] cómo se llama un análisis, si tú le pones aquí inflación al alza, inflación a la baja,
+[01:00:03] tú le pones aquí un crecimiento y aquí le pones una, vamos a poner en vez de crecimiento
+[01:00:11] una contracción, miren aquí, o sea, esta es inflación, este es crecimiento, tú vas
+[01:00:22] a tener una época donde la inflación está a la baja y tienes crecimiento al alza. Aquí
+[01:00:28] muchos factores brillan de una manera diferente. Te lo voy a dejar así como para que digas
+[01:00:34] ah, voy a ponerme a estudiar macroeconomía. En esta época brillan los índices, brillan
+[01:00:41] las acciones. En esta época es donde tú tienes que poner realmente la inversión en
+[01:00:47] la renta variable. Aquí, cuando tú estés aquí, es donde realmente inicia tu libertad
+[01:00:54] financiera, si quieres llamarlo así, porque ahí es donde nacen las grandes oportunidades
+[01:00:59] en los índices y en las acciones. Y muchos más mercados que ya están en ti averiguando.
+[01:01:07] Cuando tienes época inflacionaria al alza y crecimiento al alza, cuando tienes inflación
+[01:01:15] al alza y crecimiento al alza, también tienes
+[01:01:17] épocas de bonanza, pero muy
+[01:01:19] probablemente época donde ya
+[01:01:21] se vuelva más maduro
+[01:01:23] y ya estés
+[01:01:24] digamos a ventanas
+[01:01:27] de que
+[01:01:28] ese crecimiento ya llegue
+[01:01:31] a su punto, ¿no? Entonces
+[01:01:32] aquí
+[01:01:35] tú tienes también época
+[01:01:37] donde los mercados
+[01:01:39] de renta variable pueden seguir subiendo
+[01:01:40] ¿ya? Entonces
+[01:01:43] pues
+[01:01:43] Aquí por ejemplo tienes inflación al alza
+[01:01:48] Y crecimiento
+[01:01:49] Aquí también otros factores
+[01:01:52] Avanzan de una manera
+[01:01:53] ¿Qué tienes aquí?
+[01:01:56] Tienes inflación al alza
+[01:01:58] Y tienes
+[01:01:59] Contracción
+[01:02:01] Aquí tienes inflación al alza y contracción
+[01:02:06] Aquí igual
+[01:02:06] Muchos mercados funcionan de forma diferente
+[01:02:10] Lo mismo aquí
+[01:02:11] Cuando tienes contracción
+[01:02:13] Y una inflación al alza
+[01:02:15] muchos mercados funcionan diferente aquí
+[01:02:18] entonces
+[01:02:21] hay ciclos donde el oro brilla
+[01:02:25] hay ciclos donde los bonos brillan
+[01:02:27] hay ciclos donde el real estate brilla
+[01:02:29] hay ciclos donde la renta fija brilla
+[01:02:32] hay ciclos donde la renta valuable brilla
+[01:02:35] hay ciclos donde
+[01:02:37] ¿qué les digo?
+[01:02:39] los mercados emergentes brillan
+[01:02:41] ¿qué son mercados emergentes?
+[01:02:43] tu país, ¿no? por ejemplo
+[01:02:45] Entonces, aquí es donde tú inicias a entender en qué punto estás y cuál va a favor tuyo.
+[01:02:53] Ahora, yo te pregunto, ¿dónde crees que estás?
+[01:02:56] Yo sé que muchos me van a decir, estoy aquí, estoy aquí, estoy aquí, estoy aquí.
+[01:03:00] Y ahí es donde viene tu tarea, entender en qué ciclo estás y qué es favorable en ese ciclo.
+[01:03:07] ¿Me entienden?
+[01:03:08] Entonces, si tú no entiendes ello, pues obviamente estás simplemente perdido en el mapa de las finanzas, ¿no? Y es por eso que cuando muchos dicen, ¿no? Realmente, pues, el mercado te dice, ¿no? El mercado está por caer, muchos dicen, y no entienden ni siquiera dónde estamos, ¿no?
+[01:03:32] Y ahí es donde tú tienes que entender el corto, mediano y largo plazo.
+[01:03:40] Entonces, por ello, señores, es muy importante entender que cuando tú tienes esto en la cabeza,
+[01:03:56] entiendes que cuando estás en transición de un ciclo económico de aquí a aquí,
+[01:04:03] es simplemente entender
+[01:04:06] que tienes que tener cash
+[01:04:07] la migración de cash
+[01:04:10] y eso es justo lo que expliqué
+[01:04:12] hoy en el curso que tengo
+[01:04:14] con colaboración con Junap
+[01:04:16] ya
+[01:04:17] las épocas de cash
+[01:04:20] es realmente las épocas
+[01:04:22] donde es como
+[01:04:23] el invierno en Europa
+[01:04:25] que recoges todo el
+[01:04:29] pasto, lo enrollas
+[01:04:31] y lo guardas
+[01:04:33] ahí para que cuando venga el invierno
+[01:04:35] coman todos y después de verano
+[01:04:37] salgan a disfrutar
+[01:04:39] entonces
+[01:04:40] por ello
+[01:04:42] es muy importante
+[01:04:44] entender eso porque
+[01:04:47] entendiendo esto señores
+[01:04:49] y sabiendo esto
+[01:04:50] ya, llego a la conclusión
+[01:04:55] porque hay
+[01:04:57] una gran cantidad de pobres
+[01:04:59] en el mundo, tal vez soy
+[01:05:01] un poco frío en esto
+[01:05:03] pero por eso entiendo
+[01:05:04] por qué la gran mayoría de políticas o países no apuestan tanto en la educación,
+[01:05:13] puntualmente en la TAM, no apuntan tanto a una educación financiera, clave.
+[01:05:23] Porque si la gente tuviese una educación financiera,
+[01:05:28] no estaría gastando, su auto, su automóvil, su reloj o lo que sea,
+[01:05:33] no sería el costo de casi el 20-30% de su patrimonio, siempre y cuando no te facture.
+[01:05:41] Entonces, por eso es muy importante, señores, la economía, o sea, la macroeconomía.
+[01:05:47] Muchos cuando me dicen, Gregory, ¿tú qué crees que debería estudiar en la economía o economía?
+[01:05:53] Le digo, estudia todo lo que puedas, porque al final la educación no es mala, ¿no?
+[01:05:58] O sea, te va a ayudar, tal vez no en el trading, pero te va a ayudar a entender cómo estás en tu vida al día de hoy,
+[01:06:02] cómo estás gastando, cuánto estás gastando, cuánto te permites en gastar, cuánto estás teniendo en ingresos, eso es clave señores, si tú no tienes una gestión económica, pues no puedes hacer más, o sea, yo no me puedo comprar al día de hoy, no me puedo comprar un carro de 500 mil dólares, si en el banco tengo 5 millones de dólares,
+[01:06:28] Y tú me dirás, pero ¿por qué, Gregory? Porque es un 10% de tu capital, de tu patrimonio, o sea, en la vida. Y eso creo que en los últimos dos años ha hecho cambiar mi pensamiento porque realmente el día que tuve una, y gracias a Dios puedo decirlo, estuve en una reunión de inversionistas, que muchos de ellos están en mi PAM,
+[01:06:56] y me decían, uno de ellos tenía más de 30 millones, 40 millones y era un empresario de tela
+[01:07:08] y me decían, yo en la vida voy a comprarme un carro que valga más arriba de mi 2% o 1% de mi capital
+[01:07:20] entonces
+[01:07:23] y ahí es donde yo llego al punto
+[01:07:25] donde digo
+[01:07:26] digo pues obviamente
+[01:07:29] si las personas gastan
+[01:07:31] un montón
+[01:07:32] y su patrimonio obviamente no crece
+[01:07:36] y todo está en pasivos
+[01:07:37] que activos, obviamente pues por eso
+[01:07:39] hay mucha gente que no crece
+[01:07:41] ¿no?
+[01:07:44] entonces
+[01:07:45] por eso en algún momento
+[01:07:48] decidí vender mis Porsche
+[01:07:50] vendí todos mis carros, decidí comprar propiedades, decidí invertir más en muchos más proyectos
+[01:07:57] y pues obviamente en algún momento, es como bien me comentaron, pues creo que a veces el ego te gana
+[01:08:15] para poder querer decir que eres exitoso mediante algo material, ¿no?
+[01:08:21] Entonces al día de hoy prefiero decir soy exitoso por mi conocimiento.
+[01:08:25] O sea, al día de hoy prefiero decir tengo, soy exitoso por mi conocimiento.
+[01:08:33] O sea, prefiero realmente entender que en algún momento voy a vivir la libertad financiera de una manera muy diferente, ¿no?
+[01:08:45] Por eso, al tener muchos activos avanzando, en algún momento tú dices, no, ok, me puedo permitir, pero eso no me afecta a mi patrimonio.
+[01:09:03] Entonces, si tú te puedes comprar unas tres o cinco veces lo que tú piensas comprarte y no te va a afectar, pues cómprate.
+[01:09:15] Y eso fue mi pregunta que me hice, o sea, si me voy a comprar un, y es el carro que me encanta, o sea, me pica la mano por comprarme ese, y es el GT3 RS, está como 400 mil.
+[01:09:29] Y yo dije, ok, 400 mil por 5 son como 2 millones, ¿me puedo permitir ahorita gastarme 2 millones? Son una X cantidad de mi patrimonio, no lo voy a decir ya.
+[01:09:40] dije no, no vale la pena ahorita
+[01:09:45] no vale la pena
+[01:09:48] entonces por eso dije
+[01:09:50] prefiero invertir
+[01:09:51] al día de hoy gracias a Dios
+[01:09:54] tengo muchos
+[01:09:56] portafolios invertidos
+[01:09:57] trato de mantener liquidez
+[01:10:00] necesaria
+[01:10:01] pero eso es al día de hoy
+[01:10:04] o sea al día de hoy pues
+[01:10:05] todo lo que gano
+[01:10:09] en el trading, todo lo que gano
+[01:10:11] o sea, yo siempre he sido sincero
+[01:10:14] con ustedes señores, les he dicho
+[01:10:15] yo gano por
+[01:10:17] la academia, gano
+[01:10:19] por
+[01:10:20] gestión de mi spam
+[01:10:23] gano por mis cuentas propias
+[01:10:25] sigo recibiendo
+[01:10:29] regalías de mis canciones
+[01:10:31] sigo recibiendo regalías
+[01:10:33] de las canciones que hice
+[01:10:34] hace 5 años
+[01:10:36] 6 años
+[01:10:37] tengo pues
+[01:10:42] muchos departamentos alquilados, algunos están por vender, de aquí dos semanas pues me entregan mi duplex también en una ciudad en Perú,
+[01:10:56] aumento más mi patrimonio, compré acciones de Quantum, compré acciones en Quantum, me ofrecieron una startup que estoy viendo para poder invertir,
+[01:11:09] tengo inversiones en licitaciones, como que inyecto dinero ahí
+[01:11:18] y realmente señores, pues creo que la madurez de inversionista llega en el momento
+[01:11:25] donde realmente tú crees que el dinero al final es solamente una herramienta para llegar a ciertas cosas
+[01:11:33] y es ahí donde yo les digo, la macroeconomía creo que al día de hoy
+[01:11:37] me ha ayudado un montón en poder diversificar mi dinero, poder diversificar, poder tener amigos constructores,
+[01:11:50] amigos políticos, amigos pues ingenieros, de todo y ahí es donde yo vengo y les comento señores,
+[01:12:00] Entonces, si tú eres bueno y le estás sacando dinero al mercado, inicia ya a diversificar.
+[01:12:11] ¿Y si se gana plata en el trading?
+[01:12:13] Claro, ¿tú sabes qué es el trading?
+[01:12:16] Mucha gente dice, no, ganas plata en el trading, trading es comercio, señores.
+[01:12:21] Todo el mundo está basado en comercio.
+[01:12:24] O sea, obviamente si tú especulas a qué es lo que va a ser una vela en una siguiente hora, pues obviamente tiene un montón de sesgo detrás.
+[01:12:33] Pero si tú hablas de tendencia, estamos hablando de otras cosas, señores.
+[01:12:37] Cuando hablamos de tendencia realmente, estamos hablando de que si tú quieres abrir una tienda de ropa o de vestidos,
+[01:12:46] tienes que crear y entender qué tendencia está en ese momento.
+[01:12:49] Si tú quieres abrir un restaurante, tienes que entender en qué tendencia, cuáles son tus algoritmos, cuáles son tus tendencias, cuáles son tu data que te dice que vas a ganar, ¿no? Y al final todos son probabilidades, ¿entienden? Al final todos son probabilidades.
+[01:13:05] Entonces, tú me dirás al día de hoy, ¿por qué aún estoy en las redes y espero ya el próximo año dejarlo en realidad? Porque si no hubiese sido por las redes ahorita no tendría casi 5 millones de dólares en mi pago, no tendría.
+[01:13:27] Si no hubiese ido por las redes no hubiese conocido a mucha gente que me ayude a conectar con muchos, digamos, inversionistas que al día de hoy tengo.
+[01:13:37] Muchos de ellos han sido personas que me han escrito por internet.
+[01:13:42] Si no hubiese ido por las redes sociales no hubiese entendido muchas cosas, pero yo ya personalmente vengo de las redes sociales porque hacía música y hacía un buen tiempo.
+[01:13:52] entonces
+[01:13:54] para esto señores pues
+[01:13:57] de aquí
+[01:14:00] el próximo mes me han invitado
+[01:14:03] y estoy realmente
+[01:14:05] se los anuncio a ustedes
+[01:14:07] voy a estar
+[01:14:09] en una ponencia donde están
+[01:14:11] las cabezas de los bancos de Lima
+[01:14:13] Perú
+[01:14:14] y no tengo un título
+[01:14:16] de economista
+[01:14:17] y es ahí donde yo digo
+[01:14:24] ok
+[01:14:25] Ok, estamos haciendo las cosas bien
+[01:14:29] Entonces voy a estar en una
+[01:14:32] ¿Cómo se llama?
+[01:14:33] Voy a estar en un evento de
+[01:14:35] Family office
+[01:14:36] Señores, family office pues
+[01:14:39] Ya ustedes deben saber
+[01:14:43] O averigüen que es un family office
+[01:14:44] Y eso va a estar muy interesante
+[01:14:48] Entonces
+[01:14:48] Obviamente
+[01:14:51] Creo que la gran mayoría que me sigue
+[01:14:55] Lo que les he podido aportar desde un XLI o XLP, desde que les he podido aportar desde un Core M1, desde, te he podido aportar desde un bonus de dos años, que te he podido aportar desde un DVC que te anticipa, o sea, les he aportado un montón, les he aportado un montón de cosas,
+[01:15:16] Solo que si muchas personas, pues, no han podido lograr o no tienen la dicha de poder investigar de verdad, ya, entonces, pues, es algo muy particular, ¿no?
+[01:15:33] Entonces, para mí la vida, señores, para ya poderles enseñar algo más, al día de hoy yo llego al trading por la música, y es una locura porque yo vivía en Europa y yo bajé a Perú solamente para tocar en un Ultra Music Festival,
+[01:16:04] que es lo más similar a un Tomorrowland
+[01:16:06] en el 2020 iba a tocar
+[01:16:09] en el Tomorrowland, pero en
+[01:16:10] 2017 bajo
+[01:16:12] como se llama
+[01:16:13] bajo a Perú
+[01:16:17] porque vivía en Italia
+[01:16:18] desde el 2008
+[01:16:20] y yo
+[01:16:22] termino de tocar
+[01:16:23] y viene un tipo
+[01:16:26] y me dice, oye yo he ganado Grammys
+[01:16:29] MTV, si quiero que me hagas
+[01:16:30] una producción a mi
+[01:16:32] álbum, le digo ya
+[01:16:34] Y me dijo quédate una semana, ya quédate dos semanas, ya tres semanas, cuatro, cinco semanas
+[01:16:41] Terminé quedándome ocho años en Perú
+[01:16:45] Esa persona que me dijo de ayudarle a hacer su álbum
+[01:16:50] Su hermano era trader
+[01:16:52] Y así es la vida señores
+[01:16:55] Nunca pensaba hacer trading, nunca pensaba estar en las finanzas
+[01:17:02] Es más, mi vida era música, noche, música, noche
+[01:17:09] Y pues el hermano de la persona que, ¿cómo se llama?
+[01:17:16] Me dijo para quedarme, terminó mostrándome el mundo del trading
+[01:17:22] Pero pues al final también era, él estaba en una red de mercadeo
+[01:17:30] y conocí el trading
+[01:17:33] por él
+[01:17:35] porque me interesaba lo que hacía
+[01:17:38] lo que veía
+[01:17:38] pero también estaba metido en la red de mercadeo
+[01:17:41] no voy a negar que
+[01:17:43] la red de mercadeo
+[01:17:45] me ayudó a ver un mundo
+[01:17:47] esos tipos
+[01:17:51] te cochean
+[01:17:52] esos tipos como que te meten en la cabeza
+[01:17:54] que puedes todo
+[01:17:55] por eso digo
+[01:17:57] Dios
+[01:18:00] o la vida
+[01:18:01] siempre te va a poner a lugares
+[01:18:03] para que en un futuro te estés preparando
+[01:18:05] para algo
+[01:18:06] o sea, si no hubiese
+[01:18:09] quedado en Lima
+[01:18:11] no hubiese conocido el trading
+[01:18:12] si no hubiese
+[01:18:16] preguntado al hermano
+[01:18:17] qué hace, no hubiese conocido el trading
+[01:18:19] si el hermano no hubiese metido
+[01:18:21] en la red de mercadeo
+[01:18:23] al día de hoy no hubiese tenido el carácter
+[01:18:26] de muchas
+[01:18:27] cosas en la vida que pude aprender
+[01:18:29] y de ahí
+[01:18:34] corre todo para adelante
+[01:18:35] entonces al final
+[01:18:38] pues no, no, no, esto no era
+[01:18:40] Minet, era Cubera
+[01:18:42] yo me acuerdo que era Cubera
+[01:18:43] era después de Cubera
+[01:18:46] iMarketsLife
+[01:18:49] después se llamó IML
+[01:18:51] pero es parte de la vida
+[01:18:57] señores, y es algo que me
+[01:18:59] emociona contarlo porque
+[01:19:01] que siento que todo en la vida suma para algo en el futuro.
+[01:19:08] Nadie es libre de pecado en esta vida, siempre lo voy a decir, nadie, señores.
+[01:19:13] En el camino aprendí muchas cosas buenas como muchas cosas malas,
+[01:19:18] y al final del día creo que uno aprende de sus errores,
+[01:19:25] Como bien me dijo mi psicóloga, me dijo, uno aprende de los errores y como adulto lo que haces, tú eres responsable de tus actos, entonces te responsabilizas.
+[01:19:45] responsabilizas, cambio un niño lo que hace, un niño acusa, dice por él hice esto, por él hice esto, yo no hice, él hizo que yo lo haga, entonces en el camino he cometido errores
+[01:20:05] Y uno de los, por ejemplo, que hablo siempre es lo de Rocket, Rocket 21.
+[01:20:13] Mi gran error ahí fue pecar de confiado.
+[01:20:19] Mi gran error fue ahí pecar de confiado.
+[01:20:26] Pero, como siempre les digo, las cosas suceden por algo.
+[01:20:34] no, si no hubiese sido
+[01:20:37] ahí por el pelado
+[01:20:39] de Sensei
+[01:20:41] no me hubiesen conocido
+[01:20:43] muchas personas en Latinoamérica
+[01:20:45] y yo no lo conocía
+[01:20:47] o sea, les soy bien sincero
+[01:20:49] les juro por mi mamá, porque muchos saben que
+[01:20:51] mi mamá lo amo
+[01:20:51] a muerte
+[01:20:53] yo no sabía
+[01:20:57] que era el Sensei
+[01:20:58] a mí el Sensei me lo presenta
+[01:21:01] un alumno, donde me dice
+[01:21:03] oh, está llegando el sensei, yo le digo, ¿quién es el sensei?
+[01:21:05] no, es un tipo de República Dominicana que está pegando la toa
+[01:21:12] ah, vamos, pues le dije, ¿no?
+[01:21:14] y fuimos, yo me acuerdo que invité a muchos de los que en ese momento eran mis seguidores
+[01:21:18] le dije, oye, vamos, dicen que hay un trader allá conocido, ¿no?
+[01:21:24] ya, vamos, pues ya, yo fui ahí y lo conocí al pelado
+[01:21:28] yo me acuerdo clarito, yo me acuerdo clarito
+[01:21:32] El pelado, pues, en ese momento no tenía el dinero que tiene hoy, pues, ¿no?
+[01:21:38] Entonces, él decía que tenía una cuenta fundida de 500 mil, sacaba 2% mensual, ¿ya?
+[01:21:47] Y yo hacía mis números, ¿no? Ya, 10 mil dólares, está bien, mensuales.
+[01:21:52] Y, pues, creo que ahí todavía tenía su Lexus o ya se había comprado el McLaren, no me acuerdo.
+[01:22:00] entonces pues conocí ahí
+[01:22:05] yo me senté y en esa época
+[01:22:07] le decía
+[01:22:08] porque yo en esa época invertía
+[01:22:11] en real estate
+[01:22:12] entonces
+[01:22:14] le digo oye
+[01:22:16] si quieres podemos invertir en real estate aquí en Perú
+[01:22:19] y dame tu contacto
+[01:22:21] si tienes dinero para poder diversificar
+[01:22:23] justo en ese momento
+[01:22:25] estábamos entrando en un proyecto me acuerdo
+[01:22:27] y ya
+[01:22:29] se quedó de nada
+[01:22:30] Pero de ahí de unos meses me escribe y me dice, te he seguido porque yo me acuerdo que yo transmitía, todos los días hacía trading en vivo.
+[01:22:42] Me dijo, yo he visto que tú eres bueno, tradeas en vivo.
+[01:22:47] Señores, ahorita trading en vivo, ahorita es popular por muchos, pero te hablo que hace cuatro años que una persona haga trading en vivo, o sea, era difícil.
+[01:22:57] Y te hablo, hace seis años, señores, ya, hace seis años, hace seis años, en el 2020, ver que alguien haga trading en vivo era difícil, porque en esa época, ya, ¿cómo se llama? En esa época, lo que era boom eran los canales de alerta en Telegram, porque te decían, compra aquí estos blogs, punto de trade profit y punto de entrada.
+[01:23:22] Eso era lo que en esa época brillaba. Pero yo salí con un producto, yo me acuerdo que fue pandemia todavía, puse, ¿no? ¿Cómo se llama? Puse trading en vivo. Y no sé si alguien me decía desde el 2020, pero yo hacía maratones de 24 horas. Yo era un loco, ¿ves? Porque era pandemia, pues, ¿qué más podíamos hacer?
+[01:23:43] ya, entonces
+[01:23:45] hacía
+[01:23:51] maratones
+[01:23:53] era un loco
+[01:23:55] pues ahí, no
+[01:23:56] entonces
+[01:23:58] este
+[01:24:01] pelado me dice, pues te he visto
+[01:24:03] que tú eres bueno, haces trading en vivo
+[01:24:05] y lo que me gustaría pues es
+[01:24:07] que tú puedas
+[01:24:09] trader en vivo
+[01:24:11] en YouTube
+[01:24:13] hay una
+[01:24:15] hay una cuenta de fondeo que va
+[01:24:17] que va a llegar, o sea, de Sebastián
+[01:24:20] pues, ¿no? del Sensei, me dijo
+[01:24:21] no, hay una cuenta de fondeo que va a llegar a Latam
+[01:24:23] y está buscando
+[01:24:25] talentos, ¿no?
+[01:24:27] yo le digo, pucha
+[01:24:28] agradecido, sí, sí, sí, sí
+[01:24:31] es para crecer, sí, ¿no? me dice, sí
+[01:24:33] va a ser
+[01:24:35] va a ser un boom, vamos a
+[01:24:37] vamos a crecer y todo eso, ¿no?
+[01:24:39] entonces le digo, ya, me sumo al proyecto
+[01:24:41] y para eso
+[01:24:43] pues llega
+[01:24:44] el sensei viene a Perú
+[01:24:48] viene a Perú con Yerivel
+[01:24:49] llegan los dos
+[01:24:53] y nos fuimos a ver
+[01:24:55] y me explicaban que el dueño
+[01:24:57] me veía
+[01:25:00] que el dueño sabía que yo era bueno
+[01:25:02] que yo traía en vivo
+[01:25:03] que quería que yo traigase en vivo
+[01:25:05] para las personas en Youtube
+[01:25:06] y yo usé las cuentas
+[01:25:10] de fondeo en vivo
+[01:25:12] y que me convierta en embajador
+[01:25:14] fuimos a Cala, para la ocasión de Perú
+[01:25:17] fuimos a comer, a cenar y todo
+[01:25:19] y vino pues Sebas
+[01:25:21] y Yerivel
+[01:25:24] me decían, el dueño está
+[01:25:25] animado
+[01:25:26] y yo decía, ¿quién es el dueño?
+[01:25:32] yo me acuerdo, le preguntaba
+[01:25:33] ¿quién es el dueño? le decía
+[01:25:35] ¿quién es el dueño?
+[01:25:37] y como se llama
+[01:25:38] en el 2020 yo ya tenía una cuenta
+[01:25:43] 150 mil dólares a la guitarra, que lo que pasa es que yo ya vengo de la música, yo siempre les voy a decir a las personas, les digo, yo no te voy a contar una historia triste, diciendo, no, yo vengo de la calle, yo vengo de esto, yo ya venía de tener colchón, pero tampoco no era que sea millonario,
+[01:26:05] era un joven teniendo plata
+[01:26:08] porque era DJ
+[01:26:10] y productor, en sí era productor
+[01:26:12] en 2020 yo tenía una colaboración con Ozuna
+[01:26:14] yo sé que muchos no conocen
+[01:26:18] esa es mi historia, pero en algún momento
+[01:26:19] le voy a contar
+[01:26:20] yo tenía
+[01:26:24] una colaboración con Ozuna
+[01:26:25] es más, yo subí una historia y todo
+[01:26:27] en el estudio, con Jampi
+[01:26:30] con la gente
+[01:26:32] allá en
+[01:26:33] en Los Ángeles, y bueno, antes de eso era productor, había producido para muchos artistas,
+[01:26:44] entre ellos estuve en el equipo de Joaquín Garrao, que es el equipo productor de David Guetta,
+[01:26:52] y mucho para muchas discográficas holandesas, pero bueno, es un poco la anécdota pasada,
+[01:27:02] Pero bueno, ya ahí, como bien les digo, si tú me dices, ¿cómo hiciste dinero en la música? Ahí sí te voy a decir, me compré mi primera consola y tocaba yo en una pizzería, sí, ahí sí en Italia con mi papá íbamos a cortar césped a la casa de los millonarios, ¿no?
+[01:27:20] ¿Qué más fui? Lavaba carros para ahorrar y comprarme mi consola
+[01:27:27] Ahí sí te puedo decir, ahí sí vengo desde ahí
+[01:27:29] Pero si hablamos en el trading, pues no parte desde ahí
+[01:27:33] Entonces, cuando a mí me dicen
+[01:27:38] Cuando a mí me dicen, pues
+[01:27:41] Gracias hermano, ese es Only You
+[01:27:45] Ah, se me sacaste una de mis mejores canciones
+[01:27:48] ya pues señores, ahí el sensei
+[01:27:54] me ficha pues
+[01:27:56] me dice, oye vamos
+[01:27:57] quiero que vengas
+[01:27:59] a Roque 21
+[01:28:01] y Yerivel
+[01:28:04] también estuvo ahí, y es más
+[01:28:06] a Yerivel
+[01:28:06] yo a Yerivel le respeto un montón
+[01:28:09] yo siempre voy a decir, la gente que te aporta
+[01:28:12] así, y eso es lo que me ha enseñado
+[01:28:14] mi madre, mi madre sí
+[01:28:15] si yo te puedo decir, alguien
+[01:28:17] que sea mi mentora
+[01:28:19] o mi mentor de vida
+[01:28:21] es mi madre
+[01:28:22] o sea, mi madre viene
+[01:28:25] de la pobreza
+[01:28:27] de cero, de la chacra
+[01:28:30] ya, al no terminar
+[01:28:31] su primaria, a tener un imperio
+[01:28:34] para mi
+[01:28:37] genia en comprar y vender
+[01:28:39] trigo
+[01:28:40] inició
+[01:28:43] llevando hierbas
+[01:28:45] de la sierra a Lima, a la parada
+[01:28:48] y hacer sus primeros
+[01:28:49] 100 soles en esa época
+[01:28:51] iniciar con esos primeros 100 soles
+[01:28:54] comprar su saco de trigo
+[01:28:56] y después de ese saco de trigo
+[01:28:58] comprar dos sacos de trigo
+[01:28:59] una persona que no terminó
+[01:29:01] la primaria y saber
+[01:29:03] que al día de hoy tiene una de las tasas
+[01:29:05] de interés más bajas
+[01:29:08] en el banco, o sea que te den una tasa de interés
+[01:29:10] a 6% al día de hoy
+[01:29:11] porque tiene un historial impecable
+[01:29:14] literalmente
+[01:29:16] para mí mi madre
+[01:29:18] es mi mentor
+[01:29:19] o sea, ahí he aprendido
+[01:29:22] un montón
+[01:29:22] entonces
+[01:29:24] y ella siempre me ha enseñado
+[01:29:26] siempre me ha enseñado algo puntual
+[01:29:30] así una persona
+[01:29:33] ya
+[01:29:34] así una persona
+[01:29:36] te dé
+[01:29:37] 10 centavos
+[01:29:39] para que puedas comer
+[01:29:42] lo que sea
+[01:29:43] nunca escupas en el plato
+[01:29:47] donde alguien en algún momento
+[01:29:49] te dio de comer
+[01:29:49] así después te traicione
+[01:29:53] te haga lo que sea
+[01:29:55] pero esa persona en algún momento
+[01:29:57] te dio un plato de comida
+[01:29:58] esa persona en algún momento te dio
+[01:30:00] un centavo
+[01:30:01] creyendo en ti, entonces
+[01:30:04] a esa persona nunca
+[01:30:06] le escupes
+[01:30:07] si no te gusta
+[01:30:10] aléjate, puntualmente
+[01:30:13] entonces
+[01:30:14] los carros que pasan aquí abajo de Palma
+[01:30:17] para mí mi mentora
+[01:30:21] mi mentora en trading, en negocios
+[01:30:24] hasta el día de hoy teniendo 60 años
+[01:30:27] me da una cachetada en la cara
+[01:30:29] al 100% para cualquier cosa
+[01:30:33] en la que al día de hoy mi madre ve
+[01:30:37] qué cosas debo hacer con mis casas
+[01:30:40] qué no debo hacer con mis casas
+[01:30:42] en la que me dice
+[01:30:44] ¿qué haces gastando dinero, hijo?
+[01:30:46] O sea, tú puedes seguir siendo feliz, vamos a la chacra, haz tu casa, ya ahí vive, ya tienes dinero, me dicen, ¿no? Y yo a mi mamá a veces le digo, le digo, pero mamá, he aprendido de la mejor, ¿no? Y tú sigues trabajando hasta el día de hoy, aunque no trabajes, ¿no?
+[01:31:06] Hasta el día de hoy tiene sus 100.000, en 100.000 serán pues como el día de hoy, no sé cuántos sacos de trigo, pero tiene sus 100.000 ahí, hace poco se acaba de vender su trigo y acaba de comprar un terreno que lo remataron al 50% de descuento, hizo toda la lectura porque el vecino está vendiendo a un precio igual, o sea un precio del 100% pero ahí le han vendido 50, vendió sus sacos, compró esa tierra y ahorita lo está vendiendo
+[01:31:34] y va a ganar el doble
+[01:31:36] y sus sacos están coberturados
+[01:31:38] yo digo, ma, ya deja de trabajar
+[01:31:41] le digo, no
+[01:31:42] y ella me dice lo mismo a mí
+[01:31:44] me dice lo mismo a mí
+[01:31:47] y yo le digo, ma
+[01:31:49] o sea, tú eres mi mentora
+[01:31:51] o sea, no puedo parar de trabajar
+[01:31:52] porque mi ejemplo has sido tú
+[01:31:55] mi ejemplo eres de superación
+[01:31:57] de poder realmente
+[01:31:59] avanzar eres tú
+[01:32:00] entonces
+[01:32:02] Y eso es a veces lo que me menciona cuando suceden ciertas cosas y me dicen, deberías enfocarte más en ti, ¿para quién trabajas si no tienes hijos? Ya tienes 33 años y no tienes hijos.
+[01:32:18] entonces yo por ejemplo
+[01:32:21] ya hoy hemos cumplido un mes
+[01:32:23] aquí en Colombia
+[01:32:24] y ya he visto todo lo que
+[01:32:27] todo lo que quiero hacer
+[01:32:29] aquí en Colombia
+[01:32:29] y ya pues estoy gestionando para traer a Lobito
+[01:32:33] a Fibo, los extraños
+[01:32:35] son mis
+[01:32:35] son mis amores
+[01:32:38] estoy corriendo para que mi mamá se venga
+[01:32:41] un tiempo aquí también, tenerla
+[01:32:43] que viva mi abundancia
+[01:32:44] eso para mí es mi
+[01:32:46] Para mí eso me hace sentir tener mi Lamborghini. Y eso es lo que al día de hoy mi madre me demuestra. Me dice, aprecia tu dinero. El que no aprecia su dinero no tiene el valor de entender que su tiempo es igual al dinero que tiene al día de hoy.
+[01:33:12] y ese tiempo lo ha dedicado trabajando horas, estudiando horas
+[01:33:17] y para derrocharlo en cualquier cosa, piensa dónde vas a llevar tu dinero hijo
+[01:33:21] y eso es el día de hoy que prefiero un millón de veces irme a Guatapé y gastarme
+[01:33:28] ni siquiera gastar, invertir, porque es inversión a mí mismo
+[01:33:31] que las personas con las cuales me han visto crecer, milagro
+[01:33:35] es la persona con la cual hace cuatro años llevamos trabajando
+[01:33:39] Juan, que llevamos hace tres años
+[01:33:42] Son gente que han estado conmigo
+[01:33:44] Arriba y abajo
+[01:33:45] ¿Ya? Pues
+[01:33:47] Quiero que disfruten ello, ¿no?
+[01:33:49] Entonces, por eso como bien les digo, señores
+[01:33:52] Ya llevando un poco
+[01:33:54] ¿Por qué llevé un poco a mi mamá?
+[01:33:55] Pues porque es la que me enseñó
+[01:33:57] Que nunca se escupe donde uno te da de comer
+[01:34:00] ¿No?
+[01:34:01] Entonces
+[01:34:02] Por eso
+[01:34:04] ¿Cómo se llama?
+[01:34:07] Al día de hoy, cuando me preguntan del Sensei o me preguntan de Yerivel, yo siempre voy a estar agradecido a Yerivel, porque indirectamente fue uno de los mentores que tuve en el 2020.
+[01:34:24] yo me descargué un pdf
+[01:34:26] yo me acuerdo que Yerivel
+[01:34:28] nadie sabía quién era Yerivel
+[01:34:30] porque detrás de Trader Memes
+[01:34:33] que es una página de traders
+[01:34:34] ustedes lo deben ver, conocer
+[01:34:36] es una página muy conocida, en su época era muy conocida
+[01:34:39] ya, Trader Memes
+[01:34:41] y el dueño era Yerivel
+[01:34:43] de esa página
+[01:34:43] y él publicaba, en esa época
+[01:34:46] el boom era la oferta y la demanda
+[01:34:49] que al final eran order blocks
+[01:34:51] order blocks y todo esto
+[01:34:53] Entonces, Yerivel publicó este PDF donde te enseñaba que es rally, base, rally, caía, drop y ahí estaba tu impulso.
+[01:35:04] Después te decía drop, base, drop, rally y te metes en la venta.
+[01:35:09] Después te decía patrón y continuación, rally, base, rally, drop y continuación.
+[01:35:14] Y publicó un PDF que era el patrón de velas de Joma y Joma era el creador de las velas.
+[01:35:23] Entonces, él publicaba eso y yo aprendí de eso. Yo hice plata por eso, ¿me entiendes? Yo hice plata por eso. O sea, realmente yo lo admiraba un montón porque era un trader que lo que decía y era coherente en lo que veía, ¿no?
+[01:35:42] Entonces yo aprendí un montón de Yerivel y gracias a Yerivel puedo decir que gané mis primeros casi 200 mil dólares con 50 mil dólares aplicando oferta y demanda en el 2020, ¿no?
+[01:36:02] Entonces yo cuando lo veo a él
+[01:36:06] Yo le saludo y le digo
+[01:36:09] O sea, ahí vinieron Yerivel y Sensei
+[01:36:13] Vinieron a Perú
+[01:36:14] Solamente para conocerme
+[01:36:16] Ya después de lo que había venido
+[01:36:19] Primera vez Sensei solo
+[01:36:20] Yo le digo a Yerivel
+[01:36:22] Le digo pues, oh hermano
+[01:36:23] Agradecido contigo porque tú fuiste mi mentor
+[01:36:26] Hasta el día de hoy le digo mentor
+[01:36:27] Yo les puedo mostrar mi chat al día de hoy
+[01:36:31] Él es mi mentor, o sea, gracias a ti, gracias a ti hice dinero, o sea, gracias a ti hice dinero, ¿no? Entonces, por eso donde yo digo, no, en esa época los order blocks funcionaban, aunque no lo crean, señores, en esa época los order blocks funcionaban, tú operabas oro, euro, dólar, lo que sea, oferta y demanda funcionaba, funcionaba.
+[01:37:01] Porque funcionaba, señores. Yo hice plata con oferta y demanda, ¿no? Entonces, ¿qué es lo que yo complementaba en el 2019 y 2020? Yo complementaba porque, es larguísimo, ¿no? Pero si quieren saber, porque me están preguntando.
+[01:37:22] Cuando yo entré a IML
+[01:37:32] Después de Cubera entré a IML
+[01:37:35] En IML había un tipo que se llamaba
+[01:37:39] Era un español señores
+[01:37:40] ¿Alguien ha estado en IML?
+[01:37:42] Había un español
+[01:37:43] Ya que ahora ya es tío
+[01:37:45] Ya maneja fondos
+[01:37:47] Pero él era profesor en IML
+[01:37:51] ¿Cómo se llama?
+[01:37:54] Es un español hasta ahorita
+[01:37:56] Yo lo sigo
+[01:37:57] es un nombre, lo tengo en la lengua
+[01:38:00] lo tengo en la lengua
+[01:38:01] en un español, ahorita tiene
+[01:38:04] Cristian Adel
+[01:38:06] sí, sí, Cristian Adel
+[01:38:07] creo que es él
+[01:38:08] y para mí un duro
+[01:38:11] un duro
+[01:38:12] más allá de lo que puedo decir
+[01:38:15] un duro
+[01:38:17] un duro que
+[01:38:19] sí les puedo decir que es un duro
+[01:38:20] no sé si alguien lo conozca
+[01:38:23] o sepa algo
+[01:38:26] no tan bueno de él, no sé, pero para mí
+[01:38:28] era un duro
+[01:38:30] y sigue siendo un duro
+[01:38:31] Cristian Adel, sí, sí, sí
+[01:38:34] ahorita lo acabo de ver, Cristian Adel
+[01:38:36] sí, sí
+[01:38:38] él era él, ahí lo acabo de ver
+[01:38:40] sí
+[01:38:41] duro
+[01:38:43] por él
+[01:38:45] por él
+[01:38:46] por él
+[01:38:48] inicia a estudiar
+[01:38:51] noticias y macroeconomía
+[01:38:54] Por él, como se llama, inicié a aprender noticias y macroeconomía
+[01:38:59] No es que él haya sido mi mentor
+[01:39:03] Pero gracias a él, pues, entendí el factor de
+[01:39:09] Por qué era importante aprender macroeconomía, ¿no?
+[01:39:14] Entonces, bueno
+[01:39:17] Desde ahí yo puedo decir que desde el 2019, 2020
+[01:39:23] yo ya veía las noticias de Trump
+[01:39:27] yo ya veía las noticias como aplicaban en los mercados
+[01:39:31] y mientras muchos, como se llama
+[01:39:35] muchos en las redes te decían
+[01:39:38] yo no sé qué va a ser
+[01:39:43] te dicen cuando estás iniciando
+[01:39:46] en el trading no operes oro, cuando estás iniciando no operes noticias
+[01:39:51] Y yo me acuerdo, pues, que en esa época, cuando salía noticia, ya decían, ¿cómo se llama? Cuando salía noticia, decían, día festivo para el trader, porque hay noticias, decían, ¿no? Yo me acuerdo, señor, yo me acuerdo.
+[01:40:06] Entonces, decían, ¿cómo se llama? Día de noticias es día libre, decían, ¿no? Entonces, yo decía, ah, bueno, será día libre, pero no, pero yo, en realidad, ya señores, ahí es donde, ahí es donde yo dije, voy a hacer todo lo contrario, ya, todo lo contrario.
+[01:40:32] Entonces hice todo lo contrario. Hice todo lo contrario. O sea, literalmente inicié a operar oro y inicié, ¿cómo se llama? A operar noticias.
+[01:40:48] ya
+[01:40:49] entonces
+[01:40:51] inicie a agarrarle la fórmula
+[01:40:54] entonces cada vez que llegué en 2020
+[01:40:56] mi tarea era
+[01:40:57] ¿por qué el oro está subiendo?
+[01:41:00] cuando hablaba Trump esto
+[01:41:01] cuando esto hacía tal esto
+[01:41:03] cuando esto estaba pasando
+[01:41:04] cuando salía IPC esto
+[01:41:06] cuando salía todo esto
+[01:41:07] y anotaba, anotaba y decía
+[01:41:09] aquí está subiendo por esto
+[01:41:11] aquí baja por esto
+[01:41:12] aquí Trump decía en Twitter
+[01:41:15] en ese momento se llamaba Twitter
+[01:41:16] decía, Estados Unidos más fuerte que nunca
+[01:41:19] cómo reaccionaba el dólar
+[01:41:20] y cómo reaccionaba el oro
+[01:41:22] entonces, anotaba, anotaba
+[01:41:25] y era una barbaridad
+[01:41:27] y tú lo ponías con oferta y demanda
+[01:41:29] era, uff, disculpen la palabra
+[01:41:31] sexo puro
+[01:41:32] literalmente
+[01:41:35] sorry la palabra, pero
+[01:41:37] funcionaba, entonces a veces me alargo
+[01:41:39] un poco, me van a disculpar
+[01:41:41] pero, es por eso
+[01:41:43] es por eso que
+[01:41:45] como se llama
+[01:41:48] he tenido
+[01:41:50] un respeto hacia el IRIBET
+[01:41:52] ¿no?
+[01:41:54] entonces me dicen
+[01:41:56] que el dueño
+[01:41:57] de Rocket estaba interesado
+[01:42:00] en que yo sea embajador
+[01:42:03] por mis resultados
+[01:42:05] ¿ya? por mis como se llama
+[01:42:08] por lo que veían en que
+[01:42:12] hacía trading en vivo
+[01:42:13] Entonces yo creo que ahí ya entendí que él quería que yo haga trading en vivo para Rocket21.
+[01:42:29] acepté porque no veía
+[01:42:33] no veía el problema
+[01:42:35] porque en ese momento pues
+[01:42:36] estaba todo de moda
+[01:42:39] estaban las cuentas de fondeo
+[01:42:41] estaban de moda
+[01:42:42] estaban de moda
+[01:42:46] que estaban en esa época
+[01:42:48] había un montón de cuentas de fondeo
+[01:42:52] y por lo general todas eran estafas
+[01:42:54] entonces
+[01:42:57] que es lo que pasa ahí
+[01:42:59] Iniciamos a promover
+[01:43:02] Y yo le decía a Sebas
+[01:43:05] Sebas
+[01:43:05] ¿Quién es el dueño que me gustaría conocerlo?
+[01:43:09] Me decían
+[01:43:10] No, está de viaje
+[01:43:11] Pero dice que él es bueno
+[01:43:13] Ya estamos listos para lanzar
+[01:43:15] Yo decía, pero Sebas
+[01:43:16] Le decía, Sebas, pero ¿cómo se llama?
+[01:43:21] Dije, Fede, ¿quién es?
+[01:43:22] Le decía, me decía
+[01:43:23] No, está
+[01:43:23] ¿Cómo se llama?
+[01:43:28] Te sigue
+[01:43:29] te admira
+[01:43:30] pero yo decía
+[01:43:32] el dueño de una cuenta de fondeo que me admira
+[01:43:35] yo en ese momento te estaba hablando
+[01:43:37] hace cuatro años
+[01:43:38] cuatro o tres años
+[01:43:39] me admira entonces quiero
+[01:43:42] quiero saber
+[01:43:45] quién es el dueño
+[01:43:46] no, no, tranquilo, tranquilo
+[01:43:49] entonces me llega
+[01:43:51] el contrato para firmar
+[01:43:53] me llega el contrato
+[01:43:55] para firmar
+[01:43:56] y yo buscaba
+[01:43:59] la firma del dueño
+[01:44:02] y en el contrato
+[01:44:05] solamente era una firma
+[01:44:08] y decía
+[01:44:09] CEO Rocket
+[01:44:11] y una firma
+[01:44:13] y decía ¿quién será CEO Rocket?
+[01:44:17] y Sebas salía como
+[01:44:20] si no mal recuerdo
+[01:44:21] era como cabeza de
+[01:44:23] de marketing
+[01:44:25] algo así era él
+[01:44:26] si no mal recuerdo
+[01:44:27] no veía nada negativo
+[01:44:34] hasta ese momento
+[01:44:35] es más, sumaron a
+[01:44:39] Mauricio
+[01:44:40] Mauricio Tax
+[01:44:41] y al pinche gringo yo lo llamo
+[01:44:46] pinche gringo le digo
+[01:44:48] entonces
+[01:44:51] se sumó él
+[01:44:53] veía que era conocido
+[01:44:56] Y dije, ah, bueno, será bueno también, no lo conocía, para ser sincero, pero me pareció una buena onda conocerlo.
+[01:45:07] Y éramos los tres, pues, era Sebastián, Gregory, o sea, era Sebastián, Gregory y Mauricio, ¿ya?
+[01:45:20] Éramos los tres
+[01:45:22] Y adivinen a quién le mandaban
+[01:45:26] Pues
+[01:45:27] Adivinen a quién le mandaban
+[01:45:29] A trellar en vivo
+[01:45:30] Ya yo a ustedes nomás les digo
+[01:45:32] Respóndanse
+[01:45:33] ¿A quién creen que le mandaban?
+[01:45:36] Pues ¿Cómo se llama?
+[01:45:38] ¿A quién le mandaban a trellar en vivo?
+[01:45:42] Ya
+[01:45:42] El que trellaba en vivo
+[01:45:45] Era yo
+[01:45:46] O sea, yo trellaba en vivo
+[01:45:47] A mí me mandaban
+[01:45:48] Pues ¿Cómo se llama?
+[01:45:49] A mí me mandaban a tradear en YouTube
+[01:45:52] Y yo creo que en YouTube
+[01:45:55] Muchos
+[01:45:58] Muchos me han conocido
+[01:45:59] Por Roque21
+[01:46:01] Porque tradeaba en YouTube
+[01:46:03] Tradeaba en YouTube y
+[01:46:06] Ojo chicos
+[01:46:07] Sí, después llegaron otros embajadores
+[01:46:10] Creo que eran otros más
+[01:46:12] Pero ellos llegaron cuando ya
+[01:46:14] Literalmente ya estaba
+[01:46:16] Casi al pico ya de reventar
+[01:46:18] lo de Rocket
+[01:46:19] entonces
+[01:46:22] como les digo
+[01:46:24] que les puedo decir pues
+[01:46:28] yo trillaba
+[01:46:30] Dow Jones en esa época
+[01:46:32] esa época
+[01:46:33] yo trillaba Dow Jones
+[01:46:36] ya
+[01:46:37] y pueden ir a ver
+[01:46:39] no se si sigue el canal de Rocket
+[01:46:42] si sigue el canal de Rocket
+[01:46:44] si? de Youtube?
+[01:46:46] Ahí hubieran bajado
+[01:46:50] Bueno si hubiesen tenido ahí señores
+[01:46:53] Ahí me hubiesen conocido
+[01:46:54] Terminando en vivo
+[01:46:55] Pero señores
+[01:46:58] Era un hijo de
+[01:46:59] Disculpen la palabra
+[01:47:02] Pero señores
+[01:47:05] Era el trader
+[01:47:07] Que operaba en vivo
+[01:47:09] Operaba Dow Jones
+[01:47:11] Hace 3 años
+[01:47:12] Escuchar de índices
+[01:47:15] Era extraño
+[01:47:16] Y es más, el Dow Jones, o sea, porque la gran mayoría operaba Nasdaq y S&P 500 y en esa época índices no se escuchaba mucho, señores. No se escuchaba mucho. O sea, la gran mayoría operaba Forex, o sea, Eurodólar, Libradólar, operaban eso.
+[01:47:34] Entonces, pero yo operaba índices, yo operaba Dow Jones, o sea, de todos operaba Dow Jones. Y como la gente me decía, ¿qué es Dow Jones? ¿Cómo no vas a saber qué es Dow Jones? ¿Qué es UC30? Y yo decía, ¿qué es? No entienden qué es UC30.
+[01:47:52] Y operaba índices
+[01:47:54] Y para colmo
+[01:47:57] Yo operaba noticias
+[01:47:59] O sea, yo
+[01:48:00] En el YouTube de Rocket
+[01:48:02] Yo operaba noticias, señores
+[01:48:05] ¿Ya?
+[01:48:06] Yo operaba noticias, entonces
+[01:48:08] Mucha gente empezó a operar Dow Jones
+[01:48:11] Y OC30 por mí
+[01:48:12] Mucha gente conoció Dow Jones
+[01:48:14] Por mí, o sea
+[01:48:16] Más allá de Rocket 21
+[01:48:18] Que inició a hacer mucho marketing
+[01:48:21] ¿Ya?
+[01:48:22] hacer mucho marketing, mucha gente conoció el Dow Jones por mí, o sea, literalmente en esa época, operar Dow Jones era algo nuevo, entonces, por eso la gran mayoría operaba divisas, ¿no?
+[01:48:40] casi nadie operaba índice
+[01:48:43] entonces
+[01:48:44] y señores pues
+[01:48:46] yo operaba noticias
+[01:48:48] entonces
+[01:48:50] y ganaba noticias, yo me acuerdo
+[01:48:53] pues era la época de subida de tipo de interés
+[01:48:56] bajada de tipo de interés, inflación
+[01:48:57] yo le daba ping pong
+[01:48:59] al mercado, o sea para el que me conoce
+[01:49:01] cuando yo era intraday señores
+[01:49:03] yo no tenía como
+[01:49:05] mentirte, porque yo compartía
+[01:49:08] mi metatrader
+[01:49:10] De Rocker21
+[01:49:12] Y operaba índices
+[01:49:14] En tiempo real
+[01:49:16] Y operando noticias
+[01:49:17] Y conectaba a más de 3.000 personas en YouTube
+[01:49:20] Conectaba a más de 3.000 personas en YouTube
+[01:49:23] Operaba noticias
+[01:49:25] Índices
+[01:49:26] Y le agarraba como ping pong
+[01:49:28] Le decía gente, IPC positivo
+[01:49:30] O sea, subió IPC
+[01:49:32] Vendamos
+[01:49:33] Ahora sí, hora de comprar
+[01:49:35] Y ahora, hora de vender
+[01:49:37] Y me llamaban en esa época, me llamaban el pintor, porque yo antes que pase eso, yo decía, va a bajar, va a subir y va a bajar, ¿no? Entonces, señores, ahí realmente, ya, ahí realmente, pues, la gente iniciaba, yo me acuerdo, la gente decía, ¿quién es ese peruano que está ganando dinero en vivo, ya?
+[01:50:01] y yo operaba noticias
+[01:50:04] entonces Rockett me dice
+[01:50:06] supuestamente el dueño me mandó un email
+[01:50:09] y me dice
+[01:50:10] Gregory
+[01:50:12] nos complace decirte
+[01:50:14] que la estás rompiendo
+[01:50:17] pero Rockett 21
+[01:50:19] no acepta operar noticias
+[01:50:21] ¿te acuerdas Juan?
+[01:50:22] no aceptaba operar noticias
+[01:50:24] y yo le digo
+[01:50:26] ¿cómo van a tener un embajador
+[01:50:28] que opera noticias
+[01:50:31] ya en vivo
+[01:50:33] y no me van a dejar operar noticias
+[01:50:36] creo que sería todo
+[01:50:37] al contrario
+[01:50:38] y me decían pues, sí pero
+[01:50:41] por email, yo no debo tener por ahí
+[01:50:43] donde yo le digo
+[01:50:44] yo le decía pues a la
+[01:50:47] le decía, pero es bueno para el marketing
+[01:50:49] pues no, le decía, es bueno para el marketing
+[01:50:52] y me decía, no, es que
+[01:50:53] lo que pasa es que mucha gente se está fondeando
+[01:50:55] demasiado rápido
+[01:50:56] y yo le digo
+[01:50:59] Ahí está, saludos de Miami, hermano. ¿Cómo estás? Grande, hermanito. Mi venezolano querido. Obviamente, pues, hermano. Siempre en el corazón.
+[01:51:11] Y, chicos, la gente ganaba, o sea, más que ganar, pasaba sus cuentas de fondeo, ¿ya? Pasaban sus cuentas de fondeo, señores. Y ellos me decían, pero la gente está pasando su cuenta de fondeo y nosotros vamos a tener que rechazarlo.
+[01:51:31] Yo les decía, ojo, cómo van a rechazar algo que si a mí me están permitiendo, entonces van a tener que rechazarme a mí también, ¿no? Y dijeron, ya, vamos a hacer pasar a todos, pero ya no vas a transmitir más. Yo me acuerdo, me acuerdo, me dijeron, ya no vas a transmitir más.
+[01:51:48] Ahora vamos a agregar la que transmite a Mauricio. ¿Alguien se acuerda de esa época? Yo debo tener ahí gente conectada de las 500. ¿Y cómo se llama? Realmente, como bien les digo, para mí muchos de ustedes de seguro pueden confirmar eso.
+[01:52:13] y mucha gente pasó señores
+[01:52:16] pasó su cuenta y todo
+[01:52:17] y yo pasaba
+[01:52:20] a mi me dieron dos cuentas de 300 mil
+[01:52:22] para pasar
+[01:52:23] y los pasé en vivo
+[01:52:25] es más, llevé gente hasta mi oficina
+[01:52:28] llevé gente a mi oficina
+[01:52:30] ya, llevé gente a mi oficina
+[01:52:32] para que puedan ver que pasaba
+[01:52:36] la cuenta de Fondeo en vivo señores
+[01:52:38] la gente vino de
+[01:52:39] vinieron a mi oficina, vinieron de Italia
+[01:52:42] Estados Unidos, República Dominicana
+[01:52:46] Chile, Argentina
+[01:52:47] Colombia, vinieron a mi oficina
+[01:52:49] ya, vinieron a mi oficina
+[01:52:51] a ver cómo pasaban las cuentas de fondeo
+[01:52:53] señores, ya era imposible
+[01:52:55] que la gente no pueda ver pues
+[01:52:57] que estaba pasando
+[01:52:59] en las cuentas de fondeo en vivo
+[01:53:01] y la gente decía, este está loco este peruano
+[01:53:03] o sea, cómo lo está sacando
+[01:53:04] señores, hice ganar
+[01:53:07] ahí es donde conocí a Darling
+[01:53:08] conocí a mucha gente que al día de hoy me sigue
+[01:53:11] Y muchos de ellos ganaron plata conmigo
+[01:53:16] O sea, Darwin ganó 60.000 dólares
+[01:53:19] Creo, ¿no?
+[01:53:20] Final Peace, Final Peace
+[01:53:22] No me acuerdo, que no era ya Rocket
+[01:53:24] Pero también tenían Rocket
+[01:53:25] Después llegaron unos colombianos
+[01:53:27] ¿Cómo se llama esos colombianos?
+[01:53:28] Los hermanos Rodríguez
+[01:53:32] Así se llaman, hermanos Rodríguez
+[01:53:34] Llegaron ellos
+[01:53:35] Los hermanos Rodríguez
+[01:53:37] Hicieron como 50.000, 60.000 dólares
+[01:53:40] de retiro, creo que
+[01:53:42] lo habían hecho a Roques, creo, no me acuerdo
+[01:53:44] pero, señores, la gente
+[01:53:46] inició a ganar con macroeconomía
+[01:53:48] y fundamentales, pues ya
+[01:53:50] y era en vivo, entonces
+[01:53:52] yo hacía intraday
+[01:53:54] yo hacía intraday y hacía intraday
+[01:53:56] duro, duro
+[01:53:58] entonces
+[01:53:59] ellos me iniciaron a decir, Gregory
+[01:54:02] ya entonces tú ya no estás
+[01:54:04] ya no, como se llama
+[01:54:05] tú ya no vas a ser en vivo
+[01:54:08] lo que vas a ser en vivo es
+[01:54:09] Mauricio
+[01:54:11] ya pues a Mauricio le tocaba
+[01:54:14] ser en vivo, yo me acuerdo que
+[01:54:16] a veces en los lives de Mauricio le decían
+[01:54:18] ¿dónde está el peruanito?
+[01:54:20] le decían, ¿dónde está el peruanito?
+[01:54:22] ¿dónde está el peruanito?
+[01:54:24] entonces
+[01:54:24] para los que quieren saber
+[01:54:28] dónde va el oro y eso, señor
+[01:54:29] yo nunca les voy a responder aquí, están por las puertas
+[01:54:32] están perdiendo su tiempo
+[01:54:33] ¿qué más pues, señores?
+[01:54:37] literalmente ahí
+[01:54:38] Ahí, ya, ¿cómo se llama? Ahí es donde me sacaron e hicieron, pues, ¿cómo se llama? Hicieron que ya íbamos a tener un calendario.
+[01:54:55] entonces Roque21 hasta ahí estaba
+[01:54:57] todo clean, yo decía, están pasando su cuenta
+[01:55:00] de fondeo, a mí me estaban pagando
+[01:55:02] yo aparecí entre los tops pagados
+[01:55:03] yo lo había sacado
+[01:55:05] por 6 meses tuve su cuenta
+[01:55:07] le saqué 10.000 en unos meses
+[01:55:10] 13.000 en otros meses
+[01:55:12] porque eran 600.000
+[01:55:13] le sacaba 2 o 3%
+[01:55:16] no más, no me acuerdo, le sacaba 2 o 3%
+[01:55:18] y
+[01:55:20] le había hecho 5 o 6 meses
+[01:55:24] de ganancia y de ahí lo quemé
+[01:55:26] como lo quemé cuando vinieron
+[01:55:28] pues los hermanos Rodríguez de aquí de Colombia
+[01:55:30] ya que estaban ganando
+[01:55:32] 60 mil
+[01:55:33] y me decían gracias a ti estamos ganando
+[01:55:35] 60 mil, mira, mira
+[01:55:37] y yo me piqué, yo me acuerdo, me piqué
+[01:55:40] ya me piqué y dije como van a ganar
+[01:55:41] mis alumnos más que yo, pa me sobra
+[01:55:44] palanqueta
+[01:55:44] y yo estaba ganando todavía 10 mil dólares
+[01:55:48] para retirar ese mes y dije
+[01:55:49] como mis alumnos
+[01:55:51] como mis alumnos van a ganar más que yo
+[01:55:53] le metí esos 10 mil
+[01:55:55] y terminé perdiendo
+[01:55:58] la cuenta, me sobreloté y todo
+[01:56:00] ya fue, ahí nomás
+[01:56:01] llegó el problema de Rocket
+[01:56:03] todo ya, pues ya fue
+[01:56:05] pero ya le había sacado ya a Rocket
+[01:56:07] como 45 mil, 50 mil
+[01:56:10] dólares ya le había sacado
+[01:56:11] pero
+[01:56:13] como bien le comento
+[01:56:16] nosotros nos dieron
+[01:56:18] un calendario y en ese calendario
+[01:56:20] pues salía Gregory va a
+[01:56:21] operar estos días y eran días donde no había noticias pero ya no importa cómo se llama
+[01:56:30] mauricio va a operar estas noticias estos estos días ya es el sensei va a operar estos días
+[01:56:40] y hoy se va a operar porque desde que habíamos iniciado nunca había operado pero no en vivo
+[01:56:47] nunca había operado, entonces yo dije
+[01:56:48] ¿Sebas va a operar?
+[01:56:50] ¿Será? ¿No? Vamos a meterle
+[01:56:52] yo siempre a Sebas le decía, oh pelón
+[01:56:54] ya pues quiero conocer al dueño
+[01:56:57] porque el dueño supuestamente
+[01:56:58] me felicita todo y
+[01:57:00] ¿cuándo voy a conocerlo?
+[01:57:02] me dice, no, el dueño ahorita está
+[01:57:04] ocupado, pero dice que
+[01:57:05] no tiene nada de problemas
+[01:57:08] contigo, tú sigue nomás
+[01:57:10] te estás rompiendo la mesa
+[01:57:12] me dije, ya, ¿será?
+[01:57:14] vamos a seguir avanzando
+[01:57:15] Y ahí es donde yo pequé, por eso después vamos a llegar ahí, pequé de confiado. Yo me acuerdo que un día le tocaba a Sebas trellear en vivo. Yo dije, wow, ese día se conectaron.
+[01:57:35] Ya Sebas estaba ahí ya en su apogeo, ya literalmente Sebas estaba creciendo bien fuerte y le tocaba a él trillar y era un lunes, no me acuerdo que fue un lunes, hasta yo me conecté, ¿no? Hasta yo me conecté.
+[01:57:50] y hasta yo me conecté ese lunes, este es pelón de miércoles, yo me conecto y ese día pues era como se llamaba, ese día era feriado en el mercado, ¿te acuerdas?
+[01:58:14] Ese día era
+[01:58:16] Ese día era
+[01:58:17] Ahí lo dijo uno, miren
+[01:58:20] Ese día fue feriado
+[01:58:22] Yo no sé cómo entro
+[01:58:24] Y dije
+[01:58:25] Es feriado
+[01:58:27] No, dije no, ¿cómo es el feriado?
+[01:58:30] Yo me acuerdo que entré
+[01:58:32] Entré y dijo
+[01:58:36] Bueno señores
+[01:58:37] Hoy no se opera, es feriado
+[01:58:41] Pero vamos a aprovechar
+[01:58:43] para hablar de mentalidad
+[01:58:46] dije
+[01:58:48] este pelado es la caga
+[01:58:50] pero siempre
+[01:58:52] voy a agradecer a Sebas
+[01:58:54] siempre señores
+[01:58:56] porque es una persona que
+[01:58:58] gracias a él
+[01:58:59] muchos me han conocido
+[01:59:01] gracias a él
+[01:59:03] al día de hoy puedo decir que muchos de ustedes
+[01:59:06] que están conectados aquí han sido gracias a él
+[01:59:08] y ahí es donde
+[01:59:10] viene lo que les comenté al inicio
+[01:59:12] de todo este live
+[01:59:13] Nunca, nunca escupas donde en algún momento te dieron de comer
+[01:59:21] Entonces, para mí, si hablamos de Sebastián, de Sebas
+[01:59:29] Me ayudó un montón para poder crecer visualmente como trader
+[01:59:34] Porque gracias a él, de seguro estás tú aquí
+[01:59:37] Gracias a él están muchos aquí conectados
+[01:59:40] ahora pues
+[01:59:44] como bien les digo
+[01:59:47] a que haya hecho o no haya hecho
+[01:59:50] sus temas por detrás
+[01:59:52] como siempre me dice mi mamá
+[01:59:54] sus temas son sus temas
+[01:59:57] si él no te hizo nunca daño
+[01:59:59] punto
+[02:00:01] pero si él es así con otras personas
+[02:00:04] o hace lo que tenga que hacer
+[02:00:06] es sus temas
+[02:00:07] a mí si tú me preguntas de Sebas
+[02:00:09] siempre te voy a decir lo mejor
+[02:00:11] que he podido tener de él
+[02:00:13] lo mejor que me ha podido brindar
+[02:00:15] en mi vida, y el dueño
+[02:00:17] ah ya, toquese el dueño
+[02:00:19] el dueño, nunca
+[02:00:21] apareció el dueño pues señores
+[02:00:22] nunca apareció el dueño
+[02:00:25] y ahí pues vino el tema
+[02:00:27] de como se llama
+[02:00:28] vino el tema de que
+[02:00:30] Alex G
+[02:00:33] se armó todo el marketing de Alex G
+[02:00:36] que
+[02:00:36] que tenía que darle la cuenta de un millón
+[02:00:39] no sé si se acuerdan
+[02:00:40] se hizo todo un marketing para que
+[02:00:43] le den la cuenta de un millón en Rocket
+[02:00:44] a Alex
+[02:00:46] y Sensei también
+[02:00:49] se dio como se llama
+[02:00:50] le dieron también el marketing de un millón
+[02:00:52] a Sensei para que le den su cuenta de un millón
+[02:00:55] ¿no?
+[02:00:56] lo mismo pues ahorita leí
+[02:00:58] lo mismo
+[02:01:00] un copia y pega literal
+[02:01:02] y la gente que me seguía
+[02:01:05] por los live, la gente que me seguía
+[02:01:07] por los live decía
+[02:01:08] el millón para Gregory cuando
+[02:01:11] el millón para Gregory cuando
+[02:01:13] el millón de Gregory para cuando
+[02:01:14] porque yo era el trader, no yo era el que tradeaba
+[02:01:17] yo era el que tradeaba siempre
+[02:01:19] entonces
+[02:01:21] pues nunca se supo
+[02:01:25] quien fue el dueño
+[02:01:25] yo siempre pregunté, nunca supe quien era el dueño
+[02:01:29] por eso cuando
+[02:01:30] como se llama, hicieron
+[02:01:32] el marketing para un millón
+[02:01:35] De Alex
+[02:01:36] Yo creo que ya hay mucha gente
+[02:01:39] Que hizo su tarea
+[02:01:40] De entender quién estaba detrás
+[02:01:43] Y todo eso
+[02:01:43] Y qué más decirles
+[02:01:48] Señores
+[02:01:49] Roque 21
+[02:01:52] Fue un boom en Latinoamérica
+[02:01:55] Roque 21 fue como se llama
+[02:01:57] Un boom
+[02:01:58] En Latinoamérica
+[02:02:00] Y como se llama
+[02:02:02] Literalmente
+[02:02:03] literalmente
+[02:02:04] ese boom
+[02:02:07] llevó a que
+[02:02:09] mucha gente también pues hubo
+[02:02:11] esa problemática del
+[02:02:13] hubo esa problemática
+[02:02:15] de los bots
+[02:02:19] hubo esa problemática
+[02:02:21] que rechazaron los pagos
+[02:02:22] se volvió denso
+[02:02:25] todo señores, se volvió denso
+[02:02:27] a mi me iniciaron
+[02:02:29] a decir pues, obviamente me jaló
+[02:02:31] a mi porque yo era embajador
+[02:02:32] me jalaron a mi, la gente decía
+[02:02:35] que mi oficina era de Roque 21, hasta ahorita tengo mi oficina, imagínense, ¿no? Le decía,
+[02:02:41] no, Roque 21 es la oficina en Perú, cuando no era así, sino era, yo por poner, pues,
+[02:02:51] yo en cualquier proyecto, señores, me sumo de pieza a cabeza, cuando me meto en cualquier
+[02:02:55] proyecto. Y yo le dije, pues, ¿no? En mi oficina podemos poner, pues, un, ¿cómo se
+[02:03:00] llama un podcast
+[02:03:02] y para entrevistar a gente que están pasando
+[02:03:04] su cuento de fondeo, lo que van a cobrar
+[02:03:06] me dijeron ya un golazo
+[02:03:07] hagamos esto, esto, esto
+[02:03:09] entonces puse su logo y todo
+[02:03:12] y mucha gente pensaba que era la oficina de Rockett
+[02:03:14] entonces
+[02:03:16] se volvió denso la cosa
+[02:03:18] en esa época, yo me acuerdo
+[02:03:20] encima se sumó
+[02:03:22] pues Mariano Tej
+[02:03:24] Marciano Tej
+[02:03:25] que para esto hace poco hablamos
+[02:03:28] con Marciano
+[02:03:29] que estuvo en Perú
+[02:03:32] pero obviamente
+[02:03:35] pues se armó toda una polémica
+[02:03:37] entonces como se llama
+[02:03:39] y ahí estaba Yose
+[02:03:44] ahí lo conocía Yose
+[02:03:46] de verdad
+[02:03:46] Yose hermano
+[02:03:49] esperemos vernos pronto
+[02:03:50] gran persona
+[02:03:52] una persona aprendió
+[02:03:54] una de mis cosas de mis últimas ganancias
+[02:03:57] ha sido
+[02:03:57] gracias a él
+[02:04:00] o sea, literalmente
+[02:04:01] una lavada de cabeza en la mesa
+[02:04:04] pero
+[02:04:06] pocos saben que Yosef
+[02:04:08] fue la persona que
+[02:04:09] en ese momento donde todo
+[02:04:11] se estaba derrumbando, para mí mentalmente
+[02:04:14] porque realmente pues era
+[02:04:16] un cargo a montón señores
+[02:04:18] era un cargo a montón total
+[02:04:19] literalmente mucha gente me decía acusar
+[02:04:22] de muchas cosas
+[02:04:24] hasta como
+[02:04:26] Yo tenía la oficina, la gente decía, vamos a ir a buscarlo, vamos a ir a pegarle, vamos a ir a...
+[02:04:32] Ya de temas muy delicados, ¿no?
+[02:04:37] Y yo fui la única persona que salió en Marciano Techa y creo que después salió también, ¿cómo se llama?
+[02:04:45] Yerivel, pero fui como si fuera una de las...
+[02:04:49] Fui el único, en realidad, que salí a poner cara en algo que no me tocaba a mí sacar la cara, ¿no?
+[02:04:56] Yo fui y dije, no, pues no, no soy yo el dueño, ¿cómo es yo el dueño? Y también salí a decir como que era simplemente un embajador y obviamente pues mi falta de expertise hizo que esté detrás de ese proyecto, aunque ahí, sea como se llama,
+[02:05:18] aunque en un momento me di cuenta
+[02:05:21] que todavía cargaba
+[02:05:23] el tema
+[02:05:25] de la presión
+[02:05:26] de lo que estaba pasando
+[02:05:28] entonces
+[02:05:28] cuando me acuerdo cuando entré
+[02:05:32] a la entrevista con Marciano
+[02:05:34] ahí
+[02:05:35] muchos me atacaban
+[02:05:37] ese trader vende humo
+[02:05:40] ese trader vende humo
+[02:05:41] cuál vende humo
+[02:05:42] yo sí en el live le dije
+[02:05:45] cuál vende humo
+[02:05:46] a ver, hay que tradear en vivo pues, en vivo, yo pongo tanto, tú pones tanto y hay que tradear en vivo.
+[02:05:52] Yo me acuerdo que se lo dije así y en el en vivo dijeron, no, no, no, el peruanito sí es bueno, es trader, es trader.
+[02:05:58] Yo me acuerdo que, porque tenía como sus, él hablaba y tenía como 5 o 6 personas que hablaban detrás, ¿no?
+[02:06:05] Y decían, ah, no, no, pero el peruanito sí es trader, es bueno, es bueno.
+[02:06:10] Lo que sí queremos entender, ¿quién es el dueño? ¿Por qué él está ahí, no?
+[02:06:13] Y yo le dije, yo le dije a Marciano, le dije, Marciano, tú eres trader, pues hay que meterse en mí, yo soy en mí, hay que hacer trading en vivo, para mí es algo que hago en mi día a día, le dije, ¿no? Si aquí estamos hablando, creo que no es de trading, y ahí es donde la gente, de ahí iniciaron a decir, ¿no? Ah, no, él sí es trader, él sí es trader, no, pero hay que entender por lo otro, entonces, es ahí donde todo se mezcló, todo se hizo pues un circo,
+[02:06:43] Y ahí Joseph, pues, un, ¿cómo se llama? Joseph me dio un gran consejo, ¿no? Y ese consejo hizo, pues, que mentalmente avance, ¿no? Porque fue una presión social bastante fuerte.
+[02:06:59] Y bueno, como digo, señores, experiencia, cosas que aprendes, cosas que te ayudan en la vida, ¿no? Y como vuelvo a repetir, pues, yo seguí adelante, no me dejé, ¿cómo se llama?
+[02:07:18] Yo sabía que ya llevaba tres años mi empresa
+[02:07:25] Ya llevaba tres años mi empresa
+[02:07:27] Y la reputación que teníamos pues era impecable
+[02:07:33] Y yo tenía que salir a defender mi empresa
+[02:07:38] Más allá de todo era defender realmente mi empresa
+[02:07:42] Porque detrás de mi empresa había gente
+[02:07:44] O sea, gente que trabajaba para mí
+[02:07:47] Y eso es para que entiendan, señores, desde esa época yo reinvertía mi dinero, o sea, y no reinvertía en carros, en lujo. Llegó un momento donde sí me ganó eso, ¿no? Me ganó, como al inicio de este live les dije, ¿no? El querer aparentar, ¿no? El que tiene carros, tiene esto y decir, sí, yo soy exitoso y esto, ¿no?
+[02:08:07] Pero eso cambió, ¿no? Cambió mi mente, cambió la madurez también me imagino, ¿no?
+[02:08:16] Pero fue para aprender, ¿no? Fue para aprender, fue para entender y ya
+[02:08:25] O sea, lo de Roque fue una historia, fue algo que está ahí
+[02:08:30] Y siempre, por eso voy a decir siempre, lo voy a decir, ¿no?
+[02:08:34] Agradecido a
+[02:08:38] A Sebas
+[02:08:40] ¿No?
+[02:08:41] Y admiro a Sebas
+[02:08:42] Aunque muchos me van a decir
+[02:08:45] Chicos, me van a decir tal vez
+[02:08:47] ¿Qué admiras y esto?
+[02:08:49] Yo siempre trato de ver lo bueno de la persona
+[02:08:52] Y a veces eso
+[02:08:53] Tal vez es un pecado mío
+[02:08:55] De no querer ver lo malo
+[02:08:57] O tal vez lo no tan bueno de la persona
+[02:08:59] ¿No?
+[02:09:01] Pero yo sí admiro a Sebas
+[02:09:03] Porque es un tipo
+[02:09:04] muy pero muy
+[02:09:07] enfocado señores
+[02:09:08] y admiro eso
+[02:09:10] o sea, es más allá
+[02:09:13] de que yo no te voy
+[02:09:15] a decir si él es bueno o él es malo
+[02:09:16] porque no he visto
+[02:09:19] o sea, una cosa que no he visto
+[02:09:21] no te puedo decir, ah, él es malo
+[02:09:23] o él es bueno, no he visto
+[02:09:25] pero algo que sí
+[02:09:26] como se llama, te puedo garantizar
+[02:09:29] es que es un tipo
+[02:09:30] muy
+[02:09:32] enfocado
+[02:09:33] Muy enfocado, muy dedicado, entendí mucho de él, aprendí su marketing también y creo que uno siempre tiene que saber absorber lo bueno de alguien y también aprender de lo negativo para que no lo vuelvas a pasar.
+[02:09:56] Entonces, ¿qué es lo que pasó ahí? Pues señores, pues es eso, ¿no? Con Sebas, por eso siempre le voy a decir, como siempre voy a decir, siempre agradece a la persona a si te haya dado pues un dólar, lo que sea.
+[02:10:15] Entonces, yo sé que muchos están aquí
+[02:10:18] Me conocen por Rock 21
+[02:10:21] Y de ahí, pues en la vida ya me han podido conocer
+[02:10:23] Muchos me conocen por la música
+[02:10:25] Muchos me conocen
+[02:10:26] Muchos me conocen desde la música
+[02:10:28] Desde 2017, por ahí, ¿no?
+[02:10:30] Entonces, muchos me conocen por
+[02:10:33] Por los redes mercadeos, tal vez, ¿no?
+[02:10:36] Entonces, ahí está yo
+[02:10:38] Se dice, en medio de ese caos te vi
+[02:10:40] Y vi que ibas a llegar lejos
+[02:10:42] Y solo estabas en un mal momento
+[02:10:44] Gracias hermano, muchas gracias realmente, gracias a todos, gracias, cada uno ha sido una pieza fundamental en mi vida, siempre voy a agradecer, siempre voy a estar agradecido por cada uno, cada palabra, cada tiempo, cada mensaje, hasta hay gente de la comunidad que a veces me pregunta, ¿cómo estás Gregory?
+[02:11:07] y me dice, no, yo le digo, estoy muy bien
+[02:11:10] me sorprende
+[02:11:12] que me pregunte, solamente me dice
+[02:11:13] pasé para preguntarte cómo estás
+[02:11:15] a diferencia de muchos
+[02:11:17] que me escriben, qué va a ser el dólar
+[02:11:19] qué va a ser el oro
+[02:11:20] pero es parte de mí, imagino
+[02:11:22] pero admiración por
+[02:11:25] Jose, admiración por
+[02:11:27] como se llama, por traders
+[02:11:29] que en el camino he podido conocer
+[02:11:32] pero
+[02:11:33] pocos han sido de los traders en los cuales
+[02:11:36] se han sentado conmigo y me han
+[02:11:37] podido aconsejar. Y Hunab, el que está conectado ahí es un genio, es un nerd de la data. Y él fue mi alumno en el 2022.
+[02:11:51] No sé si muchos saben, pero Hunab fue mi alumno en el 2022, 23 creo, 22, que él vino de México a Perú a aprender
+[02:11:59] del Dow Jones y Macroeconomía
+[02:12:01] él fue un alumno mío
+[02:12:06] y que al día de hoy
+[02:12:07] él me dice
+[02:12:07] en el 2022 yo te hablé
+[02:12:10] de data 1, 2 y 3
+[02:12:12] que es gamma, que es delta
+[02:12:14] y todo esto
+[02:12:15] y yo le digo hermano
+[02:12:16] es verdad
+[02:12:17] yo en esa época cuando
+[02:12:20] Hunan me habla
+[02:12:21] de la data
+[02:12:24] yo dije este debe ser uno más
+[02:12:26] con su bot de seguro
+[02:12:28] que me va a presentar
+[02:12:29] su algoritmo o algo, yo le dije
+[02:12:31] ah, sí, sí, sí, sí, le dije
+[02:12:33] y bueno, señores
+[02:12:35] pues, Junap
+[02:12:37] ahí, ¿cómo se llama que está conectado?
+[02:12:39] no sé si está conectado, Junap
+[02:12:41] al día de hoy
+[02:12:43] tiene títulos en las universidades
+[02:12:45] sus mentores son
+[02:12:47] son gente muy
+[02:12:49] reconocida, ¿no?
+[02:12:52] y él, al día de hoy
+[02:12:53] pues soy alumno de él
+[02:12:54] ¿no? en algún momento fui alumno
+[02:12:57] fue alumno mío
+[02:12:59] y al día de hoy
+[02:13:01] pues soy alumno de él
+[02:13:03] al día de hoy aprendo mucho de él
+[02:13:05] ahí está justo, ahí acaba de escribir
+[02:13:07] Junap
+[02:13:07] aprendió mucho de él
+[02:13:10] la data, me ha ayudado a aprender
+[02:13:13] esas cosas
+[02:13:15] y admiración
+[02:13:17] total, y mucha gente lo admira
+[02:13:19] Junap porque
+[02:13:20] pues muestra
+[02:13:22] el trading
+[02:13:23] como se llama, de data
+[02:13:26] que es
+[02:13:27] Para los que no lo siguen
+[02:13:29] Él tiene su gestión
+[02:13:32] En Interactive Broker
+[02:13:34] Hace poco
+[02:13:36] Vi que uno de sus alumnos
+[02:13:38] Ya hizo su medio millón de dólares
+[02:13:41] En Interactive Broker
+[02:13:42] Señores
+[02:13:43] Entonces
+[02:13:44] Un genio, un grande
+[02:13:47] Y creo
+[02:13:49] Por no decir
+[02:13:52] Creo que
+[02:13:53] Creo que soy
+[02:13:56] de las pocas personas en las cuales
+[02:13:58] siempre hablo de las personas con las cuales
+[02:14:00] me han podido ayudar y me han podido
+[02:14:02] mentorear, o también me han podido
+[02:14:04] dar un consejo
+[02:14:05] y siempre agradezco
+[02:14:07] no soy tanto
+[02:14:10] de acaparar o hablar de
+[02:14:12] mi comunidad
+[02:14:13] o esto, no, yo creo que
+[02:14:16] la comunidad
+[02:14:17] la comunidad es pues
+[02:14:21] la comunidad
+[02:14:23] tú eres la comunidad
+[02:14:25] ¿no? porque la comunidad
+[02:14:27] te elige, ¿no? Entonces
+[02:14:29] cuando mucha gente me
+[02:14:31] dice, ¿no? ¿Qué pienso
+[02:14:34] de Mr. Isaac? ¿Qué pienso de otros?
+[02:14:36] No puedo opinar si no
+[02:14:37] sé nada de ellos.
+[02:14:39] Yo lo sigo, yo lo sigo porque
+[02:14:41] obviamente
+[02:14:43] tengo una academia
+[02:14:45] y son
+[02:14:47] y estamos hablando empresarialmente, señores.
+[02:14:50] Entonces
+[02:14:50] tengo que seguir a algunos
+[02:14:53] para ver qué están haciendo, qué es lo que
+[02:14:55] no están haciendo, porque al final si mi academia
+[02:14:57] Y para esto en mi academia, señores, los que enseñan en mi academia son un ex asesor del Ministerio de Economía del Perú, un gestor de portafolio de bonos del Tesoro del Citibank, más de 300 millones.
+[02:15:12] Son gente que te pueden hablar con mucha, pero mucha credibilidad.
+[02:15:18] Porque, señores, averigüen, Perú es uno de los mejores bancos centrales al nivel latán.
+[02:15:24] los economistas que tenemos son muy duros
+[02:15:29] Pedro Cornejo, gestor de bonos del tesoro en Citibank
+[02:15:33] profesor en la bolsa de valores de Perú
+[02:15:38] esos son los que están en mi academia
+[02:15:41] yo vi la visión y dije
+[02:15:43] en mi academia quiero poner gente que va a ayudar
+[02:15:46] a lo que me ha ayudado a mí en algún momento
+[02:15:48] aprender la macroeconomía
+[02:15:50] y ellos son mis mentores
+[02:15:51] O sea, si tú quieres entender quién te va a enseñar en casa y tú quieres aprender, son mis mentores.
+[02:15:58] Son la gente de las cuales yo he podido aprender la macroeconomía.
+[02:16:04] Greg, ¿qué opinas de ti mismo? ¿Cuál es tu percepción de que has logrado? Pensaba que era así.
+[02:16:12] ¿Qué opino de mí? Ay, buena pregunta.
+[02:16:16] Opino, o puedo opinar al día de hoy de mí señores
+[02:16:32] Que he tenido el valor de gestionar algo que en algún momento llevaba hace 5 años en mi mente
+[02:16:49] ¿Cómo será gestionar el dinero de terceros?
+[02:16:51] Entonces, creo que si opino al día de hoy, hacia el Gregory de hoy
+[02:16:57] puedo decir que finalmente, finalmente he podido madurar o finalmente ha podido madurar
+[02:17:17] entendiendo que las caídas, los errores forman parte de lo que uno es o de lo que él al
+[02:17:29] día de hoy es. En pocas palabras estoy orgulloso de él, en pocas palabras estoy orgulloso
+[02:17:39] Estoy feliz de lo que está cumpliendo al día de hoy
+[02:17:51] Entonces eso sería una opinión pues hacia mí mismo
+[02:17:57] Señores, yo creo que cuando me hablan de educación
+[02:18:02] Siempre les voy a decir
+[02:18:04] La educación nunca resta, siempre suma, siempre
+[02:18:10] Entonces, en algún momento hablando con Yosewi en República Dominicana
+[02:18:24] Hablábamos como a veces romper los paradigmas o romper los niveles
+[02:18:30] Pues te lleva a un siguiente nivel y de ahí a otro siguiente nivel
+[02:18:36] Al día de hoy ver 100 mil dólares corriendo
+[02:18:41] Pues me pregunto
+[02:18:43] ¿Cómo fue hace 5 años?
+[02:18:47] Hace 5 años ver 100 dólares era dinero
+[02:18:51] Y al día de hoy ver 100 mil dólares
+[02:18:57] Pues no puedo decir que es el mismo sentimiento de hace mucho tiempo
+[02:19:05] Pero si puedo decir pues que
+[02:19:08] Tal vez 100 dólares ya no lo ves como antes
+[02:19:12] pero es ahí donde viene la frase de mi mamá
+[02:19:18] respeta siempre el dinero
+[02:19:20] entonces yo creo
+[02:19:23] que la gran mayoría señores
+[02:19:25] no tiene respeto
+[02:19:27] por su dinero
+[02:19:28] yo creo que la gran mayoría
+[02:19:30] ha visto el trading
+[02:19:34] como una timba
+[02:19:35] entonces
+[02:19:37] yo creería que
+[02:19:40] al final
+[02:19:45] si tú entiendes
+[02:19:47] cuánto te costó tener
+[02:19:49] tus primeros mil dólares para meter en el trading
+[02:19:51] ¿qué has hecho para tener
+[02:19:56] esos mil dólares? ¿cuánto tiempo
+[02:19:58] te ha tomado?
+[02:20:00] ¿qué has tenido que pasar
+[02:20:02] para tener esos mil dólares?
+[02:20:03] te aseguro que para meter un lote lo vas a pensar
+[02:20:06] diez mil veces
+[02:20:06] y si tú estás entrando
+[02:20:13] en estos mercados, aprende
+[02:20:15] escalonadamente, la mayoría
+[02:20:17] que entra a esto quiere llegar al último
+[02:20:19] escalón y de ahí
+[02:20:21] seguir a otros escalones
+[02:20:22] Pero al día de hoy
+[02:20:25] El trailer ni siquiera ya pasa por 0.01
+[02:20:28] ¿Se han puesto a pensar eso?
+[02:20:31] Ven 0.01
+[02:20:32] Dicen
+[02:20:32] ¿Cómo se llama?
+[02:20:36] ¿Qué es 0.01?
+[02:20:41] Es una
+[02:20:41] Es aburrido
+[02:20:43] ¿Cómo se llama?
+[02:20:47] Pero al final
+[02:20:48] Te das cuenta que te está saltando
+[02:20:50] Uno de los puntos más claves
+[02:20:52] De tu vida como trailer
+[02:20:53] Que
+[02:20:55] realmente pues un 0.01 te va a enseñar la paciencia, te va a ayudar a entender que es estar sereno en el mercado
+[02:21:07] y tienes que seguir dominando eso, o sea de un 0.01 tienes que pasar a un 0.02, 0.03, 0.05, 0.10
+[02:21:18] Entender que el mercado se mueve en base a tu riesgo
+[02:21:25] Pero no va a ser lo que tú siempre quieres
+[02:21:29] Entonces, mucha gente dice
+[02:21:34] Ay, Gregory, tengo la ansiedad en el mercado
+[02:21:37] Pero yo le digo, pon 0.01 y mira que vas a dormir tranquilo
+[02:21:42] Entonces, no es el mercado
+[02:21:43] Es que estás sobreapalancado
+[02:21:46] estás entrando con una cantidad de que ni tú mismo te la crees
+[02:21:49] que vas a poder arriesgar ellos
+[02:21:51] si tú entras por necesidad en estos mercados
+[02:21:56] te vas a comer de pieza a cabeza
+[02:21:57] pero me vas a decir, pero Gregory encontré el mentor
+[02:22:00] que pasó de barrendero a ahora tener su Lamborghini
+[02:22:10] entonces, pero es su proceso
+[02:22:18] no trates de copiar los procesos
+[02:22:21] de otros
+[02:22:21] y tampoco no te cuestiones
+[02:22:24] yo siento que al día de hoy
+[02:22:26] la gente vive
+[02:22:28] en un mundo de cuestiones
+[02:22:30] en este live
+[02:22:34] no más cuánto he visto, dicen
+[02:22:35] ¿qué piensas del Mr. Isaac?
+[02:22:37] ¿qué piensas del Sensei?
+[02:22:39] ¿qué piensas de tal?
+[02:22:41] viven en una vida donde
+[02:22:43] ¿qué piensas de alguien?
+[02:22:48] pero si cambiamos el foco y decimos
+[02:22:50] qué piensas de ti mismo
+[02:22:52] a la pregunta que me hicieron hace poco
+[02:22:55] ¿no?
+[02:22:57] entonces
+[02:22:58] qué piensas
+[02:23:01] ¿cómo se llama?
+[02:23:04] de
+[02:23:04] qué piensas de esas personas
+[02:23:07] pero pregúntate
+[02:23:09] qué piensas de ti
+[02:23:10] ¿no?
+[02:23:13] viven en el mundo
+[02:23:14] de qué piensas
+[02:23:17] de otros
+[02:23:18] pero nunca te preguntas
+[02:23:20] que pienso de mí mismo, por lo general la persona que se cuestionan de otros, porque no hay nada más importante
+[02:23:32] de que pensar de terceros, y pues viven en las expectativas de otros, entonces es simple señores,
+[02:23:44] Si uno está en estos mercados y quiere aprender a atreviar o buscar esto,
+[02:23:54] entonces, ¿cómo se llama?
+[02:23:58] Tómate el tiempo también para elegir muy bien tu mentor,
+[02:24:01] tómate el tiempo para analizar, tómate el tiempo real para poder evaluar.
+[02:24:09] Pero eso de estar preguntando, ¿qué piensas?
+[02:24:13] ¿Es vendehumo o no es vendehumo?
+[02:24:15] O sea, yo siento que como se llama, pierdes más energía en estar preguntando qué piensas.
+[02:24:25] Al día de hoy yo creo que tu pregunta tiene que ser qué pienso de mí, cómo estoy, a dónde voy, todo ello.
+[02:24:36] entonces
+[02:24:37] por mi
+[02:24:40] han pasado muchos alumnos
+[02:24:43] que al día de hoy son buenos
+[02:24:44] muchos alumnos que también
+[02:24:46] siguen lo mismo
+[02:24:47] pero este es un mundo señores
+[02:24:50] como les vuelvo a repetir
+[02:24:51] donde uno tiene que auto
+[02:24:54] hacerse una
+[02:24:56] introspección
+[02:24:58] introspección
+[02:25:01] o sea que quiere decir
+[02:25:02] evaluarte a ti mismo
+[02:25:05] Pero si hablamos de que este mundo se determina por despertarte temprano o leer diez libros a la vez y no sé, no, este mercado no funciona con eso.
+[02:25:25] ese es un hábito que tú puedes
+[02:25:28] generar, pero el mercado
+[02:25:31] se mueve por oferte de demanda, simple
+[02:25:33] o sea, al mercado no le interesa
+[02:25:35] y te despierta todos los días a las 5
+[02:25:36] y lees para el rico, para el pobre
+[02:25:39] ¿no? o sea, al mercado lo que
+[02:25:41] le interesa es comprar y vender
+[02:25:43] y punto, o sea
+[02:25:44] es ello tan simple
+[02:25:47] obviamente, tener un hábito positivo
+[02:25:49] siempre va a ser positivo
+[02:25:51] ¿no? siempre va a ser positivo
+[02:25:53] o sea, un hábito
+[02:25:55] no te quita en lo negativo, es como cuando muchos
+[02:25:57] me dicen, ¿qué opinas de estudiar
+[02:25:59] en la universidad?
+[02:26:02] estudiar no te
+[02:26:03] hace menos, es más, estudiar suma
+[02:26:05] siempre, estudiar no resta señores
+[02:26:07] entonces
+[02:26:08] es ello, ¿no?
+[02:26:14] y bueno señores
+[02:26:15] agradecido con todas las personas
+[02:26:17] que también están en mi PAM
+[02:26:19] no sé si aquí hay gente que está en mi PAM
+[02:26:21] tengo clientes
+[02:26:24] que siempre
+[02:26:26] están ahí conectados
+[02:26:27] el día de hoy por ejemplo uno de mis clientes
+[02:26:30] ah, son mensajes
+[02:26:33] que no sé si aquí lo puedo mostrar
+[02:26:35] creo que sí les puedo mostrar
+[02:26:36] ah, porque aquí está mi celular
+[02:26:39] les voy a mostrar, miren
+[02:26:41] estos mensajes
+[02:26:43] son los que me encantan
+[02:26:45] voy a tapar el nombre para que
+[02:26:49] no vean
+[02:26:50] miren aquí, les voy a mostrar
+[02:26:58] no sé si se puede ver
+[02:27:01] creo que sí se ve
+[02:27:05] ahí
+[02:27:07] Esos son los mensajes que me encanta leer
+[02:27:11] En la mañana me manda
+[02:27:13] Y me dice gracias Gregory
+[02:27:15] Por tu análisis
+[02:27:17] Muchas gracias por la rentabilidad
+[02:27:20] Entonces
+[02:27:22] Esos son mensajes que
+[02:27:26] Que me gustan leer
+[02:27:29] Entonces le estoy dando las ganancias del mes
+[02:27:33] Y me dice, gracias por tu buena gestión
+[02:27:37] ¿Cómo se llama?
+[02:27:44] Después, por ejemplo
+[02:27:45] Ay, miren esto
+[02:27:57] Son mensajes que
+[02:28:01] Personalmente digo, pues no
+[02:28:05] En la mañana a Floppy le decía
+[02:28:07] Agradezco a Dios que me agarre como herramienta
+[02:28:12] De abundancia y plenitud para muchas familias
+[02:28:17] Entonces
+[02:28:20] Para mí esos son los mensajes
+[02:28:26] Que me encantan ver
+[02:28:28] Que digo, pucha
+[02:28:30] Este mes esa persona va a tener
+[02:28:32] Algo más
+[02:28:33] Para su mes
+[02:28:35] Para todo
+[02:28:39] Para todo
+[02:28:40] Por ejemplo, aquí hay otro
+[02:28:42] Aquí hay otro
+[02:28:45] Miren esto
+[02:28:49] Lo que ahí dice
+[02:28:57] Por ejemplo, aquí
+[02:28:59] Y a este cliente, ahí lo pueden leer, no sé si se lee, ahí lo pueden leer, ahí dice, no, agradecido, creo que ahí sí se lee, bueno, ahí dice, por ejemplo, no, ahí me menciona, me dice hermanito, muchas gracias, ya estoy esperando los retiros, que ya llegó al banco.
+[02:29:33] Y, por ejemplo, él lo necesitaba para una operación de su mamá.
+[02:29:45] Dice, lo necesito tan urgente para mi mamá que tiene una operación.
+[02:29:52] operación y como es dios este mes me dio 8% en la entrada en la pan mensual y se hizo un 8% en
+[02:30:05] la pan mensual o sea señores hicieron 8% en la pan mensual y muchos clientes me dicen gracias
+[02:30:17] no o sea y esta persona por ejemplo el que me dice gracias porque operar mi mamá hoy bendecido
+[02:30:24] Porque eso es donde yo digo, ¿no? A veces, y es lo que me dijo mi psicóloga, me dijo, uno a veces no se da cuenta, pero su mejor regalo es donde uno es bueno y puede compartir esa bonanza, ¿no?
+[02:30:47] Entonces al día de hoy compartir esa abundancia con otros mediante mi capacidad de análisis es bueno
+[02:31:04] Y agradecido señores, agradecido a todas las personas que están por ejemplo en mi PAM
+[02:31:10] Agradecido con todos los que están en mi VIP
+[02:31:12] Agradecido a todos los que han podido aprender conmigo
+[02:31:16] agradecidos a todos los que al día de hoy confían
+[02:31:19] creo que mi madurez
+[02:31:22] al día de hoy
+[02:31:23] hace que entienda
+[02:31:26] cuál es ese punto
+[02:31:27] de la gestión de riesgo
+[02:31:30] y eso que
+[02:31:34] yo tengo la espalda arriesgada
+[02:31:36] donde puedo arriesgarte un 60%
+[02:31:38] lo trato con mucha delicadeza
+[02:31:40] yo sé que he puesto
+[02:31:42] ahí que es un 60% de riesgo
+[02:31:44] pero lo trato con mucha cautela
+[02:31:46] así me hayan dado
+[02:31:48] esa posibilidad
+[02:31:49] de un 60% de riesgo
+[02:31:51] no lo voy a agarrar
+[02:31:55] no va a ser imposible
+[02:31:57] tú me dirás ¿por qué 60?
+[02:31:59] porque son los de
+[02:32:00] los que depositan
+[02:32:03] mil hasta cinco mil dólares
+[02:32:05] para hacer volumen
+[02:32:07] a cambio de los que son
+[02:32:09] conservadores
+[02:32:10] ellos si pues entran desde 20 mil dólares
+[02:32:13] para arriba, que es un riesgo de 30% anualizado. Es, ojo, es anualizado, no es que yo entre
+[02:32:23] con 30%, como se llama, en un trade, no es que yo entre 30% en una semana, no, no, no,
+[02:32:31] no, tus 30% yo los diversifico, disculpen, 15%, tus 15% en la conservadora los diversifico
+[02:32:40] en un año, en un año lo diversifico. ¿Cómo se llama? En la viejada es un 60%, pero como
+[02:32:52] también les digo, 60% anualizado. Y también les vuelvo a repetir, los trato con mucha
+[02:32:57] pinza, mucha, mucha pinza. Ya mandé a auditar mi cuenta, ya mandé a auditar mi cuenta para
+[02:33:06] que lo puedan firmar. Yo sé que el mundo del CFD es una vaina, ¿no? Como les puedo
+[02:33:16] decir, es una vaina, pero realmente, ¿no? Ahí está. Pero realmente, señores, si logras
+[02:33:31] conectar con la gente ideal, no es malo, pero de igual manera pues ahora que voy a ir a
+[02:33:43] Perú y tengo una presentación para una family office, como estoy sacando mi certificado
+[02:33:50] CFA, pues es un gusto, va a ser un gusto llevar mi trade a un siguiente nivel y buscando
+[02:34:01] ya tal vez comprar ETFs
+[02:34:03] comprando
+[02:34:04] algunos ETFs apalancados por 2
+[02:34:07] ya
+[02:34:08] comprando opciones, convencimientos
+[02:34:11] a largo plazo
+[02:34:12] aplicar mi modelo de inversión
+[02:34:15] aplicar mi modelo
+[02:34:17] de inversión, aplicar
+[02:34:19] y les vuelvo
+[02:34:21] y les repito
+[02:34:22] mi modelo de inversión funciona
+[02:34:25] funciona
+[02:34:27] en CPDs
+[02:34:29] también
+[02:34:29] si funciona
+[02:34:31] porque al final es la tendencia
+[02:34:33] ¿no?
+[02:34:35] entonces por ejemplo
+[02:34:36] yo mandé a
+[02:34:39] a Claude que
+[02:34:40] porque como le he mandado a que lo audite
+[02:34:43] en mi cuenta
+[02:34:43] ya como le he mandado a que lo audite en mi cuenta
+[02:34:45] pues
+[02:34:49] a ver disculpenme
+[02:34:52] no sé cómo puedo entrar a mi
+[02:35:01] a mi Claude
+[02:35:03] pero
+[02:35:05] les voy a mostrar
+[02:35:07] les voy a mostrar
+[02:35:10] les voy a mostrar
+[02:35:13] como se llama
+[02:35:14] como mi PAM
+[02:35:21] al día de hoy pues está teniendo su rendimiento
+[02:35:24] ¿no?
+[02:35:26] déjenme ver si puedo abrir aquí
+[02:35:29] como se ha actualizado mi PC
+[02:35:31] todo está nuevo
+[02:35:32] no sé cómo ha pasado
+[02:35:35] pero está
+[02:35:37] para abrir mi cloud
+[02:35:41] está que me pida cosas
+[02:35:43] una entrevista
+[02:35:44] dice aquí te da
+[02:35:48] 15 minutos
+[02:35:51] pero que
+[02:35:52] yo no quiero 15 minutos
+[02:35:55] no sé dónde estarán mis
+[02:36:03] mis skills
+[02:36:05] pero
+[02:36:05] bueno después lo veo
+[02:36:08] pero bueno ahí hoy día o ayer
+[02:36:11] subí un poco para que puedan ver
+[02:36:13] mis rendimientos ya respecto al
+[02:36:15] SP500
+[02:36:16] para que puedan ver
+[02:36:18] Ah, es de salud
+[02:36:22] Pero yo no tengo nada de salud
+[02:36:24] Ah, aquí está, aquí está, ya está
+[02:36:26] Estaba preocupándome
+[02:36:29] A ver, para que puedan ver
+[02:36:44] Ya, aquí está
+[02:36:46] Ya voy a mostrar, chicos
+[02:36:47] No me lo preguntes a mí, pregúntale a la gente
+[02:36:55] Que está conectada ahí
+[02:36:56] Porque yo te puedo decir de todo y demás
+[02:36:58] Pero las personas son las que te van a decir
+[02:37:01] Qué tal, pues, ¿no?
+[02:37:06] Hay alguien aquí del VIP que ahí le puede responder a Yochua.
+[02:37:21] Ahí lo pueden ver.
+[02:37:34] Creo que no se ha guardado.
+[02:37:36] Chamarín.
+[02:37:37] A ver, déjeme ver.
+[02:37:49] Aquí está.
+[02:37:55] Ya le va a mostrar, ya.
+[02:38:00] Vamos a ver si puedo compartir por aquí.
+[02:38:21] La data.
+[02:38:25] A ver, por aquí está.
+[02:38:46] Windows.
+[02:38:49] Cloudy.
+[02:38:49] Aquí está.
+[02:39:00] ahí está, miren, entonces si lo ven, por ejemplo, ya estoy mandado a auditar para que lo auditen con los SFA y todo, ya por ejemplo aquí están todos los rendimientos, miren esta curva, miren esta curva, y por aquí le pedí que me haga una curva con el SP, creo que es este, aquí está,
+[02:39:49] miren aquí, este versus el SP, esta es la que viene desde, por ejemplo ahí ustedes pueden ver como se llama, como el SP,
+[02:40:29] Vino esto, todo este rosado
+[02:40:33] Que es el SP al día de hoy
+[02:40:35] Y estas son las PAMS
+[02:40:37] Las dos PAMS
+[02:40:39] Que inicié desde el inicio del año
+[02:40:40] Más o menos desde marzo
+[02:40:42] En un plano
+[02:40:44] Hay un riesgo de 2.23
+[02:40:48] Y ahorita el más elevado
+[02:40:52] Que está en 32%
+[02:40:53] El otro está en 23%
+[02:40:55] Y ahí está
+[02:40:56] 23, el otro está en 4% y pues el de Cepeta en 11 está plano, y esos son los rendimientos
+[02:41:08] que tenemos al día de hoy en la PAM. Entonces, bueno, muy bueno, muy bueno, en realidad ha
+[02:41:19] ha sido un año que estoy gestionando este capital, y muy bueno, literalmente los inversionistas mismos también,
+[02:41:31] los que han llegado son inversionistas que entienden el largo plazo, inversionistas que entienden el sostén de una tesis,
+[02:41:45] Y eso es bueno, señores. Eso es bueno. Pero bueno, mañana NFP, señores. Mañana NFP, mañana un día bastante interesante. Y algo que les puedo comentar es algo muy puntual. ¿Están listos o no? Sí.
+[02:42:06] quiero que reaccione, voy a traer agua
+[02:42:08] un minuto
+[02:42:09] un minuto
+[02:42:09] vamos a hablar del NFP
+[02:42:14] ya
+[02:43:12] ok
+[02:43:13] a ver
+[02:43:16] bueno, activa hasta con el nido del perro
+[02:43:21] bueno señores
+[02:43:22] miren
+[02:43:23] cuando hablamos de NFP
+[02:43:26] puntualmente tienen que
+[02:43:28] tener varias guías
+[02:43:30] que es el
+[02:43:32] El tema, pues, básicamente, el tema laboral, ¿no? Algo que ustedes puedan seguir como anticipación, siempre casi la noticia que anticipa, casi siempre, vamos a ver, hacemos aquí un segundo, es la noticia laboral que sale o que ha salido, pues, en esta semana, ¿no?
+[02:44:01] Es lo que, pues, ayuda siempre a tener una teoría de que muchas veces sí sigue y muchas veces no, ¿no? Entonces, ¿cómo crees que termine la vela mensual de octubre? A ver, déjame ver mi bola mágica, no sé, hermano, ¿cómo haces esa pregunta? Pues ya estás grandecito para hacer esa pregunta, ni que fuese a Chamán, ya, pues, ¿no? ¿Cómo va a terminar la vela?
+[02:44:33] por ejemplo
+[02:45:10] lo que ustedes tienen que ver
+[02:45:14] por ejemplo, cuantelación
+[02:45:15] ya que es un indicador
+[02:45:17] que puede ayudar
+[02:45:19] tiene una
+[02:45:21] casi podemos decir
+[02:45:25] un 70%
+[02:45:26] de probabilidades
+[02:45:31] que salga similar
+[02:45:32] y eso lo pueden ver aquí
+[02:45:39] Bien, cuando ustedes salen de, cuando hablamos de cómo se llama de noticias, ya, primero hay cómo se llama ciertas cosas que puede tener como data, ya, que les puede ayudar a entender cómo puede salir esos reportes, ya.
+[02:45:59] Entonces, principalmente si hablamos de trabajo, ya, podemos ir a ver, por ejemplo, un indicador que es clave, que es este de aquí, solicitudes de nueva petición de suicidio por desempleo, esto por ejemplo, estas son las nuevas peticiones, ya, y estas son las renovaciones, o sea, la que se ha visto al día de hoy, ya.
+[02:46:27] Entonces, estos dos son claves, las peticiones de suicidio por desempleo. ¿Por qué? Porque son claves, porque en base a esto es lo que nosotros tenemos que guiarnos en cierta data para poder especular un NFP, si hay que llamarlo de esa manera.
+[02:46:54] Entonces, si ustedes se dan cuenta aquí, el día de hoy tuvieron unos 198 anteriormente y salió 197, salió por debajo.
+[02:47:10] Se esperaba un 201, o sea una subida, pero bajó.
+[02:47:15] Esto que te está diciendo, que ha habido menos solicitudes de desempleo, casi mil solicitudes de desempleo, por ende, en temas, si vamos dándole clic ahí, podemos darnos cuenta que viene de una caída de solicitudes.
+[02:47:50] O sea, Gregorito, ¿cómo me ayuda a mí? Si yo soy uno que ve la vela todos los días. Esto lo que te va a ayudar, señores, es entender la salud económica, ¿ya?
+[02:48:07] Entonces, una pregunta, esos reportes es como dices, información adelantada, no es atrasada, para tus 5 mil dólares, hermano, ahí te voy a explicar punto por punto.
+[02:48:19] Entonces, si ustedes se dan cuenta aquí, viene de una caída, si hay que llamarlo así,
+[02:48:28] vamos a ponerlo en dos años para que se vea más bonito, ya.
+[02:48:31] Ustedes se pueden percatar, desde el inicio del año, ya, que más o menos por aquí, ya, por aquí,
+[02:48:40] se mantiene pues a un nivel muy similar a inicio del año, ¿no?
+[02:48:45] Y aquí, si ustedes se dan cuenta, más o menos en mitad o inicios de febrero inicia a dispararse.
+[02:48:55] Ahora, para que vean algo y ya así puedan estar felices.
+[02:48:59] Vamos a borrar aquí.
+[02:49:05] Vamos a abrir un SP500.
+[02:49:12] Las peticiones de subsidio son un indicador
+[02:49:33] que te puede demostrar un poco
+[02:49:36] como está un NFP
+[02:49:38] en probabilidades
+[02:49:40] pero también es un indicador
+[02:49:42] que te puede ayudar a determinar
+[02:49:43] un ciclo económico
+[02:49:45] entonces por ejemplo aquí es el 1
+[02:49:47] aquí
+[02:49:48] ustedes recuerden que esto sale
+[02:49:51] una vez a la semana
+[02:49:53] esto sale una vez
+[02:49:56] a la semana
+[02:49:56] entonces si ustedes se pueden dar cuenta
+[02:50:00] cada vez que esto sube
+[02:50:02] Cada vez que esto sube, aumenta el desempleo. ¿Por qué? Porque al tener más subsidios o más peticiones de subsidio por desempleo, es porque hay más desempleados.
+[02:50:18] Entonces es una data muy importante para poder medir la situación económica en el tema macroeconómico.
+[02:50:32] económico ya entonces al ser un indicador que te puede decir pues en este caso el tema de la
+[02:50:41] salud económica ya te lo puedes traer aquí ya por ejemplo vamos a medirlo mediante
+[02:50:59] estos son los subsidios por desempleo
+[02:51:19] para que puedan ver
+[02:51:20] entonces vamos a ponerle por ejemplo
+[02:51:23] un nuevo panel para tenerlo ahí afuera
+[02:51:25] estos son los subsidios
+[02:51:27] de desempleo
+[02:51:28] que lo pueden ver ahí
+[02:51:30] un poco actualizado
+[02:51:31] y eso es lo que ustedes pueden
+[02:51:35] ver en este ciclo económico
+[02:51:37] entonces
+[02:51:37] ahí está cargando, dejemos que cargue
+[02:51:42] entonces, si ustedes se dan cuenta
+[02:51:48] Cada vez que sube un subsidio de desempleo, pues es un tema de salud económica.
+[02:51:55] Pero ojo, tú tienes que entender en qué ciclo estás.
+[02:52:02] Gregorio, ¿y cómo entiendo en qué ciclo estás?
+[02:52:04] Ya, pues para eso, pero ya pues hagan su tarea, como siempre digo.
+[02:52:12] Tienes que entender en qué ciclo estás, inflacionario, deflacionario, comprimido.
+[02:52:18] O sea, tienes que entender en qué ciclo estás.
+[02:52:20] ¿Por qué? Porque cada situación va a reaccionar diferente dependiendo en qué ciclo estás.
+[02:52:28] Va a haber épocas donde puedes subir el desempleo y va a ser bueno para el mercado.
+[02:52:35] Y va a haber épocas donde puedes subir el empleo y va a ser mala para el mercado y en ciertas épocas buena para el mercado.
+[02:52:46] Entonces, ¿cuándo es buena y cuándo es mala?
+[02:52:53] Más o menos para que entiendan, buena es cuando hay una época expansiva
+[02:52:59] Y mala cuando tenemos una época inflacionaria
+[02:53:07] ¿Por qué? Porque cuando hay una época inflacionaria
+[02:53:12] lo que buscan es devaluar, devaluar como se llama, más que devaluar, disculpen, lo que buscan es enfriar la economía.
+[02:53:23] Entonces, a mayor crecimiento de trabajo, pues va a depender ya cómo reacciona el mercado,
+[02:53:34] pues si estás en una época inflacionaria, crecimiento laboral, pues no es muy bueno,
+[02:53:39] Y cuando es en una época expansiva, con una inflación controlada, pues va a ser buena, va a ser buena.
+[02:53:51] Entonces va a depender bastante del ciclo.
+[02:53:55] Entonces, por ejemplo, cuando muchos, ¿se acuerdan aquí? No sé si hay alguien aquí en el VIP.
+[02:54:06] Si aquí hay alguien en el VIP, pues puede decirlo, confirmarlo.
+[02:54:11] Pues es un poco la estrategia que usé en mi PAM, en la estrategia que usé en mi PAM.
+[02:54:25] Entonces, en esta época, más o menos de aquí, si ustedes pueden ver toda esta época, esto fue una época expansiva, ¿ya?
+[02:54:33] ¿Por qué era una época expansiva? Porque todavía no teníamos el tema de la guerra y teníamos, en este caso, veníamos de una expansión, o sea, crecimiento, había crecimiento, teníamos crecimiento, teníamos en bajada la inflación o, por decirlo, controlada.
+[02:55:01] entonces estamos en una época expansiva
+[02:55:04] y cuando es época expansiva
+[02:55:05] pues lo bueno es bueno
+[02:55:07] y lo malo es malo
+[02:55:10] cuando estamos en una época expansiva
+[02:55:12] entonces cuando
+[02:55:14] inician a
+[02:55:15] subir ya en este
+[02:55:18] caso cuando inician a subir
+[02:55:20] de una media promedio
+[02:55:21] el tema de subsidios
+[02:55:24] ya en este caso
+[02:55:26] vamos a ponerlo
+[02:55:27] este color
+[02:55:28] que lo puedan ver
+[02:55:32] ya
+[02:55:33] Gregory, ¿en qué ciclo estamos en el Nasdaq?
+[02:55:39] ¿cómo que en el Nasdaq?
+[02:55:42] cuando yo hablo de ciclos
+[02:55:43] hablo del ciclo económico hermano
+[02:55:45] no del ciclo
+[02:55:46] que está haciendo, ¿en qué ciclo estamos en el Nasdaq?
+[02:55:50] ciclo económico es
+[02:55:51] en general
+[02:55:52] ya entonces
+[02:55:53] cuando nosotros vemos por lo general
+[02:55:57] subidas en épocas
+[02:56:00] de bonanza
+[02:56:02] en épocas expansivas
+[02:56:03] una noticia buena es buena
+[02:56:06] una noticia mala
+[02:56:07] es mala
+[02:56:09] en esas épocas funcionan así
+[02:56:12] entonces
+[02:56:13] tú ves aquí
+[02:56:16] ves como se llama
+[02:56:17] tú ves aquí por ejemplo
+[02:56:20] llega en este pico
+[02:56:24] de repunte
+[02:56:24] vienes en este pico de repunte
+[02:56:33] entonces
+[02:56:35] que te está diciendo
+[02:56:36] qué te está diciendo entonces este indicador que te está diciendo este indicador entonces
+[02:56:57] te está diciendo que aquí está aumentando los subsidios entonces con lo que te inician a
+[02:57:11] mostrar presión de aumento de subsidios al ser un indicador clave ya como se llama adelantado
+[02:57:24] o sea, hay que llamarlo de esa manera,
+[02:57:25] vas a ver que el mercado va a ser todo lo contrario.
+[02:57:29] Pero en tu curso necesariamente debo pagar plataformas que usas
+[02:57:31] para operar, para tener el resultado que tienes.
+[02:57:33] Entonces, honestamente, enfocando en el curso,
+[02:57:35] ya puedo tener el resultado, obviamente, aplicando todo.
+[02:57:38] La macroeconomía, pues la data lo tienes gratis.
+[02:57:41] Si hablas en intraday, pues la data cuesta, ¿no?
+[02:57:46] Entonces, ¿qué indicador es, Greg?
+[02:57:48] ¿RCI?
+[02:57:49] ¿Cómo que?
+[02:57:50] Ay, Dios mío, ¿cómo así que es RCI?
+[02:57:55] Ay, bueno, voy a repasar.
+[02:57:57] A ver, aquí hay, cuando aumentan, señores, hay más subsidio de desempleo, o sea, aquí ustedes están viendo, señores, que hay más subsidio de desempleo, estamos hablando de subsidio de desempleo, aquí lo dice, United States, United States Jobs Claim, aquí está, ya.
+[02:58:25] Entonces, si ustedes se dan cuenta, cuando inician a subir los subsidios de desempleo, en una época de expansión, en una época de crecimiento, subida de subsidios de desempleo es aumento, o sea, cuando suben los subsidios de desempleo es porque hay más desempleo, entonces eso es negativo.
+[02:58:53] y efectivamente podemos ver como el mercado inicia su época correctiva
+[02:59:01] y cuando esto pasa el mercado deja de crecer
+[02:59:08] y efectivamente lo ven ahí que deja de crecer
+[02:59:11] porque pues hay más desempleo
+[02:59:14] entonces cuando hay expansión
+[02:59:17] ya como se llama cuando hay expansión
+[02:59:21] pues es época
+[02:59:23] como bien les digo, lo bueno es bueno
+[02:59:25] lo malo es malo, en este caso estamos en
+[02:59:27] épocas malas, entonces
+[02:59:28] ahí pueden ver que el mercado cae
+[02:59:31] ahora me dirás
+[02:59:33] pero Gregorio, entonces necesitas solamente
+[02:59:34] estos dos indicadores, no papá
+[02:59:36] tus 5 mil dólares te voy a dar todo lo que
+[02:59:39] yo uso al día de hoy
+[02:59:40] entonces el mercado cae
+[02:59:42] cae, y podemos
+[02:59:45] ver que
+[02:59:46] después
+[02:59:48] los subsidios se mantienen
+[02:59:56] por debajo, podemos ver que
+[03:00:00] los subsidios
+[03:00:02] se van por debajo
+[03:00:04] entonces los subsidios
+[03:00:07] aquí inician a
+[03:00:11] bajar del nivel alto que estuvieron
+[03:00:13] entonces eso
+[03:00:15] que es para el mercado
+[03:00:16] si estamos en una época expansiva
+[03:00:19] que es, que si es una época
+[03:00:23] expansiva aquí
+[03:00:24] pues estamos hablando que
+[03:00:27] si aquí aumentan
+[03:00:29] los subsidios de desempleo
+[03:00:31] porque más desempleo, aquí bajan
+[03:00:33] Entonces, pues, si aquí bajan, ¿qué es?
+[03:00:38] Si bajan los subsidios de desempleo, por ende, hay menos desempleo
+[03:00:43] Entonces, si hay menos desempleo en una época expansiva, ¿qué es?
+[03:00:50] ¿Bueno o malo?
+[03:00:58] En una época, seguimos en una época expansiva, ¿no?
+[03:01:01] ¿Bueno o malo?
+[03:01:03] Bueno, entonces, si ustedes se dan cuenta, ya por aquí iniciamos a tener ya esas señales
+[03:01:10] de que estamos hablando
+[03:01:12] que ya están cerca
+[03:01:15] pues las compras
+[03:01:17] entonces ahí ya estaban cerca las compras
+[03:01:28] por eso es clave
+[03:01:30] ¿por qué? porque en realidad te va a ayudar
+[03:01:32] a entender
+[03:01:33] las épocas
+[03:01:36] en épocas expansivas
+[03:01:37] funciona bueno es bueno, malo es malo
+[03:01:41] y aquí por ejemplo
+[03:01:44] si nos damos cuenta
+[03:01:45] inicia a subir nuevamente
+[03:01:48] ya inicia a subir a subir a subir a subir a subir ya y nuevamente qué pasa aquí se estanca
+[03:01:56] y aquí inicia a subir los subsidios de estar aquí inician a subir y cuando inician a subir
+[03:02:10] los subsidios que es es frena el crecimiento entonces estamos hablando de que aquí
+[03:02:23] y ya iniciamos a frenar el crecimiento del mercado
+[03:02:29] entonces aquí si ustedes se dan cuenta ya en esta parte de aquí ya hasta aquí mejora
+[03:02:51] bajan los subsidios y eso que es y eso que es bueno para el mercado cuando inicia a tener
+[03:03:08] Pues como se llama, cuando inician a tener ya menos subsidio, por ejemplo, que es positivo para el mercado.
+[03:03:21] Entonces aquí pueden ver que el mercado recibe esa señal, como es adelantado, pues tenemos este impulso aquí.
+[03:03:32] Gregorio, ¿y aquí qué es lo que ha pasado?
+[03:03:34] Aquí tú tienes que entender algo.
+[03:03:38] Aquí se mezclan dos cosas.
+[03:03:42] Aquí se mezclan dos cosas, que es lo que se mezcla aquí las cosas, o sea, que es lo que al día de hoy estamos viendo, estamos viendo que se mantiene en un punto medio, aquí inició a subir, subió y se mantuvo, estamos viendo que se está manteniendo ahí a la baja, y aquí hay dos puntos.
+[03:04:08] al día de hoy al estar en un ciclo que ya no es solamente ya es un ciclo normal
+[03:04:17] sino en este ciclo ya entran a tallar los tipos de interés
+[03:04:22] ya como se llama, que es lo que como se llama podríamos ahí entender
+[03:04:31] ya que en este ciclo es diferente a los ciclos anteriores que son expansivos
+[03:04:36] entonces ya aquí pues estamos hablando de que el ciclo entran los tipos de interés
+[03:04:46] y cuando entran los tipos de interés lo que tienes que entender es que
+[03:04:51] lo que van a buscar para que inicien a bajar esos tipos de interés
+[03:04:56] pues es no apoyar a la inflación
+[03:05:00] y como no apoyas a la inflación enfriando ligeramente a la economía
+[03:05:06] Entonces, ¿qué es lo que pasa?
+[03:05:11] Pues al día de hoy, si esto inicia a caer, o sea, cuando hay menos desempleo
+[03:05:21] Si ustedes se dan cuenta aquí, esto inicia a caer y aquí ya se hablaba de tasas
+[03:05:28] ¿Esto qué quiere decir?
+[03:05:33] ¿Que están aumentando los desempleados o están disminuyendo los desempleados?
+[03:05:38] están disminuyendo los desempleados
+[03:05:54] entonces si aquí disminuyen los desempleados
+[03:05:59] en una época donde están entrando las tasas
+[03:06:02] no lo toma bueno
+[03:06:06] ¿por qué?
+[03:06:08] porque lo que más buscarían
+[03:06:09] lo que al mercado al día de hoy le ayudaría
+[03:06:12] ¿cómo se llama?
+[03:06:15] le ayudaría al mercado para subir
+[03:06:19] lo que tendría que pasar es
+[03:06:21] esto de aquí
+[03:06:23] o sea
+[03:06:29] buscar de enfriar
+[03:06:32] ligeramente la economía
+[03:06:34] entonces
+[03:06:35] si esto
+[03:06:38] no está pasando pues
+[03:06:39] y estamos viendo más bien
+[03:06:41] una disminución de subsidio
+[03:06:44] de desempleo que hablando
+[03:06:46] laboralmente es bueno
+[03:06:48] ya o sea estamos hablando que
+[03:06:50] laboralmente
+[03:06:52] pues
+[03:06:54] está bien el área laboral
+[03:06:57] si hay que llamarlo así
+[03:06:58] porque no hay muchos subsidios
+[03:07:01] no se está enfriando la economía
+[03:07:04] entonces más bien está mejorando la economía
+[03:07:07] y si está mejorando la economía
+[03:07:11] no apoya a disminuir la inflación
+[03:07:15] ¿me entienden?
+[03:07:17] entonces en este ciclo
+[03:07:19] por eso le digo en este ciclo
+[03:07:21] la tarea es jugar en base a los tipos de interés.
+[03:07:30] Por ende, una señal positiva, porque es una señal positiva en el área laboral,
+[03:07:38] el mercado lo lee de forma negativa.
+[03:07:41] Entonces, ¿cómo se llama?
+[03:07:46] El mercado que hace, pues deja de crecer.
+[03:07:50] Y efectivamente, miren, cuando inicia a caer esto, a diferencia con eso que inició a caer aquí, ya el mercado pues se sube, aquí a diferencia de eso el mercado inició a lateralizar, dejó de crecer.
+[03:08:08] ¿Por qué? Porque por medio estamos teniendo la inflación.
+[03:08:14] ¿Todo depende de lo que le aporte a la inflación?
+[03:08:17] O sea, depende de muchos factores, Kilder.
+[03:08:20] Yo les enseño cosas para que ustedes averigüen.
+[03:08:24] O sea, yo nunca les voy a decir todo lo que sé.
+[03:08:28] Eso ya es tarea de cada uno.
+[03:08:31] Simplemente aquí mostrándote dos cosas,
+[03:08:33] te estoy mostrando cómo el mercado ejecuta, en qué ciclo y todo ello.
+[03:08:37] pero al final pues
+[03:08:40] ustedes lo que tienen que buscar es
+[03:08:44] ya su propia tesis
+[03:08:47] por eso también me pagan
+[03:08:50] las personas
+[03:08:51] eso también se aporta bastante
+[03:08:54] pero ya si ustedes quieren
+[03:08:56] como se llama, saber más
+[03:08:58] a profundidad pues
+[03:08:59] hay temas que obviamente
+[03:09:01] están en el curso, hay gente
+[03:09:04] que ha pagado y hay gente que pues está
+[03:09:06] ahora entiende mejor lo que pasa al día de hoy en los mercados.
+[03:09:11] Entonces ahí ustedes pueden entender cómo esta mejora de trabajo
+[03:09:18] el mercado lo toma no tan bueno.
+[03:09:22] ¿Por qué? Porque la inflación es un tema que aunque sea una inflación transitoria
+[03:09:31] porque estamos hablando del tema del petróleo, que apenas caiga el petróleo
+[03:09:34] Digamos que como que las cosas
+[03:09:37] Se van a leer diferente
+[03:09:39] Ahorita estamos pasando un ciclo
+[03:09:41] Transitorio
+[03:09:42] Por eso sucede ello
+[03:09:45] Por ende
+[03:09:46] Un NFP positivo
+[03:09:49] El mercado lo va a tomar
+[03:09:52] De una forma no tan buena
+[03:09:55] Entonces
+[03:09:58] ¿Qué es lo que pasa aquí?
+[03:10:01] cuando tengamos un NFP positivo, lo que toma el mercado es que todavía va a tomar tiempo para bajar las tasas, o lo van a seguir manteniendo, ya, entonces pues para mañana, yo siempre digo, mañana si las tasas, si el área laboral sale negativo,
+[03:10:29] muy probablemente el mercado suba y respire pues respire pero ahora la otra cosa que les quiero
+[03:10:39] comentar esto te habla en el corto mediano plazo para el largo plazo señores ya para el largo
+[03:10:51] plazo, pues bueno es bueno y malo es malo. ¿Cómo así Gregory? Bueno es bueno, pues
+[03:10:59] para el largo plazo al final cuando se ajustan las cosas, lo bueno va a seguir siendo bueno
+[03:11:03] y lo malo va a seguir siendo malo. Estos son ciclos transitorios, ciclos donde por eso
+[03:11:09] como se llama, o sea si sale mixto, para todos los que están buscando ahí que les diga,
+[03:11:16] si sale mixto igual, pues no, es muy probablemente que las tasas se mantengan y el mercado
+[03:11:21] mercado lo tome medianamente mal no entonces pero a largo plazo bueno es bueno o malo ok
+[03:11:34] entonces una época de crecimiento puedes vivir tu crecimiento y inflación a la vez y lo que más
+[03:11:43] buscan es que haya más crecimiento que inflación y ya son épocas donde tienes más inflación más
+[03:11:50] Y eso está en tu segundo cuadrante, pues en la época madura, ya muy probablemente ya de ahí unos años es época de cosechar y pasas a la parte donde, pasas a tu tercer cuadrante donde solamente necesitas cash.
+[03:12:06] Entonces, al día de hoy hay datos de mejora laboral, sí, ahí ustedes lo pueden ver, hay datos de mejora laboral.
+[03:12:17] Ahora, vamos a otro más por aquí. Hay otro dato también que salió de trabajo. La confianza de consumidor está bien baja. No, sí, salió esta semana. Estoy ciego. Aquí está, ADP. Disculpen.
+[03:13:05] El ADP también es un indicador bueno que puede ayudarte a hacer una estimación del NFP.
+[03:13:15] El ADP, por ejemplo, vamos al último año, ayer salió positivo.
+[03:13:22] Ya, salió positivo.
+[03:13:26] Entonces, ya tienes como, por ejemplo, ya tienes como el tema de subsidio de desempleo.
+[03:13:37] Que está bien
+[03:13:39] Estamos hablando del área laboral
+[03:13:42] Bueno
+[03:13:42] Y estamos viendo que el ADP
+[03:13:44] Que también el ADP ha salido bien
+[03:13:47] O sea, ya tienes dos datas
+[03:13:49] Que por lo general te está diciendo
+[03:13:51] Pues como se llama
+[03:13:52] Que mañana
+[03:13:55] Puede salir positivo
+[03:13:56] Puede salir positivo
+[03:13:58] El NFP
+[03:14:00] Vamos a ver ahora el NFP
+[03:14:02] Se especula que mañana
+[03:14:09] Por ejemplo, la tasa de desempleo se mantenga
+[03:14:12] Y el NFP
+[03:14:14] Más bien salga negativo
+[03:14:15] Se está especulando
+[03:14:20] Que el NFP salga negativo
+[03:14:21] Miren esto
+[03:14:25] Y quiero que vean esto
+[03:14:29] A ver, a ver, vamos a ver aquí
+[03:14:32] Vamos a copiar esto ya del último
+[03:14:34] Desde noviembre
+[03:14:36] ¿Cuánto te pensas
+[03:15:16] Que falta para el otro ciclo
+[03:15:17] En el oro?
+[03:15:29] Desde aquí
+[03:15:29] miren esto
+[03:15:46] miren esto
+[03:16:11] por lo general
+[03:16:16] los puntos que están viendo ahorita
+[03:16:20] vamos a ver
+[03:16:22] que esto viene principalmente
+[03:16:24] viene de
+[03:16:25] enero es aquí
+[03:16:27] lo de arriba es
+[03:16:50] NFP y lo de abajo es tasa
+[03:16:52] lo de abajo es subsidio por desempleo
+[03:16:54] ¿ya? para que puedan ver ahí
+[03:16:56] entonces como se llama
+[03:16:58] ahí
+[03:17:00] ustedes pueden ver
+[03:17:01] lo de arriba es creación de
+[03:17:04] empleo
+[03:17:05] y lo de abajo pues es cuánta gente
+[03:17:08] está pidiendo subsidio por
+[03:17:10] desempleo, no sé, hay que llamarlo de esa manera
+[03:17:12] por ejemplo, este
+[03:17:14] ¿qué mes es? vamos a ponerlo aquí para
+[03:17:16] poderlo, ahí ponerlo
+[03:17:18] como nominal, este es 2
+[03:17:19] 1-2 es de febrero, entonces
+[03:17:22] entonces por ejemplo aquí ya aquí inician por ejemplo en este mes se pueden ver ustedes en
+[03:17:36] este mes los el nfp sale negativo ya pasa de tener pues una equis cantidad de subsidios
+[03:17:47] si ustedes lo pueden ver ahí
+[03:17:49] vamos a ponerlo así
+[03:17:51] no va a ser tan perfecto porque el otro es otro gráfico
+[03:18:04] está más o menos
+[03:18:15] estoy tratando de hacerlo
+[03:18:18] para que lo puedan ver
+[03:18:19] entonces
+[03:18:22] ahí ustedes lo pueden ver
+[03:18:25] que por lo general
+[03:18:28] cuando hay más empleo
+[03:18:31] debe haber menos
+[03:18:33] subsidio, ¿no es cierto?
+[03:18:43] a ver si me pueden responder eso
+[03:18:44] cuando hay más empleo debe haber menos subsidio, entonces deben ser, entonces que deben ser estos, entonces estos deben ser inversamente o deben ir igual, muy bien Indria, deben ser inverso,
+[03:19:29] pero
+[03:19:31] el NFP es un indicador
+[03:19:34] atrasado
+[03:19:35] ¿cómo así atrasado?
+[03:19:39] ¿ya?
+[03:19:40] porque los subsidios
+[03:19:42] por ejemplo te lo muestran
+[03:19:44] semanalmente, o sea tú tienes
+[03:19:46] semanalmente, o sea por ejemplo
+[03:19:48] el NFP que está aquí
+[03:19:50] es lo que pasó
+[03:19:52] todo este mes
+[03:19:54] el NFP
+[03:19:57] que pasó aquí
+[03:19:57] Es lo que pasó
+[03:20:00] Todo este mes
+[03:20:01] El NFP que pasó aquí
+[03:20:05] Es todo lo que pasó
+[03:20:07] Todo este mes
+[03:20:09] Ya
+[03:20:11] Exacto
+[03:20:13] Entonces, si ustedes se dan cuenta
+[03:20:15] Este dato que viene aquí
+[03:20:18] Ya
+[03:20:19] Aquí en subida
+[03:20:22] Es porque
+[03:20:25] Viene esto en
+[03:20:27] Caída
+[03:20:28] no sé si me dejo entender
+[03:20:32] porque recuerda que los datos
+[03:20:35] que te está mostrando el subsidio
+[03:20:37] en esta temporada
+[03:20:38] el NFP
+[03:20:41] te lo reporta
+[03:20:42] en esta temporada
+[03:20:44] que retrasado
+[03:20:47] que retrasado
+[03:20:51] que retrasado
+[03:20:54] hay que actualizarlo
+[03:20:57] entonces aquí sube
+[03:21:00] suben los subsidios
+[03:21:02] por ende
+[03:21:05] hay más desempleo
+[03:21:06] y el NFP como sale después
+[03:21:09] negativo
+[03:21:11] ven
+[03:21:14] después que pasa aquí
+[03:21:17] los subsidios bajan
+[03:21:19] que quiere decir cuando bajan los subsidios
+[03:21:22] ya
+[03:21:23] cuando bajan los subsidios
+[03:21:26] es porque había más trabajo
+[03:21:27] y como sale el NFP
+[03:21:30] sale ahí
+[03:21:32] que más
+[03:21:37] si ustedes se dan cuenta
+[03:21:39] señores
+[03:21:42] si alguien es de Medellín, me puede recomendar
+[03:21:44] un
+[03:21:44] últimamente me está
+[03:21:47] como que doliendo la espalda
+[03:21:50] creo que es por correr
+[03:21:52] en la última corrida, como era
+[03:21:53] full subida en la montaña
+[03:21:55] ahí está
+[03:21:58] ok
+[03:21:59] entonces
+[03:22:01] aquí por ejemplo
+[03:22:03] de donde está estable
+[03:22:06] ya de donde está estable
+[03:22:08] que si ustedes se dan cuenta
+[03:22:10] ya aquí sale aquí
+[03:22:12] Y después, si ustedes se pueden percatar, sube los subsidios y aquí baja el área laboral.
+[03:22:25] Entonces, por ejemplo, aquí suben los subsidios, ligeramente de donde parte, suben, y lo pueden ver, que sube ya.
+[03:22:34] Y aquí pues sale negativo el NFP.
+[03:22:39] pues si ustedes se dan cuenta
+[03:22:42] caen los subsidios
+[03:22:44] y después
+[03:22:46] sale positivo
+[03:22:48] el NFP
+[03:22:49] ahora aquí
+[03:22:55] suben los subsidios
+[03:22:56] cae el NFP
+[03:23:00] y aquí subieron duro
+[03:23:04] esta subida fue interesante
+[03:23:07] porque pasó de estar
+[03:23:08] justo es lo que les mostraba al inicio
+[03:23:10] con los subsidios
+[03:23:12] Por ejemplo aquí
+[03:23:13] Pues aquí fue interesante
+[03:23:16] Ese dato ahí
+[03:23:17] Y pues
+[03:23:36] Aquí caen los subsidios
+[03:23:39] ¿No?
+[03:23:42] Aquí caen los subsidios
+[03:23:44] Ustedes se lo encuentran aquí
+[03:23:46] Y pues después sube
+[03:23:49] Sube el, ¿cómo se llama?
+[03:23:54] NFP, ¿no?
+[03:23:55] Estamos abajo
+[03:23:56] Y nuevamente aquí chicos, literalmente
+[03:23:59] aquí, literalmente aquí
+[03:24:02] sube, por eso tenemos esta
+[03:24:04] es que recuerden que las fechas están ligeramente
+[03:24:06] movidas porque no, este dato
+[03:24:08] lo estoy, le he sacado de un screen
+[03:24:10] como se llama, le he sacado
+[03:24:12] de un screen de
+[03:24:13] de como se llama, de investing
+[03:24:16] por eso alguna cosita va a estar un poco
+[03:24:18] sacado, este debería estar más aquí
+[03:24:20] por ejemplo
+[03:24:21] y de ahí sube, por eso tenemos
+[03:24:24] un reporte aquí
+[03:24:25] y de ahí vemos pues
+[03:24:28] seguir cayendo no seguir cayendo aquí por eso es lo que
+[03:24:33] vemos este reporte de aquí y ahorita miren
+[03:24:38] seguimos cayendo aquí no seguimos cayendo entonces muy
+[03:24:45] probablemente pues la data para atentar pues a tener algo
+[03:24:53] ¿Cómo les puedo decir? Todavía positivo, porque ha habido menos subsidio por desempleo, ADP está positivo, entonces si el mercado inicia a caer toda la noche es porque ya va a descontar la noticia, si comienza a caer toda la noche es porque ya va a castigar la noticia, ni bien llega la noticia probablemente haga todo lo contrario,
+[03:25:25] Que quiere decir que más bien en vez de caer, suba y ya, y después de subir, siga cayendo. Por eso todo depende de dónde la noticia le encuentra al mercado. Ya eso ya es pues, ya cómo se llama, ya esa es otra clase.
+[03:25:43] Pero bueno, miren, hay muchas maneras para poder, ¿cómo se llama? Ver el mercado, señores. Hay muchas maneras. Hay muchas maneras de poder especular, hay muchas maneras de poderlo ver. Y miren ahí, o sea, si ahí les agrego otro indicador, ya ustedes me van a amar después de eso.
+[03:26:07] Ustedes, Matías, tú sabes
+[03:26:15] Hermano mío
+[03:26:16] Tú eres de Argentina, ¿no?
+[03:26:19] Si no mal recuerdo
+[03:26:20] ¿Cómo se llama?
+[03:26:24] Ya pueden hacer su tarea ustedes
+[03:26:26] O sea, ya ustedes pueden
+[03:26:29] Componer ahí
+[03:26:31] Agregar algo más
+[03:26:32] Si tienes una data más
+[03:26:34] Que tú crees que pueda correlacionar
+[03:26:36] Puede ir en contra
+[03:26:37] Paraguay, Paraguay, disculpa mi hermano
+[03:26:40] Como hablan igual, ¿cómo se llama? Pueden contemplar ahí algunos indicadores más, ¿no?
+[03:26:53] Pero bueno, yo me he conectado porque estaba haciendo mi tesis y ya pues justo terminó el video y dije ya voy a conectarme.
+[03:27:02] Pero ya había hecho esto, ya mi tarea, ¿no? Ya había hecho mi tarea.
+[03:27:05] Entonces, nada señores, es lectura de mercado, eso es macroeconomía, eso es lo que muchos nuevos no entienden, pero eso es la macroeconomía señores, eso es la especulación en base a leer datos, datos que normalmente no todos están dispuestos a leer,
+[03:27:33] Obviamente es como que tedioso, pero yo siempre voy a decir, cuando me parezca más fácil, pues ponte a pensar ahí. Cuando parezca lo más fácil, pues ponte a analizar realmente qué es lo que ves ahí.
+[03:27:53] Siempre te voy a mencionar eso
+[03:27:57] No hay nada más
+[03:28:00] Siempre voy a mencionarles
+[03:28:01] Por ejemplo
+[03:28:02] Todo depende
+[03:28:06] De tu educación
+[03:28:07] Si tú quieres mejorar en estos mercados
+[03:28:09] Imagínate
+[03:28:11] Decirle a Drank Miller
+[03:28:13] Imagínate decirle a Drank Miller
+[03:28:15] Pues oye
+[03:28:16] Ay ya me imagino
+[03:28:22] Solito me río
+[03:28:24] Imagínense pues decirle a Dran Miller, pues se me quebró el chocho pues, ¿no?
+[03:28:36] Ahí ustedes pueden especular, señores, pueden armar, igual como les he dicho,
+[03:28:40] esto lo he jalado de investing, ya ustedes pueden especular ahí
+[03:28:43] por qué, qué es lo que ha estado pasando, qué es lo que inicia a suceder,
+[03:28:49] porque lo pueden hasta poner mejor, ¿no?
+[03:28:53] Lo pueden poner hasta mejor, ahí para que puedan averiguar, pues, ¿no?
+[03:28:56] ahorita por ejemplo
+[03:28:59] les he entrado mejor para su tarea
+[03:29:01] ya
+[03:29:02] entonces por ejemplo
+[03:29:05] les he entrado mejor
+[03:29:08] para su tarea
+[03:29:08] aquí, ahora si está bien
+[03:29:16] 9 de febrero
+[03:29:17] porque debe estar todo al inicio del mes
+[03:29:19] 10 de febrero, tiene que ser antes
+[03:29:22] pero
+[03:29:22] un pulo aquí, ligeramente
+[03:29:26] pero yo creo que está bien
+[03:29:28] más o menos
+[03:29:29] me gusta ser perfeccionista
+[03:29:33] eso es lo malo
+[03:29:34] no me voy hasta tenerlo perfecto
+[03:29:47] y Floppy en su casa
+[03:29:48] ni que viva con Floppy
+[03:29:51] empecé el libro de Gregorio
+[03:29:56] y está brutal por acá
+[03:29:58] te da gracias por la ayuda que nos brinda siempre
+[03:29:59] me gusta hermano, ese es un librazo
+[03:30:01] ese es un librazo hermano
+[03:30:04] el que se lea ese libro
+[03:30:06] pues ayayay
+[03:30:07] solamente digo
+[03:30:08] ya ahí está, le pueden tomar un screen
+[03:30:13] si desean
+[03:30:14] Y ahí ya se lo pueden llevar
+[03:30:16] Ahí lo estoy poniendo
+[03:30:18] Ahí lo estoy organizando bonito
+[03:30:19] Ya, listo
+[03:30:20] Entonces ahí ustedes ya pueden organizarse
+[03:30:24] Pueden ver
+[03:30:25] Cómo se llama
+[03:30:26] Cómo anticiparse
+[03:30:30] Uy, ahora sí está clarito
+[03:30:33] Uy, qué rico
+[03:30:34] Ahora sí está clarito
+[03:30:36] Clarito, clarito, clarito
+[03:30:38] Ajá
+[03:30:41] Ahí le dio pin
+[03:30:44] Ahí le dio pan
+[03:30:45] Claro, de ahí
+[03:30:47] Claro, en el pico
+[03:30:49] Es el último subido, después baja
+[03:30:54] Si te baja
+[03:30:55] Ahí abajo, claro
+[03:30:57] Uy, mamita, vamos a ver mañana
+[03:31:00] Cómo se viene, pues, ¿no?
+[03:31:06] Yo creo que ahí
+[03:31:07] Hay que agregarle, pues
+[03:31:10] Ay, maldito
+[03:31:14] Vamos a agregarle
+[03:31:15] Se me vino algo en la cabeza
+[03:31:17] Sobre encima, ¿no?
+[03:31:34] Vamos a mantenerlo mejor
+[03:31:35] en un nuevo panel.
+[03:31:42] Entonces lo hago unos dos años.
+[03:31:49] ¡Asos, señores!
+[03:32:32] Literalmente, si me fijo en esta data,
+[03:32:35] literalmente es justo lo que dije hoy día, ¿no?
+[03:32:40] Uno sí se puede, o sea,
+[03:32:44] y les decía en la clase hoy día, ¿no?
+[03:32:47] A veces te puedo mostrar data
+[03:32:49] que el mercado puede ser alcista
+[03:32:51] y te puedo mostrar data que el mercado va a ser bajista.
+[03:32:54] Pero al día de hoy
+[03:32:57] Al día de hoy
+[03:32:58] Todo depende de un solo tema
+[03:33:03] Que es el petróleo
+[03:33:04] Entonces
+[03:33:07] Así como puede caer rápido
+[03:33:11] Ya
+[03:33:12] Va a subir rápido señores
+[03:33:14] ¿Tú no utilizas el gráfico de velas?
+[03:33:19] ¿Solo el de líneas?
+[03:33:21] No, el de líneas los uso
+[03:33:22] Son indicadores
+[03:33:23] ¿Para qué vas a necesitar velas?
+[03:33:27] Entonces
+[03:33:28] Dicen, sí, al día de hoy velas, velas tengo ahí en mi mesa, velas tengo ahí en mi mesa.
+[03:33:37] Pero bueno, señores, a ver, vamos a, vamos a, yo bueno, ahí está, ya saben, por todo el tema de datos laborales, pues muy probablemente salga positivo.
+[03:33:50] Y sería, ah, su madre, señores, si sale positivo porque se están esperando negativos, bien estos tipos.
+[03:33:58] Están esperando, miren, previsión
+[03:34:02] Ellos se están esperando un NFP menor, señores
+[03:34:21] O sea, están esperando que sea bajo, literalmente
+[03:34:32] Ay, ay, ay, señores, si eso sale positivo
+[03:34:41] Puede ser que sea un viernes negro
+[03:34:45] Gregorio, algunas instituciones
+[03:34:50] Me imagino que ya saben
+[03:34:51] Antes de esa noticia
+[03:34:52] La institución pan conservadora
+[03:34:56] Gregorio Itrejo
+[03:34:57] Sí, ya tenemos una tesis ahí
+[03:35:02] Bueno, ya tenemos una tesis
+[03:35:04] Entonces
+[03:35:04] En el chocho
+[03:35:15] Bueno, vamos a ver mañana cómo es
+[03:35:19] Vamos a ver mañana cómo es
+[03:35:21] Señores
+[03:35:23] Bueno
+[03:35:24] Que tengan unas muy buenas noches
+[03:35:27] Ya son una de la mañana
+[03:35:28] Voy a reposar
+[03:35:29] Mañana es un nuevo día, espero que puedan tener un buen reposo el día de hoy señores, recuerden siempre reposar, siempre dormir, listos señores, un abrazo, cuídense, hasta la próxima, chau chau.
+
+[FIN]

@@ -1,29 +1,29 @@
 # Zonas B: conteos de zonas y eventos para la compuerta de factibilidad (R10)
 
-Tarea 225 (E2-2). **Solo conteos: no hay patron, ni entradas, ni operaciones, ni rendimiento.** Serie unica: copia congelada de NinjaTrader (SHA-256 `646f9df791914186...`), 1,719 sesiones utilizables (IS 1201, OOS 518) tras sacar los dias de roll delgado. Parametros: `parametros_zonas_patron.json` en estado `BORRADOR_SIN_CONGELAR` (borrador, sin congelar). Variante de toque usada: **rango**.
+Tarea 225 (E2-2). **Solo conteos: no hay patron, ni entradas, ni operaciones, ni rendimiento.** Serie unica: copia congelada de NinjaTrader (SHA-256 `646f9df791914186...`), 1,719 sesiones utilizables (IS 1201, OOS 518) tras sacar los dias de roll delgado. Parametros: `parametros_zonas_patron.json` en estado `CONGELADO_2026-12-15_VER_ARCHIVO_SHA256` (borrador, sin congelar). Variante de toque usada: **rango**.
 
-Lectura de las tablas: un **evento** es una llegada del precio a una zona viva, con cierre de minuto entre las 9:30 y la hora final de entradas (13:30; el plano si es medio dia), despues de las primeras 25 sesiones utilizables. Las llegadas fuera de esa ventana cuentan como toque pero no crean evento. Llegadas 1 y 2 = conjunto principal; 3 = tercer toque aparte; 4 o mas = solo conteo. **Las tablas por fuente no se suman entre si**: un mismo movimiento puede estar en varias fuentes; el conjunto de decision es la unica tabla sin duplicados (R9b).
+Lectura de las tablas: un **evento** es una llegada del precio a una zona viva, con cierre de minuto entre las 9:30 y la hora final de entradas (13:00; el plano si es medio dia), despues de las primeras 25 sesiones utilizables. Las llegadas fuera de esa ventana cuentan como toque pero no crean evento. Llegadas 1 y 2 = conjunto principal; 3 = tercer toque aparte; 4 o mas = solo conteo. **Las tablas por fuente no se suman entre si**: un mismo movimiento puede estar en varias fuentes; el conjunto de decision es la unica tabla sin duplicados (R9b).
 
 ## 1. Compuerta de factibilidad (R10)
 
 | Medida | Valor | Umbral | Resultado |
 |---|---|---|---|
-| Eventos de llegada 1 y 2, conjunto de decision, IS, ventana 13:30 | **4759** | 300 | pasa el piso de planificacion |
-| Idem, OOS | 2056 | (sin umbral) | informativo |
+| Eventos de llegada 1 y 2, conjunto de decision, IS, ventana 13:00 | **4471** | 300 | pasa el piso de planificacion |
+| Idem, OOS | 1916 | (sin umbral) | informativo |
 | Idem, IS, ventana 14:30 (variante V1) | 5336 | (sin umbral) | informativo |
 
 Piso de 300 = piso de planificacion de la spec (la tasa de completado del patron se desconoce hasta correrlo): pasar el piso no dice que el patron tenga muestra.
 
-Eventos principales (llegada 1 y 2) por fuente en IS, ventana 13:30 (R10: menos de 100 = "fuente de muestra insuficiente"; se mide igual):
+Eventos principales (llegada 1 y 2) por fuente en IS, ventana 13:00 (R10: menos de 100 = "fuente de muestra insuficiente"; se mide igual):
 
 | Fuente | Eventos principales IS | Marca |
 |---|---|---|
-| PD | 1196 | ok |
-| PW | 234 | ok |
-| ON | 1748 | ok |
-| S60 | 3247 | ok |
-| S4H | 1100 | ok |
-| ACUM | 324 | ok |
+| PD | 1133 | ok |
+| PW | 222 | ok |
+| ON | 1661 | ok |
+| S60 | 3030 | ok |
+| S4H | 1014 | ok |
+| ACUM | 309 | ok |
 
 ## 2. Zonas (instancias por lado; los niveles PD, PW, ON, S60 y S4H generan una zona COMPRAS y otra VENTAS, cada una con su contador)
 
@@ -66,127 +66,127 @@ Zonas cuya vida natural fue cortada por el roll siguiente (R5, columna `descarta
 
 Zonas con al menos una recuperacion (rota y de vuelta a la franja en <= 30 min, a nivel de barra de 30 min): 2034 de 35003.
 
-## 3. Eventos por fuente (ventana 13:30)
+## 3. Eventos por fuente (ventana 13:00)
 
 Eventos por fuente y numero de llegada:
 
 | fuente | 1 | 2 | 3 | 4+ | total |
 |---|---|---|---|---|---|
-| PD | 1438 | 277 | 33 | 1 | 1749 |
-| PW | 273 | 71 | 21 | 13 | 378 |
-| ON | 2114 | 355 | 50 | 5 | 2524 |
-| S60 | 3187 | 1310 | 591 | 467 | 5555 |
-| S4H | 1114 | 396 | 140 | 116 | 1766 |
-| ACUM | 322 | 175 | 93 | 181 | 771 |
+| PD | 1379 | 244 | 25 | 1 | 1649 |
+| PW | 260 | 63 | 19 | 12 | 354 |
+| ON | 2039 | 303 | 37 | 3 | 2382 |
+| S60 | 2976 | 1201 | 550 | 426 | 5153 |
+| S4H | 1039 | 353 | 132 | 106 | 1630 |
+| ACUM | 306 | 168 | 83 | 170 | 727 |
 
 Eventos por fuente y ano (fecha de la llegada):
 
 | fuente | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | total |
 |---|---|---|---|---|---|---|---|---|
-| PD | 182 | 276 | 252 | 282 | 250 | 256 | 251 | 1749 |
-| PW | 35 | 57 | 56 | 62 | 55 | 59 | 54 | 378 |
-| ON | 240 | 391 | 380 | 425 | 385 | 367 | 336 | 2524 |
-| S60 | 620 | 969 | 773 | 927 | 845 | 784 | 637 | 5555 |
-| S4H | 187 | 305 | 229 | 300 | 295 | 251 | 199 | 1766 |
-| ACUM | 78 | 118 | 128 | 102 | 112 | 125 | 108 | 771 |
+| PD | 174 | 260 | 236 | 270 | 233 | 239 | 237 | 1649 |
+| PW | 34 | 56 | 52 | 60 | 50 | 53 | 49 | 354 |
+| ON | 227 | 372 | 360 | 401 | 365 | 340 | 317 | 2382 |
+| S60 | 583 | 899 | 722 | 870 | 784 | 713 | 582 | 5153 |
+| S4H | 169 | 285 | 211 | 283 | 269 | 232 | 181 | 1630 |
+| ACUM | 74 | 109 | 119 | 95 | 110 | 120 | 100 | 727 |
 
 Eventos por fuente, segmento (IS/OOS por fecha de llegada, corte 2024-11-25) y llegada:
 
 | fuente | IS llegada 1 | IS llegada 2 | IS llegada 3 | IS llegada 4+ | OOS llegada 1 | OOS llegada 2 | OOS llegada 3 | OOS llegada 4+ |
 |---|---|---|---|---|---|---|---|---|
-| PD | 1000 | 196 | 22 | 0 | 438 | 81 | 11 | 1 |
-| PW | 185 | 49 | 14 | 11 | 88 | 22 | 7 | 2 |
-| ON | 1495 | 253 | 33 | 4 | 619 | 102 | 17 | 1 |
-| S60 | 2272 | 975 | 449 | 360 | 915 | 335 | 142 | 107 |
-| S4H | 798 | 302 | 105 | 88 | 316 | 94 | 35 | 28 |
-| ACUM | 213 | 111 | 69 | 138 | 109 | 64 | 24 | 43 |
+| PD | 962 | 171 | 18 | 0 | 417 | 73 | 7 | 1 |
+| PW | 178 | 44 | 14 | 10 | 82 | 19 | 5 | 2 |
+| ON | 1445 | 216 | 28 | 2 | 594 | 87 | 9 | 1 |
+| S60 | 2129 | 901 | 421 | 334 | 847 | 300 | 129 | 92 |
+| S4H | 746 | 268 | 101 | 81 | 293 | 85 | 31 | 25 |
+| ACUM | 203 | 106 | 61 | 130 | 103 | 62 | 22 | 40 |
 
 Eventos por fuente y lado:
 
 | fuente | COMPRAS | VENTAS | total |
 |---|---|---|---|
-| PD | 909 | 840 | 1749 |
-| PW | 193 | 185 | 378 |
-| ON | 1301 | 1223 | 2524 |
-| S60 | 3035 | 2520 | 5555 |
-| S4H | 932 | 834 | 1766 |
-| ACUM | 311 | 460 | 771 |
+| PD | 864 | 785 | 1649 |
+| PW | 180 | 174 | 354 |
+| ON | 1228 | 1154 | 2382 |
+| S60 | 2825 | 2328 | 5153 |
+| S4H | 867 | 763 | 1630 |
+| ACUM | 294 | 433 | 727 |
 
-Eventos con llegadas hasta las 14:30 (variante V1, mismos eventos mas los de 13:30 a 14:30): PD 1944, PW 430, ON 2769, S60 6351, S4H 2007, ACUM 863.
+Eventos con llegadas hasta las 14:30 (variante V1, mismos eventos mas los de 13:00 a 14:30): PD 1944, PW 430, ON 2769, S60 6351, S4H 2007, ACUM 863.
 
-Eventos que son recuperados (la zona ya habia sido rota y recuperada antes de la llegada, a nivel de barra de 30 min): PD 12, PW 5, ON 23, S60 273, S4H 71, ACUM 42.
+Eventos que son recuperados (la zona ya habia sido rota y recuperada antes de la llegada, a nivel de barra de 30 min): PD 6, PW 5, ON 16, S60 243, S4H 59, ACUM 37.
 
-## 4. Conjunto de decision (union de las seis fuentes sin duplicados, R9b; ventana 13:30)
+## 4. Conjunto de decision (union de las seis fuentes sin duplicados, R9b; ventana 13:00)
 
 Un evento por grupo: mismo lado y sesion, llegadas a <= 30 min de la primera del grupo y franja solapada >= 50% con la de la primera. Se conserva la hora y el numero de llegada de la primera; la franja es la de la fuente de mayor prioridad (ACUM > S4H > S60 > PW > PD > ON).
 
-Eventos de decision: **7799** (de 12743 eventos por fuente en la misma ventana; 4944 eventos fundidos).
+Eventos de decision: **7277** (de 11895 eventos por fuente en la misma ventana; 4618 eventos fundidos).
 
 Por llegada y segmento:
 
 | llegada | IS | OOS | total |
 |---|---|---|---|
-| 1 | 3669 | 1614 | 5283 |
-| 2 | 1090 | 442 | 1532 |
-| 3 | 388 | 150 | 538 |
-| 4+ | 345 | 101 | 446 |
+| 1 | 3490 | 1520 | 5010 |
+| 2 | 981 | 396 | 1377 |
+| 3 | 352 | 130 | 482 |
+| 4+ | 318 | 90 | 408 |
 
 Por ano y llegada:
 
 | ano | 1 | 2 | 3 | 4+ | total |
 |---|---|---|---|---|---|
-| 2020 | 508 | 172 | 57 | 65 | 802 |
-| 2021 | 824 | 235 | 99 | 78 | 1236 |
-| 2022 | 779 | 201 | 69 | 68 | 1117 |
-| 2023 | 861 | 245 | 82 | 73 | 1261 |
-| 2024 | 771 | 264 | 88 | 66 | 1189 |
-| 2025 | 825 | 222 | 82 | 40 | 1169 |
-| 2026 | 715 | 193 | 61 | 56 | 1025 |
+| 2020 | 480 | 156 | 54 | 61 | 751 |
+| 2021 | 782 | 209 | 89 | 71 | 1151 |
+| 2022 | 741 | 183 | 62 | 62 | 1048 |
+| 2023 | 825 | 218 | 75 | 68 | 1186 |
+| 2024 | 735 | 239 | 77 | 60 | 1111 |
+| 2025 | 768 | 196 | 73 | 38 | 1075 |
+| 2026 | 679 | 176 | 52 | 48 | 955 |
 
 Por lado y segmento:
 
 | lado | IS | OOS | total |
 |---|---|---|---|
-| COMPRAS | 2879 | 1199 | 4078 |
-| VENTAS | 2613 | 1108 | 3721 |
+| COMPRAS | 2704 | 1108 | 3812 |
+| VENTAS | 2437 | 1028 | 3465 |
 
 Cuantas fuentes coinciden en un mismo evento de decision:
 
 | n_fuentes | eventos |
 |---|---|
-| 1 | 4645 |
-| 2 | 2231 |
-| 3 | 787 |
-| 4 | 127 |
+| 1 | 4329 |
+| 2 | 2081 |
+| 3 | 742 |
+| 4 | 116 |
 | 5 | 9 |
 
 Fuente que aporta la franja del evento de decision:
 
 | fuente_franja | eventos |
 |---|---|
-| PD | 818 |
-| PW | 148 |
-| ON | 1205 |
-| S60 | 3217 |
-| S4H | 1639 |
-| ACUM | 772 |
+| PD | 771 |
+| PW | 140 |
+| ON | 1143 |
+| S60 | 2982 |
+| S4H | 1514 |
+| ACUM | 727 |
 
 ## 5. Las dos definiciones de toque (pendiente de DAVID)
 
-La definicion de 'toque' es un [SUPUESTO] pendiente de DAVID (parametro `TOQUE_VARIANTE`). **rango** (la usada arriba): el minuto cuyo rango intersecta la franja, viniendo de fuera; una mecha basta. **cierre**: el minuto que cierra dentro de la franja, viniendo de fuera. En ambas hacen falta 30 min fuera de la franja entre un toque y el siguiente. Conteos de la variante **cierre** (misma ventana 13:30):
+La definicion de 'toque' es un [SUPUESTO] pendiente de DAVID (parametro `TOQUE_VARIANTE`). **rango** (la usada arriba): el minuto cuyo rango intersecta la franja, viniendo de fuera; una mecha basta. **cierre**: el minuto que cierra dentro de la franja, viniendo de fuera. En ambas hacen falta 30 min fuera de la franja entre un toque y el siguiente. Conteos de la variante **cierre** (misma ventana 13:00):
 
 Eventos por fuente y llegada:
 
 | fuente | rango ll.1 | rango ll.2 | rango ll.3 | rango ll.4+ | cierre ll.1 | cierre ll.2 | cierre ll.3 | cierre ll.4+ |
 |---|---|---|---|---|---|---|---|---|
-| PD | 1438 | 277 | 33 | 1 | 1312 | 208 | 22 | 1 |
-| PW | 273 | 71 | 21 | 13 | 242 | 60 | 15 | 8 |
-| ON | 2114 | 355 | 50 | 5 | 1929 | 301 | 33 | 1 |
-| S60 | 3187 | 1310 | 591 | 467 | 2994 | 1044 | 403 | 286 |
-| S4H | 1114 | 396 | 140 | 116 | 1013 | 306 | 98 | 73 |
-| ACUM | 322 | 175 | 93 | 181 | 318 | 183 | 97 | 154 |
+| PD | 1379 | 244 | 25 | 1 | 1253 | 185 | 18 | 0 |
+| PW | 260 | 63 | 19 | 12 | 230 | 54 | 15 | 7 |
+| ON | 2039 | 303 | 37 | 3 | 1853 | 252 | 25 | 0 |
+| S60 | 2976 | 1201 | 550 | 426 | 2782 | 949 | 367 | 266 |
+| S4H | 1039 | 353 | 132 | 106 | 936 | 272 | 93 | 66 |
+| ACUM | 306 | 168 | 83 | 170 | 302 | 172 | 89 | 141 |
 
-Conjunto de decision, llegadas 1 y 2 en IS (ventana 13:30): rango = 4759; cierre = 4466.
+Conjunto de decision, llegadas 1 y 2 en IS (ventana 13:00): rango = 4471; cierre = 4188.
 
 ## 6. Que es medido y que es supuesto
 

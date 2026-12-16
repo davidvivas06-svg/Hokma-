@@ -1,0 +1,21 @@
+{
+ "parametros_sha256": "aba739c71b29caf7c6aefe5976676bf33affd6c6b065d341f9e1824d1062e924",
+ "eventos_zona_sha256": "027e2a9ccb6f5b77639b985f0756542de2da8d44d3e92e428a0a4b2a5bfa88b0",
+ "eventos_zona_decision_sha256": "051626056dd1211f080f8bcbbba2f49661a716b314c6b8d0bd2f0c8843df49dd",
+ "supuestos_leidos_del_json": {
+  "ZONA_ARMADA": "si",
+  "CLASIF_EVENTO_FUNDIDO": "llegada_del_ancla",
+  "ACUM_SOLAPE_DENOMINADOR": "franja_mas_angosta",
+  "TOQUE_VARIANTE": "rango"
+ },
+ "variantes": {
+  "P": {
+   "eventos_fuente": 12743,
+   "eventos_decision": 7799,
+   "filas_senales": 76458,
+   "filas_senales_decision": 46794,
+   "entradas_fuente": 663,
+   "entradas_decision": 567
+  }
+ }
+}

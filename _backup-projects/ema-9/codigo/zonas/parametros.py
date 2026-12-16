@@ -19,10 +19,14 @@ def cargar(ruta=None):
         if grupo.startswith("_") or grupo == "origen":
             continue
         for nombre, d in cont.items():
+            if nombre.startswith("_"):          # '_nota' internas del JSON congelado
+                continue
             if not isinstance(d, dict) or "valor" not in d:
                 raise ValueError("parametro sin 'valor': %s.%s" % (grupo, nombre))
             if nombre in P:
-                raise ValueError("parametro repetido: " + nombre)
+                if P[nombre] != d["valor"]:
+                    raise ValueError("parametro repetido con otro valor: " + nombre)
+                continue                        # mismo valor en dos grupos (p. ej. TOQUE_VARIANTE): se acepta
             P[nombre] = d["valor"]
     P["_estado"] = crudo.get("_estado")
     return P

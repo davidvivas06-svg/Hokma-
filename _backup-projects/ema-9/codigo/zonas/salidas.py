@@ -43,7 +43,7 @@ def conteos_largo(R):
         if df.empty:
             continue
         g = df.assign(llegada=_grupo(df["n_llegada"].to_numpy()))
-        for vent, sub in (("13:30", g[g["hasta_1330"] == 1]), ("14:30", g)):
+        for vent, sub in ((R.base.P["ENTRY_END"], g[g["hasta_1330"] == 1]), (R.base.P["ENTRY_END_V1"], g)):   # hasta_1330 = hasta ENTRY_END base (nombre heredado)
             c = sub.groupby(["segmento", "ano", "lado", "llegada"]).size().reset_index(name="eventos")
             c.insert(0, "ventana", vent); c.insert(0, "conjunto", nombre)
             filas.append(c)
@@ -51,7 +51,7 @@ def conteos_largo(R):
 
 
 def _tab_eventos(df, filtro=None):
-    """pivots de eventos de la ventana base (13:30)."""
+    """pivots de eventos de la ventana base (ENTRY_END)."""
     d = df[df["hasta_1330"] == 1]
     return d
 
@@ -193,7 +193,8 @@ def resumen_md(R, Ralt, carpeta_rel, parametros_estado):
     A("> " + NOTA_NASDAQ + "\n")
     A("Archivos: `zonas_B.csv`, `eventos_zona.csv` (una fila por evento y fuente, con `dec_id` y `es_ancla`), `eventos_zona_decision.csv`, "
       "`conteos_zonas_eventos.csv`, `cuadro_zonas_2026-12-11.md/.csv`, `verificacion_zonas.md`.")
-    return "\n".join(L) + "\n"
+    txt = "\n".join(L) + "\n"     # etiquetas de ventana desde el JSON; la columna hasta_1330 conserva su nombre historico
+    return txt.replace("14:30", "@V1@").replace("13:30", P["ENTRY_END"]).replace("@V1@", P["ENTRY_END_V1"])
 
 
 # ------------------------------------------------------------------ cuadro de zonas (R31)

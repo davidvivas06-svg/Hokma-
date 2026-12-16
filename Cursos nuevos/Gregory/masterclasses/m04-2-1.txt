@@ -1,0 +1,1527 @@
+# GREGORY masterclass m04-2-1
+# archivo: 2 (1).mp4
+# idioma detectado: es
+# duracion: 02:28:03
+
+[00:00:00] frase que les enseñé ayer y les dije cuántas veces al día abres tus gráficos
+[00:00:08] cuántas veces al día abres tus gráficos cuántas veces al día abres tu meta
+[00:00:14] trader cuántas veces al día abres tu portafolio
+[00:00:19] si realmente al día tú abres tu gráfico para por aburrimiento como para decir a
+[00:00:25] ver qué está pasando y ponte a pensar cuántas veces al día estás abriendo tu
+[00:00:30] gráfico ya no es inversión es una lotería señores lo haces por ya por
+[00:00:37] diversión y el mercado financiero no es una diversión el mercado financiero es
+[00:00:44] lo que es es dinero es economía son finanzas que tienes que llevar a largo
+[00:00:52] plazo. Si al día de hoy abres tu MetaTrader solamente para satisfacer, es satisfacción
+[00:01:03] solamente y se lleva a un clímax que es lo que hablamos hace unos días. Entonces, señores,
+[00:01:11] a eso es lo que les trato de indicar, que cuando llegue esto no te encuentres con los
+[00:01:16] bolsillos vacíos. Cuando pase esto, vas a entender que, y cuando aprendas macroeconomía,
+[00:01:25] que es lo que yo les he enseñado a los que se han mentoreado conmigo, Floppy también
+[00:01:32] que está aquí detrás, realmente te hago ver cuál es el punto detrás de la economía
+[00:01:45] realmente
+[00:01:45] ¿no?
+[00:01:47] ¿cuál es el punto
+[00:01:49] realmente
+[00:01:49] de crear
+[00:01:50] riqueza
+[00:01:51] o patrimonio
+[00:01:55] en este mundo?
+[00:01:59] entonces
+[00:02:00] claro está
+[00:02:02] señores
+[00:02:02] que cuando aprendas esto
+[00:02:04] y te das cuenta
+[00:02:05] pandemia fue
+[00:02:06] la gran oportunidad
+[00:02:09] que lo vi pasar
+[00:02:10] por mis ojos
+[00:02:11] y no solamente yo
+[00:02:12] todos los que están
+[00:02:14] conectados aquí
+[00:02:14] todos los que están
+[00:02:17] conectados aquí, pandemia fue realmente la gran oportunidad que todos vimos pasar
+[00:02:27] por nuestros ojos. Pero ¿cómo nos agarró? Algunos sin liquidez y algunos con liquidez
+[00:02:34] pero no sabían qué hacer en una época de extremadamente miedo. Pero pandemia, señores,
+[00:02:43] Entonces, fue realmente la época donde los tipos de interés estaban cero, donde las acciones estaban ganga, donde Bitcoin estaba barato, donde oro estaba barato, donde los INE estaban baratos, donde petróleo, petróleo, Dios mío, yo digo, si al día de hoy tuviese la oportunidad de tener o pasar una nueva pandemia,
+[00:03:14] Estaría realmente llenándome de cash en el bolsillo
+[00:03:18] ¿Para qué?
+[00:03:20] Para que realmente cuando tenga la oportunidad
+[00:03:22] Como eso que pasó
+[00:03:24] Poder meterle dinero, señores
+[00:03:27] Y ahora entiendo por qué el viejo de Warren Buffett
+[00:03:32] Es un zorro viejo
+[00:03:33] Hace un año
+[00:03:35] Se puso en cash
+[00:03:37] Y es por eso que siempre voy a decir
+[00:03:41] Más tiempo pasas en el mercado
+[00:03:46] y de calidad y con un nivel macroeconómico, señores, el mercado te va a volver millonario.
+[00:03:53] Y no es mentira, el mercado te va a volver millonario, pero no de la noche a la mañana.
+[00:04:01] Realmente, si sabes entender a proyectarte de 5 a 10 a 15 a 20 años, vas a ver ello.
+[00:04:08] Y tú dirás, pero 5, 10, 20 años, ¿qué voy a hacer?
+[00:04:16] Pero señores, es lo que nos tocó vivir
+[00:04:19] Al día de hoy, pues cuánto me hubiese gustado que mi papá sea millonario
+[00:04:24] Para que al día de hoy cuando lo que tenga le diga
+[00:04:26] Hoy ármame un portafolio de 10 millones de dólares y ya estoy
+[00:04:29] Pero no, tal vez eres el que tiene que generar patrimonio
+[00:04:33] Para sus siguientes generaciones
+[00:04:36] Y Abafé se retiró, pero antes que se retire se puso en cash
+[00:04:41] ¿Y qué creen que compró?
+[00:04:44] ¿Qué creen que compró Warren Buffett?
+[00:04:48] averigüen qué compró, qué compró Warren Buffett, qué hizo con todo el dinero de cash que se puso, averigüen, solamente les digo cuando, muy bien Sebastián, letras del tesoro, yo decía, ¿por qué este loco está comprando bonos?, decía, ¿por qué este loco está comprando bonos?, no me explicaba y decía, ¿por qué?, ¿por qué?, ¿por qué está comprando bonos?, y al día de hoy me respondo yo mismo por qué estaba comprando bonos,
+[00:05:16] Y es la pasión señores, yo les puedo decir que la música es mi pasión, pero la economía es algo que realmente amo porque es especulación creativa, es arte señores.
+[00:05:39] Y es como la música, la música también es arte
+[00:05:42] Tienes que armar pieza a pieza para que armes una canción
+[00:05:47] La economía es lo mismo
+[00:05:49] Tienes que armar pieza a pieza para tener una teoría
+[00:05:52] Y es lo bello porque solamente les pido que aprendan y amen a leer
+[00:05:59] Yo odio leer señores, yo desde joven odiaba leer
+[00:06:03] Pero desde que conocí la macroeconomía y la economía
+[00:06:05] O sea, agarro un libro, me paso todo el día leyendo, entro a un post donde realmente hay data y me puedo estar dos horas ahí, leyendo y leyendo, porque la lectura es lo que te hace sabio.
+[00:06:24] Y no por nada, señores, Drachmiller, Soros, Ray Dalio, Warren Buffett, todos son muy cultos. Escuchen realmente sus entrevistas, son muy cultos. Te hablan hasta de cultura, te hablan desde los ciclos, te hablan todo realmente desde la cultura.
+[00:06:44] Y para mí es una filosofía. Entonces, ¿a qué es lo que voy al día de hoy? Que si al día de hoy por nuestros ojos está pasando una caída, no pienses que la caída es tu gran oportunidad para hacer dinero.
+[00:06:59] Si ya se fue y si ya se va y si ya está pasando, déjalo ser. Sé una persona con mucha calma para que cuando llegue la oportunidad, puedes apretar el gatillo y iniciar a generar dinero, señores.
+[00:07:15] Y eso es lo que muy probablemente nos pueda dar este ciclo económico. Entonces, si se viene este nuevo ciclo económico, que aún no les puedo decir que se está transformando en un ciclo bajista o cataclismo, como lo dice la revista, pero si pasa hay que estar preparados.
+[00:07:35] si pasa hay que estar preparados, hay que tener cash
+[00:07:40] si Warren Buffett lo está haciendo, hay que tener cash
+[00:07:43] si Trump Miller el día de hoy dijo yo ya no estoy en las acciones oficialmente
+[00:07:49] ya no estoy en acciones
+[00:07:50] señores te están diciendo, realmente en la cara te están diciendo
+[00:07:55] me estoy alejando por un momento de las acciones
+[00:07:59] O sea, presten mucha atención a las palabras de gente que ha hecho realmente historia en estos mercados.
+[00:08:10] Drang Miller estuvo detrás de la quiebra del Banco de Inglaterra.
+[00:08:19] Warren Buffett lleva años generando un 20 a un 25% anual, señores, por mucho tiempo.
+[00:08:30] Entonces, ¿qué es lo que pasa en esto?
+[00:08:35] Es que tienen que aprender a escuchar
+[00:08:37] Muchos me siguen, por ejemplo, por Yosewi
+[00:08:41] Yo admiro a esa persona
+[00:08:43] Yo admiro a Yosewi porque tiene una habilidad
+[00:08:45] Tiene una habilidad realmente, pues, de lectura al mercado
+[00:08:51] Que me admiro, admiro
+[00:08:54] Y cuando lo escucho digo ¡Wow!
+[00:08:56] Y ustedes tienen que iniciar, señores
+[00:08:58] es admirar a las personas correctas, las personas que te hablan con postura y con algo muy diferente.
+[00:09:08] Y eso es lo que ustedes tienen que absorber.
+[00:09:12] Al día de hoy, y ayer les mostraba y les decía, el 95% allá de los educadores con mucho respeto te enseñan lo mismo.
+[00:09:21] ¿Cuántas personas te enseñan macroeconomía y fundamentales al día de hoy?
+[00:09:27] ¿Cuántas personas al día de hoy te enseñan macroeconomías fundamentales?
+[00:09:31] ¿Cuántas personas al día de hoy te hacen un live con 3.000 personas como yo sé
+[00:09:37] y decirte, esa vaina va a caer y con los huevos en la mesa, eso va a caer?
+[00:09:43] Esa es admiración, para mí es admiración total.
+[00:09:46] Entonces, aprendan también a seguir a quien quieren que sea su inspiración.
+[00:09:55] Entonces, ¿cuánto pesa esta manía, señores?
+[00:09:58] Y hay que ver, es muy importante entender cuánto pesan estas manías, ¿por qué? Porque estas manías, señores, son clave detrás de todo esto, ¿no? Porque las 10 grandes de la IA pesan 40% de la bolsa, ojo con ello, señores, ¿ya? Ojo con ello.
+[00:10:19] Por eso es muy importante entender cuánto está pesando la inteligencia artificial, por no decir la tecnología, el día de hoy en la bolsa.
+[00:10:32] Por ejemplo, el rango del Nifty Fifty y del 2000, vamos a ver aquí, por ejemplo, si nos vamos a ver las épocas de los ferrocarriles.
+[00:10:42] estamos hablando de manías, ojo con eso
+[00:10:46] no sé si sepan, pero les invito a que lean un poco las burbujas
+[00:10:54] al menos leen un libro, les recomiendo los tulipanes
+[00:10:57] es un libro de las burbujas que vas a aprender un montón
+[00:11:00] ya es un librazo
+[00:11:01] en el libro de los tulipanes vas a entender las burbujas que han existido
+[00:11:07] cómo se forman, qué es lo que pasa y todo ello
+[00:11:09] Entonces, por ejemplo, los ferrocarriles fue también una manía, porque en esa época todos se iniciaron a invertir en los ferrocarriles.
+[00:11:22] Se volvió una manía total, el que menos no quería perderse de ello.
+[00:11:26] Y podemos ver una manía del 63%, señores.
+[00:11:31] Eso fue una de las más grandes de la historia.
+[00:11:35] No sé si lo sabían, ¿no?
+[00:11:39] Después vemos en Japón, en 1989, tuvo una manía del 44%, la tecnología y el telecom, que es el punto com, por ejemplo.
+[00:11:58] El punto com, en los años 2000, llegó a un 41% de manía.
+[00:12:09] El Nifty Fifty en 1972 llegó a una manía de un 40% y al día de hoy las 10 grandes de la IA, que estamos al día de hoy, podemos ver que estamos a un 40% de la manía.
+[00:12:31] Y pues en los años 20 las eléctricas y el telecom, también que tuvo su manía con un 36%.
+[00:12:39] Si ustedes se dan cuenta, señores, la manía de la bolsa, al día de hoy, ¿dónde está la inteligencia artificial?
+[00:12:48] Está muy similar al Nifty Fifty. ¿Alguien sabe qué es el Nifty Fifty? ¿Cuál fue esa manía? ¿Alguien sabe?
+[00:12:58] Si no, para explicar. Pero me imagino que sí, ¿no? Lo que pasó en 1972.
+[00:13:06] A ver, alguien que sepa, vamos a ver. Al menos uno debe saber, es imposible que nadie sepa cuál era la manía del nifty-fifty. ¿Tú, Floppy? No, tampoco. A ver, a ver, la manía del nifty-fifty. A ver, si alguien sabe, a ver ahí.
+[00:13:51] Exacto Alex, era la época en pocas palabras te decían comprar y nunca vender
+[00:14:11] Era como decir al día de hoy lo que dicen mano de diamante
+[00:14:16] Como te insinuaban a entender que pues tenías que comprar y mantenerlas
+[00:14:27] Entonces, era una época donde te decían que literalmente lo que estás viendo es un precio ganga.
+[00:14:38] Entonces, no sé, vamos a poner que ahorita lleguen y te digan, no, ahorita, imagínate cuando el mercado estaba arriba,
+[00:14:46] te digan, no, ahorita está baratísimo, compra porque eso, holding, sigue comprando.
+[00:14:51] Entonces, literalmente eso fue la época del nifty-fifty, ¿no? Exacto, exacto, porque eran, o sea, era como decir los índices, ¿no? El Dow Jones, el S&P 500, o sea, te decían, estas son, estas siempre, ¿no? Y se volvió pues una manía.
+[00:15:16] Y si ustedes se pueden dar cuenta señores, el punto com ya llegó a una manía de 41% y miren cómo estamos respecto a hoy.
+[00:15:33] Y estamos hablando con data, no estamos hablando con especulación. Estamos hablando con data. Miren ahí. Al día de hoy, la manía de la inteligencia artificial está a nada de tener la misma manía de las tecnológicas que tuvimos en el 2000.
+[00:15:55] solo que las tecnológicas llegaron pues a un 41% y ahora las IAS a un 40%
+[00:16:03] entonces señores, ahí realmente pues estamos casi cerca, estamos en esos niveles
+[00:16:16] porque estamos al mismo nivel del Nifty Fifty señores, estamos en el mismo nivel del Nifty Fifty
+[00:16:21] Y eso es clave. ¿Por qué? ¿Por qué, señores? Y aquí les puse aquí abajo algo muy puntual. Pero, ¿qué es lo que vemos en las 10 grandes de la inteligencia artificial? Que es el 40% de la bolsa.
+[00:16:42] Es el rango muy similar al Nifty Fifty, pero no es el récord que tuvieron los ferrocarriles, pero está en una zona de burbuja, que es lo que lo hemos visto en estas tres burbujas que pasaron a lo largo de nuestros tiempos.
+[00:17:01] Y la magnífica 7 llevan más de un año sin ganar. Entonces, eso es muy puntual, no es algo que me estoy inventando, sino lo dice el propio BOFA, que ustedes pueden buscar en BOFA Global Research para que puedan entender.
+[00:17:20] La tecnología gana, el inversor pierde. Esto es algo muy puntual para poder, ¿cómo se llama?, darle seguimiento.
+[00:17:37] Dice, ¿se podría decir que es una alerta grande a tener en cuenta? Sí, Gonzalo, sí, exacto, porque ya está en el mismo nivel del Nifty Fifty.
+[00:17:45] Está en el mismo nivel del Nifty Fifty, literalmente a 1% menos del .com, no supera lo de los ferrocarriles, que ese sí fue una manía mucho más fuerte,
+[00:17:55] ya pero está en los niveles de burbuja entonces en este caso pues la tecnología gana el inversor
+[00:18:07] pierde como así gregory la tecnología gana y el inversor pierde en este caso hay que puntualizar
+[00:18:16] desde algo desde una tesis ya que por ejemplo el tren que pasó el tren cuando llegó el tren
+[00:18:22] El tren cambió el mundo, así como llegaron los aviones, ¿no?
+[00:18:26] Pero realmente el tren cambió el mundo, ¿ya?
+[00:18:30] Y en su época, pues, de auge, en su época de auge, sus acciones subieron un 200%, ¿no?
+[00:18:42] Entonces, en esa época, si nosotros podemos ver, en el auge, ganó un 200%, ¿ya?
+[00:18:49] Y pues sus acciones subieron un 200%, cayeron un 50%, después subieron unos 150%, después cayeron un 45%, subieron 170% y después cayeron un 30%.
+[00:19:11] El que apostó por la tecnología, por ejemplo, el que invirtió en tecnología, tenía razón, pero al inicio.
+[00:19:25] El que compró por euforia, perdió. El que compró literalmente en el pico, pero estamos hablando de contratos, y en el tema de acciones peor todavía.
+[00:19:38] El que compró ahí arriba realmente compró por euforia. ¿Por qué pasa esto señores? ¿Por qué siempre pasa de esta manera? Porque en cada revolución tecnológica, ya porque el tren es tecnología o no? ¿Fue tecnología o no el tren?
+[00:19:59] A ver, el tren es tecnología, muy bien, entonces por eso es muy puntual, es muy puntual señores, aquí hay que entender señores, el tren es una tecnología que fue en su época, pero cada revolución tecnológica todos invierten para ser qué?
+[00:20:29] Para ser el ganador. Pero no todos pueden ganar, señores, y eso es algo puntual que tienen que entender, ¿ya? Se invierte por adelantado, ¿ya? ¿Por qué? Porque la demanda real lo va a justificar, señores.
+[00:20:45] y cuando por lo general el mercado inicia a oler ya que habrá perdedores
+[00:20:55] van a iniciar a empezar las quiebras y que inician en las quiebras a depurar todo
+[00:21:02] con el internet pasó lo mismo señores
+[00:21:06] quien compró el Nasdaq en el 2000 esperó unos 15 años para recuperar su dinero
+[00:21:15] Ojo con eso, quien compró Nasdaq en el 2000, esperó unos 15 años para recuperar su dinero
+[00:21:25] Ojo con ello, como se dice, para que vos ganes, alguien tuvo que perder, exacto Pablo
+[00:21:35] La idea puede cambiar el mundo señores, y aún así el inversor puede perder
+[00:21:42] eso es algo que les quiero enseñar al día de hoy
+[00:21:47] ¿por qué? porque esta caída que estamos viendo al día de hoy
+[00:21:52] viene de una manía que tranquilamente se pueden dar cuenta
+[00:21:56] que en los últimos seis meses, en este año
+[00:22:00] ya los mencioné en el slide anterior
+[00:22:03] de cómo la parte de los semiconductores
+[00:22:10] se multiplicaron por 4, unos 400% señores. Entonces al ser una manía pues va a llegar
+[00:22:20] un momento donde tienen que vender sus posiciones. La cadena del ciclo de capital, el precio
+[00:22:31] SOX menos 38%, NVIDIA menos 40%. Inversión todavía no, inversión récord que se tuvo
+[00:22:42] 201.9 millones, mil millones disculpen, en el tercer trimestre.
+[00:22:51] El empleo todavía no, ya paró un 4.1% y 165 mil empleos.
+[00:23:02] ¿Recesión? No, el adelantado de la OCDE sigue subiendo, que es el G7, que es lo que le estaba mostrando.
+[00:23:10] Bajista, no todavía, el SP está en corrección a un 11.6%.
+[00:23:16] Y es por eso que les decía, ya tenemos, y ahorita les voy a mostrar qué alertas ya nos están mostrando.
+[00:23:22] Y para mí, ya he visto tres alertas.
+[00:23:25] Y que se monte ahora, se pueda montar la economía, eso ya es clave para decir
+[00:23:31] que estamos ante una caída muy, pero muy importante en los mercados financieros.
+[00:23:37] En el 2000 la inversión de la tecnología crecía cerca a un 15% anual, en el año 2000, ojo con ello, en el año 2000 la tecnología estaba creciendo casi cerca a un 15% anual cuando la bolsa hizo techo, ya, 13 meses después ya era negativa.
+[00:23:59] hoy crece del 19% señores
+[00:24:04] ya, el orden siempre fue lo mismo
+[00:24:08] precio, inversión y recesión
+[00:24:12] a eso es donde yo les digo
+[00:24:14] la vida económica es un ciclo
+[00:24:17] y cuando tú entiendes el ciclo
+[00:24:20] ya, cuando tú entiendes el ciclo
+[00:24:23] Pero, pues, ¿sabes cuándo tienes que apostar duro? ¿Sabes cuándo tienes que apostar suave? ¿Sabes cuándo tienes que apostar más a la alza que a la baja? ¿Sabes cuándo estás apostando en contra de la tendencia?
+[00:24:38] sabes cuando estás apostando ya de acuerdo al ciclo económico que estás por eso siempre va a
+[00:24:48] tener el mismo orden precio inversión recesión y eso lo hemos pasado siempre en este caso la
+[00:25:01] inversión récord caja negativa ya esta es la parte que quiero hablarles que es el capex ya
+[00:25:09] Es muy importante darle seguimiento si ustedes operan índices, señores, o acciones, pues hay que entender bastante la caja libre para poder sustentar cómo están esas empresas, ¿no?
+[00:25:21] Entonces, por ejemplo, aquí podemos ver la inversión récord que tuvo, pues, en este caso, todo el tema de la inteligencia artificial, que aquí dentro, pues, podemos ver Coifin, Alphabet, Amazon, Meta, Microsoft, todos están combinados dentro, ¿ya?
+[00:25:41] Y podemos ver aquí, si ustedes se pueden percatar, la inversión de las cuatro grandes, ya, fue de 201.9 millones en un solo trimestre, señores, en un solo trimestre, ya, y la roja, que ustedes ven ahí abajo, la roja es lo que queda de caja después de invertir.
+[00:26:04] Miren, la roja, y aquí es cero, señores, para que puedan ver, ahí es cero
+[00:26:09] La roja es la caja, ¿ya?
+[00:26:14] Entonces, si ustedes se dan cuenta, aquí, miren aquí
+[00:26:19] 2024, aquí es el primer trimestre, segundo trimestre de 2024, tercer trimestre, cuarto trimestre, ¿ya?
+[00:26:26] Y aquí es 2025, para que se puedan dar cuenta aquí que les estoy mostrando, ¿ya?
+[00:26:31] por ejemplo si ustedes se pueden ver el auge inició desde 2024 la caja junto a la inversión
+[00:26:39] y van juntos mira era un buen auge ya en inicio de 2025 ustedes pueden ver como la caja inició
+[00:26:47] ser negativa no hacia cero sino negativa pues menos de lo que era me regala un vasito de agüita
+[00:26:54] por favor gracias si tibio y después un cafecito por favor gracias ya entonces señores si ustedes
+[00:27:04] se pueden percatar en el 2025 ya en el 2025 la caja inicia a caer las inversiones inician a
+[00:27:15] subir pero sigue habiendo dinero sigue habiendo dinero se va expandiendo la inversión se repone
+[00:27:24] la caja nuevamente miren aquí y hasta 2025 el último trimestre por eso pueden ver ahí el último
+[00:27:36] trimestre sin juntos es un poco más sano pero inicio de 2026 ya inicio de 2026 inicio de 2026
+[00:27:49] señores pues pueden ver como la inversión inicia a subir y el primer
+[00:27:54] trimestre cuál es el primer trimestre enero febrero marzo hasta marzo podemos
+[00:27:59] ver hasta marzo que la caja inicia a caer y la inversión inicia a subir hasta
+[00:28:06] ahí todo bien porque todavía hay caja tal vez menos pero sigue habiendo caja
+[00:28:11] después nos vamos a ver el segundo trimestre cuál es el segundo trimestre
+[00:28:18] junio, julio, agosto, enero, febrero, marzo, abril, mayo, junio, hasta el segundo trimestre, que es junio, la inversión aumentó, ya, y la caja inició a caer, estaba por debajo de cero, no estaba por debajo de cero aún, aún no estaba por debajo de cero,
+[00:28:37] Y inicio, señores, ya para entrar al tercer trimestre, que el tercer trimestre, ¿cuál es? Julio, agosto y septiembre, ya, julio a septiembre, la caja inicia a ser negativa y la inversión sigue subiendo, pero la caja ya es negativa, señores.
+[00:29:02] Entonces, hoy, hoy señores, ya, estas empresas estaban generando dinero al inicio, ¿no? Pero hoy lo queman, señores, en centros de datos, para no quedarse atrás en la carrera de la inteligencia artificial.
+[00:29:28] Gregory, ¿cómo así?
+[00:29:29] Por eso es muy importante entender detrás de estas empresas,
+[00:29:33] ¿qué tienes que seguir?
+[00:29:35] Los centros de datos.
+[00:29:37] Gregory, ¿y cómo hacer los centros de datos?
+[00:29:39] Busca en chat GPT, en cloud y busca centro de datos.
+[00:29:43] Muéstrame, ¿qué ETFs representan a centro de datos?
+[00:29:47] ¿Ya?
+[00:29:48] ¿Qué ETFs me representan en los centros de datos?
+[00:29:52] Entonces, si los centros de datos son lo que al día de hoy está armándose la demanda para expandirse y no quedarse atrás, en tres años llevan invertidos, señores, 1.6 billones de dólares invertidos.
+[00:30:11] O sea, están invirtiendo. No es malo porque recuerden, y les vuelvo a explicar para los que están en el VIP o para los que están también ahí en vivo. Recuérdense. Growth versus Value.
+[00:30:33] Value. El value, por ejemplo, es, ¿cuál vendría a ser el value? A ver, entre Dow Jones y Nasdaq, ¿cuál es value? Dow Jones. Muy bien. Dow Jones es value.
+[00:30:47] Y Growth, ¿cuál sería Growth? El Growth sería Nasdaq. ¿Cómo funciona un Growth? Un Growth, sus ganancias no están al día de hoy. Un Growth se basa en sus ganancias a largo plazo, en las expectativas, en lo que podrían ganar.
+[00:31:08] ¿Por qué al día de hoy
+[00:31:10] Se le hace un poco pesado al growth
+[00:31:12] Que viene a ser tecnología?
+[00:31:14] Porque estamos hablando
+[00:31:15] ¿Cuánto voy a ganar después?
+[00:31:18] Porque un ejemplo de growth
+[00:31:19] Que hemos visto
+[00:31:21] Uber
+[00:31:22] Uber fue un claro growth
+[00:31:25] Que no ganó ni bien
+[00:31:27] Se creó
+[00:31:29] Busquen la historia de Uber
+[00:31:31] Uber recién hace poco
+[00:31:33] Inició a ganar
+[00:31:34] Recién hace poco inició a ganar
+[00:31:38] Porque todo es inversión tras inversión
+[00:31:40] Tras inversión
+[00:31:41] Muchas gracias
+[00:31:42] Es inversión tras inversión
+[00:31:45] Tras inversión
+[00:31:45] Entonces, inversión tras inversión
+[00:31:53] Tras inversión
+[00:31:54] Todos, todos
+[00:31:57] Absolutamente todo lo que es growth
+[00:31:59] Se basa en expectativas
+[00:32:01] Por eso cuando salen
+[00:32:03] Los reportes de las empresas
+[00:32:05] Ya cuando salen
+[00:32:07] Los reportes de las empresas
+[00:32:08] No solamente es cuánto ganaron
+[00:32:11] Sino cuál es su expectativa de ganancia. Eso es importante. ¿Cuánto es su próxima expectativa de ganancia? ¿Por qué? Porque ahí es donde se basan los inversionistas. ¿Me entienden?
+[00:32:25] Ahora, a que inviertan bastante no es necesariamente malo. ¿Por qué? Porque si esa inversión inicia a dar frutos, pues ganamos todos.
+[00:32:43] ¿No? Ganamos todos. Entonces, pero, ¿en la cadena qué pasa? Si la acción cae y la caja es negativa, ¿cuánto tiempo más sigue invirtiendo así un directorio?
+[00:33:00] Esa es la pregunta, señores. Si la caja está negativa y las acciones inician a caer, ¿cuánto tiempo más sigue invirtiendo así un directorio?
+[00:33:14] En enero, con los resultados que vamos a tener en enero, vamos a tener la guía de todo el 2027 y ahí probablemente es donde vamos a saber.
+[00:33:30] Porque si quieren invertir más, en este caso, si están buscando más inversión, porque obviamente se están quedando sin caja,
+[00:33:40] ya sin caja y están buscando más inversión, si tienen los tipos de interés alto, ¿qué es lo mejor que vas a poder buscar?
+[00:33:54] ¿Qué es lo que vas a buscar? ¿Renta variable o los bonos que me están pagando mucho más?
+[00:34:10] Melvin, ¿puedes dejar de rayar la pantalla, por favor? Si no te voy a sacar, te bloqueo y ya nunca más entras.
+[00:34:22] Entonces, ¿qué es lo que les menciono en esto, señores?
+[00:34:30] Al día de hoy tienen una caja negativa y es muy importante entender por qué hay una competencia de inteligencia artificial.
+[00:34:38] Les voy a dar un claro ejemplo para que abran un poco los ojos.
+[00:34:43] Porque la gran mayoría lo ve desde ahí, pero pocos ven desde la otra perspectiva que está generando la inteligencia artificial.
+[00:34:51] Pero solamente les voy a mostrar en un mundo que de seguro lo han visto también.
+[00:34:57] ¿Ustedes sacan Hitfield?
+[00:35:00] La creación de imágenes de inteligencia artificial y todo esto.
+[00:35:07] ¿Saben quién es el dueño de Hitfield?
+[00:35:09] El dueño de Hitfield son los dueños de TikTok.
+[00:35:13] Y así como Hitfield están otras empresas más.
+[00:35:18] ¿Ya? Se han dado cuenta que cuando inició esta manía de crear videos, los créditos estaban muy caros para generar las imágenes.
+[00:35:32] Al día de hoy, todos están compitiendo para que puedan usar sus servicios.
+[00:35:40] Y cuando todos compiten, ¿el precio qué pasa con el precio de sus servicios?
+[00:35:46] ¿Qué pasa con el precio de sus servicios, señores?
+[00:35:50] Al ser competitivo, bajan
+[00:35:57] Los precios inician a caer
+[00:36:01] ¿No se han dado cuenta que Gifil está iniciando a bombardear por todos lados?
+[00:36:07] 50% de descuento
+[00:36:09] Tienes 30 días gratis
+[00:36:14] No sé, este último salió como que
+[00:36:17] paga anual y tienes, literalmente no tienes ya, tienes más de 9 mil créditos.
+[00:36:25] Entonces, ¿se han percatado que cada inteligencia artificial que al día de hoy
+[00:36:30] que están usando, están sacando mucha oferta?
+[00:36:34] ¿Por qué? Porque está iniciando ya esa competencia.
+[00:36:39] Ahora, cuando hablamos de esas competencias, detrás vienen los centros de datos.
+[00:36:45] Y cuando vienen detrás los centros de datos y tú bajas el precio para competir y tu caja encima es negativa, entonces, ¿qué es lo que tiene que pasar hacia esto?
+[00:36:59] Para que recuerden que cuando una empresa entra a cotizar en una acción, señores, cuando una empresa entra a cotizar en una acción es por búsqueda de liquidez.
+[00:37:12] es por búsqueda de liquidez
+[00:37:15] porque esa liquidez lo van a usar
+[00:37:17] ¿me entienden?
+[00:37:18] entonces
+[00:37:19] si no hay demanda
+[00:37:23] hacia sus acciones
+[00:37:24] la liquidez va a iniciar a caer
+[00:37:26] y encima tienes tipos de interés altos
+[00:37:29] que probablemente por una inflación
+[00:37:31] que todavía se puede mantener
+[00:37:32] ¿qué es lo que va a pasar?
+[00:37:36] ¿qué creen que es lo que va a pasar ahí?
+[00:37:41] claro, ejemplo
+[00:37:42] de inversión
+[00:37:44] y caja negativa
+[00:37:45] Claro ejemplo de inversión y caja negativa
+[00:37:51] Entonces ahí es el punto señores que uno tiene que iniciar a entender
+[00:37:57] Vamos a la siguiente slide
+[00:38:01] El apalancamiento, algo que también ustedes pueden seguirlo
+[00:38:09] Por ejemplo pueden buscar todo esto en los datos de la FINRA
+[00:38:12] El apalancamiento, la alarma que tuvimos en el verano
+[00:38:17] Y eso es muy importante porque el apalancamiento, señores, es de la deuda, que es justo lo que les hablaba al inicio, la deuda de margen, cuánto va creciendo en el año.
+[00:38:30] Entonces, sólo en el 2000, 2007, 2021 y 2026, logramos ver ese apalancamiento bastante alto.
+[00:38:43] Por ejemplo, vamos a ver todos esos apalancamientos que hubo anteriormente y qué es lo que pasó con los mercados financieros.
+[00:38:52] Por ejemplo, si vemos un apalancamiento del 50%, que es una media, por ejemplo en el 2000, ¿qué pasó en el 2000?
+[00:39:03] Vimos caída en los mercados.
+[00:39:06] Vimos un apalancamiento en el 2007, miren ahí.
+[00:39:12] Pueden buscar en el FINRA.
+[00:39:15] Todos estos datos vienen del FINRA, señores, o sea, y el FINRA es gratuito, o sea, pueden entrar y pueden bajar todos esos datos.
+[00:39:27] ¿Qué más? Y ahí pueden ver lo que pasó, pues, cuando pasó el 50% de apalancamiento y podemos ver, pues, que cayó en el 2000, en el 2007 cayó, pues, la burbuja.
+[00:39:43] Después, a lo largo del tiempo, no hubo apalancamiento y después vimos un apalancamiento fuerte en el año 2021.
+[00:39:50] en el 2021 lo mismo, vimos una caída en la época de tipo de interés
+[00:39:56] y en el 2026 nuevamente señores estamos en un apalancamiento por arriba de 50
+[00:40:05] entonces después, como se llama después de bastante tiempo
+[00:40:15] Si ustedes se pueden percatar, pues aquí el apalancamiento de la deuda de margen estuvo alto, por arriba del 50, aquí también, aquí lo mismo y el día de hoy estamos en el mismo nivel, señores.
+[00:40:32] Finra, si no conocen Finra, pues en qué estamos operando, ¿no?
+[00:40:37] Entonces, como dice Franji en el chat del VIP, deuda más caja negativa no es una buena combinación, más inflación, peor.
+[00:40:59] Entonces, cada vez que ha caído o cada vez que ha subido el apalancamiento por arriba de 50, hemos tenido caídas muy interesantes en los mercados financieros.
+[00:41:11] Al día de hoy, nuevamente, pues así al igual como en 2021, también pues hemos llegado a un apalancamiento bastante alto y probablemente, por eso les digo, el día de hoy les voy a mostrar qué datos nos muestran para poder entender que no solamente es una caída que estamos viendo al día de hoy,
+[00:41:31] sino que esas caídas pueden durar de seis meses, nueve meses, hasta un año y medio de caídas en los mercados.
+[00:41:40] Entonces, ¿qué es lo que puede pasar? Que tengamos todo un 2028 negativo, 2027 disculpe, todo un 2027 negativo.
+[00:41:50] Eso sería algo muy puntual.
+[00:41:52] Aquí, por ejemplo, podemos ver cuántos, ya, ustedes, por ejemplo, pueden ver en este gráfico, cuántos se endeudaron para comprar acciones, ya, cuántos se endeudaron para comprar acciones, señores.
+[00:42:15] ¿Por qué? Porque esto es algo muy importante, esta data que les estoy mostrando aquí
+[00:42:23] Porque es lo que te muestra como las personas se endeudan por querer hacer dinero pues hacia una manía
+[00:42:31] Entonces esa deuda pues lo hemos visto por ejemplo en marzo del 2000
+[00:42:39] vemos como esa deuda se dispara a casi 300 mil millones de dólares
+[00:42:48] ya casi 300 mil millones de dólares en el 2000
+[00:42:53] ustedes pueden ver ahí que se va a ese margen
+[00:42:56] en el 2007 se fueron a 416 mil millones
+[00:43:02] ya se fueron en la deuda, o sea se endeudan para entrar a esas manías
+[00:43:08] En el 2021, 936.000 millones se endeudaron y al día de hoy, señores, pues, ¿cuánto tenemos aquí? 1.5, pues, literalmente un billón y medio de dólares.
+[00:43:28] 1.5 mil millones o en este caso un billón y medio de dólares prestados para comprar acciones, prestados para comprar acciones.
+[00:43:45] acciones. Más de redonde sacas esos datos. Esa es mi tarea, pues, señores. Esa es mi
+[00:43:53] tarea. Es lo que yo les digo, investigar. Y eso se llama análisis research, señores.
+[00:44:00] Y yo les he dicho, todo les estoy poniendo de donde lo voy sacando, porque ustedes pueden
+[00:44:04] buscar. La fuente para mí siempre sigue siendo el FINRA. El FINRA, ahí tienes todos
+[00:44:11] los datos, a ver qué es el FINRA y ahí pueden encontrarlo. Entonces, por ello es muy importante
+[00:44:21] entender, señores, cuánto estamos endeudados al día de hoy. O sea, 1.5 billones de dólares
+[00:44:31] endeudados para comprar acciones, señores. Claro, el mercado también es grande, eso
+[00:44:39] hay que entenderlo también, ¿no? Porque recuerden que los precios de las acciones
+[00:44:44] también van subiendo. Por eso, no solamente vamos a mirar solo el nivel, sino cuál, señores,
+[00:44:53] cuál creen que es el punto que uno tiene que mirar. No solamente hay que mirar a qué
+[00:44:57] nivel de endeudamiento están, sino cuál creen que es el segundo factor. Cuál creen
+[00:45:03] que es el segundo factor más allá de cuánto se están endeudando. Cuál creen que es
+[00:45:11] el siguiente factor? No solamente es ver cuánto dinero se están endeudando, sino cuál creen
+[00:45:22] que es el siguiente factor. Lo hemos visto hace poco y lo hemos visto en las manías.
+[00:45:29] ¿Cuál sería? ¿Cuál creen que es? Es la velocidad con la cual se endeudan. Por eso
+[00:45:52] les digo, o sea, ver un gráfico te lo puedo mostrar, pero ver que están en un precio
+[00:45:59] de deuda, te lo puedo mostrar, pero
+[00:46:01] la clave es la velocidad
+[00:46:03] y es por eso que a los del VIP yo les
+[00:46:05] dije, ¿puede rotar
+[00:46:08] el dinero de aquí a aquí?
+[00:46:10] Sí, pero ¿en cuánto
+[00:46:12] tiempo lo hace?
+[00:46:13] XLP y XLI
+[00:46:15] puede seguir subiendo
+[00:46:17] normal, tranquilo, pero
+[00:46:19] que haga esto en una rotación
+[00:46:22] eso es una alarma
+[00:46:23] eso es una alarma
+[00:46:26] entonces, que se endeuden
+[00:46:28] miren, las épocas donde se endeudan
+[00:46:31] duro, miren, miren, quiero que vean esto, viene despacio, despacio, despacio, despacio
+[00:46:36] y miren la deuda, ¡boom! Miren, sigue subiéndose en deuda, en deuda, en deuda, en deuda, normal,
+[00:46:44] pero miren aquí, ¡boom! ¿Ven? Si ustedes se pueden dar cuenta aquí, miren, viene,
+[00:46:53] viene, viene, viene, viene, esto viene de una caída, después viene, viene, viene,
+[00:46:57] y miren esta de aquí señores
+[00:47:02] miren esta aceleración
+[00:47:05] ven esa aceleración
+[00:47:09] por eso les digo
+[00:47:12] no solamente es ver cuánto están endeudados
+[00:47:15] sino cuánto aceleró
+[00:47:17] ya
+[00:47:18] o cuánto fue la velocidad
+[00:47:21] que creció
+[00:47:23] el nivel de endeudamiento
+[00:47:24] entonces
+[00:47:26] si ustedes se pueden dar cuenta
+[00:47:28] el nivel de endeudamiento
+[00:47:30] cuánto acelera y cuánto es rápido
+[00:47:33] en esos ciclos que estamos viendo al día de hoy
+[00:47:36] y miren esa subida de ese endeudamiento
+[00:47:44] entonces, por eso
+[00:47:51] eso es muy importante darle seguimiento
+[00:47:54] porque ahí detrás de todo eso
+[00:47:57] está la clave de ver un gráfico
+[00:48:01] no por ver, sino es
+[00:48:02] precio-velocidad
+[00:48:04] Los que son, no sé si hay algún trader aquí conectado
+[00:48:09] O ustedes se han estudiado ingeniería financiera
+[00:48:14] No sé si alguien aquí estudia ingeniería financiera
+[00:48:18] O no sé si aquí alguien es trader cuantitativo
+[00:48:24] No sé, si está conectado lo puede confirmar
+[00:48:27] La clave es precio y velocidad
+[00:48:29] Precio y velocidad
+[00:48:32] Esa es una gran fórmula de entender precio y velocidad
+[00:48:38] Ahí está la clave
+[00:48:41] Por algo también detrás está la volatilidad
+[00:48:45] Y cuando tú encuentras precio y velocidad
+[00:48:48] Es clave o no
+[00:48:49] Hay Camilo, Juan Tarragón o no sé
+[00:48:52] Alguien más que haya estudiado
+[00:48:54] Pero precio y velocidad
+[00:48:56] Esa es la clave
+[00:48:57] Y si lo ves en un gráfico
+[00:49:00] Como lo están viendo
+[00:49:01] 2025 cuánto se han endeudado
+[00:49:04] ya
+[00:49:05] precio y velocidad
+[00:49:08] cuánto tiempo le tomó para llegar a
+[00:49:11] endeudarse 1.5 billones de dólares
+[00:49:13] se puede endeudar
+[00:49:15] con el tiempo, miren esto
+[00:49:17] yo creo que miren esto, miren
+[00:49:18] desde el 2010 cómo subió
+[00:49:21] el endeudamiento, miren
+[00:49:22] subió, se estaban endeudando
+[00:49:27] se estaban endeudando, miren
+[00:49:30] pero miren a qué nivel
+[00:49:32] Se endeudaban lento. Y por eso desde el 2010 hasta el 2019 se iniciaban a endeudar literalmente, sí, pero despacio.
+[00:49:48] Post 2020, miren esos endeudamientos cómo fueron. ¡Pah! Miren ese precio y velocidad.
+[00:49:55] Después del 2020, 2022, 2023, miren eso, ¡boom! ¿En cuánto tiempo? ¿Ven? Entonces es precio y velocidad. Por eso, ahora me pregunto, ¿por qué aumentó esa velocidad de endeudamiento? ¿Cuál fue el fundamento de eso?
+[00:50:16] Pablo, dime que recién has entrado a la Masterclass, por favor.
+[00:50:22] Dime, por favor, dime que recién has entrado.
+[00:50:25] No, a esta Masterclass, no el martes, a esta Masterclass.
+[00:50:33] Ahora me pregunto por qué aumentó esa velocidad de endeudamiento, cuál fue el fundamento de eso.
+[00:50:40] Antes de llegar de esto, ¿qué hablamos? De manía.
+[00:50:42] Antes de llegar a esto, ¿qué hablamos? De burbuja.
+[00:50:45] Antes de llegar a esto, ¿qué hablamos?
+[00:50:46] De que la gente no se quiere perder, no quiere estar fuera.
+[00:50:52] Ahí está, ¿ves? Entonces, ahí, ya te respondí, tú mismo te has respondido. Entonces, a tu pregunta te autorrespondiste. Vamos adelante.
+[00:51:07] Los 7 episodios de apalancamientos extremos desde 1965.
+[00:51:20] Pues aquí ustedes pueden ver las épocas señores en la cual pues la deuda creció bastante
+[00:51:29] Ya por ejemplo la deuda de margen de crecimiento más del 45% anual
+[00:51:34] Ya lo hemos podido ver aquí pueden ver de 67 al 68, en 72, en 1976, en el 83
+[00:51:47] Entonces, del 1999 a los años 2000, de mayo a agosto de 2007, estamos hablando donde el margen creció más del 45% anual, ojo con eso, todo lo que yo les menciono tienen que darle seguimiento porque si no después no hay sentido, ¿no?
+[00:52:06] Entonces, 45% anual, señores, ¿ya?
+[00:52:12] Entonces, ¿qué es lo que pasa ahí?
+[00:52:17] Pues, mayo, febrero y este último, octubre de 2025, junio de 2026.
+[00:52:28] Cada vez que se endeudaron o esa deuda de margen creció al 45%,
+[00:52:35] miren lo que cayeron o lo que cayó en los mercados financieros, entonces bajista del 32.9% cuando se endeudaron por arriba de 45, en el 72 fue bajista del 46%, en el 76 fue bajista,
+[00:53:00] sin bajista por los pelos, pero cuatro años lateral, ¿ven?
+[00:53:04] Puede ser que no caiga, pero te mantienes cuatro años literalmente sin ganancias, ¿no?
+[00:53:12] En el 83, corrección de un 14.6%, 19 meses laterales, miren.
+[00:53:22] En el 2000, bajista de 50% desde marzo del 2000, casi inmediato.
+[00:53:29] En el 2007 bajista del 57% desde octubre de 2007, casi inmediato.
+[00:53:39] Febrero, junio del 2021 bajista unos 11 meses después de la primera señal.
+[00:53:46] En pocas palabras, cada vez que se han endeudado un 45% estadísticamente se han visto mercados caer de un 30% a un 57%.
+[00:54:02] Y en algunos casos, una caída del 15% más casi un año y 7 meses lateral.
+[00:54:13] Y en otras, pues no cayó, pero lateralizó por 4 años.
+[00:54:20] O sea, no hubo ganancias.
+[00:54:22] Por eso, yo les decía, señores, puede ser que entremos a un mercado bajista
+[00:54:29] que le tome tiempo después para volver a subir
+[00:54:34] entonces, si tenemos lo que les mostré al inicio
+[00:54:40] basado en los indicadores adelantados, basado en esto
+[00:54:44] pues la idea es entender que al menos unos 6 a 9 meses bajistas lo vas a tener
+[00:54:51] por no decir casi en algunos casos un año y 6 meses
+[00:54:57] Y si no pasa ello, pues tener un mercado con pocos rendimientos, por lo general lateral. Entonces eso es muy importante señores, para darle seguimiento.
+[00:55:10] ¿Qué pasó con los hedge funds? Ya se desarmaron, el resto no. Esta fuente viene por Morgan Stanley. En este caso he modulado, esto es una modulación de parte mía.
+[00:55:30] Ustedes pueden ver ahí dice Dreamers Academy, también al día de hoy con la inteligencia artificial puede modular mucho más rápido, antes era un poco más tedioso, pero esto fue una mezcla por Steno Research y también por el FINRA.
+[00:55:46] ¿Ya? Ahí que podemos ver, podemos ver cómo pues se ha iniciado ya los hedge funds, iniciaron ya a desarmar.
+[00:55:59] En este caso pues vamos a separar estos tipos de apalancamientos, los de arriba son los hedge funds, ¿ya?
+[00:56:06] El dinero profesional, ya, en este caso su exposición cayó casi un 7.8%, aquí pueden ver, cayó un 7.8%, ya, si lo ven, ahí lo estoy poniendo en círculo para que puedan ver, un 7.8%, ya.
+[00:56:25] sobre los inversores individuales que pues ha caído un 1.5% ya en septiembre
+[00:56:36] y podemos ver pues que el hedge fund o sea el dinero inteligente que se habla
+[00:56:43] ya inició a quitarse esos apalancamientos
+[00:56:48] mientras el inversor pues individual que en este caso somos nosotros también
+[00:56:54] ya pues recién va a 1.5% pues como quiere decir que saliéndose del mercado
+[00:57:04] entonces pues eso es algo muy puntual ya para poder entender
+[00:57:10] cómo se van saliendo del mercado
+[00:57:15] entonces en este caso podemos ver muchas de las veces
+[00:57:24] en las cuales ambos han caído, ambos se han salido del mercado
+[00:57:31] y podemos ver qué es lo que ha pasado en los mercados financieros.
+[00:57:36] Hemos tenido caídas, por ejemplo, aquí en el 2020, aquí en el 2022, aquí en el 2025
+[00:57:44] y pues ahora es lo que estamos iniciando a ver.
+[00:57:50] Eso es muy importante entender por qué.
+[00:57:53] Porque cuando los dos inician a rimar de la misma vez, para la misma dirección, pues muy probablemente ya inicie a tener rebote, pero al día de hoy todavía no hay ello.
+[00:58:09] Y es por eso que digo que todavía hay pan por rebanada.
+[00:58:14] Y aquí llegamos, señores, al slide 25. Ya estamos a la mitad de esta masterclass. ¿Cuánto tiempo ya llevamos? ¿Llevamos casi? ¿Ah? ¿Tres horas ya? Ya llevamos tres horas, señores.
+[00:58:35] Tres horas
+[00:58:40] Pero bueno, sigamos
+[00:58:43] O ya se han cansado
+[00:58:44] Yo encima estoy parado, miren, parado
+[00:58:46] Ni siquiera sentado, señores
+[00:58:48] Parado aquí
+[00:58:49] Paradito
+[00:58:51] Entonces, vamos a ver el tablero, señores
+[00:58:57] Vamos a entrar al bloque 3
+[00:58:58] ¿Ok?
+[00:59:01] Al bloque 3
+[00:59:03] En este caso
+[00:59:06] el tablero que es lo que nos habla señores
+[00:59:10] es el método pues
+[00:59:12] que ustedes van a entender
+[00:59:13] que es lo que yo busco para
+[00:59:15] para ver
+[00:59:17] realmente pues
+[00:59:19] los mercados
+[00:59:21] es algo muy clave y puntual
+[00:59:24] obviamente pues
+[00:59:26] como se llama
+[00:59:27] muchos
+[00:59:30] no lo van a entender pero
+[00:59:31] lo que he tratado en este resumen es para que puedan
+[00:59:34] entender que es lo que yo vigilo siempre
+[00:59:36] Primero, los cuatro pilares
+[00:59:39] La cotización
+[00:59:42] El SP500 en corrección
+[00:59:45] ¿Qué pasó con el SOX?
+[00:59:48] Ahí está, lo que hablamos en la masterclass anterior
+[00:59:51] Donde dijimos, si rompe 10.500 los semiconductores
+[00:59:56] Nos vamos para abajo
+[00:59:57] ¿Lo dijimos o no?
+[01:00:00] Para el VIP, ¿lo dijimos o no?
+[01:00:02] Claro, pues señores, lo dijimos en la masterclass del ciclo
+[01:00:09] Y ahí está
+[01:00:10] Y si dicen que no, lo pueden ir a ver
+[01:00:12] Ahí está en el Discord
+[01:00:13] Está grabadito
+[01:00:14] ¿Qué más tenemos?
+[01:00:18] La amplitud
+[01:00:19] ¿Cuántas acciones acompañan?
+[01:00:22] La amplitud, una de mis tesis fundamentales
+[01:00:27] Para poder decidir hacia una tendencia
+[01:00:29] Una tendencia clave, señores
+[01:00:33] Entonces bajo su media desde septiembre vamos viendo que va cayendo vertical
+[01:00:39] Para lo que no me entiende que es la amplitud de mercado es si tú estás operando NICE
+[01:00:44] Que es la bolsa americana, en este caso puedes estar dentro de un Dow Jones, de un Nasdaq, de un S&P 500
+[01:00:51] Es cuántas acciones están rompiendo máximos y cuántas acciones están rompiendo mínimos
+[01:00:56] Si de tus 100 empresas de Nasdaq el 80% está rompiendo mínimos y el 20% está subiendo, ¿qué es lo que te esperas?
+[01:01:07] Que la amplitud paso a paso vaya a ser negativa. ¿Por qué?
+[01:01:11] Porque si son pocas empresas que están sosteniendo, basta que una de esas inicie a quebrar, la amplitud se vuelve negativa.
+[01:01:19] Por eso es muy importante seguir y entender de tu canasta, de tu índice, cuántos están rompiendo máximos y cuántos están rompiendo mínimos.
+[01:01:32] ¿Qué más? Comportamiento interno.
+[01:01:36] Ese es muy importante darle seguimiento. ¿Por qué?
+[01:01:39] El comportamiento interno lo que vemos es los cíclicos versus los defensivos.
+[01:01:44] ¿Qué quiere decir? ¿Cómo o me voy de viaje?
+[01:01:47] ¿Me compro una zapatilla o me compro un pedazo de carne? ¿Me compro un carro o prefiero ahorrarlo? XLP y XLI en su máximo esplendor, si hay que llamarlo.
+[01:02:09] esos también el día de hoy han rotado y ya aquí por ejemplo que ustedes pueden ver que está en contra
+[01:02:18] que quiere decir que apoya la caída, la amplitud apoya la caída
+[01:02:24] ya tenemos dos cosas que apoyan a la caída y hoy oficialmente hoy XLP y XLI entró en la zona negativa
+[01:02:36] Oficialmente hoy
+[01:02:39] Entonces ya no es tanto de vigilar
+[01:02:42] Realmente se suma a la tesis de un mercado bajista
+[01:02:50] Tenemos las cotizaciones
+[01:02:54] La amplitud y el comportamiento interno
+[01:02:58] Ya hablando que este mercado no es simplemente un retroceso
+[01:03:04] ¿Quién es el que va a dar el campanazo total?
+[01:03:07] ¿Quién es ese que va a decir bienvenidos a tus siguientes 6 meses o un año como mínimo de un mercado bajista?
+[01:03:20] La OCD, en este caso nuestro G7, más conocido como CLI, nuestro indicador, nuestro indicador favorito.
+[01:03:35] Yo me emociono porque realmente conocer los indicadores adelantados de la OCDE, entender que es público, entender que cualquiera lo puede entrar, pero porque no hay educación financiera, pocos lo conocen.
+[01:03:50] Pero realmente, pues, la OCTE, busquen quiénes son, y qué es el CLI, y detrás del CLI, el G7.
+[01:04:01] Si el G7 inicia a girar, señores, no solamente entender que ese mercado realmente va a ser un cambio de tendencia y una corrección profunda,
+[01:04:14] No solamente ello, sino a prepararse a tener qué, a prepararse a tener qué, a tener cash, efectivo, tener cash efectivo, ¿no?
+[01:04:36] Mientras estos dos rimaban solos y estos dos todavía, yo seguía siendo al ciste escéptico.
+[01:04:43] Pero al día de hoy que ya esto se sumó, literalmente ya me pongo fuera de las acciones.
+[01:04:51] O sea, si tú tienes acciones en tecnología y esto, pues yo ya estaría fuera de esto.
+[01:04:57] Si tú al día de hoy tienes ello, yo personalmente estaría fuera.
+[01:05:01] Personalmente.
+[01:05:02] cuando lo macro va a tirar el campanazo oficialmente les diría soy un realmente
+[01:05:10] me convierto en un trader bajista en ese ciclo del mercado que para cubrirse que
+[01:05:19] no sea con opciones la mejor opción serían bonos más que defensivas
+[01:05:22] sebastián literalmente hay en la clase de los ctfs hablé de eso y les dije por
+[01:05:30] Por eso vamos a abrir nuestra cuenta en IBKR porque ya estoy siguiendo nuevos tickers donde vamos a poner el dinero.
+[01:05:39] 2027 va a ser una locura. Este año estoy cerrando con 33% de 4 millones de dólares.
+[01:05:47] El próximo año les pido que si estás en el VIP ya inicies a crearte tu cuenta en IBKR.
+[01:05:55] Porque lo que vamos a tener en IBKR son ETFs que nos van a ayudar a coberturar en estos mercados negativos, porque recuerden, mientras un mercado se vuelve negativo, hay otro mercado que inicia a brillar, es por eso que tienen que entender.
+[01:06:15] Y señores, cuando se vienen las oportunidades, ¿quién subió el Zoom de anoche ya que no pude conectarme? Hermano, cuando termina esto Nilton, escriben el grupo para mandarlo a que lo suban hoy, pero no creo, ya son seis y media, pero para ponerlo para mañana, mil disculpas, vamos a subirlo ahí.
+[01:06:36] Lo de ayer creo que no lo hemos subido, ¿no? Entonces, hablando de esto, y yo quiero ya que ustedes me comenten, señores, si están retirando dinero de la bolsa, están retirando dinero de las acciones, de los índices, de los metales, ¿qué es lo que están haciendo?
+[01:07:05] ¿Qué es lo que están haciendo? Están teniendo cash. ¿Cash para qué? Creo que ya entro al punto donde les digo, es la rotación del dinero hacia donde se va a ir.
+[01:07:24] No siempre va a tener una dirección, porque el cash también protegido es cuando todo se vuelve una ganga, el cash va a entrar con fuerza. Por eso el oro todavía no sube.
+[01:07:42] Entonces, aquí vemos, señores, la amplitud de mercado, ya, ustedes pueden ver ahí la amplitud de mercado que es cuántos están rompiendo máximos y cuántos están rompiendo mínimos, ya, y en este caso, pues, podemos ver que cuando el celeste, es cuando, si ustedes ven aquí el celeste versus el anaranjado, es que cuando el celeste se opone, cuando está sobre del anaranjado,
+[01:08:12] que decir que hay más empresas rompiendo máximos cuando el anaranjado inicia estar por arriba del
+[01:08:19] celeste es que hay más empresas rompiendo mínimos que rompiendo máximos entonces cuando esto hay
+[01:08:27] esta rotación que están viendo aquí clave que viene un mercado bajista lo mismo cuando inicia
+[01:08:36] el mercado alcista, cuando la rotación inicia a verse claramente como aquí, que inicia
+[01:08:43] un mercado alcista, mientras esto se mantenga sano, como pueden ver, el anaranjado bajo
+[01:08:52] el celeste, es un mercado alcista, así que esto haya tenido esta caída, esto haya tenido
+[01:09:00] esté caída, no se quiebra, no se quiebra, miren, ahí es donde tú inicias a entender
+[01:09:07] qué, qué inicias a entender ahí, que esto es un retroceso, esto es un retroceso, porque
+[01:09:13] miren, no se quiebra y eso es la belleza, esa es la belleza de entender la amplitud
+[01:09:23] de mercado
+[01:09:24] ¿no? y esto está basado
+[01:09:27] en el NICE, en la bolsa
+[01:09:29] en la bolsa como se llama
+[01:09:31] de Nueva York
+[01:09:33] ¿no? y si ustedes
+[01:09:35] se pueden dar cuenta
+[01:09:36] cuando rotó aquí en el
+[01:09:39] 2025
+[01:09:40] pues tuvimos nuevamente esa caída
+[01:09:43] lo tienen bien
+[01:09:45] marcado y de ahí nuevamente
+[01:09:47] miren, el celeste por arriba
+[01:09:49] que quiere decir más empresas rompiendo
+[01:09:51] máximos y menos
+[01:09:53] se empieza rompiendo mínimos y miren aquí si ustedes se pueden ver aquí ya si ustedes se
+[01:10:01] pueden percatar aquí esto fue inicios esto fue la caída de este año inicios de este año ven la
+[01:10:13] amplitud que se cruzó o no miren ahí la amplitud se cruzó o no en la última caída no eso no es
+[01:10:29] aranceles sobre la guerra aranceles fue aquí aranceles fue 2025 si aquí ustedes se dan cuenta
+[01:10:40] señores mire cuando pasó lo de la guerra vienen allí en esta última caída la amplitud se cruzó
+[01:10:49] no se cruzó y eso es lo que te mantenía diciendo eso pues sigue siendo alcista y ahí es donde yo
+[01:10:58] Yo les dije y en la magia de este indicador señores miren la amplitud aquí, la amplitud marcó en el techo señores, pero ahí es donde yo les vuelvo y les repito, no puedo quebrar mi tesis que me enseñó mi mentor, ¿qué me dijo mi mentor?
+[01:11:21] Me dijo, con uno puedes adivinar, con tres tienes una tesis. ¿Qué quieres ser? ¿Un apostador o un cazador de tendencias? Y me lo dejó ahí.
+[01:11:44] Entonces, la amplitud de mercado, una belleza se cruzó justo en el pico, ya, justo en el pico
+[01:11:57] Y señores, literalmente yo pensaba que aquí también se iba a cruzar
+[01:12:03] Y eso, todos estábamos buscando eso, ¿se acuerdan?
+[01:12:06] Dijimos, ahí se va a cruzar, ahí se va a cruzar, aquí se va a cruzar
+[01:12:09] Y va a volver a subir, porque todavía los otros indicadores no quebraban, ya
+[01:12:15] Pero al día de hoy sí ya se fue para abajo
+[01:12:18] Al día de hoy sí, ya podríamos decir que sí, ya la amplitud del mercado está dañada
+[01:12:24] Otro indicador más que está acompañando a que ya estamos en un mercado bajista
+[01:12:32] Recuerden, es lo mismo que les repito, para dar el campanazo
+[01:12:36] Klee es el que tiene que poner la cereza del pastel
+[01:12:40] Entonces, ahí es donde, pues, y es ahí donde si ustedes se dan cuenta, julio del 2015
+[01:12:54] Y eso lo esperábamos para febrero, sí, para el próximo año, pero se adelantó
+[01:12:59] Siempre, como dice, siempre tienen que entender, tú tienes que ser camaleón
+[01:13:03] O sea, tienes que estar dispuesto para cuando pasen esas cosas
+[01:13:07] Ya, sabes qué es lo que tiene que hacer uno más uno más uno más uno, ¿no?
+[01:13:11] ¿Qué pasó cada vez que la amplitud se cruzó a la baja?
+[01:13:16] En julio de 2015 cayó un 11%, en octubre de 2018 cayó un 16%,
+[01:13:22] en febrero de 2020 cayó un 24%, en 2022 cayó un 19%,
+[01:13:27] en 2025 cayó un 15%, al día de hoy vamos a ver hasta dónde cae.
+[01:13:35] Recuerden, recuerden algo señores, la compra no llegó con el miedo,
+[01:13:42] sino llegó cuando la línea volvió a cruzar arriba, que quiere decir la compra llegó cuando nuevamente iniciaban a ser nuevos máximos
+[01:13:54] y menos empresas iniciaban a ser nuevos mínimos.
+[01:14:02] Es la lógica, no tienes que adivinar un piso, es estadística.
+[01:14:07] Si estás operando un Nasdaq 100, lo que más esperas es que la mayor cantidad de empresas inician a romper máximos y la menor cantidad mínimos. Si operas en un S&P 500 es lo mismo, si operas en un S&P 30 es lo mismo. ¿Entienden? Entonces, eso es la clave ahí, señores.
+[01:14:27] En septiembre, la grieta debajo de la superficie. Este es muy puntual, ¿por qué? Porque el Dow Jones va a menos 7% desde su máximo, el Russell va a menos 9% desde su máximo, que el Russell son los small caps, las empresas más pequeñas.
+[01:14:48] el DAX va menos 6% desde su máximo y si podemos ver pues la correlación SPX con su versión equiponderada
+[01:14:59] podemos ver que pues en este caso estamos en un 0.598 señores
+[01:15:09] ¿y esto qué es? es algo muy puntual que ustedes tienen que darle seguimiento
+[01:15:16] ya que en este caso todas las empresas aquí valen igual
+[01:15:23] cuando hablamos equiponderada es que ninguna empresa vale más que el otro
+[01:15:28] ya que cuando tú entiendes que dentro del Nasdaq hay las siete magníficas
+[01:15:35] las siete magníficas son las que más mueven el Nasdaq
+[01:15:38] pero cuando inicias a equiponderar a todos del mismo nivel
+[01:15:41] vas a ver realmente el precio real ya del índice, el precio real del índice.
+[01:15:52] Entonces, eso es por eso es muy importante equiponderar, que es otra también otra de las partes
+[01:15:58] que normalmente tal vez no me ven hacerlo, pero es algo que siempre lo tengo pues en contexto de seguimiento
+[01:16:03] para poder ver realmente cuánto está el precio, ¿no?
+[01:16:07] Entonces, donde hay todas las empresas valen igual y vemos pues que cayó de igual manera, ya, entonces, señores, y eso pasó pues realmente del mínimo del 2011, o sea, estamos hablando que realmente ponderando todos pues no está tan bueno.
+[01:16:31] ¿Y qué es lo que pasa también? Pues el VIX es lo que tenemos que darle seguimiento. ¿Por qué? Porque el VIX estaba tranquilo mientras el S&P 500 y el Nasdaq seguían subiendo, pero al día de hoy el VIX ya no está tranquilo. Estamos en niveles de realmente de mucha, mucha volatilidad.
+[01:16:59] Los tipos, en este caso los tipos el mío de septiembre y octubre, que es lo que estamos viendo al día de hoy señores, que estamos hablando en los tipos, los bonos, y es algo muy importante de darle seguimiento a los bonos, los bonos señores es algo muy importante que tienen que darle seguimiento,
+[01:17:24] ¿Ya qué? ¿Por qué? Porque los bonos de 10 años, pues llegó a 5.35%, señores, ya el 7 de octubre, el nivel más alto desde el 2022.
+[01:17:41] Entonces, The Economist, señores, The Economist publicó nuevamente ahí, publicó nuevamente la portada de los bonos y pues oficialmente tocaron techo ahí los bonos.
+[01:17:54] ¿Y qué es lo que pasa ahí, señores? Pues con el dinero caro, las empresas pequeñas y endeudadas son los que sufren. Aunque la economía siga creciendo, las empresas pequeñas y endeudadas son los que van a sufrir.
+[01:18:15] A la IA, en cambio, a la inteligencia artificial, los tipos, pues, no le importaban. ¿Por qué? Porque vivían de expectativas, ¿ya? Porque todas las expectativas, señores, pues, iniciaban a subir, a subir, a subir, a subir, a subir, ¿ya?
+[01:18:38] pero los que estaban dentro de inteligencia artificial
+[01:18:43] mientras muchas acciones ya no subían
+[01:18:47] entonces desde entonces señores los bonos
+[01:18:51] iniciaron a bajar 40 puntos básicos
+[01:18:55] y pues señores eso probablemente inicia
+[01:18:58] lo que buscaban era aliviar todo lo que estaba pasando
+[01:19:02] y en octubre pues podemos ver que se alivió un poco
+[01:19:07] Y, ¿qué pasó? Los líderes cayeron. ¿Cuáles eran los líderes? Partiendo desde Nividia. Partiendo desde Nividia. Entonces, y es ahí donde regresas a preguntarte si el dinero, pues, barato no está.
+[01:19:28] Y es por eso, pues, señores, que no toda caída de amplitud es igual, ¿ya? No toda caída de amplitud es igual. Con la economía que al día de hoy estamos viendo acelerar, ya, con la economía acelerando al día de hoy, el mercado, pues, digiere esos tipos más altos, pero es una alerta que tenemos que tenerlo en claro, ¿ya?
+[01:19:55] ¿por qué señores? porque obviamente podemos crecer en una economía con tipos de interés alto
+[01:20:01] pero ¿hasta dónde los tipos de interés alto? ¿por qué?
+[01:20:05] porque teniendo los intereses altos también lo que busca una empresa es que la empresa venda más
+[01:20:10] ¿para qué? para que tenga la misma rentabilidad o utilidad de lo que está generando con los tipos de interés bajo
+[01:20:16] ¿me entienden? porque recuerda, al ser toda una cadena, precio más caro, menos consumo
+[01:20:24] Puedes seguir vendiendo, puedes seguir creciendo, creciendo
+[01:20:27] Pero lo que te busca en estas épocas es que la empresa rinda más
+[01:20:31] Porque si rinde menos, ahí es donde viene el problema
+[01:20:35] Entonces, el mercado descuenta que la economía se frena
+[01:20:42] Por ejemplo, en el 2018 vimos que la economía se iba a frenar
+[01:20:47] 2020 lo mismo y el 2022 también
+[01:20:49] Entonces, si el mercado inicia a caer
+[01:20:52] ¿Qué creen que va a pasar con la economía?
+[01:20:57] Y recuerden, para los que llevaron mi curso este año con Junap
+[01:21:01] Y les vuelvo y repito, es un curso que está firmado por la Universidad de Florida
+[01:21:06] Entonces tenemos firma, tenemos ahí la potestad de firmar
+[01:21:11] Recuerden que la bolsa rima igual que la economía
+[01:21:15] Pero no hacen lo mismo
+[01:21:17] Tienen utilidades y diferencias de crecimiento
+[01:21:21] Pero riman igual
+[01:21:24] Al día de hoy, si ves una bolsa caer
+[01:21:26] ¿Qué crees que va a pasar con la economía?
+[01:21:32] Si la bolsa es un indicador adelantado también para la economía
+[01:21:37] ¿Qué creen que va a pasar?
+[01:21:39] Si la bolsa inicia a caer
+[01:21:41] La economía inicia a caer
+[01:21:44] ¿Y qué es lo que lidera el CLI?
+[01:21:49] ¿Y qué es lo que lidera el CLI?
+[01:21:54] ¿Qué es lo que va a liderar el CLI?
+[01:21:56] que el clic que son las siete empresas más grandes entonces si tú ves una economía caer
+[01:22:03] el clic que creen que va a pasar es solamente esperar para entender si pasa ello y un clic
+[01:22:12] nos muestra una deficiencia pues bienvenidos a un mercado bajista creo que estoy siendo bastante
+[01:22:20] puntual para que puedan anotar y puedan ver. Y es muy probablemente que uno tiene que seguir
+[01:22:29] entendiendo la rotación del dinero, ¿ya? Porque muchos preguntan, ¿no? Se está vendiendo
+[01:22:35] oro, se está vendiendo Bitcoin, se está vendiendo esto, ¿a dónde va el dinero?
+[01:22:40] Parecen ya, no sé, ovejitas así de la calle, ¿no? ¿A dónde se va el dinero? No, señores,
+[01:22:47] o sea, literalmente tienes que entender hacia dónde se va el dinero de verdad, ¿no?
+[01:22:51] pero
+[01:22:52] hagan su research señores
+[01:22:56] al día de hoy yo digo pues tienen
+[01:22:57] Charles Gepeté, tienen Claudio
+[01:23:00] o sea tan simple poner ahí
+[01:23:01] dime las rotaciones del dinero
+[01:23:03] defensivo y cíclico, cuáles pueden ir
+[01:23:06] cuáles rotan mejor en una época
+[01:23:08] de recesión y cuáles no
+[01:23:10] época de crecimiento
+[01:23:12] de estanflación, cuáles son
+[01:23:14] ahí es donde
+[01:23:15] inicias a ver
+[01:23:16] entonces
+[01:23:18] Entonces, la rotación clara que estamos viendo desde máximos de 2026, estamos viendo el consumo básico que es XLP, que XLP vemos puntualmente, vemos desde el máximo de junio de 2026 crece un 7.6% y en los últimos 12 meses va creciendo un 18% en el XLP.
+[01:23:43] Por eso ahora, como bien les decía, para el próximo año, para los que están en el VIP, vamos a armar los portafolios en IBKR. ¿Para qué? Para que tengamos coberturas.
+[01:23:54] Entonces, imagínense si hubiésemos puesto XLP desde el inicio del año o hace 12 meses. Al día de hoy hubiésemos tenido un 18% en crecimiento tranquilamente. Coberturas hacia, pues, no cíclico, más sino defensivo, ya que es XLP, consumo básico.
+[01:24:15] Lo financiero, pues, un 4% desde el máximo de 2026 y un 3% en los últimos 12 meses.
+[01:24:28] XLU, servicio público, estamos en rojo, señores.
+[01:24:34] Consumo discrecional, XLI.
+[01:24:38] ¿Qué era XLI? Todo lo que era lujo.
+[01:24:42] ¿Qué estamos al día de hoy? En negativo.
+[01:24:45] Que quiere decir que ya la gente está dejando de consumir cosas de lujo.
+[01:24:50] La gente está dejando de irse de viaje.
+[01:24:58] Materiales, también en negativo.
+[01:25:05] Y en los últimos 11 meses sí tuvo un crecimiento.
+[01:25:09] Comunicaciones, ambos en negativo.
+[01:25:13] O sea, la parte desde el máximo de 2026 y en los últimos 12 meses.
+[01:25:20] Tecnología XLK va en los últimos 12 meses un 17% en negativo
+[01:25:32] Y desde el máximo de junio, desde el 2026 va más 0.8%
+[01:25:39] Literalmente tablas
+[01:25:40] Literalmente tablas
+[01:25:43] Estamos a un mes, estamos a un mes de cerrar el año
+[01:25:47] Estamos a un mes de cerrar el año señores
+[01:25:50] entonces, ahí está
+[01:25:53] ¿a dónde va la rotación?
+[01:25:55] ahora sí les pregunto, mostrando esto
+[01:25:57] para que dejen de decir
+[01:25:58] ¿hacia dónde se va el dinero?
+[01:26:01] ¿hacia dónde se está yendo el dinero, señores?
+[01:26:05] así para que dejen de decir
+[01:26:07] se cae todo, ¿a dónde va el dinero?
+[01:26:11] la rotación
+[01:26:12] hacia dónde se está yendo el dinero
+[01:26:15] todo a consumo básico
+[01:26:17] entonces, ahí está la clave, señores
+[01:26:23] Entonces, no solamente es preguntarse, sino entender la data hacia donde estamos.
+[01:26:30] Entonces, aquí ustedes pueden ver lo cíclico contra lo defensivo.
+[01:26:35] ¿Ya? Lo cíclico contra lo defensivo.
+[01:26:37] Es un claro indicador que te puede ayudar a entender, como les dije, cuando ves que llegan las nubes con bastante carga, una nube negra, con sonido, con viento y todo, y ves que por allá está lloviendo,
+[01:26:51] Tienes mucha probabilidad de que inicie a llover aquí también. Es un indicador adelantado, señores. Es un indicador adelantado. Lo cíclico contra lo defensivo. Cuando la gente inicia a priorizar lo básico, que lo cíclico, es un claro ejemplo que la gente está dejando de invertir, de gastar, de viajar y todo ello.
+[01:27:21] Entonces ahí ustedes pueden ver las rotaciones que hemos tenido, miren esas rotaciones, las rotaciones que hemos tenido en el 2016, 2019, hoy, miren esa rotación señores, en el 2008, en el 2000 y en el 2022.
+[01:27:53] Miren esas rotaciones, eso es la rotación de consumo discrecional, ya, o sea el básico, la rotación del dinero
+[01:28:07] Cuando hay esas rotaciones pueden ir a ver qué pasó en el 2016 en la bolsa, pueden ir a ver qué pasó en el 2019 en la bolsa
+[01:28:15] Pueden ir a ver qué pasó en el 2008 en la bolsa
+[01:28:18] Pueden ir a ver qué pasó en el 2000 en la bolsa
+[01:28:21] Pueden ir a ver qué pasó en el 2022 en la bolsa
+[01:28:24] Y el día de hoy estamos en esa rotación señores
+[01:28:26] ¿Qué más?
+[01:28:35] Y aquí es donde viene XLI y XLP
+[01:28:39] De seguro ningún mentor te muestra esto
+[01:28:43] Porque obviamente lo último que sabe
+[01:28:45] Ni siquiera sabe qué es el valor del dinero en el tiempo
+[01:28:48] Pero aquí te muestro XLI y XLP
+[01:28:51] Dos tickers que puedes encontrar, dos ETFs que representan lo cíclico y lo defensivo
+[01:28:57] XLI representa, ¿qué representa? A ver, para los que están en el VIP ya deben saber
+[01:29:04] ¿Qué representa XLI? Muy bien, cíclicos o lujos, como bien lo dice su querido Gonzalo
+[01:29:16] Y XLP que representa lo defensivo, o sea, consumo básico
+[01:29:26] Muy bien, entonces, esos dos versus es muy importante tenerlo aquí, compare XLI y XLP, que quiere decir que si XLI inicia a caer, como por ejemplo lo vemos aquí, en este ticker, esto fue inicio de 2021.
+[01:29:44] ¿Qué pasó? Inicios, disculpen, fines de 2021-2022
+[01:29:51] ¿Qué pasó? ¿Qué pasó en ese ciclo?
+[01:29:56] Cuando rompió este nivel que les estaba mostrando el día de hoy
+[01:30:01] ¿Qué pasó en fines de 2021-inicio de 2022?
+[01:30:06] ¿Qué inició? Inició la época bajista de los índices
+[01:30:13] Pueden ir a verlo
+[01:30:15] Pueden ir a verlo
+[01:30:16] Y ahí pueden ver
+[01:30:18] ¿Cómo que fin de 2021 era pandemia?
+[01:30:21] ¿Tú has visto pandemia en 2021?
+[01:30:26] Creo que ese es de otro planeta
+[01:30:27] Yo sabía que pandemia era 2020
+[01:30:30] 2021 para migrarnos para 2022
+[01:30:36] Ya cuando XLI y XLP inician a caer
+[01:30:39] Inician a predominar el XLP
+[01:30:42] era subida de tipos de interés
+[01:30:44] porque teníamos inflación al alza
+[01:30:46] post pandemia, después del free money
+[01:30:48] porque los tipos de interés
+[01:30:50] estaban pues
+[01:30:51] cero, entonces ahí es donde
+[01:30:54] vino la inflación
+[01:30:55] entonces vemos que inicia a caer
+[01:30:58] pues XLI
+[01:31:00] o sea, cíclico
+[01:31:02] inicia a perder y defensivo inicia a ganar
+[01:31:04] después si ustedes
+[01:31:07] se pueden dar cuenta, en el 2025
+[01:31:09] lo mismo pasa
+[01:31:11] con los aranceles, inicia a caer, inicia a dominar XLP y XLI, inicia a caer.
+[01:31:20] Después, ¿dónde lo vimos? Este año, las ventas que tuvimos al inicio del año,
+[01:31:25] no sé si se acuerdan, los del VIP pueden confirmar ahí,
+[01:31:27] cuando venimos al inicio del año, vimos la rotación del dinero y miren cómo cayó.
+[01:31:33] Y hoy, señores, pueden ver esta acumulación aquí, ¿ya?
+[01:31:38] ¿Ven esa acumulación ahí? Hoy rompió finalmente XLI y XLP.
+[01:31:45] O sea, hoy hubo una rotación muy, pero muy dura, donde iniciaron a comprar mucho más defensivo.
+[01:31:57] Hoy, para mí, realmente fue una rotación importante de estos dos señores.
+[01:32:04] Entonces, ¿qué es lo que dice aquí para que ustedes puedan ver?
+[01:32:11] Comparé los cíclicos versus los defensivos
+[01:32:15] Los cíclicos en este caso son los de color, ¿cómo se llama? verde
+[01:32:21] Y los defensivos son los de color anaranjado
+[01:32:25] Entonces ahí hice una comparación en el año 2000
+[01:32:29] En la burbuja
+[01:32:31] Ya en la burbuja. Si ustedes se dan cuenta, en la burbuja, ya en la burbuja, miren ahí. En la burbuja, ¿quién dominaba? Tecnología. Y esto es más o menos, aquí si ustedes se pueden dar cuenta, aquí inicia el año 2000 y aquí el 1999.
+[01:32:52] Cuando inicia a caer la tecnología, si ustedes se pueden percatar ahí, cuando inicia a caer la tecnología, miren, ¿quién se sostiene?
+[01:33:08] En la naranja, miren, ¿cómo se sostiene mientras tecnología cae?
+[01:33:13] ¿Se dan cuenta?
+[01:33:15] ¿Cómo lo defensivo inicia a sostenerse mientras lo cíclico inicia a caer, que es el verde?
+[01:33:21] Para después, cuando inicia ya la caída interesante, que fue aproximadamente mitad de 2021 por aquí, ¿qué pasa? Caen los dos.
+[01:33:37] ¿Por qué caen los dos? Porque cuando ya entra la recesión, señores, todo cae.
+[01:33:44] Reset, y eso es lo que es una recesión
+[01:33:49] La recesión trae oportunidades señores
+[01:33:52] Ya no se salva ni siquiera lo defensivo
+[01:33:55] Pero no quiere decir que dejas de comer
+[01:33:58] Porque dentro de lo defensivo está tu comida
+[01:34:01] No dejas de ir en la salud
+[01:34:03] Porque dentro de tú está la salud
+[01:34:06] Pero tal vez comes un poco menos
+[01:34:08] Tal vez no te vas a atender ya a la clínica
+[01:34:11] Vas a la posta
+[01:34:12] Pero no es que dejes de hacerlo. A cambio, si dejas de viajar, dejas de comprarte la ropa, pero no dejas de comer.
+[01:34:28] Y aquí podemos ver lo mismo pasó en el 2007 y 2009. Recuerden, el anaranjado, señores, ya, el anaranjado es el defensivo.
+[01:34:41] Y ustedes se pueden dar cuenta, ambos suben, sea defensivo y cíclico, suben juntos, pero de ahí miren cómo cae lo cíclico, el verde.
+[01:34:56] Miren cómo cae el cíclico y miren pues aquí cómo se mantiene arriba lo defensivo.
+[01:35:06] ¿Se dan cuenta?
+[01:35:11] Miren ahí, lo defensivo se mantiene arriba y lo cíclico inicia a caer duro
+[01:35:16] Para después, en mitad del 2008 ya inician a caer los dos
+[01:35:23] ¿Qué pasó ahí? Nuevamente, recesión
+[01:35:26] Y es por eso señores que ese es un punto entre cíclico y defensivo
+[01:35:38] Hay muchos cíclicos, muchos ETFs que representan lo cíclico
+[01:35:43] Y hay muchos ETFs que representan lo defensivo, ¿ok?
+[01:35:49] Después, ¿qué más, señores? Ya estamos casi, casi, casi, casi, nos faltan 10 slides nomás ya.
+[01:35:56] El crédito es donde una caída de bolsa se convierte en crisis, señores, ¿ya?
+[01:36:04] Por eso lo miro con la lupa el día de hoy, ¿ya?
+[01:36:08] Primero, por ejemplo, el ETF de bonos basura, que es el HIG
+[01:36:14] Que pues se está comportando peor que el SP500
+[01:36:20] Normalmente el HIG va junto a la tendencia
+[01:36:24] O sea, van junto a la tendencia
+[01:36:27] Pero cuando los bonos basura, así lo llaman, bonos basura
+[01:36:32] Los bonos basura sufren más
+[01:36:35] Es que literalmente son los que prestan dinero a las empresas más débiles
+[01:36:44] Y en este caso las más débiles inician a pedir más
+[01:36:48] Entonces, ¿qué es lo que pasa ahí?
+[01:36:54] Señores, entra la parte del impago
+[01:36:57] Y cuando entra la parte del impago
+[01:37:01] Cuando entra la parte del impago
+[01:37:04] Que está aquí, ustedes lo ven aquí
+[01:37:07] por 2.5, ya, estamos hablando de que 1.2 millones de dólares, o sea, literalmente es 1.2 billones de dólares,
+[01:37:22] pues la caja inicia a ser negativo.
+[01:37:28] Entonces, los bonos basura y la bolsa riman en la tendencia.
+[01:37:33] Cuando los bonos basura sufren más que el índice, señores, es porque la economía y el mercado van a iniciar a deteriorarse. Les invito a que busquen HIG y a este ETF y me van a agradecer.
+[01:37:54] Yo no quise ponerlo porque es una de las estrategias que ni siquiera le enseñaba a Floppy, ¿verdad? Me olvidé. Y tampoco a los del curso. Disculpa, Walter. Creo que Walter estuvo en el curso. Pero busquen H y G, señores. H y G.
+[01:38:17] ¿Cómo vamos? A ver
+[01:38:21] ¿Cómo? Ya están con sueño ya
+[01:38:23] A ver los del VIP
+[01:38:25] Uh, los del VIP ya son la mitad nomás, ya creo
+[01:38:29] A ver cuántos hay en el envío
+[01:38:32] 365 personas
+[01:38:35] ¡Sumare!
+[01:38:40] Voy a traer más agua, señores
+[01:38:41] Ahorita vengo ya
+[01:38:42] Ya la señora que trabaja está durmiendo
+[01:38:44] Ya, ya estamos aquí
+[01:39:38] Nuevamente
+[01:39:39] A ver
+[01:39:41] Entonces señores, pues vamos a ver aquí
+[01:39:50] El seguro contra impago de la IA, esto es muy importante
+[01:39:56] El seguro contra impago señores, pues es lo que tiene que ver
+[01:40:02] Porque es lo que también va a iniciar a encariciarse
+[01:40:07] Porque cuando hay mucho más riesgo, ¿qué pasa con el seguro?
+[01:40:12] Cuando hay mucho más riesgo, ¿qué pasa con los seguros señores?
+[01:40:15] ¿Suben? Muy bien
+[01:40:21] Sí señor, los que están ahí en el Instagram
+[01:40:24] Este se sube en el VIP
+[01:40:26] Se sube todo lo más que se sube en el VIP
+[01:40:30] Exacto, se pone mucho más caro señores
+[01:40:34] ¿Ya?
+[01:40:35] Entonces el impago de una empresa cada vez va a costar mucho más
+[01:40:40] ¿Ya?
+[01:40:42] Entonces ahí es donde voy en la parte de los inversionistas
+[01:40:48] ¿Ya?
+[01:40:49] Y recuerden, así como nosotros tenemos una calificación en los bancos, las empresas también tienen una calificación en los bancos y eso que lleva, pues señores, eso lleva a que sus costos de financiamiento pensado en su seguro va a costar mucho más.
+[01:41:13] Entonces, ¿qué pasa con los bancos?
+[01:41:22] Toda la parte ya está enfocada en la IA
+[01:41:28] Todo está enfocado en la IA, señores
+[01:41:33] No en todo el sistema, sino pues
+[01:41:37] Todo está enfocado en la inteligencia artificial
+[01:41:42] Entonces, si al día de hoy la inteligencia artificial
+[01:41:46] inicia a caer, los que van a iniciar también a sufrir, ¿cuáles son? Los bancos, los bancos, señores.
+[01:41:59] Entonces, y cuando entran los bancos, ya, cuando entran los bancos, ahí es donde realmente de lo que estamos viendo
+[01:42:10] Pero algo más se suma. Y cada vez se van dando cuenta que lo que decía la portada de Economist, ¿ya? Cada vez se dan cuenta que lo que va diciendo de Economist, ¿ya? Pues se va cumpliendo.
+[01:42:31] literalmente señores
+[01:42:33] literalmente
+[01:42:35] entonces
+[01:42:36] eso es por ello muy importante
+[01:42:39] darle seguimiento
+[01:42:41] entonces las alarmas
+[01:42:42] que tenemos que darle seguimiento al día de hoy
+[01:42:45] ya
+[01:42:46] son Nikkei
+[01:42:49] perforó su mínimo del verano
+[01:42:54] pues tras perder
+[01:42:56] 9.25%
+[01:42:58] en una semana
+[01:42:59] y Nikkei está ligado a la inteligencia
+[01:43:02] artificial
+[01:43:03] ¿Se acuerdan señores que hace 3 meses hablamos de Cospi en las Masterclass?
+[01:43:15] ¿Se acuerdan que hablamos de Cospi chicos?
+[01:43:19] Y literalmente Cospi ya estaba en corrección ya
+[01:43:22] Lo hablamos creo que en junio o julio, creo que fue antes de irme de vacaciones ¿no?
+[01:43:28] Si no mal recuerdo fue junio o julio pero hablamos de Cospi
+[01:43:31] Y Cospi pues jaló todo y es lo que justo mencionábamos pues
+[01:43:36] exacto
+[01:43:38] recién estaba en 10% y al día de hoy
+[01:43:40] Cospi pues ya está
+[01:43:42] literalmente fue uno de los puntos
+[01:43:45] que teníamos que haberle dado seguimiento
+[01:43:46] ¿no?
+[01:43:48] después ¿quién? Bitcoin
+[01:43:50] suele ser de lo primero en caer
+[01:43:55] y es lo que yo les mencioné al inicio
+[01:43:58] de esta
+[01:43:58] presentación, les mencionaba que
+[01:44:01] Bitcoin apetito al riesgo
+[01:44:04] y ya lo hemos
+[01:44:06] comparado y ya lo han podido ver
+[01:44:07] El oro, el 30 de octubre, unos 3.876, ya literalmente un 30% bajó desde su pico de enero y bajó los mínimos del verano.
+[01:44:23] Cuando lo especulativo cae a la vez en Tokio, señores, en las criptomonedas y en Nueva York, eso es aversión al riesgo global.
+[01:44:35] Ya no viene a ser un problema solamente de una acción
+[01:44:40] Clave señores, clave
+[01:44:46] Entonces ahí te das cuenta que ya no solamente estamos hablando de una economía
+[01:44:54] Sino de un riesgo que ya puede ser que jale cola a muchas naciones
+[01:45:01] Y ahí es donde entra la problemática y es lo que repito
+[01:45:05] es lo mismo señores
+[01:45:07] es lo mismo
+[01:45:08] que estábamos viendo desde un inicio
+[01:45:11] cuando comparamos Bitcoin
+[01:45:13] y Nasdaq
+[01:45:14] y hacia donde se va toda esa plata
+[01:45:19] bueno, ¿por qué te respondo?
+[01:45:23] BTC se va por 50
+[01:45:24] ¿que está rompiendo BTC? Bitcoin
+[01:45:26] lo vimos hace poco
+[01:45:29] a ver cuánto
+[01:45:30] ya rompió
+[01:45:31] los que estuvieron desde el inicio
+[01:45:35] y entendieron lo que hablamos
+[01:45:37] ahí está
+[01:45:38] El oro, algo que hablan al día de hoy todos ya, y aquí es algo puntual, que realmente siempre tienes que entrar a estos mercados con algo que tienes que decir que, como lo que dicen, nada sé, solo sé que nada sé.
+[01:46:10] Eso es muy importante. Entonces, es muy importante entender, señores, que el oro tuvo un momentum de 6.78%, fue un momentum de 8 meses, después un menos 12.55%, un momentum de 6 meses, ya.
+[01:46:32] Después un menos 0.14% un momentum de 4 meses y menos 1.97% la media ponderada que también pues hemos visto en el oro.
+[01:46:49] ¿Qué es lo que vemos aquí señores?
+[01:46:52] Que el oro tuvo su propia manía
+[01:46:55] Es lo que iniciamos a ver en esto
+[01:47:00] Que quebró y no logró superar su máximo
+[01:47:05] Entonces el oro tuvo su manía
+[01:47:09] En máximos que llegamos en enero
+[01:47:12] Un promedio que llegó a unos 5.500 aproximadamente
+[01:47:16] después bajó, trató de rebotar y es lo mismo que vimos al inicio
+[01:47:22] cuando todo es una manía, quiebra y tiene ese fallo de nuevos máximos
+[01:47:30] entonces, ¿qué es lo que pasa en esto?
+[01:47:37] que el 30 de octubre cayó a su mínimo del año, cerca a 3890
+[01:47:44] entonces casi un 30% desde el pico
+[01:47:49] y borró todo lo que rebotó en agosto
+[01:47:53] entonces, ¿qué tesis podríamos tener sobre el oro?
+[01:48:01] yo creo que al día de hoy el oro nos ha mostrado
+[01:48:04] que también después de nuevos máximos
+[01:48:07] vienen ciclos donde se puede estacionar por mucho tiempo lateral
+[01:48:13] entonces podríamos estar viéndolo el oro llegar a 3.300, 3.500
+[01:48:22] creo que ya el día de hoy está ya ahí
+[01:48:25] y puede estar estancado ahí hasta por un año, dos años, hasta tres años
+[01:48:30] ¿entienden? porque en realidad el oro no paga intereses
+[01:48:36] o sea el oro no paga interés
+[01:48:38] y al día de hoy
+[01:48:41] si estamos hablando
+[01:48:42] de que se necesita cash
+[01:48:45] y ya les dije
+[01:48:47] si necesita cash
+[01:48:49] lo último que van a querer es tener oro
+[01:48:50] entonces
+[01:48:53] a no ser que sean pues
+[01:48:56] un banco central
+[01:48:57] a no ser que seas
+[01:49:00] un banco central y compres pues
+[01:49:02] mucho oro para determinar los siguientes
+[01:49:04] 10, 20 años
+[01:49:05] pero hablando
+[01:49:08] en sí de un precio
+[01:49:10] Ha tenido una manía muy alta
+[01:49:12] ¿Por qué le digo una manía muy alta?
+[01:49:14] Porque les recuerdo que hasta los brokers
+[01:49:17] Muchos brokers
+[01:49:19] Muchos brokers
+[01:49:21] Prohibieron operar oro
+[01:49:23] No sé si se acuerdan
+[01:49:24] Literalmente muchos brokers
+[01:49:27] Cuentas de fondeo
+[01:49:28] Iniciaron a decir
+[01:49:29] No, no, no, no se opera oro
+[01:49:32] Oro no
+[01:49:33] Iniciaron a bajarle el apalancamiento al oro
+[01:49:36] ¿No?
+[01:49:37] entonces literalmente ahí se vio que estábamos en una manía total
+[01:49:44] y es por eso pues es muy importante conocer qué es el oro
+[01:49:50] el oro es muy complejo para poder entender detrás de cuánto tiempo puede lateralizar señores
+[01:49:57] aprendan economía y macroeconomía para que entiendan el oro a largo plazo
+[01:50:03] porque por lo general que te enseñan pues lo superficial no es lo que es realmente detrás del valor del oro
+[01:50:12] porque muchos hasta te dicen el valor es cobertura de la inflación
+[01:50:16] tú puedes ver en el pasado que cuando la inflación estaba alto el oro no era cobertura
+[01:50:22] no era cobertura por eso les vuelvo y les repito a no ser que seas un banco pues el oro es ahí
+[01:50:34] el día de hoy hemos visto también como el put and call
+[01:50:52] algo que como se llama el put and call es algo muy importante para encontrar esos pisos
+[01:51:00] por ejemplo los extremos donde hemos visto de puts
+[01:51:04] como estos han sido pisos importantes en los mercados
+[01:51:08] mientras tanto niveles como 1.27 y 1.4
+[01:51:15] han sido puntos claves para tendencias de mercados bajistas, como pueden ver ahí, mientras niveles por arriba de como 1.80 y 1.90 han sido niveles de pisos,
+[01:51:31] donde hemos podido ver un extremo de puts, ¿no? Un extremo de puts, entonces al día de hoy, ¿dónde estamos? Estamos aquí, en el nivel 1.14,
+[01:51:42] que podríamos tener un rebote, pero un rebote para seguir cayendo, entonces personalmente si hoy hubo una volatilidad bastante alta y un put and call que se ha disparado, pero ese put and call no se ha disparado lo suficiente para hacer un piso, entonces ahí también hablando en base de put and call.
+[01:52:14] Lo que eso nos enseña que era un put and call con también como un VIX, ya, hemos visto pues, por ejemplo, la trampa del 2022, picos de miedo que no eran el piso, ya.
+[01:52:32] Entonces, por ejemplo, vamos a poner un ejemplo
+[01:52:37] Hoy, el 20 de noviembre, hemos tenido pues un nivel extremo en el VIX
+[01:52:46] Y hemos visto pues un put and call en 40.03
+[01:52:51] Pero, por ejemplo, en el 2022, todos esos pisos que se buscaban
+[01:52:59] y todos los que buscaban pisos, ya, el VIX se mantenía en esos rangos.
+[01:53:09] Mientras, en los aranceles como en el 2025 o pandemia en el 2020,
+[01:53:16] miren cuánto llegaba la volatilidad.
+[01:53:22] Por eso digo, personalmente, hoy se disparó bastante el VIX,
+[01:53:27] pero parece más una extensión de inicio de una caída prolongada, ¿no?
+[01:53:34] entonces eso es en base a la volatilidad esto es una descorrelación que vemos el dado contra
+[01:53:49] el nasdaq que tú puedes comparar estos dos ya muy importante ya entonces si ustedes se pueden
+[01:53:56] dar cuenta cuando sube el dow le gana al nasdaq aquí ustedes pueden ver el dow le gana al nasdaq
+[01:54:03] esto fue en el año 2000 ya y después pueden ver que durante ustedes literalmente ustedes pueden
+[01:54:12] ver el dow como inició a perder miren literalmente tecnología esto te hace ver que tecnología desde
+[01:54:28] los años 2000 hasta el día de hoy ha seguido liderando llevamos aunque no lo crean 26 años
+[01:54:38] de su vida de tecnología señores y recuerden eso o sea a veces lo vemos en el corto plazo
+[01:54:47] pero lleva mucho tiempo castigando le bastante al dow jones entonces al día de hoy el dado por
+[01:54:56] ejemplo en el punto donde estamos inició a caer al inicio de la caída fue el único que estaba
+[01:55:02] aguantando todo ya es el único que pues como se llama estaba aguantando todo y eso es algo
+[01:55:13] muy puntual señores porque porque cuando inician aquí la rotación es donde llega la recesión y
+[01:55:25] cuando llega la recesión inicia a jalar también al dow jones entonces por un momento ustedes han
+[01:55:32] han visto por un momento como el nasdaq caía y el dow jones estaba así y hoy están juntos de
+[01:55:41] esta manera esta rotación era lo que yo no quería que pase para seguir manteniendo me hacia la alza
+[01:55:49] pero hoy ambos iniciaron ya a caer y eso podría llevar a una reacción porque porque les vuelvo
+[01:55:58] repetir, Dow Jones representa la industria y la industria refleja la economía, eso es
+[01:56:09] clave. Las rotaciones que vimos anteriormente, ahí ustedes pueden ver en morado cuando el
+[01:56:17] Nasdaq lideraba, en naranja cuando el Dow pues lideraba y la lectura que podemos ver
+[01:56:26] al día de hoy, eso es muy importante señores, para que ustedes puedan ver las rotaciones
+[01:56:33] que ha habido en los mercados entre Nasdaq y Dow Jones, las veces que rotaban, miren
+[01:56:41] venían mercados bajistas, los meses que rotaban venían mercados bajistas, entre naranja y
+[01:56:48] si pueden ver el morado es el más fuerte, naranja y morado, naranja y el día de hoy seguimos en naranja y naranja es donde la rotación cae, se dan cuenta, se dan cuenta, entonces eso es muy importante ya que pues al día de hoy es una rotación que estamos viendo entre Nasdaq y Dow Jones
+[01:57:18] ¿Qué más vemos, señores? Que la economía todavía está aguantando, que la economía aún aguanta al día de hoy, pero cada vez que el Nasdaq 100 pasa por debajo de cero, que se viene una recesión.
+[01:57:38] Cada vez que venía por debajo de cero, que se venía una recesión.
+[01:57:44] Cada vez que venía por debajo de cero se venía una recesión
+[01:57:49] Esto nunca pasó, es lo que justo hablábamos
+[01:57:54] Que nunca pasó por la liquidez
+[01:57:56] Pero al día de hoy estamos a nada señores de llegar a cero
+[01:58:01] Y eso se convierta nuevamente en un indicador de recesión
+[01:58:06] Entonces, ¿qué vemos señores?
+[01:58:10] Entonces, vemos semiconductores a la baja, Japón, el Nikkei perforó su mínimo del verano, las magníficas pues llevan un año sin ganar, literalmente estamos a un mes de cerrar todo ello.
+[01:58:29] rotación, el consumo básico contra tecnología
+[01:58:33] señores, la rotación se está dando
+[01:58:36] los créditos, los bonos basura
+[01:58:39] estamos viendo que están cayendo
+[01:58:41] y ellos son los que siguen a la economía y al SP500
+[01:58:45] y vemos que Bitcoin acaba de romper
+[01:58:48] Bitcoin acaba de romper
+[01:58:50] y señores, y Bitcoin que acaba de romper
+[01:58:54] ya creo que ya les dije al inicio de este mercado
+[01:59:00] inicio de esta exposición, creo que ya les dije qué es lo que significaba ello, exacto, exacto, entonces, ¿qué es importante ahí señores?, ¿qué es importante?, porque realmente, realmente, realmente pues es clave,
+[01:59:25] Porque si ustedes se dan cuenta, obviamente nosotros podemos tener toda esta data y lo estamos teniendo y lo vamos a seguir teniendo el próximo año, pero señores, más allá de todo eso, pues es una gran oportunidad que se puede venir, señores.
+[01:59:53] Es una gran oportunidad que se puede venir. Personalmente creo que, y ya se lo vengo diciendo hace un buen tiempo, cuando pase eso va a ser una época donde me gustaría que todos ustedes señores puedan hacer dinero.
+[02:00:17] ¿Qué fue lo que te dio pauta para las ventas el 15 de noviembre? Estabas comprando y la tesis era alcista
+[02:00:28] Creo que ya te lo he dicho José Alejandro
+[02:00:30] Me he pasado cuatro horas explicando para que puedan entender y literalmente ya les he mostrado señores
+[02:00:45] Y por no decirles que literalmente nosotros, por no decirles literalmente chicos, que la tesis partió desde un mercado bajista, mi querido José Alejandro, cambiamos porque literalmente y se los recuerdo a todos ustedes que están en el BNP, les dije.
+[02:01:11] Porque yo estoy en un boletín de mi mentor y ahí es donde manda de su fondo, manda qué es lo que está haciendo, entonces en su boletín él decía yo sigo siendo alcista y yo me acuerdo que les dije a ustedes qué loco, qué loco que realmente mi mentor siga siendo alcista y yo me estoy convirtiendo ahorita bajista.
+[02:01:41] les mandé la captura, todo, y yo dije, por primera vez me estoy yendo en contra de mi mentor,
+[02:01:48] y después rotamos, y yo me volví, no es que me volví, porque yo siempre les punto el cielo,
+[02:01:54] soy alcista conservador porque esto en algún momento va a quebrar, eso es lo que les dije,
+[02:01:59] y rotamos, él se volvió bajista, y después yo inicié a mantenerme en la tesis,
+[02:02:08] hasta que hace 15 días pues vi que realmente pues la tesis había ya iniciado a cambiar por todo lo que les he mostrado
+[02:02:18] y ahí es donde dos personas riman, tú junto a tu profesor inicias a rimar bien
+[02:02:25] yo creo que es un buen punto para poder meterle
+[02:02:30] entonces señores, por eso les digo
+[02:02:33] yo personalmente aprendí
+[02:02:35] que no siempre tengo que ir
+[02:02:37] viendo lo que ve el que me enseñó
+[02:02:39] porque por algo me enseñó para poder yo
+[02:02:41] navegar solo, para yo crear
+[02:02:43] mi propia tesis, no decir por qué
+[02:02:45] Gregory lo dijo
+[02:02:47] yo soy esto, no
+[02:02:48] debatir
+[02:02:50] como me dijo Juan Odar
+[02:02:53] una vez yo fui a Juan Odar
+[02:02:55] y le dije, mira Juan
+[02:02:56] todos los economistas están diciendo que esto va a pasar
+[02:02:59] porque ven esto, esto, esto, esto, y me dijo, ¿y tú qué ves?
+[02:03:05] Yo le dije, lo mismo de ellos, ¿por qué?
+[02:03:10] ¿Cuál es tu analogía, teología y cuál es tu teoría?
+[02:03:15] ¿Cuál es tu teoría detrás de esto?
+[02:03:16] ¿Cuáles son tus indicadores y ejes para que puedas determinar ese mercado?
+[02:03:20] Desde ese día yo entendí que realmente, pues, la visión es tuya.
+[02:03:28] Entonces señores, eso son lo que podríamos estar entendiendo de todos los lados señores
+[02:03:38] El tablero de hoy, cuatro en contra, dos a vigilar señores
+[02:03:44] Vemos un precio que está para llevarnos todo a la baja
+[02:03:49] Vemos una amplitud que nos lleva todo a la baja
+[02:03:52] Vemos una rotación que nos lleve todo a la baja
+[02:03:55] Vemos un crédito que nos lleva todo a la baja
+[02:03:57] tenemos un put and call que todavía no llega para tener un piso
+[02:04:01] un apalancamiento que literalmente ya está un 45%
+[02:04:06] yo diría más eso a la baja que vigilar
+[02:04:08] pero también le tendría ahí el seguimiento
+[02:04:11] y de todos estos tenemos solamente tres
+[02:04:15] que todavía siguen manteniendo esa analogía
+[02:04:19] que es pues la curva de bonos de 2 a 10 años
+[02:04:25] que todavía no llega a los puntos de miedo
+[02:04:29] el CLI aún no vemos un quiebre
+[02:04:34] entonces señores el mercado ya vota en contra
+[02:04:40] la economía y los bonos aún no
+[02:04:42] por eso aún estamos hablando es muy posible
+[02:04:48] y todavía no es muy probable
+[02:04:51] Son dos analogías que es diferente en tu léxico como inversor o gestor de portafolios
+[02:05:00] Muy posible tiene una gran diferencia de muy probable
+[02:05:04] Entonces por eso hay que ver ambas partes
+[02:05:13] ¿Qué son ambas partes señores?
+[02:05:16] Es comprar el miedo o el inicio de la caída
+[02:05:20] aquí les he armado literalmente pues seis puntos de la cual sería comprar el miedo
+[02:05:31] y seis puntos de cual sería el inicio de una caída
+[02:05:37] entonces puedes tomarlo en screen, bueno para los que están en el VIP pues tranquilamente lo van a ver en repetición
+[02:05:47] pero estos serían los factores para yo decir comprar en el miedo
+[02:05:52] y estos serían mis factores para decir que pues estamos al inicio de la caída
+[02:05:58] recuerden una tesis no es decir porque yo hago esto, esto va a pasar
+[02:06:04] sino es si cumplen estos factores veo la mayor posibilidad
+[02:06:12] Pues a que realmente tenga una gran estadística que suceda lo que estamos viendo en los mercados
+[02:06:21] Entonces es muy importante ver todos estos puntos para que tú puedas decir
+[02:06:30] Ok, es momento de comprar
+[02:06:31] O realmente ver todo esto señores que ya les he mostrado que en la mayoría tenemos esto
+[02:06:40] que esto
+[02:06:42] si pongo una balanza
+[02:06:44] pues en estos momentos
+[02:06:47] esta balanza está más
+[02:06:48] de esta manera
+[02:06:50] está más de esa manera
+[02:06:55] ¿no?
+[02:06:57] entonces
+[02:06:58] por ello
+[02:07:01] es muy importante darle seguimiento
+[02:07:04] ¿no?
+[02:07:06] y como les vuelvo a repetir
+[02:07:07] para ya decir que esto es
+[02:07:10] un mercado bajista
+[02:07:11] en los siguientes meses
+[02:07:15] ya es ver que la economía inicia a quebrar
+[02:07:19] ya no es tanto de las tasas
+[02:07:23] ya no es tanto de ello
+[02:07:25] es más si no
+[02:07:26] si la inteligencia artificial en sus rendimientos
+[02:07:29] inicia a contagiar a todo el mercado
+[02:07:31] entonces ya les dije
+[02:07:36] yo no voy a buscar si rebota o no rebota
+[02:07:39] y eso es lo que la gran mayoría busca.
+[02:07:43] ¿Va a subir? ¿Va a bajar? No, señores.
+[02:07:45] La pregunta es, ¿cuántos de estos van a cumplir para determinar tu dirección?
+[02:07:54] Si de esos seis, los seis cumplen, ya tienes tu dirección.
+[02:07:59] De comprar el miedo, lo mismo.
+[02:08:01] Entonces, lo mismo les vengo a repetir, ¿no?
+[02:08:04] ¿Qué es lo que pasa? Pues realmente señores, la puntualidad ya, la puntualidad señores es que no adivinar qué es lo que va a pasar, sino cuántos de estos puntos te van a dar la confirmación de la dirección.
+[02:08:25] Y por eso es la paciencia.
+[02:08:58] estimados del 2000 a 2009 en nueve años cuáles fueron sus beneficios pasados por
+[02:09:06] ejemplo del 98 al 2020 un 30 x si el beneficio estimado cae un 20% el per ya
+[02:09:19] inicia a subir a un 21 x entonces está barato puede ponerse más
+[02:09:26] barato pero el PER dice cuánto pagas si no o cuándo y es por eso que todo esto va a depender
+[02:09:37] de los beneficios que todavía no existen señores que quiere decir que al día de hoy puede seguir
+[02:09:44] siendo barato pero si no hay beneficios ese barato necesita ser más barato para ver beneficios a
+[02:09:52] largo plazo. Y ahí es donde les digo, si
+[02:09:56] al día de hoy hablamos de barato por
+[02:09:59] este descuento, ¿cuánto va a generar ese
+[02:10:02] barato de este momento? Y si ese barato
+[02:10:07] de este momento realmente no genera
+[02:10:09] beneficios, es muy importante señores,
+[02:10:13] pues entender que va a necesitar estar
+[02:10:19] mucho más barato
+[02:10:20] para ver
+[02:10:23] esos beneficios
+[02:10:24] el que ha grabado esto y se lo está pasando
+[02:10:29] a otras personas, se los aseguro
+[02:10:32] señora que están en Instagram
+[02:10:33] ya, que esta es mi
+[02:10:35] última vez que yo voy a hacer una masterclass
+[02:10:38] en vivo por Instagram
+[02:10:39] se lo digo nomás puntual ahí
+[02:10:41] porque
+[02:10:42] yo no me tiro cuatro horas
+[02:10:45] gratuitas, se los pongo
+[02:10:47] así
+[02:10:48] si quieren tener esta
+[02:10:51] este material
+[02:10:52] señores, entren al VIP
+[02:10:55] y ahí está
+[02:10:56] pero si van a iniciar a hacer esto, olvídense
+[02:10:59] para mí realmente es
+[02:11:01] pues, realmente la última
+[02:11:03] vez que voy a hacer algo en vivo
+[02:11:05] les dije, saquen su
+[02:11:07] cuaderno y apunten
+[02:11:09] eso es lo único que pueden hacer
+[02:11:11] ¿qué más señores?
+[02:11:13] entonces
+[02:11:14] los cinco caminos, que es lo que está
+[02:11:18] mostrando y es lo que se les mandé
+[02:11:20] el VBS, el Banco
+[02:11:22] más grande, en este caso pues que les he mostrado cuáles las proyecciones que vemos, ¿no?
+[02:11:29] ¿Cuáles estas proyecciones que vemos, señores, por UBS?
+[02:11:33] Y se los muestré, es si la IA decepciona, ¿dónde lo ven al SP500?
+[02:11:40] Al día de hoy está decepcionando la IA, estamos en esos puntos.
+[02:11:45] Y es lo que yo les mencionaba, señores, si ustedes se dan cuenta, pues UBS proyectaba,
+[02:11:51] pues si los bonos llegan a este punto, el petróleo llega a este punto
+[02:11:55] o la base que es la proyección hacia donde debería llegar
+[02:11:58] ya miren a dónde marca si la IA decepciona
+[02:12:06] y no quiero que vean solamente a dónde llega
+[02:12:08] sino por cuánto tiempo estaría por debajo
+[02:12:12] casi dos años por debajo
+[02:12:16] y se recuerdan que les dije
+[02:12:18] Si la IA contagia, señores, si la IA contagia a la economía, años bajistas, aproximadamente casi un año bajista, para que después, recién fines del 2027, inicie a recuperar y ver beneficios recién en el 2029.
+[02:12:43] 29. Cash en el bolsillo, ¿para qué? Para que si pasa esto, tus compras sean aquí y tus siguientes tiempos, pues, sean así.
+[02:12:56] A eso es a lo que voy, señores, cuando yo les comento, pues, si se da lo de UBS, al día de hoy estamos por estos niveles, aprox, pero si se da lo de UBS, señores, cuando la IA decepciona, ya, esos son sus rendimientos, señores.
+[02:13:19] Cuando la IA inicia a decepcionar, son sus rendimientos. Les vuelvo a repetir, estudien Growth vs Value. Growth vs Value, literalmente están en la gran oportunidad para que puedan entender ello.
+[02:13:35] Greg, el sesgo puede cambiar cuando vengan las elecciones del 2028
+[02:13:41] yo no puedo saber qué va a pasar en el 2028
+[02:13:44] y lo vuelvo y les repito
+[02:13:46] no es adivinar
+[02:13:47] si en el 2028 veo mis factores a favor de ello
+[02:13:53] voy a ir a favor de eso
+[02:13:55] y es algo que los que tienen que entender señores
+[02:13:59] especular en base de adivinar
+[02:14:02] no es bueno
+[02:14:04] especular en base a tu data
+[02:14:09] es diferente
+[02:14:12] por eso yo no te puedo decir que va a pasar mañana
+[02:14:15] pero si mañana veo que se agrega
+[02:14:17] mañana veo que se agrega la parte económica
+[02:14:23] se va en negativo
+[02:14:25] confirma todo mi tesis
+[02:14:27] pero si mañana no se da
+[02:14:29] y pasando mañana hay una rotación
+[02:14:32] hacia el dinero, hacia X, L, Y
+[02:14:35] Y va a cambiar, pero les vuelvo y les repito, la macroeconomía no rota en un mes, en una semana. La macroeconomía rota, señores, ya la macroeconomía rota pues con tiempo, trimestres, semestres. Eso es lo que rota en la macroeconomía.
+[02:14:57] Entonces, cuando nosotros vemos ello, pues entendemos, señores, que la macroeconomía toma tiempo para realizar y hacer ciertas, como yo lo llamo, tesis de inversión.
+[02:15:18] Por eso a veces nosotros nos confundimos, señores, nos confundimos con el tema del intraday. El intraday, pues todos los días tienes un sesgo.
+[02:15:29] en el intraday todos los días
+[02:15:32] tienes un sesgo señores
+[02:15:33] en el intraday todos los días
+[02:15:36] un día estás bajista, otro día estás
+[02:15:38] alcista, un día estás alcista
+[02:15:40] el otro estás bajista
+[02:15:41] todos los días
+[02:15:43] todos los días estás en un sesgo
+[02:15:46] entonces
+[02:15:50] ¿qué pronostica IOS?
+[02:15:55] dale un screen si no
+[02:15:57] no lo han visto, pero bueno ahí está
+[02:15:59] ya
+[02:16:00] y ustedes los que están pues en el VIP
+[02:16:03] y lo van a poder ver, es lo que les he explicado con el slide anterior, que es lo que podría pasar.
+[02:16:11] Pero si la IA decepciona, como lo vuelvo y repito, mínimo 5.550, una caída de un 30% y una recuperación lenta.
+[02:16:24] ¿Podría pasar eso, Gregory? Sí, y lo mismo podría pasar con el oro.
+[02:16:29] Les recuerdo, mientras todos quieran comprar en esa caída en el oro, ese oro no va a parar.
+[02:16:33] Ese oro va a parar cuando todos inician a vender y ahí va a ser su piso.
+[02:16:46] Bloque, ¿compro o espero? Mi respuesta con reglas.
+[02:16:52] Aquí hay algo puntual, señores, ¿ya?
+[02:16:55] Hay que tener cautela, puntualmente, hay que tener cautela, ¿ya?
+[02:17:05] Oportunidad clara, señores, ¿ya?
+[02:17:08] Oportunidad clara.
+[02:17:09] entonces puntualmente hoy no compro agresivo tampoco me vuelvo bajista aún
+[02:17:16] pero estamos ya a un 90% para decir que pues señores para decir que estamos dentro de un mercado bajista
+[02:17:30] así que personalmente como bien y les repito ya les dije cuál sería el indicador adelantado
+[02:17:40] que a mí me debería ya poner hacia una postura bajista.
+[02:17:46] Y le vuelvo y me repito, más me inclino con lo que ya hoy se sumó en la rotación de XLI y XLP,
+[02:17:55] más me inclino hacia un mercado a la baja.
+[02:17:58] Más me inclino hacia ello.
+[02:18:02] Lo que espero que el mercado me muestre una de dos cosas, señales de suelo o señales de recesión.
+[02:18:08] Ya no hay más, señores. Y es justo lo que les mandé hoy en el VIP. Les dije, lunes o lunes va a caer duro o lunes va a formar un retroceso. Pero ese retroceso va a tener que ser interesante también.
+[02:18:27] Pero si pasa que el lunes se convierte como un lunes negro, vamos a ponernos un ejemplo, la rotación va a ser rapidísima.
+[02:18:36] Como pandemia.
+[02:18:38] Pa, pa, pa, cayó un mes, pa, pa, pa, pa, y después formó el piso.
+[02:18:44] A diferencia de un 2008, 2000, donde las tendencias bajistas sí le tomaron tiempo.
+[02:18:53] De un año a un año seis meses.
+[02:18:57] Entonces, pues esa es la diferencia. Lo que no hago es comprar porque ya cayó mucho puntualmente señores. Y ya les enseñé cómo pueden ver con Bitcoin, que es lo que me muestra Bitcoin a mí y es lo que ustedes pueden ver.
+[02:19:17] Lo que me haría comprar, ahí están los puntos, el put and call por encima de 1.40, que es la posición extrema del put and call, la línea de amplitud que se vuelve a cruzar, lo que es cuántas acciones están rompiendo al alza y cuántas acciones están rompiendo a la baja, un nuevo pico del VIX con un mínimo más alto,
+[02:19:40] el crédito que se normalice
+[02:19:44] el cociente de XLI y XLP inicia a recuperar
+[02:19:52] y los semiconductores recuperan sus máximos
+[02:19:57] eso es lo que me haría comprar
+[02:19:59] ¿qué es lo que me volvería bajista?
+[02:20:07] de estos 6 señores
+[02:20:09] este es el que más me interesa
+[02:20:11] el G7 que reporte negativo el 9 de diciembre
+[02:20:18] que el Nasdaq 100 lo que le mostré
+[02:20:23] pase a la parte negativa profundo
+[02:20:25] que es lo que le mostré con la página de FRET
+[02:20:28] y pues la parte de la curva de bonos de 2 a 10
+[02:20:34] que se aplane al menos unos 10 puntos básicos
+[02:20:37] un terremoto en la parte del defensivo y el cíclico
+[02:20:42] que suba un 10% en 5 semanas
+[02:20:45] ya que obviamente ustedes como están en el VIP
+[02:20:48] les voy a mostrar todo
+[02:20:49] literalmente semana a semana estoy dando el seguimiento
+[02:20:52] que la tecnológica recorte en inversión en sus guías de enero
+[02:20:56] porque en enero va a tener nuevamente la guía para este año
+[02:21:02] y la deuda de margen caiga un 8% desde su pico
+[02:21:07] entonces señores ya tenemos literalmente de mis indicadores ya 3
+[02:21:16] el que me está buscando es la 1 y con eso ya estamos
+[02:21:24] Los calendarios que tengo que vigilar, señores, como bien les dijo, ahí de dónde puedo sacar,
+[02:21:31] los peticiones, el empleo de noviembre, en la segunda semana de diciembre lo seré adelantado,
+[02:21:38] cómo está la inflación de noviembre con la reunión de la FED, resultados y guías de inversión de 2027,
+[02:21:45] así que eso es lo que me haría decidir para yo entender mi siguiente tesis.
+[02:21:51] Por eso, la tarea de esta masterclass es identificar, no pronosticar.
+[02:22:02] Cautela para todos, señores.
+[02:22:06] Por eso es muy importante para ustedes, para el VIP que son nuevos y los que ya llevan tiempo, la tarea es identificar, no pronosticar.
+[02:22:17] ¿Ok?
+[02:22:18] Entonces, eso es clave, señores, para todos los que están siendo analistas. Por ejemplo, aquí, Floppy, puedes venir un rato, por favor. Floppy, pues, eso es lo que traté de enseñarle en lo que, en su momento, pues, Floppy se vino casi un mes.
+[02:22:35] Tremenda clase, ¿ah?
+[02:22:36] un mes
+[02:22:37] aquí
+[02:22:37] y yo le
+[02:22:38] que frío le dije
+[02:22:39] mi hermano
+[02:22:40] durísimo
+[02:22:42] yo le
+[02:22:42] a Floppy
+[02:22:43] le enseñé
+[02:22:44] literalmente
+[02:22:44] por casi
+[02:22:45] 35 días
+[02:22:47] un poco más
+[02:22:48] todos los días
+[02:22:49] y ustedes
+[02:22:50] lo que ven ahorita
+[02:22:51] que se nos ha pasado
+[02:22:53] casi 4 horas
+[02:22:54] y 25
+[02:22:54] 4 horas y media
+[02:22:55] 4 horas y media
+[02:22:57] ayayay
+[02:22:57] literalmente
+[02:23:00] 4 horas y media
+[02:23:01] de
+[02:23:02] cosas que
+[02:23:03] hasta muy probablemente
+[02:23:05] ni siquiera he hablado
+[02:23:06] Es cierto, una locura.
+[02:23:08] Entonces, yo les prometí a los del VIP que les iba a dar una muy buena masterclass.
+[02:23:16] Les prometí que iban a tener mucha data.
+[02:23:20] Y recuerden que la siguiente masterclass de diciembre es hablando cada trade que hemos tenido este año.
+[02:23:29] Por qué compramos, por qué vendimos, en qué nos equivocamos, cuál fue nuestro error,
+[02:23:34] qué no vimos, qué podríamos ver
+[02:23:36] y qué es lo que nos prepararemos
+[02:23:38] para el 2027
+[02:23:40] y agradecido señores
+[02:23:42] para todos los que están un año ya en esto
+[02:23:44] conmigo y mañana
+[02:23:46] mañana
+[02:23:47] Floppy tiene una clase
+[02:23:50] yo le dije a Floppy que tiene que hacer
+[02:23:52] una clase de lo que él ha aprendido
+[02:23:54] porque también es lo que yo busco
+[02:23:58] que las personas que están en estas masterclass
+[02:24:00] de los que han tomado los cursos
+[02:24:02] pues puedan
+[02:24:03] hablar de macroeconomía
+[02:24:06] entonces mañana
+[02:24:07] Flopio, ¿qué vas a tener en tu clase mañana?
+[02:24:09] mañana les vamos, yo creo que les vamos a subir
+[02:24:11] que estén en los grupos
+[02:24:14] en los grupos
+[02:24:15] y les enviamos el video para que inclusive les quede guardado
+[02:24:18] ok
+[02:24:19] eso lo vamos a hacer en horas de la tarde
+[02:24:22] les avisamos, tienen que estar en los grupos
+[02:24:24] atentos igual porque les vamos a subir
+[02:24:26] la historia para que
+[02:24:27] entren en los grupos si no están
+[02:24:29] y
+[02:24:30] les tenemos un anuncio
+[02:24:33] el lunes
+[02:24:34] el lunes les tenemos un anuncio también
+[02:24:37] de mi parte mi hermanito
+[02:24:38] muy agradecido de verdad, yo creo que
+[02:24:40] en nombre de todos los conectados acá
+[02:24:42] los que se fueron que probablemente les dio sueño
+[02:24:44] pero los que se quedaron hasta esta hora
+[02:24:46] son los comprometidos y son los que en realidad
+[02:24:48] van a llevar sus resultados a otro nivel
+[02:24:50] así como tú has dedicado
+[02:24:52] a construir esta clase, porque yo lo vi
+[02:24:54] yo vi lo que dedicó Gregorio para construir
+[02:24:56] esta clase
+[02:24:57] ajustando cosas, porque ya la tenía lista, de hecho, pero como el mercado se movió fuerte,
+[02:25:03] Gregory sentado dándole ta, ta, ta.
+[02:25:04] Entonces, créanme que les puedo decir yo que llevo muchos años en este negocio,
+[02:25:09] que la persona que está acá con nosotros, dándonos hasta esta hora un viernes,
+[02:25:14] porque ¿qué mentor se queda con usted un viernes hasta casi la una de la mañana en realidad?
+[02:25:19] O sea, todos están de fiesta o están con su familia, que también es válido,
+[02:25:23] pero Gregory en lugar de estar con su familia, está con su otra familia.
+[02:25:26] entonces
+[02:25:27] eso es una bendición
+[02:25:28] entonces siento que
+[02:25:29] los que están acá
+[02:25:30] merecen muchísimo más valor
+[02:25:31] y eso vamos a hacer
+[02:25:32] entonces no
+[02:25:32] agradecido
+[02:25:34] agradecido
+[02:25:34] en nombre de todos
+[02:25:35] grande chicos
+[02:25:36] y nada
+[02:25:37] muchísimas gracias
+[02:25:38] por haberse conectado
+[02:25:39] ahí les dejo
+[02:25:40] un poco las fuentes
+[02:25:41] de donde he sacado
+[02:25:42] toda la data
+[02:25:44] no es
+[02:25:45] algo
+[02:25:46] simple señores
+[02:25:47] sino es
+[02:25:48] todo un
+[02:25:48] research
+[02:25:49] esto se llama
+[02:25:52] análisis research
+[02:25:53] es
+[02:25:54] te buscas
+[02:25:55] un ser
+[02:25:55] un analista, no todo viene de algo
+[02:25:58] puntual, como pueden ver, todo
+[02:25:59] son los fuentes de donde he retirado
+[02:26:02] he sacado y de donde he podido
+[02:26:04] explicarles con data
+[02:26:05] con valores puntuales
+[02:26:08] no hablado pues
+[02:26:09] diciendo esto pienso
+[02:26:12] esto digo, esto espero
+[02:26:14] esto veo, no, sino con data
+[02:26:16] puntual que está en los mercados
+[02:26:18] financieros señores
+[02:26:19] de ahí ha salido todo y
+[02:26:22] nada, agradecido con todos
+[02:26:24] Ustedes señores agradecidos
+[02:26:26] Y para los que pues quieran
+[02:26:27] Tener más información y todo
+[02:26:29] Está ahí en el kit donde dice info
+[02:26:31] Y también recuerden que mañana
+[02:26:33] Pues atentos al
+[02:26:35] Instagram de Floppy donde va a subir
+[02:26:37] La clase de que
+[02:26:39] Le he mandado que haga su clase como tarea
+[02:26:41] ¿No? Para que puedan explicar
+[02:26:44] Así que no se olviden
+[02:26:45] Pueden seguir también como se llama
+[02:26:47] A Floppy en Instagram
+[02:26:49] Ahí le pueden seguir
+[02:26:51] Y nada señores, sí, obviamente
+[02:26:53] voy a subir la masterclass
+[02:26:55] en el VIP, lo voy a subir ahí
+[02:26:56] en el Discord
+[02:26:58] pero muy probablemente mañana temprano
+[02:27:01] a primera hora se va a estar subiendo
+[02:27:03] señores, muchas gracias
+[02:27:04] nos estamos viendo, cuídense
+[02:27:07] a todos los que están ahí
+[02:27:08] a mi hermano
+[02:27:10] gracias por venir
+[02:27:11] él se viene de allá
+[02:27:14] de allá
+[02:27:16] de aquí todavía son como media hora
+[02:27:19] no, me demoro como una hora
+[02:27:21] como una hora
+[02:27:22] Una hora y mañana tempranito a entrenar también.
+[02:27:25] Y encima la clase.
+[02:27:26] Ah, verdad.
+[02:27:29] Ya, hermano.
+[02:27:29] Listo, chicos.
+[02:27:31] Ha sido un gustazo a los de Instagram, a los de VIP.
+[02:27:36] Muchas gracias, señores.
+[02:27:38] Gracias, gracias, gracias a todos.
+[02:27:40] Y nos estamos viendo mañana.
+[02:27:42] Juicioso.
+[02:27:44] Juicioso.
+[02:27:45] Juicioso.
+[02:27:46] Listo, chicos.
+[02:27:48] Hombre.
+[02:27:49] Todo está chimba.
+[02:27:52] Chimba señores, muchas gracias
+[02:27:54] Nos estamos viendo, cuídense
+[02:27:56] Hasta la próxima
+[02:27:57] Vamos a detener aquí
+
+[FIN]

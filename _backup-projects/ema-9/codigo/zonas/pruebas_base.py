@@ -341,9 +341,9 @@ def test_medios_dias_y_plano():
     assert ((h["cierre_real_min"] == 13 * 60) & (h["plano_min"] == 12 * 60)).any()
     r = h[h["cierre_real_min"] == 13 * 60 + 15]
     assert len(r) > 0 and (r["plano_min"] == 12 * 60 + 15).all()
-    assert (h["entry_end_min"] == h["plano_min"]).all()                 # 13:30 cae despues del plano: se corta en el plano
+    assert (h["entry_end_min"] == h["plano_min"]).all()                 # ENTRY_END (13:00) cae despues del plano de un medio dia (12:00 o 12:15): se corta en el plano
     normal = s[s["utilizable"] & ~s["medio_dia"]]
-    assert (normal["plano_min"] == 15 * 60).all() and (normal["entry_end_min"] == 13 * 60 + 30).all()
+    assert (normal["plano_min"] == 15 * 60).all() and (normal["entry_end_min"] == par.hhmm(P["ENTRY_END"])).all()
     assert (normal["entry_end_v1_min"] == 14 * 60 + 30).all()
 
 
@@ -442,10 +442,10 @@ def test_parametros_completos_y_borrador():
     P = par.cargar()
     faltan = [k for k in SECCION6 if k not in P]
     assert not faltan, faltan
-    assert P["_estado"] == "BORRADOR_SIN_CONGELAR"
+    assert P["_estado"].startswith("CONGELADO")      # el JSON se congelo (tarea 227); antes era BORRADOR_SIN_CONGELAR
     assert P["ZN_BAND_PTS"] == 5 and P["ZB_BASE_RANGE_ATR"] == 2.0 and P["ACC_MIN_MIN"] == 15
     assert P["COMMISSION_PER_SIDE_USD"] is None
-    assert P["ENTRY_END"] == "13:30" and P["FLAT_TIME"] == "15:00" and P["BOOT_RESAMPLES"] == 10000
+    assert P["ENTRY_END"] == "13:00" and P["FLAT_TIME"] == "15:00" and P["BOOT_RESAMPLES"] == 10000
 
 
 def test_cambiar_parametro_cambia_el_resultado():

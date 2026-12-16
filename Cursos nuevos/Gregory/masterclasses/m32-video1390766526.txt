@@ -1,0 +1,2220 @@
+# GREGORY masterclass m32-video1390766526
+# archivo: video1390766526.mp4
+# idioma detectado: es
+# duracion: 01:48:42
+
+[00:00:01] Listo, señores. Perfecto. Entonces, la cosa de esta sesión, señores, es entender cómo uno puede pasar puntualmente de lo que es gestionar cuentas de fondeos
+[00:00:21] y pasar realmente a llevar pues a posicionarte realmente en un ámbito un poco más profesional,
+[00:00:30] un ámbito un poco que muy probablemente pocos lo ven de esa manera,
+[00:00:35] así que pues vamos a iniciar y vamos a partir desde aquí.
+[00:00:43] puntualmente como dice el título
+[00:00:47] tu cuenta no miente
+[00:00:50] tu cuenta pues
+[00:00:51] es lo que es
+[00:00:53] pero vamos a hablar un poco
+[00:00:56] con data, vamos a hablar un poco
+[00:00:58] con lo que
+[00:00:59] uno puede llegar
+[00:01:01] más adelante
+[00:01:02] a lograr
+[00:01:05] ciertas cosas en el trading
+[00:01:07] entonces
+[00:01:09] bueno como ustedes saben soy gestor
+[00:01:11] de una PAM, al día de hoy
+[00:01:13] si sumamos
+[00:01:15] casi las cuatro PAM que tengo
+[00:01:17] conectadas, llego a casi
+[00:01:19] 4.5 millones de dólares
+[00:01:21] una de ellas es Swing, que es mi gestión
+[00:01:25] personal, donde están todos
+[00:01:27] los inversionistas desde el inicio
+[00:01:29] del año
+[00:01:30] y eso es algo que pues
+[00:01:33] al día de hoy quiero compartirles
+[00:01:35] porque obviamente la visión
+[00:01:37] siempre es que las personas que
+[00:01:39] entren a este mundo puedan tener una visión
+[00:01:41] muy diferente a lo que normalmente vemos allá afuera.
+[00:01:45] ¿Qué es lo que vamos a ver en esta hora?
+[00:01:52] Vamos a ver por qué la gran mayoría que hace intradía pierde,
+[00:01:56] qué pasa en la cabeza del trader, por qué una cuenta de fondeo tiene techo,
+[00:02:02] cómo se pasa de ser un trader a gestor de una cuenta auditada,
+[00:02:07] cómo piensa el dinero grande, en este caso el hedge fund, los family office, los holding,
+[00:02:13] ¿Y por qué sin macro no hay una tesis que se pueda sustentar los movimientos, no? Entonces, la regla de la clase es que cada cosa que les voy a mostrar tiene una fuente, no es algo que yo me esté inventando, sino viene detrás de una fuente, pues que pueden ser de muchas instituciones que se dedican pues a tener esta data, ¿no?
+[00:02:38] donde nosotros muchas veces hablamos
+[00:02:41] por que hemos escuchado
+[00:02:43] pero al día de hoy lo vamos a ver
+[00:02:45] con data puntualmente
+[00:02:46] ¿ok? entonces ¿están listos o no?
+[00:02:50] ¿qué vamos a ver nomás?
+[00:02:51] ¿están ready o no están ready?
+[00:02:54] ¿ok?
+[00:02:55] entonces, eso
+[00:02:59] puntualmente
+[00:03:01] señores, la idea principal
+[00:03:03] ya en este caso
+[00:03:05] la idea principal
+[00:03:06] es que
+[00:03:08] Que realmente, ya, realmente, realmente la idea principal es que hay formas en que el mercado, pues, nos puede ver, ¿no?
+[00:03:28] Nos puede ver como un jugador o como un gestor, que son dos cosas muy diferentes en realidad, son dos mundos muy diferentes.
+[00:03:35] Entonces, el jugador por lo general se mide en su día a día, pero el gestor lo que mide es su riesgo. Algo que en tu cuenta no lo va a mentir. Entonces, si yo al día de hoy busco, por ejemplo, el año pasado yo estaba muy puntualmente buscando traders para poderles dar capital.
+[00:03:53] auditamos a casi 900 traders
+[00:03:56] de las cuales
+[00:03:57] la tarea solamente
+[00:04:00] era sostener por 6 meses
+[00:04:01] una utilidad sostenida
+[00:04:04] o sea en realidad por 6 meses
+[00:04:05] demostrarme que puedes generar utilidad
+[00:04:08] de las
+[00:04:10] casi 900 traders que pasaron
+[00:04:12] por Funding Dreamers
+[00:04:13] no quedó ninguno
+[00:04:15] o sea en 6 meses quedaron como
+[00:04:18] 10, 6 y de ahí
+[00:04:20] esos 10, 6 en los siguientes 6 meses
+[00:04:22] quemaron su cuenta
+[00:04:23] entonces
+[00:04:25] lo que desde ahí parto
+[00:04:28] es que pues
+[00:04:29] tu cuenta no va a mentir
+[00:04:31] entonces
+[00:04:33] yo personalmente pues les puedo
+[00:04:36] hablar de esto
+[00:04:37] pero vamos a hablar también con data
+[00:04:40] de allá afuera
+[00:04:41] entonces por ello es muy importante
+[00:04:44] es
+[00:04:45] para
+[00:04:46] muchas personas que recién están iniciando en este
+[00:04:50] mundo o para los que ya están
+[00:04:52] bastante tiempo en esto
+[00:04:53] es que
+[00:04:57] depende en qué PAM estás Jason
+[00:04:59] depende en qué PAM estás
+[00:05:01] porque tenemos la PAM arriesgada
+[00:05:03] la PAM conservadora
+[00:05:05] y tenemos las PAM intradays
+[00:05:08] y todos
+[00:05:09] de acuerdo a las posiciones que
+[00:05:11] cada uno está en su
+[00:05:13] en su riesgo
+[00:05:15] se divide solito y eso es lo bonito
+[00:05:17] de la PAM porque
+[00:05:18] no tengo que estar viendo
+[00:05:20] cuenta por cuenta
+[00:05:23] sino pues es de acuerdo
+[00:05:25] al riesgo que ha tomado
+[00:05:26] el cliente pues se divide
+[00:05:29] la posición que se toma
+[00:05:31] entonces
+[00:05:35] el mercado
+[00:05:38] por ejemplo, el mercado en este caso
+[00:05:40] no le paga
+[00:05:42] al que más opera
+[00:05:43] le paga al que mejor gestiona
+[00:05:46] el riesgo
+[00:05:48] Jason, una consulta, ¿en qué PAM estás?
+[00:05:51] si tú, si estás
+[00:05:52] en la conservadora
+[00:05:53] debes tener abierto
+[00:05:55] ahí corriendo
+[00:05:56] ahorita
+[00:05:57] debes tener corriendo
+[00:05:58] casi casi
+[00:06:01] 0.8%
+[00:06:02] 1%
+[00:06:03] debe estar corriendo
+[00:06:04] ahí
+[00:06:04] dependiendo de
+[00:06:09] si está en la arriesgada
+[00:06:10] o la conservadora
+[00:06:10] bueno
+[00:06:11] entonces
+[00:06:12] hoy vamos a ver
+[00:06:14] la personalidad
+[00:06:15] del trader
+[00:06:16] a la gestión
+[00:06:17] de portafolios
+[00:06:18] grandes
+[00:06:18] ok
+[00:06:19] de la timba
+[00:06:23] al portafolio
+[00:06:24] auditado
+[00:06:25] operar
+[00:06:27] todos los días se siente
+[00:06:29] como trabajar
+[00:06:30] eso hay que tomarlo puntualmente
+[00:06:33] ya
+[00:06:34] pero los datos dicen que
+[00:06:37] casi todo lo que lo hacen pierden
+[00:06:39] ya pierden
+[00:06:41] alargar el plazo
+[00:06:43] mejora las probabilidades
+[00:06:44] ya en este caso
+[00:06:46] alargar el plazo mejora las probabilidades
+[00:06:49] y en este punto
+[00:06:51] pues lo que conviene
+[00:06:53] es auditar la cuenta
+[00:06:54] para que los inversionistas a un largo plazo puedan comprar.
+[00:07:00] ¿Qué puedan comprar? Pueden comprar tu habilidad.
+[00:07:05] Entonces, tener en este punto algo plasmado que podemos decir
+[00:07:11] que es puntualmente ir a buscar una cuenta de fondeo, va a tener un techo.
+[00:07:19] Pero en este caso, si tú armas una cuenta auditada,
+[00:07:22] ya vas a poder tener en tus manos
+[00:07:26] algo que vas a poderle vender a más personas.
+[00:07:30] En este caso, pues la gran mayoría
+[00:07:33] que digamos en el problema puntual,
+[00:07:38] el intradía pierde la gran mayoría
+[00:07:40] en todos los mercados que se han podido medir.
+[00:07:44] Tú me dirías, pero no, yo veo muchos que son rentables,
+[00:07:47] pero yo te puedo preguntar
+[00:07:49] de mil cuantas personas crees que son rentables
+[00:07:53] de cien mil cuantas personas crees que son rentables
+[00:07:57] se han puesto a pensar en ello
+[00:08:01] y la gran mayoría que hace, hace intradía
+[00:08:04] otra causa que también está detrás de eso
+[00:08:09] es que el trader no mide sus costos
+[00:08:11] que detrás de eso pues están los swaps
+[00:08:14] si tienes un row spread pues te cobran por lotaje
+[00:08:20] Ese es un punto clave
+[00:08:23] El ruido
+[00:08:24] Que todos los días tú vas a tener
+[00:08:26] Un día que están muy optimistas
+[00:08:28] Otro día que están más bajistas
+[00:08:30] Y tu cerebro
+[00:08:32] Que te pide premio inmediato
+[00:08:34] Al día de hoy todos queremos
+[00:08:36] Dinero rapidísimo
+[00:08:38] Rápido
+[00:08:39] Y la salida que podríamos dar
+[00:08:44] Es buscar ser más swing
+[00:08:46] Tener 12 meses auditados
+[00:08:48] no por una página que puede ser, en este caso, MyFacebook, creo que es una de las más conocidas,
+[00:08:59] sino por un tercero y realmente que ese tercero te escriba una tesis sobre tu cuenta
+[00:09:07] y que tenga una firma al menos CPA.
+[00:09:10] Para los que no saben qué es un CPA, un CPA es un auditor, pueden buscar ahí en Google, si quieren, o donde ustedes quieran,
+[00:09:24] pueden buscar qué es un auditor CPA de tu cuenta en Estados Unidos.
+[00:09:29] Este auditor es como cuando tú llevas tu empresa a un auditor para que declares tus impuestos.
+[00:09:37] El auditor, el que va para que declare tus impuestos
+[00:09:42] Es diferente al que es tu contador
+[00:09:46] Esas son dos cosas diferentes
+[00:09:47] El contador te puede manipular los números
+[00:09:49] Pero al auditor no le puedes mentir
+[00:09:52] Por eso tiene un peso mucho más grande
+[00:10:00] Y un peso mucho más puntual
+[00:10:02] Ya que el auditor, en este caso los reguladores
+[00:10:06] son lo que te van a respaldar
+[00:10:11] no a que tu próximo año sea rentable
+[00:10:15] sino a que tu año fuiste un buen gestor
+[00:10:18] eso es algo muy puntual
+[00:10:20] ya que eso nos va a abrir muchas puertas
+[00:10:23] ¿tú dirías puertas como qué?
+[00:10:26] puertas como por ejemplo un family office
+[00:10:28] puertas como empresas
+[00:10:30] puertas como personas que están buscando diversificar su dinero
+[00:10:34] muchas puertas
+[00:10:36] Imagínense que tú tengas un portafolio por dos años o un año que has generado entre 16 y 20% cada año.
+[00:10:47] Tú lo llevas a cualquier inversionista en la cual tú le dices, mira, yo de los 20% yo te voy a castigar un 30%.
+[00:10:54] Y si yo llego a un 30%, te sigo castigando un 30%.
+[00:10:59] Pero si yo llego a un 50% para arriba, podemos ir a castigarte un 35%.
+[00:11:06] ¿No? Ahora, todo ese mundo de negociación, pues, va a partir realmente de dónde, pues, va tu experiencia en el mercado.
+[00:11:16] ¿No? Y eso es algo muy puntual.
+[00:11:23] Entonces, vamos a ver C módulos el día de hoy. Vamos a ver los números.
+[00:11:27] Vamos a ver la mente del trader. Vamos a ver por qué el fondeo tiene techo.
+[00:11:33] Vamos a ver cómo se puede pasar de trader a gestor.
+[00:11:36] vamos a ver realmente dónde está
+[00:11:39] ese big cash
+[00:11:41] ese dinero grande
+[00:11:43] porque yo me imagino
+[00:11:45] que ustedes si están haciendo trading
+[00:11:47] es porque les gusta ¿no?
+[00:11:48] no me imagino que estás haciendo trading porque vas a
+[00:11:51] piensas por un año nomás hacer trading
+[00:11:53] después irte ¿no?
+[00:11:55] me imagino que si estás haciendo trading es porque
+[00:11:57] te ves toda tu vida siendo gestor
+[00:11:59] de dinero ¿no?
+[00:12:01] entonces si tú al día
+[00:12:03] de hoy solamente estás trading con
+[00:12:05] una cuenta de fondeo, ya, tienes un techo, no vas a despegar más allá de donde tú ves, ¿me entienden?
+[00:12:14] Entonces, sin síntesis, no hay inversionista, ¿ya? Entonces, eso es lo que vamos a ver el día de hoy.
+[00:12:24] 95 contra 5, ¿ya? Lo que dicen los datos de quienes operan todos los días, eso es lo que vamos a ver el día de hoy.
+[00:12:32] ¿Cuánto pierden cuando operan seguido?
+[00:12:35] Por ejemplo, con el FGUCP,
+[00:12:40] que es una institución de Brasil,
+[00:12:45] en este caso hablando del MINI,
+[00:12:50] miren, el 97% pierde.
+[00:12:55] Estamos hablando de Brasil.
+[00:12:57] En India, hablando de derivados por el SEBI,
+[00:13:02] El 93% pierde.
+[00:13:09] En cuentas de fondeo, ya, de 300.000 cuentas, el 93% pierde.
+[00:13:19] Ahora imagínense por qué es muy rentable tener una cuenta de fondeo, ¿no?
+[00:13:24] Imagínense por qué es rentable tener una buena cuenta de fondeo.
+[00:13:27] Te armas un buen branding, un buen marketing detrás de todo eso
+[00:13:31] y obviamente vas a tener, miren, un 93% pierde
+[00:13:37] y de esos 93% va a pagar a los que el 7% son rentables.
+[00:13:44] En Europa, las cuentas minoristas pierden entre el 74% y el 89%.
+[00:13:53] Por ejemplo, en este caso, en Taiwán, con 15 años de datos,
+[00:13:59] ya de toda la bolsa
+[00:14:01] menos del 1%
+[00:14:03] de day trader gana de forma
+[00:14:05] predecible después de
+[00:14:07] comisiones
+[00:14:08] miren señores
+[00:14:10] 1% de los traders
+[00:14:13] con esto yo no quiero desanimarte
+[00:14:16] sino con esto te quiero decir
+[00:14:18] que para entrar a ese porcentaje
+[00:14:21] es bien pequeño
+[00:14:21] ¿no?
+[00:14:24] entonces ustedes ahí se pueden dar cuenta
+[00:14:27] por ejemplo
+[00:14:27] en India
+[00:14:30] ustedes pueden ver ahí en India
+[00:14:32] en esta parte de aquí
+[00:14:34] en India
+[00:14:36] se hizo por ejemplo
+[00:14:38] la medida
+[00:14:40] para entrar a ese 90%
+[00:14:41] adivinen a cuántas personas testearon
+[00:14:43] a cuántas personas
+[00:14:46] le hicieron
+[00:14:46] para llegar
+[00:14:50] a este número
+[00:14:51] se le hizo en este caso
+[00:14:53] se vio con el regulador
+[00:14:55] de SEBI
+[00:14:56] ¿Qué es esto? Regulador SEBI
+[00:14:59] Se le hizo
+[00:15:01] Más de 10 millones de personas
+[00:15:03] 10 millones de personas
+[00:15:07] Señores, o sea
+[00:15:08] Date cuenta
+[00:15:10] De 10 millones de personas
+[00:15:12] Solamente
+[00:15:13] 700.000 son rentables
+[00:15:16] O sea, estás hablando
+[00:15:20] Que de
+[00:15:22] 107 son rentables
+[00:15:24] De 1.070 son rentables
+[00:15:28] De 10.700 son rentables, de 100.000, 7.000 son rentables, poquísimo, ¿no? Entonces, si tú operas todos los días, estás más expuesto a estar más en este lugar que en este lugar.
+[00:15:50] En este caso, si ustedes se dan cuenta, la intradía versus el swing, el plazo cambia las probabilidades. El intradía pierde el 95% mientras el swing pierde solamente el 60 al 65%.
+[00:16:11] ¿Qué quiere decir? Que el intradía solamente gana el 5% mientras el que hace swing gana del 30 al 35% de personas. O sea, date cuenta que tú quieres entrar en algo donde solamente el 5% es rentable y dejas de hacer donde el 30-35% logra ser rentable haciendo swing trade.
+[00:16:33] no lo digo yo
+[00:16:37] lo estás viendo
+[00:16:39] por las datas que te lo dice
+[00:16:41] intradía de FFG
+[00:16:44] UCP, el SEBI
+[00:16:45] el FFFET
+[00:16:47] todos, y también te lo está
+[00:16:50] diciendo, ya está
+[00:16:52] medido con los datos de TradeMedic
+[00:16:54] más de 500.000 cuentas
+[00:16:56] señales, más de
+[00:16:58] 500.000 cuentas donde miden que el
+[00:17:00] intradía
+[00:17:00] solo gana el 5% y el
+[00:17:04] swing gana el
+[00:17:05] 30 y 35% de
+[00:17:07] personas.
+[00:17:09] No lo digo yo, puedes entrar
+[00:17:11] en Google y buscar
+[00:17:13] cuántas personas son rentables
+[00:17:15] en SWE y cuántas personas son rentables
+[00:17:18] en intradía.
+[00:17:20] No lo digo yo, se los va a
+[00:17:21] decir la data. Entonces,
+[00:17:24] la pregunta es,
+[00:17:26] ¿tú estás tratando
+[00:17:28] de entrar en un mundo
+[00:17:29] donde solo el 5%
+[00:17:31] tiene posibilidad de ganar?
+[00:17:34] ¿Y dejas de ver
+[00:17:35] el 30-35% donde la mayoría puede ganar.
+[00:17:40] Estamos hablando por 7, señores, por 7.
+[00:17:45] O sea, estamos hablando que si en un salón hay 100 personas,
+[00:17:49] el que hace intradía, solamente 5 muy probablemente
+[00:17:52] logren ser rentables,
+[00:17:56] mientras los que hagan swing serían entre 30 y 35 personas.
+[00:18:01] ¿Dónde tú crees que vayas a tener
+[00:18:04] mayor probabilidad de ser rentable
+[00:18:07] en ese salón, señores?
+[00:18:08] ¿Haciendo swing o haciendo intraday?
+[00:18:21] Entonces, ahora
+[00:18:24] una de las cuestiones, dice, ¿no?
+[00:18:26] Como dice Cristian, para aquellos que
+[00:18:28] muchos que buscamos poder capitalizar
+[00:18:30] desde una cuenta de fondeo, pero luego poder
+[00:18:32] avanzar a nivel swing, ¿cómo no morir
+[00:18:34] en ese primer escalón para capitalizarte?
+[00:18:36] Ahora yo les pregunto, mientras
+[00:18:38] ustedes piensan que para hacer swing
+[00:18:40] necesitas mucho capital
+[00:18:42] inicia con mil, dos mil dólares
+[00:18:44] y hazle un 30% en dos años
+[00:18:46] por mientras que tú estás pensando
+[00:18:48] en capitalizar, te estás perdiendo
+[00:18:50] tiempo de generar data
+[00:18:52] porque tú con esa data
+[00:18:56] te sientas a un inversionista
+[00:18:59] y le dices, mire, por dos años
+[00:19:00] mientras hacías tu intraday
+[00:19:02] pero a la misma vez hacías tu
+[00:19:04] swing, le dices
+[00:19:06] en vez de dos años haber perdido en cuenta
+[00:19:08] de fondeo
+[00:19:09] dos años armaste
+[00:19:11] un buen historial
+[00:19:13] donde la persona que te va a dar dinero
+[00:19:16] te va a decir, ok
+[00:19:17] el que tiene
+[00:19:19] un patrimonio de un millón
+[00:19:22] te va a poner, para iniciar, te va a poner
+[00:19:24] 5 mil dólares
+[00:19:26] todos 5 mil
+[00:19:27] le hacen muy buen trabajo
+[00:19:30] el próximo año te pone
+[00:19:32] 30 mil
+[00:19:33] en 3 años te está poniendo ese tipo
+[00:19:36] y te está poniendo 100 mil
+[00:19:37] y te aseguro que en 2 años
+[00:19:40] si tú le eres bueno, no te pone solamente él
+[00:19:43] ese mismo te recomienda con otro
+[00:19:45] con otro, con otro, con otro
+[00:19:46] y te aseguro que en 3, 4, 5 años
+[00:19:50] tienes tus 5 millones de dólares
+[00:19:51] gestionando de dinero real
+[00:19:54] no necesitas
+[00:19:56] no necesitas
+[00:19:57] mantener tus reglas
+[00:20:00] de consistencia
+[00:20:01] no necesitas pagar
+[00:20:03] ciertos pagos
+[00:20:05] para mantener en swing
+[00:20:07] ahora yo les digo
+[00:20:09] como tú quieres
+[00:20:11] a los que me dicen, por ejemplo, pero
+[00:20:13] con poco capital no puedo hacer swing
+[00:20:15] pero yo te digo
+[00:20:16] si no aprendes con poco capital
+[00:20:19] ¿cómo piensas gestionar
+[00:20:21] mucho dinero haciendo swing?
+[00:20:25] ¿me entienden?
+[00:20:26] entonces, esa es la cuestión
+[00:20:29] ¿no? si tú no
+[00:20:30] organizas tu mente desde
+[00:20:32] mil dólares, de cinco mil dólares, diez mil dólares
+[00:20:35] a hacer swing, ¿cómo piensas
+[00:20:38] gestionar cien mil dólares
+[00:20:40] haciendo swing? y ahí es donde tienes
+[00:20:44] la consistencia de tener
+[00:20:46] Algo muy puntual
+[00:20:48] Que es la paciencia
+[00:20:49] Entonces yo no te estoy diciendo
+[00:20:53] Yo no te digo
+[00:20:54] Ahora, les pregunto
+[00:20:56] Muchos dicen para capitalizarme
+[00:20:59] Usaban las cuentas de fondeo
+[00:21:01] Pero las cuentas de fondeo
+[00:21:02] También puedes aprovechar ciertas en hacer swing
+[00:21:04] Y me vas a preguntar
+[00:21:06] ¿Cuáles? Hay muchas
+[00:21:08] Yo les recomendé una desde el inicio del año pasado
+[00:21:10] Que se llama Finetip
+[00:21:12] Que te daban las cuentas de fondeo
+[00:21:14] Ya directas
+[00:21:15] y hasta un buen punto pagaban
+[00:21:17] hasta el día de hoy siguen pagando
+[00:21:18] hay uno que ya le ha sacado como 30 mil dólares
+[00:21:21] en el año
+[00:21:21] y ayer hoy me escribe
+[00:21:25] y me dice me han cerrado la cuenta
+[00:21:26] y obviamente pues ya le ha sacado
+[00:21:28] ya le ha sacado dinero
+[00:21:30] pero obviamente también
+[00:21:32] hemos mandado para que le vuelvan a activar su cuenta
+[00:21:35] ¿no? entonces
+[00:21:36] ahí es donde vamos
+[00:21:38] el costo se come el objetivo
+[00:21:43] esto es algo muy puntual que por ejemplo
+[00:21:45] el intradía no mide
+[00:21:47] que no mide
+[00:21:48] vamos a poner un ejemplo, busca 0.30%
+[00:21:51] por operación cost
+[00:21:53] le estoy poniendo súper conservadora
+[00:21:55] estoy poniendo súper conservadora
+[00:21:57] porque la gran mayoría
+[00:21:58] no arriesga al 0.30%
+[00:22:01] la gran mayoría opera con 1%
+[00:22:03] por trade
+[00:22:04] y paga 0.03%
+[00:22:09] de costo
+[00:22:11] que viene a ser el swap
+[00:22:12] por lotaje y todo eso
+[00:22:15] entonces
+[00:22:17] 10% del objetivo se va en costos
+[00:22:20] 22.5%
+[00:22:25] si hacemos 750 operaciones
+[00:22:30] se va del capital al año
+[00:22:32] y eso no mide el trader
+[00:22:34] eso no mide el trader cuánto está pagando
+[00:22:38] anualmente, cuánto va a pagar por cada operación
+[00:22:42] y eso es un poco lo que hablamos
+[00:22:44] yo cuando me junto con traders
+[00:22:46] son poco lo que me dicen
+[00:22:48] de lo que he ganado
+[00:22:50] tanto me han castigado por
+[00:22:52] lotaje
+[00:22:53] el broker siempre te va a ganar
+[00:22:57] señores, te va a ganar así sea por
+[00:22:58] swap, así sea
+[00:23:01] por lotaje
+[00:23:02] por comisión
+[00:23:04] de lotaje inicial
+[00:23:06] o por split
+[00:23:08] cualquiera de esas
+[00:23:10] te va a cobrar
+[00:23:11] cualquiera de esas te va a cobrar
+[00:23:13] así sea por swap, así sea
+[00:23:16] por lotaje
+[00:23:19] y eso
+[00:23:20] y si tú eres
+[00:23:22] un trader que opera
+[00:23:24] todos los días
+[00:23:25] todos los días
+[00:23:29] mira cuánto
+[00:23:31] estás pagando de la cuenta
+[00:23:32] es un 22.5%
+[00:23:35] imagínate los meses
+[00:23:37] que estás en negativo
+[00:23:38] muchos traders
+[00:23:41] te muestran el mes
+[00:23:42] gané bastante
+[00:23:44] pero en el año cuánto hiciste
+[00:23:46] De nada sirve que un mes hayas hecho así
+[00:23:49] Y el siguiente mes lo hayas hecho así
+[00:23:51] El siguiente mes ahí
+[00:23:52] El siguiente para aquí
+[00:23:54] El siguiente mes para aquí
+[00:23:55] Y para aquí
+[00:23:56] De nada sirve ello
+[00:23:58] ¿No?
+[00:24:00] Entonces
+[00:24:01] ¿Cuánto estás pagando por el costo?
+[00:24:04] Por ejemplo, ¿no?
+[00:24:05] Mientras el swing
+[00:24:06] Por lo general busca un 3% por operación
+[00:24:10] ¿Qué? Porque no buscamos muchas
+[00:24:13] ¿Ya?
+[00:24:14] Y paga lo mismo
+[00:24:15] un 0.03 de costo
+[00:24:18] ya
+[00:24:18] en este caso un porciento del objetivo se va
+[00:24:21] en costo
+[00:24:22] y un 0.36
+[00:24:25] de capital al año
+[00:24:27] ¿por qué? porque tenemos solamente
+[00:24:29] promedio de 12 operaciones
+[00:24:31] en el año
+[00:24:32] tu costo se baja
+[00:24:35] tu costo se baja
+[00:24:37] ¿me entienden?
+[00:24:39] entonces
+[00:24:40] el intradía tiene que ganarle al mercado
+[00:24:44] y además
+[00:24:45] un 22% anual de costos
+[00:24:47] antes de cobrar el primer dólar
+[00:24:49] y eso es
+[00:24:51] hablando de que
+[00:24:53] te están cobrando un 0.03%
+[00:24:55] de costos sobre tu posición
+[00:24:57] hay otros brokers que te cobran
+[00:24:59] bastante y tú dices no pero no es nada
+[00:25:01] pero si es
+[00:25:02] si es
+[00:25:04] rentabilidad anual según cuánto se opera
+[00:25:10] promedio
+[00:25:13] el que más opera
+[00:25:15] o que más operan
+[00:25:17] En este caso, señores, estamos hablando que es un estudio de Barber y Odeon, que estamos hablando que son casi 66.465 hogares, estamos hablando de 6.666.465 hogares,
+[00:25:40] en la cual estamos hablando
+[00:25:44] los que más operan en el año promedio
+[00:25:47] sacan un porcentaje 11.4%
+[00:25:50] y eso esperando que tú estés en ese 5%
+[00:25:55] lo que por lo general por ejemplo
+[00:26:00] en el hogar un 16%
+[00:26:03] y el mercado promedio un 17.9%
+[00:26:07] si ustedes se dan cuenta
+[00:26:09] hay una variación de menos 6 puntos menos 6.5 pues la diferencia que hay entre el intraday ya
+[00:26:19] pero les vuelvo a repetir vuelvo a repetir es mientras tanto estés en ese 5% de traders que
+[00:26:32] retire no entonces el inversionista
+[00:26:38] promedio ganaba prácticamente lo mismo
+[00:26:41] que un índice
+[00:26:42] la diferencia que estamos hablando pues
+[00:26:47] son sus costos entonces qué es lo que
+[00:26:50] deberíamos entender aquí por ejemplo ya
+[00:26:53] si tu tiempo es importante operas todos
+[00:26:57] los días te tienes que abrir tu
+[00:26:58] computadora todos los días para ver y
+[00:27:00] Para que cierres un año en un 11.4%, mejor le pones a un SP500 que un promedio de 17% anual.
+[00:27:07] Y no tienes que estar todos los días en el mercado, estar pendiente.
+[00:27:13] ¿Ven?
+[00:27:13] Y eso es lo que ustedes tienen que ver, el pro y contra, que es operar todos los días intraday.
+[00:27:23] Ahora, si la lotería compite con tu trading, tu trading es una lotería.
+[00:27:29] En Taiwán, en este caso, cuando el premio mayor supera los 500 millones de dólares taiwaneses, el volumen de los minoristas cae de 5.2 y 9.1 en sus acciones favoritas.
+[00:27:48] ese día
+[00:27:50] compran boletos en lugar
+[00:27:52] de operar, dense cuenta
+[00:27:56] ahí, entonces
+[00:27:57] esto es el dato que explica
+[00:28:00] la palabra que nosotros hablamos
+[00:28:02] mucho de la timba
+[00:28:03] en este caso pues
+[00:28:06] eso viene
+[00:28:07] por ejemplo por la parte de
+[00:28:10] Financial Studies
+[00:28:12] ya de 2015
+[00:28:13] donde se vio
+[00:28:16] este tema
+[00:28:17] donde muchos dejaron de operar y iniciaron mejor a comprar boletos de lotería
+[00:28:25] porque la recompensa era muy grande.
+[00:28:30] Entonces, ¿qué es lo que aquí podemos entender, señores?
+[00:28:35] Es que para muchos, operar cumple la misma función de apostar.
+[00:28:41] La emoción del premio, la emoción de cuánto va a llegar en tu take profit.
+[00:28:45] Si tú fueras
+[00:28:47] Vamos a ver, si fuera una inversión
+[00:28:50] La lotería
+[00:28:52] No lo reemplazaría
+[00:28:54] Entonces
+[00:28:57] La pregunta que podríamos hacer a ustedes
+[00:29:00] Por ejemplo, ¿Cuántos abren el gráfico
+[00:29:02] Por aburrimiento?
+[00:29:05] ¿Cuántos de ustedes en el día abren el gráfico
+[00:29:08] Por aburrimiento?
+[00:29:08] Dicen, ¿Qué tal haciendo el Nasdaq?
+[00:29:11] ¿Qué tal haciendo el Dow Jones?
+[00:29:13] ¿Qué tal haciendo el oro?
+[00:29:17] ¿Entienden?
+[00:29:18] Entonces, dense cuenta, ¿cuántos abren el gráfico por aburrimiento? Y eso ya es una señal que tú te estás volviendo un apostador, no estás siendo realmente un inversionista, ¿ya?
+[00:29:36] la profesionalidad del trading se ha vuelto muy pero muy especulativo
+[00:29:44] y al día de hoy se ha vuelto tan grande este mercado que todos inician a especular
+[00:29:50] y no es casualidad si este mercado inicia a ser bajista
+[00:29:54] muchas personas van a buscar el piso de un mercado bajista
+[00:29:59] que aún como bien les dije en lo que está en mi VIP
+[00:30:02] Le dije, aún no me vuelvo bajista hasta que no se cumpla la tercera parte, que es lo que confirmaría mi año bajista del siguiente año, pues el próximo año en los índices. Buscar como loco el piso.
+[00:30:20] entonces
+[00:30:23] la profesionalidad en este caso
+[00:30:26] empieza cuando uno
+[00:30:27] opera
+[00:30:29] o cuando uno
+[00:30:32] ve que operar
+[00:30:35] deja de ser entretenido
+[00:30:37] y eso es algo puntual señores
+[00:30:41] ya, menos operaciones
+[00:30:43] más preparación
+[00:30:44] y ser más estricto en tus reglas
+[00:30:47] ya
+[00:30:48] yo no creo que la IA pueda llegar
+[00:30:52] a reemplazar a un trader, para mi más bien
+[00:30:54] la IA puede llegar
+[00:30:56] a ser más astuta
+[00:30:58] con los mercados en las cotizaciones
+[00:31:00] o sea
+[00:31:02] muchos piensan que la IA
+[00:31:04] nos va a ayudar a nosotros
+[00:31:05] a ver el mercado y ser rentables
+[00:31:08] al día de hoy puede ser
+[00:31:09] pero mira la contraparte
+[00:31:11] también la IA puede ayudar a que
+[00:31:13] los mercados
+[00:31:15] mucho más grandes
+[00:31:16] puedan
+[00:31:18] iniciar a jugar
+[00:31:21] diferente
+[00:31:22] Por eso no pienses que solamente tú porque tienes la guía vas a tener mejores posiciones, ¿no? Porque la contraparte también puede usar, es más, puede usar hasta mejores recursos de inteligencia artificial para poder mover el mercado.
+[00:31:41] Entonces, inclusive yo diría se podría volver mucho más difícil, ¿no? Entonces entramos a este módulo 2. ¿Por qué, en este caso, el cerebro prefiere el corto plazo? ¿Por qué el cerebro prefiere el corto plazo?
+[00:32:09] ¿Ya? Vamos a ver seis trampas que la cuenta de ustedes registra, aunque ustedes no lo vean.
+[00:32:18] ¿Ya? Entonces, puntualmente, si los números son tan claros, ¿por qué seguimos operando intradía?
+[00:32:27] ¿Por qué? Porque el cerebro no está hecho para el largo plazo.
+[00:32:33] El cerebro no está hecho para el largo plazo, señores.
+[00:32:37] ¿Ya? Seis sesgos que empujan al corto plazo.
+[00:32:44] ¿cuáles son estos sesgos que empujan
+[00:32:47] al corto plazo?
+[00:32:49] en este caso
+[00:32:50] estos sesgos
+[00:32:52] que vamos a ver puntualmente
+[00:32:55] en la psicología
+[00:32:56] es el premio inmediato
+[00:32:59] un dólar
+[00:33:03] hoy se siente más grande que
+[00:33:05] dos en tres meses
+[00:33:07] quédense con esa palabra
+[00:33:10] y ponganse a reflexionar
+[00:33:12] un dólar hoy
+[00:33:14] se siente más grande
+[00:33:15] que dos en tres meses
+[00:33:17] el día de hoy
+[00:33:21] tú piensas, cuando yo te doy un dólar
+[00:33:24] tú piensas que ese un dólar
+[00:33:25] es mucho más grande
+[00:33:27] respecto a esos dos dólares que puedes tener en tres meses
+[00:33:30] es como decirte
+[00:33:33] te doy un Ferrari
+[00:33:35] ahora, o espera tres meses
+[00:33:37] te doy
+[00:33:38] dos Ferraris
+[00:33:40] y aunque tú no lo creas, la gran mayoría va a querer su Ferrari
+[00:33:47] el día de hoy
+[00:33:48] exacto, entonces
+[00:33:53] en tu cuenta cierras ganancias
+[00:33:57] y minutos
+[00:33:58] y eso es lo que te da
+[00:34:00] el tema del premio inmediato
+[00:34:02] al día de hoy señores
+[00:34:04] lo que ustedes tienen que pensar es que
+[00:34:07] más vamos avanzando
+[00:34:08] en nuestra era
+[00:34:10] más buscamos
+[00:34:13] cosas inmediatas
+[00:34:15] en una época
+[00:34:17] para comer y pedir comida
+[00:34:19] tú tenías que ir al restaurante
+[00:34:21] pedir
+[00:34:23] y llevar a tu casa, después salieron los deliveries que tú llamabas y te traían la comida a casa, al día de hoy abres tu aplicación
+[00:34:37] y te lo traen a casa, se volvió inmediato, se volvió inmediato, antes para poder conquistar una pareja tenías que ir a la casa
+[00:34:54] si no había teléfono, tenías que ir a ver si está, al día de hoy lo haces mucho más rápido, hasta para ver, tal vez no entre en el discurso señores, pero también antes para buscar o ir a las cariñosas, hay que llamarlo así, al día de hoy entras a OnlyFans o entras donde sea y tienes a alguien en tu casa con tu cariñosa, ¿no?
+[00:35:26] todo se ha vuelto
+[00:35:28] todo se ha vuelto
+[00:35:31] muy rápido
+[00:35:32] a tus manos
+[00:35:34] y eso lo que hace es que aunque
+[00:35:37] no lo crean, hace que la gente se vuelva
+[00:35:39] más pobre o deje de crecer
+[00:35:41] ¿cuántos traders
+[00:35:46] al día de hoy, yo te puedo comentar
+[00:35:48] señores
+[00:35:49] y no es egocentrismo
+[00:35:52] pero si te puedo comentar cuántos traders
+[00:35:54] al día de hoy que yo me puedo sentar
+[00:35:56] y le puedo decir, tú puedes ganar bastante
+[00:35:58] pero dime cuánto es tu patrimonio.
+[00:36:02] Yo te aseguro, y ya al día de hoy puedo sentir esa seguridad,
+[00:36:07] pero a cualquier trader de Instagram me lo puedo sentar y decirle,
+[00:36:11] ¿cuánto tiempo tú podrías dejar de trabajar y seguir ganando dinero?
+[00:36:20] Porque el corto plazo, el corto plazo, lo único que hace,
+[00:36:24] así como ganas bastante, señores, ya, gastan bastante.
+[00:36:30] La idea que cuando hablamos del premio inmediato,
+[00:36:36] y eso me lo ha enseñado mi psicóloga
+[00:36:39] y eso es lo que
+[00:36:41] me enseñó mi psicóloga
+[00:36:42] ¿por qué yo voy a una psicóloga?
+[00:36:45] y ¿por qué en su momento lo necesitaba
+[00:36:47] bastante? es porque
+[00:36:48] mi psicóloga es
+[00:36:50] la psicóloga de los
+[00:36:52] empresarios más grandes de Perú
+[00:36:54] de los más tops, familia que
+[00:36:57] tienen 300 millones de dólares
+[00:36:59] la familia que tiene 2 billones de dólares
+[00:37:01] en Perú
+[00:37:02] le llaman a ella, sucesión
+[00:37:04] Y todo lo que entendí en todas mis mentorías o coach o sesiones que yo llevo con ella es que el premio inmediato solamente sacia como también como el sexo cuando te vienes después de llegar al punto de éxtasis.
+[00:37:24] Llegó el placer y chao
+[00:37:28] El clímax
+[00:37:30] Pero sostener una relación
+[00:37:33] A largo plazo
+[00:37:34] Es muy difícil
+[00:37:36] Al día de hoy
+[00:37:38] Busquen por ejemplo
+[00:37:41] Otra estadística, cuánta gente al día de hoy
+[00:37:43] Que se casa, cuántas personas
+[00:37:45] Se separan ahora
+[00:37:47] En los siguientes 10 años
+[00:37:49] Es lo caso
+[00:37:52] Te vas a dar cuenta que mucha gente
+[00:37:54] Al día de hoy
+[00:37:55] Y eso es lo que por eso
+[00:37:57] los que se vuelven millonarios al día de hoy, ya, y no millonarios con papeles, sino millonarios que estamos hablando de que tu dinero va a sostener tu siguiente, tu siguiente, ¿cómo les puedo decir?, tu siguiente generación, ¿me entienden?
+[00:38:27] Y eso es lo que sostienen las familias. ¿Por qué? Porque lo que sostiene tu siguiente generación, la pregunta es ¿cuántas generaciones tu dinero puedes sostener de ahora en adelante?
+[00:38:42] ahora si ni siquiera
+[00:38:45] puedes sostener tu generación
+[00:38:47] entonces no puedes tener ni siquiera un hijo
+[00:38:49] y eso es lo que pasa el día de hoy
+[00:38:53] tienen hijos
+[00:38:56] y no pueden sostener ni siquiera su generación
+[00:38:59] propia, entonces
+[00:39:03] eso es algo
+[00:39:05] que se piensa para el largo plazo
+[00:39:07] y eso es algo que al día de ayer también les mencioné
+[00:39:09] con la parte de la clase de DTF
+[00:39:11] que hablamos ayer
+[00:39:12] yo les decía, armen su portafolio
+[00:39:15] porque no pienses en ahora
+[00:39:17] piensa que vas a llegar a tener 70 años
+[00:39:19] o 65 años
+[00:39:21] y Dios quiera
+[00:39:22] que no necesites trabajar
+[00:39:24] tienes 20 años, piensa que de aquí 15 años
+[00:39:30] vas a tener una familia
+[00:39:31] vas a tener el dinero para que tus hijos
+[00:39:34] vayan a la universidad
+[00:39:35] ya soy cuarentón
+[00:39:39] y tengo mi hijo que tiene recién 10 años
+[00:39:42] ábrele un portafolio
+[00:39:44] de ETF para que cuando
+[00:39:46] tenga 30 años tenga dinero
+[00:39:48] entonces
+[00:39:51] no piensen ahora, piensen a largo
+[00:39:53] plazo señores, el ahora
+[00:39:55] es bueno porque en el ahora
+[00:39:57] lo que te va a dar es abrir y entender
+[00:39:59] las oportunidades que hay
+[00:40:01] ¿para qué? para que en futuro esas oportunidades
+[00:40:03] se conviertan un por dos, un por tres
+[00:40:05] un por cuatro
+[00:40:06] ¿ok? entonces
+[00:40:09] es muy puntual entender el premio
+[00:40:11] inmediato
+[00:40:12] aversión a perder
+[00:40:15] perder duele
+[00:40:16] ya, perder duele
+[00:40:19] cerca del doble de lo que alegra
+[00:40:21] ganar, señores
+[00:40:23] ya les estoy trayendo factos de factos
+[00:40:26] para que ya se lo puedan llevar
+[00:40:27] eso de aquí un dólar hoy se siente
+[00:40:29] más grande que dos en tres meses
+[00:40:31] factazo
+[00:40:32] perder duele cerca del
+[00:40:35] doble de lo que alegra ganar
+[00:40:37] señores, o sea
+[00:40:38] dense cuenta que
+[00:40:41] realmente
+[00:40:43] cuando tú ganas
+[00:40:46] tu emoción no es tan grande como
+[00:40:49] cuando tú pierdas
+[00:40:50] entonces en tu cuenta que haces
+[00:40:55] mueves el stop
+[00:40:56] clásico
+[00:40:58] para no perder
+[00:41:00] hasta que no toque stop loss no he perdido
+[00:41:02] esa es la clásica
+[00:41:03] entonces si no pongo stop loss
+[00:41:07] no pierdo aún
+[00:41:08] esa es clave
+[00:41:09] efecto disposición
+[00:41:14] vende rápido lo que gana
+[00:41:17] y aguantas lo que pierdes
+[00:41:18] señores. ¿Cuántos, cuando hablamos en
+[00:41:23] tendencias, estás con miedo y cierras
+[00:41:29] rápido? Dices, mejor aseguro rápido. Pero
+[00:41:34] cuando vas hacia abajo, ¿qué dices? No, voy
+[00:41:39] a aguantar, voy a aguantar, voy a aguantar,
+[00:41:42] voy a aguantar, voy a aguantar y llega a
+[00:41:44] cero. Pero para arriba, cuando estás
+[00:41:50] ganando uy tienen miedo a ganar y
+[00:41:55] aguantan más a perder señores
+[00:41:57] dense cuenta con eso tienden tienen
+[00:42:02] miedo a ganar y son más fuertes
+[00:42:08] a sostener las pérdidas me entienden
+[00:42:13] entonces eso es algo que tienen que
+[00:42:17] trabajar bastante exceso de confianza
+[00:42:22] tres aciertos seguidos
+[00:42:25] se sienten como un talento
+[00:42:28] ya
+[00:42:28] literalmente señores
+[00:42:31] ya, literalmente
+[00:42:33] si tú tienes tres aciertos
+[00:42:35] seguidos
+[00:42:37] se sienten como un talento
+[00:42:39] ya
+[00:42:40] y eso te viene exceso de confianza
+[00:42:44] ¿y cómo viene
+[00:42:45] ese exceso de confianza?
+[00:42:47] subiendo el lotaje
+[00:42:49] tras ganar
+[00:42:50] si tenías una regla
+[00:42:51] en esos tres seguidos de decir
+[00:42:53] voy a arriesgar tanto, voy a ganar tanto
+[00:42:55] y los tres se dieron
+[00:42:56] entonces la cuarta le meto por tres
+[00:42:59] a ganar más
+[00:43:01] y justo esa es la pérdida
+[00:43:03] premio variable
+[00:43:08] el mismo circuito que engancha
+[00:43:10] a una tragamonera señores
+[00:43:12] en tu cuenta ¿qué pasa?
+[00:43:16] miras el gráfico cada cinco minutos
+[00:43:19] cada cinco minutos
+[00:43:22] estás viendo ahí el gráfico
+[00:43:24] ¿Y eso qué se convierte? Como un trabajo de moneda. Y aunque no lo creas, es así, señores. Lo que pasa, en la gran mayoría ya en este mundo se ha vuelto ya un mundo de apuesta.
+[00:43:38] Por ejemplo, hace un mes o dos meses cuando tuve mi mentoría con el gestor de JP Morgan, que ya tiene como, al día de hoy debe tener 60 años, 60 le doy, ya, algo que él me comentaba y me decía, los mercados siguen vivos por los retails.
+[00:44:01] y le decía, ¿por qué?
+[00:44:05] porque cada vez más
+[00:44:06] abundan más
+[00:44:08] la tecnología ha hecho que más personas
+[00:44:11] puedan entrar a este mundo
+[00:44:12] y pocos son conscientes
+[00:44:16] que
+[00:44:16] pierden mucho dinero
+[00:44:19] y su embudo es su ciclo
+[00:44:22] y siguen
+[00:44:23] en lo mismo, siguen en lo mismo
+[00:44:25] y siguen en lo mismo
+[00:44:27] entonces ahí es donde entendí
+[00:44:32] y vi
+[00:44:34] que realmente pues
+[00:44:36] el que hacía mucho intraday
+[00:44:38] al final del tiempo
+[00:44:40] cuando yo hoy
+[00:44:41] cuando veo mis chats y me dicen
+[00:44:43] llevo 5 años y no gano
+[00:44:45] llevo 6 años y no gano
+[00:44:47] y yo digo 6 años sin ganar
+[00:44:51] 5 años sin ganar
+[00:44:54] entonces ahí hay un punto clave
+[00:45:01] en la cual muchos tienen que entender
+[00:45:03] y lo otro es la ilusión del control
+[00:45:07] ¿cuál es la ilusión del control?
+[00:45:10] mirar más velas se siente como saber
+[00:45:12] más
+[00:45:12] muchas veces las personas
+[00:45:16] ya operan solamente por
+[00:45:18] aburrimiento y hay que
+[00:45:22] entender eso ¿no? por eso no
+[00:45:24] siempre también, por eso viene esa frase
+[00:45:26] ¿no? no operar también es
+[00:45:28] como usted, como dices
+[00:45:30] operar, o sea literalmente
+[00:45:31] estás fuera de riesgo
+[00:45:34] ¿por qué se sigue operando
+[00:45:37] aunque se pierda?
+[00:45:38] Inicias con una pérdida
+[00:45:43] Esa pérdida se convierte en revancha
+[00:45:46] Aumentas más lotaje
+[00:45:50] Tienes tu pérdida grande
+[00:45:52] ¿Y qué buscas?
+[00:45:56] Una nueva estrategia
+[00:45:58] ¿Qué buscas? Una nueva estrategia
+[00:46:03] Y en esa nueva estrategia
+[00:46:05] Pues vas a encontrar
+[00:46:06] El mundo de las educaciones
+[00:46:10] El mundo donde se venden los cursos
+[00:46:14] y ahí el que mejor te vende
+[00:46:16] es el que
+[00:46:18] se va a llevar
+[00:46:19] tu nuevo sistema
+[00:46:21] ah, vi que ese tiene un Lamborghini
+[00:46:24] un día me dijo, pero ¿por qué no tienes Lamborghini?
+[00:46:27] me dijo
+[00:46:27] un cliente
+[00:46:30] y yo le dije, a mí no me pregunten si tengo
+[00:46:35] un Lamborghini o no, a mí pregúntame si
+[00:46:37] tengo un auditado, si tengo ya
+[00:46:39] algún, ¿cómo se llama?
+[00:46:43] algún certificado
+[00:46:44] pregúntame eso, ¿no?
+[00:46:45] entonces
+[00:46:48] ahí es donde me doy cuenta
+[00:46:49] este es un ciclo que la gran mayoría
+[00:46:52] es del intradía
+[00:46:54] y yo les pregunto al día de hoy
+[00:46:55] del 100%
+[00:46:58] de que ustedes ven en internet
+[00:47:00] el 100%
+[00:47:03] ¿qué opera señores? y ¿qué tipo de sistemas
+[00:47:06] o educaciones te ofrecen?
+[00:47:09] ¿una educación
+[00:47:10] SWE o una educación
+[00:47:11] intradía o Scalper?
+[00:47:20] de ese 100%
+[00:47:22] Casi la mayoría te vende el 100%, casi el 98% te ofrece mentorías de intradía y descalzo.
+[00:47:36] Y miren, para que se den cuenta, y te ofrecen el sistema donde solamente el 5% logra ser rentable.
+[00:47:43] O sea, dense cuenta de esto. Hay un 95% de personas que pierden y te ofrecen entrar a ese 5% donde son solamente rentables.
+[00:48:06] Entonces, el 76% de los que perdieron dos años seguidos en derivados en India, siguió operando el tercero.
+[00:48:14] Ahí está. ¿Qué es eso? El que te escribe, Gregory, voy cinco años sin ganar nada. Otro, llevo ocho años sin ganar nada. No voy a decir su nombre, pero hace poco me junté con una trader.
+[00:48:32] yo la sigo
+[00:48:37] yo la sigo
+[00:48:39] y
+[00:48:41] fuimos a cenar
+[00:48:45] fuimos a cenar
+[00:48:49] ya
+[00:48:50] y
+[00:48:51] y le digo
+[00:48:55] yo, buena onda
+[00:48:57] le digo
+[00:48:57] buena onda yo le digo
+[00:49:01] veo tus resultados
+[00:49:04] wow, le digo, ¿no?
+[00:49:06] así le dije, veo tus resultados, que
+[00:49:07] loco, y porque todos los días
+[00:49:10] ganan en realidad en Instagram
+[00:49:12] ¿no? y yo le digo, que loco que todos los días
+[00:49:14] has tenido un buen
+[00:49:16] mes, le digo, yo le digo, has tenido
+[00:49:18] un mes muy bueno
+[00:49:20] y era gozo, creo, ¿no?
+[00:49:22] ¿tú estabas en Perú?
+[00:49:26] ¿has estado allá?
+[00:49:27] yo le cuento a Floppy
+[00:49:29] yo le llamé para contarle
+[00:49:32] Y yo le digo, oye, Floppy, y yo me siento y le digo, oye, has tenido un buen mes, yo me he ido de vacaciones ese mes, yo recién había llegado ya, yo recién había llegado de mis vacaciones, y digo, qué buen mes que has tenido, pucha, te veo todos los días dándole al TP, le digo, ¿no?
+[00:49:54] y
+[00:49:56] y me dice
+[00:49:58] eso es lo que se ve
+[00:50:01] por Instagram
+[00:50:02] ay yo dije
+[00:50:06] yo dije no
+[00:50:08] ¿cómo es eso?
+[00:50:13] ay ay ay
+[00:50:14] bueno voy a disfrutar mi cena
+[00:50:16] no voy a decir nombres
+[00:50:20] ya
+[00:50:22] no voy a decir nombres
+[00:50:24] solamente les voy a decir
+[00:50:28] que al día de hoy
+[00:50:32] respeto a todas las personas
+[00:50:35] a donde estén
+[00:50:36] donde estén
+[00:50:37] pero lo único que les puedo decir
+[00:50:40] ya es
+[00:50:41] ya sabemos
+[00:50:46] cual es tranqui
+[00:50:47] yo no sé
+[00:50:49] yo he salido con ella
+[00:50:51] fue en Perú
+[00:50:53] pero no es
+[00:50:57] la que están ahí hablando
+[00:50:59] es otra
+[00:51:01] no, no es ella
+[00:51:08] es otra
+[00:51:12] yo siempre voy a decir algo
+[00:51:18] y yo respeto
+[00:51:21] a todos, hasta
+[00:51:23] al sensei, le respeto
+[00:51:25] porque en algún momento me ayudó
+[00:51:27] a que las personas me conozcan
+[00:51:28] pero yo cuento anécdotas sin decir nombres
+[00:51:33] ¿no? entonces ya
+[00:51:34] una que está casada
+[00:51:35] ya bueno señores, más allá de irnos
+[00:51:39] con eso, es
+[00:51:40] yo quiero que razonen un poco
+[00:51:42] ¿por qué? porque
+[00:51:44] la idea en esto, ¿qué es señores?
+[00:51:47] ¿ya? es que como se llama
+[00:51:48] la minoría
+[00:51:51] al ser rentable
+[00:51:52] ¿ya? la minoría al ser rentable
+[00:51:54] es porque está
+[00:51:56] en un mundo de intradía
+[00:51:58] yo no les digo como se llama
+[00:51:59] yo no les digo que
+[00:52:02] no les digo que el intraday
+[00:52:06] sea malo señores
+[00:52:08] yo he sido intraday, he tenido
+[00:52:10] épocas bellas señores, les puedo
+[00:52:12] asegurar que
+[00:52:13] creo que ahí está Ryan, Ryan me conoció
+[00:52:16] él vino a mi oficina en el 2022
+[00:52:18] 23 creo, en Perú
+[00:52:20] él vio en vivo, yo hice
+[00:52:22] en vivo señores, en vivo
+[00:52:24] pasamos cuentas de fondeo
+[00:52:26] en vivo, y todos los que estaban
+[00:52:28] en la sala, sino solamente yo
+[00:52:30] todos, o sea, yo estaba sentado ahí
+[00:52:32] y decía, compran, vendan
+[00:52:35] y eso
+[00:52:35] y en esa semana, retiramos
+[00:52:39] dinero también, había unos
+[00:52:40] colombianos que vinieron
+[00:52:41] que eran hermanos, son de Bogotá
+[00:52:44] ajá, pero hicieron como
+[00:52:46] 20 mil dólares en Dow Jones
+[00:52:48] señores, ya
+[00:52:50] entonces
+[00:52:51] y literalmente
+[00:52:54] yo les puedo asegurar que
+[00:52:55] el intraday es bello
+[00:52:57] por eso en la mañana cuando yo me uno con ustedes
+[00:53:00] cuando yo me uno con ustedes
+[00:53:02] a veces me pica la mano
+[00:53:04] me pica la mano de meterla ahí
+[00:53:06] en la cuenta
+[00:53:07] me pica
+[00:53:10] porque es eso
+[00:53:13] es la satisfacción del corto plazo
+[00:53:15] es la satisfacción del corto plazo
+[00:53:19] pero
+[00:53:21] ya con la experiencia
+[00:53:24] que ya llevo en el tiempo
+[00:53:26] ya
+[00:53:26] no, no, todos los días no hago
+[00:53:29] zooms, en realidad el día de hoy es porque
+[00:53:31] estoy más libre, ¿no? pero
+[00:53:33] cuando sí tengo mis
+[00:53:35] o sea, lo hago con
+[00:53:37] lo hago con cariño Jason
+[00:53:39] en realidad el día de hoy ya no necesito
+[00:53:42] estar ni siquiera conectado en las mañanas
+[00:53:43] porque las posiciones de los swings
+[00:53:45] cuando yo me posicione
+[00:53:47] en un swing, saben
+[00:53:49] los que están desde el inicio del año
+[00:53:51] en el VIP, saben que
+[00:53:53] ha habido meses donde
+[00:53:55] ni siquiera hemos traído ni un trade
+[00:53:58] o sea, al inicio del año, por ejemplo
+[00:53:59] esperamos hasta febrero para posicionarnos
+[00:54:01] en cortos, si no mal recuerdo
+[00:54:04] fue todo enero
+[00:54:05] no hicimos nada, solamente
+[00:54:07] revisamos, decíamos vamos a esperar
+[00:54:09] vamos a esperar y en febrero
+[00:54:12] le clavamos la venta en el Dow Jones
+[00:54:13] y dijimos vamos a esperar
+[00:54:15] el Dow Jones hasta 43.000
+[00:54:18] y en 45.000
+[00:54:19] el desgraciado se volteó
+[00:54:21] pero si adivinamos que dijimos
+[00:54:24] en abril vamos a comprar
+[00:54:25] y el primero de abril fue el piso
+[00:54:28] maldito y nosotros por esperar
+[00:54:30] 43 mil, no compramos
+[00:54:32] y compramos en 47 mil
+[00:54:33] hasta 53 mil
+[00:54:35] literalmente
+[00:54:38] nos fuimos de 57 mil
+[00:54:39] hasta 53 mil, señores, 6 mil
+[00:54:42] puntos, o sea, imagínense
+[00:54:44] ahí es donde
+[00:54:44] le metimos al Dow y de ahí en este
+[00:54:48] año me animé a meterme al
+[00:54:49] Nasdaq, al SP500
+[00:54:51] el Nas todavía me cuesta
+[00:54:53] agarrarlo, pero no puedo, no puedo, no, no, no, no puedo dejar de, de, de, ya de estar dentro del
+[00:55:01] Nasdaq porque ya, ya lo vi, o sea, ya estoy, ya entendí, estoy entendiendo, estoy aprendiendo,
+[00:55:07] el S&P 500 es igual, pero ¿qué me llevo de este año, por ejemplo? ¿Qué me llevo de este año? Me
+[00:55:15] llevo que no puedo estar en los tres índices. Y tú me dirás, pero ¿por qué, Gregory? Porque tenemos
+[00:55:21] que diversificar
+[00:55:22] porque hoy ya me di cuenta
+[00:55:25] en septiembre le sacamos como 15%
+[00:55:28] en un mes nomás
+[00:55:29] de lo que hicimos 6 meses
+[00:55:31] 15% nos metimos
+[00:55:33] Nasdaq, Dow Jones
+[00:55:35] SP500 en los cortos
+[00:55:37] si hubiésemos mantenido esos benditos cortos
+[00:55:40] de Dow Jones, de SP500
+[00:55:42] de Nasdaq y yo todavía estuve
+[00:55:44] dije
+[00:55:46] Nasdaq va a caer más
+[00:55:47] hasta cerrar su gap
+[00:55:49] y le tiró un pico más todavía
+[00:55:52] y ese maldito si hubiese caído
+[00:55:54] desde ahí hubiésemos estado un swing
+[00:55:56] hasta ahorita en vendida
+[00:55:57] pero son anécdotas
+[00:56:00] señores, son anécdotas
+[00:56:02] que te hacen mejorar
+[00:56:03] y eso es lo que hacemos
+[00:56:06] en el VIP, no es que te
+[00:56:08] tienes que culpar, es que tienes que
+[00:56:10] aprender de los errores
+[00:56:11] el próximo año que voy a entender
+[00:56:13] por ejemplo, el próximo año voy a entender
+[00:56:15] que por ejemplo, si yo entro en los tres
+[00:56:17] tengo que ser consciente que los tres
+[00:56:20] buscan una sola tendencia
+[00:56:21] un poco apartándonos del Dow Jones
+[00:56:26] que es un poco
+[00:56:27] sector industrial va a mover
+[00:56:29] un poco diferente pero a largo plazo
+[00:56:31] todos se manchan
+[00:56:33] en la misma dirección
+[00:56:34] entonces si metemos todos los huevos en la misma canasta
+[00:56:38] así como ganamos
+[00:56:40] nos puede hacer perder
+[00:56:43] entonces ¿qué me llevo de este año?
+[00:56:45] ¿qué me llevo de este año?
+[00:56:46] de este año me llevo por ejemplo
+[00:56:48] ser más
+[00:56:51] puntualmente diversificar
+[00:56:53] más, este año
+[00:56:55] ¿dónde lo diversificamos? tratamos de diversificar
+[00:56:57] en euro dólar en inicio del año
+[00:56:59] diversificamos en el oro, diversificamos
+[00:57:01] en el petróleo
+[00:57:02] y en esos tres
+[00:57:05] que fueron fuera del índice
+[00:57:07] euro dólar, lo cerramos
+[00:57:09] en punto de entrada literal
+[00:57:11] y si lo hubiésemos dejado euro dólar
+[00:57:13] nos hubiese dado un uno a uno
+[00:57:15] porque llegó a
+[00:57:17] a subir
+[00:57:18] el oro fue
+[00:57:20] puntualmente este año el oro no me fue bien
+[00:57:23] pero no es que haya sido
+[00:57:25] una gran pérdida
+[00:57:26] y el petróleo señores
+[00:57:29] el petróleo le hicimos el amor
+[00:57:31] desde arriba, desde la primera
+[00:57:33] caída hasta el piso
+[00:57:35] la subida y ahora en la caída
+[00:57:37] nuevamente, el petróleo
+[00:57:38] para mí el podio número uno
+[00:57:41] se lleva el petróleo este año
+[00:57:43] entonces
+[00:57:44] ¿qué es lo que pensé señores?
+[00:57:47] Para el próximo año, dije, voy a hacer abrir a las personas,
+[00:57:52] les voy a ayudar a que abran sus ETFs.
+[00:57:54] ¿Para qué? Para que diversifiquemos.
+[00:57:58] Si no se han visto la masterclass de ayer, está en el VIP,
+[00:58:01] les recomiendo que eso lo vean, ya lo subí en la masterclass.
+[00:58:04] ¿Por qué? Porque ayer les enseñé, por ejemplo,
+[00:58:07] dos portafolios interesantes, el de 40-60 y ¿cuál es la cuarta?
+[00:58:12] A ver, ¿quién se acuerda?
+[00:58:13] el de 40 a 60 era
+[00:58:15] bonos y
+[00:58:17] alguien se acuerda
+[00:58:18] el de 40 a 60 era bonos y
+[00:58:21] acciones, muy bien
+[00:58:23] y el de
+[00:58:24] 4
+[00:58:26] el de 4 cuánto eran, a ver
+[00:58:31] cuánto se diversificaban en el de 4
+[00:58:34] el permanente, muy bien
+[00:58:37] y ustedes se dieron cuenta
+[00:58:40] que el permanente, menos riesgo
+[00:58:42] menos impuestos
+[00:58:44] y ganaba
+[00:58:45] mucho más. Entonces, ¿qué es lo que
+[00:58:48] voy a hacer el próximo año? Para los que van
+[00:58:50] a estar en el VIP, van a poder
+[00:58:51] diversificar en ETFs, sacarle un
+[00:58:53] 25, un 20% al
+[00:58:55] capital que podamos diversificar ahí
+[00:58:57] y por mientras vamos armando
+[00:58:59] pues las tesis para el próximo año.
+[00:59:02] ¿Qué me gustaría operar
+[00:59:03] el próximo año a mí personalmente?
+[00:59:07] El próximo año
+[00:59:07] me gustaría entrar
+[00:59:08] índices
+[00:59:10] y me gustaría entrar
+[00:59:13] a que ya veamos diversificar en el mercado chino señores asiático aunque no lo crean en mis noches donde no duermo me pongo a estudiar y he visto en las épocas donde la bolsa americana lo hacía mal había otra bolsa que lo hacía bien y eso va a estar muy pero muy bonito señores entonces por eso es un poco que como se llama sí sí sí sí pero hay cierto tipo
+[00:59:46] tickers así como lo defensivo y lo
+[00:59:49] cíclico que brillan mientras las bolsas
+[00:59:52] caen
+[00:59:53] pero del mercado asiático
+[00:59:56] entonces señores como bien ven el 76%
+[01:00:02] ya
+[01:00:03] perdieron por dos años y seguían
+[01:00:06] operando porque se vuelve literalmente
+[01:00:08] como un ciclo vicioso no y es por ello
+[01:00:12] que es muy importante entender sobre la
+[01:00:16] mente en la entrada ocho cosas que el trader no está mirando los costos y los swaps los tamaños
+[01:00:25] de posición cuánto está arriesgando de verdad por cada entrada ya el drawdown cuánto cae desde su
+[01:00:34] máximo y cuánto tarda en volver o sea de tu cuenta de tu cuenta ya vamos a ver el régimen macro
+[01:00:43] Puntualmente no ven eso los traders
+[01:00:47] No ven si estamos en expansión, rotación
+[01:00:50] O desadarme del apalancamiento
+[01:00:52] Poco ven el calendario
+[01:00:56] Pero al día de hoy la mayoría está aprendiendo a ver el calendario
+[01:01:00] Pero todavía no entienden cómo puede funcionar
+[01:01:03] Pero ya es algo bueno al menos
+[01:01:06] Que ya estén viendo
+[01:01:08] La correlación
+[01:01:10] 5 operaciones contra el dólar
+[01:01:12] son una sola apuesta
+[01:01:14] es lo que yo les decía, por ejemplo
+[01:01:15] todo sobre unos índices hacia una dirección
+[01:01:18] ya, eso es mal
+[01:01:19] eso es algo que este año
+[01:01:22] en diciembre, la masterclass de diciembre
+[01:01:24] va a ser una masterclass
+[01:01:26] épica
+[01:01:28] yo en diciembre voy a hacer
+[01:01:30] una masterclass para los del VIP
+[01:01:31] al menos de 3-4 horas
+[01:01:33] ¿por qué? porque va a ser
+[01:01:36] la revisión de todos
+[01:01:38] los 3 que hemos hecho
+[01:01:39] por qué perdimos
+[01:01:42] por qué ganamos
+[01:01:43] qué es lo que no vimos
+[01:01:44] qué es lo que podíamos ver
+[01:01:46] qué es lo que no estuvimos viendo
+[01:01:48] entonces eso es lo que nos va a ayudar
+[01:01:51] para que un 2027
+[01:01:52] sea de la mejor manera
+[01:01:54] que es lo que no ven también
+[01:01:57] la liquidez y horario
+[01:01:59] muchos que operan los sprints de madrugada
+[01:02:01] y su propia curva
+[01:02:03] cuántos meses positivos tuvieron
+[01:02:06] no su mejor día señores
+[01:02:09] muchos dicen
+[01:02:10] si gané tanto, pero
+[01:02:12] en los meses, ¿cuánto has tenido?
+[01:02:16] por no
+[01:02:16] yo con, ay, a lo mejor no les digo
+[01:02:18] pero, después van a decir
+[01:02:20] sí, lo conocemos
+[01:02:22] conozco varios traders
+[01:02:25] pues que revientan el cuento de
+[01:02:26] fondeo, o revientan broker
+[01:02:28] pero de ahí llevan 6 meses sin retirar
+[01:02:31] nada, al final terminan
+[01:02:33] perdiendo más de lo que retiraron
+[01:02:35] ok, ninguna de estas 8
+[01:02:38] aparecen en la captura de pantalla de
+[01:02:40] una operación ganadora. Todos van a
+[01:02:43] aparecer en una auditoría y eso es la
+[01:02:46] auditoría que se debe hacer. Trader
+[01:02:50] contra gestor, señores. ¿Ustedes qué
+[01:02:52] quieren ser? ¿Traders o gestores? Eso es
+[01:02:55] muy puntual antes de iniciar en este
+[01:02:57] mundo financiero.
+[01:02:59] ¿Qué mide un trader? ¿Cuánto gané hoy? Es
+[01:03:03] lo que se pregunta. ¿Qué es lo que mide
+[01:03:05] un gestor? ¿Cuánto puede perder y
+[01:03:08] cuánto tiempo puede recuperar? Esa es la
+[01:03:12] pregunta del gestor.
+[01:03:14] El horizonte, el trader, ¿qué habla? Sobre
+[01:03:18] esta vela. El gestor, ¿qué habla? Este
+[01:03:21] ciclo, semanas o meses. ¿Cuándo entra?
+[01:03:26] Cuando veo un patrón.
+[01:03:28] El gestor entra cuando hay una tesis, el
+[01:03:32] riesgo y el calendario coinciden. ¿Qué
+[01:03:36] muestra? Su mejor operación, muestra el
+[01:03:39] trader el gestor 12 meses verificados por
+[01:03:42] un tercero o sea auditado a quien
+[01:03:46] responde el trader a su ánimo
+[01:03:48] el gestor a quien a quien responde a un
+[01:03:53] mandato escrito y a sus inversionistas
+[01:03:56] el trader pregunta cuánto puede ganar el
+[01:04:02] gestor pregunta cuánto puede perder sin
+[01:04:04] romper la confianza de nadie
+[01:04:07] son preguntas claves señores que tienen
+[01:04:11] que hacerse ustedes, no solamente
+[01:04:12] aunque seas gestor o no, sino
+[01:04:14] también de tu propio patrimonio, porque
+[01:04:16] es tu dinero.
+[01:04:18] Muchos traders se olvidan
+[01:04:20] de que el dinero que tienen
+[01:04:23] al día de hoy gestionando fue un dinero
+[01:04:24] que les tomó tiempo para tener
+[01:04:26] ello. La cuenta de fondeo
+[01:04:31] tiene techo.
+[01:04:33] Sirve para empezar, pero no sirve
+[01:04:35] para construir patrimonio.
+[01:04:38] Puntualmente, cada 100
+[01:04:40] que compran un challenge,
+[01:04:42] solo 14 lo aprueban
+[01:04:44] ¿Quién será tu fail? Vamos a borrarlo, disculpen
+[01:04:52] Cada 100 que compran un challenge, 14 lo aprueban y 7 cobran al menos una vez
+[01:05:13] Miren esa data, 4% del tamaño de la cuenta, el pago promedio de quienes sí cobran
+[01:05:22] y es por ello que el negocio
+[01:05:27] principal de muchas firmas de fondeo
+[01:05:28] es vender evaluaciones y no
+[01:05:30] repartir ganancias
+[01:05:32] ahí se evaluó más de
+[01:05:34] 300.000 cuentas señores
+[01:05:36] cuenta de fondeo
+[01:05:43] contra un portafolio auditado
+[01:05:45] y yo quiero por eso le digo
+[01:05:47] mírenlo está a largo plazo
+[01:05:49] capital
+[01:05:51] en una cuenta de fondeo es simulado
+[01:05:53] o es de la firma
+[01:05:54] en un portafolio
+[01:05:57] auditado como por ejemplo una pan es real y de tus inversionistas máximo efe teme o por ejemplo
+[01:06:04] hasta dos millones con su plan escalado 400.000 sin él portafolio habitado no tienes techo
+[01:06:13] contractual lo pone en tu historial y tu capacidad cielo es el límite sin reglas las firmas por
+[01:06:22] Por ejemplo, te dicen 5% de pérdida diaria como máximo.
+[01:06:28] En una PAM, tu mandato escrito y aceptado por los inversionistas.
+[01:06:32] Tú decides tu estrategia historial.
+[01:06:40] Queda dentro de la firma.
+[01:06:42] A cambio, un portafolio auditado es tuyo y lo verifica un tercero.
+[01:06:48] Tú manda a verificar a un tercero tu cuenta de fondeo.
+[01:06:52] llega a un family office con tu cuenta de fondeo, ¿no?
+[01:07:03] Hasta el 90% de ganancias simuladas en ingreso.
+[01:07:07] A cambio, en un portafolio tienes tu comisión de desempeño
+[01:07:11] sobre el capital real.
+[01:07:13] Por ejemplo, si ya lo sacamos al spa.
+[01:07:26] Por ejemplo, en Funding Dreamers,
+[01:07:28] lo que vimos, 830 deshabitados en estos dos años.
+[01:07:33] Cero pasaron el filtro, bueno, aún.
+[01:07:36] la auditoría pedía
+[01:07:39] seis meses señores, seis meses
+[01:07:42] que puedan auditar con su propia cuenta
+[01:07:43] y nadie llegó
+[01:07:46] ni siquiera en seis meses
+[01:07:48] ochocientos
+[01:07:53] traders, yo me sorprendí, yo cuando
+[01:07:55] vi eso, yo dije
+[01:07:57] ya, me toca
+[01:08:00] seguir camellando solo, como dicen aquí
+[01:08:03] ingreso
+[01:08:09] anual del operador con
+[01:08:11] 12% bruto, ya
+[01:08:13] Por ejemplo, un fondeo de 2.216.000, una PAM con 5.030.000 es 180.000, una PAM con 20.720.000 y una PAM con 50.000.000 es 1.8 millones, señores.
+[01:08:39] la línea roja es el techo
+[01:08:44] del fondeo en su mejor caso
+[01:08:46] el portafolio auditado
+[01:08:49] cruza con el capital
+[01:08:52] gestionado pasa de 6
+[01:08:54] millones señores
+[01:08:55] o sea, lo que tú puedes
+[01:08:58] hacer con 2 millones
+[01:08:59] y literalmente
+[01:09:01] el fondeo te paga 90%
+[01:09:04] pero para llegar a esos 216 mil
+[01:09:06] en ese techo, con una PAM
+[01:09:07] con 6 millones y hiciste lo mismo
+[01:09:10] estamos hablando un 12%
+[01:09:16] bruto anual
+[01:09:18] señores
+[01:09:18] estamos hablando con un 12%
+[01:09:22] bruto anual
+[01:09:23] de tradear a gestor señores
+[01:09:29] y esto es muy puntual para que puedan entender
+[01:09:31] ya
+[01:09:31] Manuel
+[01:09:33] Manuel que es
+[01:09:38] Manuel
+[01:09:39] Manuel que es
+[01:09:41] Manuel
+[01:09:42] Manuel
+[01:09:43] ya está
+[01:09:49] ok
+[01:09:55] Creo que quité otro manual.
+[01:10:01] Ya está.
+[01:10:02] Me avisan cualquier cosa.
+[01:10:07] De trader a gestor.
+[01:10:12] Estos son los cinco escalones, señores,
+[01:10:15] para ir al capital de terceros.
+[01:10:19] Uno, regístrate.
+[01:10:22] Opera con una cuenta real.
+[01:10:24] Ya.
+[01:10:25] Si tú tienes una operación diaria
+[01:10:27] y operaciones, bien.
+[01:10:29] Pero trata de que cada tesis de entradas
+[01:10:33] tengas registradas.
+[01:10:34] una razón de por qué vas a entrar en tu
+[01:10:37] cada entrada. Pero me vas
+[01:10:39] a decir, pero Gregory, yo
+[01:10:40] tregué más de cien veces en el día,
+[01:10:43] ¿cómo puedo hacer? Date cuenta.
+[01:10:47] Cuando tú vas a ir a buscar a que te
+[01:10:49] a gestionar capital, señores,
+[01:10:53] por ejemplo, pongamos
+[01:10:54] que en Estados Unidos, cuando tú inicias a
+[01:10:56] treguar y ganar buenos volúmenes,
+[01:10:59] tú tienes que armar una
+[01:11:00] tesis de por qué entraste.
+[01:11:04] Porque
+[01:11:05] si no, te
+[01:11:06] pueden decir que tienes información privilegiada tú tienes que tener una respuesta de por cada
+[01:11:13] inversión que tienes después de eso de registrarte aún menos audita por 12 meses ese esa cuenta
+[01:11:22] puedes buscar un auditor ya y te va a firmar esa auditoría y esa auditoría lo van a verificar lo
+[01:11:34] va a verificar por ejemplo en este caso un tercero independiente que puede tener los estándares
+[01:11:39] chips, los estándares chips
+[01:11:41] es, con eso puedes ir
+[01:11:43] a cualquier lugar y le pones
+[01:11:45] eso en la mesa señores
+[01:11:46] ya, puntual
+[01:11:50] y eso
+[01:11:53] da el informe de verificación
+[01:11:54] después de eso, la estructura
+[01:11:58] ya, tiene que buscar
+[01:12:00] una PAM con un broker que tenga al menos
+[01:12:02] una aseguradora
+[01:12:03] eso es importante señores
+[01:12:06] un broker que tiene una aseguradora
+[01:12:08] muchos de los
+[01:12:10] brokers de CFDS
+[01:12:12] y al día de hoy, literalmente en el mundo de CFDs, no hay un broker que sea 100% seguro.
+[01:12:20] Pero lo que tú tienes que buscar, al menos es un broker, más allá de las regulaciones,
+[01:12:27] es que ese broker tenga seguro sobre tu dinero.
+[01:12:31] ¿Y cómo un seguro sobre tu dinero?
+[01:12:35] Pregúntale, que te manden los documentos.
+[01:12:37] O sea, por ejemplo, en Infinox tienes garantía hasta 500 mil dólares de seguro sobre tu capital, y si vienes con más también te pueden hacer un seguro hasta 2 millones, pero yo personalmente, por ejemplo, yo siempre les digo a los clientes, más de 500 mil no pondré,
+[01:13:04] personalmente
+[01:13:07] ya eso depende de los clientes
+[01:13:09] por ejemplo he conocido gente en Brasil
+[01:13:11] en Brasil este último
+[01:13:13] que fui a la Fórmula 1
+[01:13:15] vi unos trades que tenían 5 millones
+[01:13:18] y llegó un inversionista
+[01:13:21] le puso un millón en la mesa
+[01:13:23] ¿qué número señor? yo decía
+[01:13:25] ¿dónde estoy?
+[01:13:27] y decía
+[01:13:27] y directo señor
+[01:13:32] un millón de dólares
+[01:13:33] ahí llegó el señor, le cargó
+[01:13:35] le dijo mi tarjeta
+[01:13:36] mientras estaba viendo la Fórmula 1
+[01:13:38] un millón, estaba con su señora
+[01:13:41] y le dijo ya, mañana
+[01:13:43] va a venir mi cuñado y te va a poner
+[01:13:45] 800 mil dólares en la oficina
+[01:13:46] y yo decía, ay su madre
+[01:13:48] y en Brasil hay mucho dinero
+[01:13:53] mucho dinero
+[01:13:55] y el señor
+[01:13:57] que vino a darle el dinero en la Fórmula 1
+[01:13:59] era un abogado
+[01:14:00] y era un abogado, señores
+[01:14:03] literalmente
+[01:14:05] ahí te pones a pensar
+[01:14:06] el abogado no es tonto
+[01:14:08] o sea, tienen que averiguar
+[01:14:10] y por eso yo entendí que su dinero
+[01:14:12] estaba asegurado
+[01:14:13] y pues
+[01:14:16] ahí puntualmente
+[01:14:18] yo dije, ok
+[01:14:19] hay niveles
+[01:14:21] y me presentaron
+[01:14:24] mi PAM, lo presentaron ahí
+[01:14:26] y bueno, las personas van a entrar
+[01:14:28] el próximo año con 2 millones
+[01:14:30] porque le gustó que era
+[01:14:31] un riesgo muy moderado
+[01:14:34] y bueno, eso es lo que vas creando
+[01:14:38] muchos me preguntan, Gregory
+[01:14:40] ¿cómo has obtenido capital?
+[01:14:42] por ejemplo, yo no me venía a venir
+[01:14:44] esos 2 millones en la Fórmula 1
+[01:14:46] no me venía a venir
+[01:14:48] pero por ejemplo
+[01:14:51] ellos vienen de un fondo regulado
+[01:14:53] en Brasil
+[01:14:54] y lo loco que yo entendí era que en Brasil
+[01:14:58] podían destinar
+[01:15:01] de su fondo regulado
+[01:15:03] una parte
+[01:15:04] a inversiones basura
+[01:15:07] lo llaman
+[01:15:07] y como inversiones basura yo le pregunté
+[01:15:10] lo llaman a las inversiones de alto riesgo
+[01:15:12] pueden ser inversiones
+[01:15:14] en cosas que ni siquiera
+[01:15:16] tienen márgenes de retribución
+[01:15:19] lo llaman
+[01:15:20] inversiones basuras
+[01:15:22] y el fondo de ellos tenían
+[01:15:24] mucho dinero
+[01:15:25] yo decía wow
+[01:15:27] de ese porcentaje de inversión
+[01:15:30] me lo van a poner
+[01:15:31] colazo
+[01:15:33] y eso es lo bueno
+[01:15:37] señores, ¿por qué?
+[01:15:38] porque cuando tú tienes estas auditorías
+[01:15:41] que es firmada por
+[01:15:43] auditores regulados
+[01:15:45] ya
+[01:15:46] llegas a
+[01:15:48] Family Office
+[01:15:49] con una auditoría CPA
+[01:15:52] que te van a dar tickets muy grandes
+[01:15:55] señores
+[01:15:55] y solamente por eso siempre digo
+[01:15:58] a su tarea de gestionar bien.
+[01:16:02] Al cliente con un poder adquisitivo muy grande
+[01:16:06] no le interesan tus 30, 50, 100%.
+[01:16:12] Al cliente que te viene con un millón de dólares
+[01:16:14] lo que le interesa es que su dinero
+[01:16:18] no esté por debajo de la inflación este año.
+[01:16:23] Si en tu país tiene una inflación de 6%
+[01:16:26] esa persona está buscando, como sea,
+[01:16:28] de que al menos esté un 6% de utilidad en el año.
+[01:16:36] Ellos buscan de que su dinero no se devalúe,
+[01:16:40] a diferencia de nosotros que buscamos otra cosa, ¿no?
+[01:16:45] Para que se den cuenta ese hueco que hay ahí.
+[01:16:49] Ocho métricas antes de confiar capital.
+[01:16:51] Primero, tienes que tener el TWR neto, ¿ya?
+[01:16:58] ¿Cuánto ganó el capital sin el efecto de depósitos y retiros?
+[01:17:01] Que esto te lo hace el auditor.
+[01:17:02] cuánto de drawdown máximo tuvo tu cuenta
+[01:17:06] cuánto puede caer antes de recuperarse
+[01:17:09] tiempos de recuperación
+[01:17:12] cuántos meses tarda en volver a su máximo
+[01:17:15] su share
+[01:17:16] cuánto de retorno entrega por cada unidad de riesgo
+[01:17:20] meses positivos
+[01:17:23] es constante o vive de un solo mes bueno
+[01:17:26] con relación con el SP500
+[01:17:29] se aporta algo distinto a comprar el índice
+[01:17:32] apalancamiento medio
+[01:17:34] cuánto arriesga real
+[01:17:36] toma por operación
+[01:17:37] todo eso te lo van a dictar señores
+[01:17:40] la capacidad
+[01:17:41] la estrategia funciona con 10
+[01:17:44] veces más el capital
+[01:17:46] esta es una gran pregunta
+[01:17:49] la estrategia funciona
+[01:17:52] con 10 veces más el capital
+[01:17:54] por ejemplo
+[01:17:56] a mí me llegan
+[01:17:57] haters
+[01:17:59] Yo me río nomás
+[01:18:03] Pero por ejemplo me dicen
+[01:18:05] Entonces he hecho 32%
+[01:18:07] Y he hecho ya 100% este mes
+[01:18:09] Y ahí yo le digo
+[01:18:12] A todos los que vienen así
+[01:18:14] Vente pues te doy un millón de dólares
+[01:18:16] Te voy a poner de mi pan
+[01:18:19] Un millón de dólares
+[01:18:20] Firma que cuando tú pierdas
+[01:18:23] Lo que está en esa pan
+[01:18:24] De tu capital lo vas a reponer
+[01:18:26] me pones en garantía tu casa
+[01:18:29] tu carro, lo que sea
+[01:18:30] y demuéstrame que tú puedes hacer
+[01:18:36] un 100%
+[01:18:36] ¿tú crees que tienen
+[01:18:40] las pelotas de venir?
+[01:18:42] no señores
+[01:18:42] y por eso la pregunta es
+[01:18:45] ¿la estrategia funciona con 10 veces más
+[01:18:48] de capital?
+[01:18:49] tu pregunta es, si lo que estás
+[01:18:51] haciendo el día de hoy sería replicado
+[01:18:53] a 10 millones de dólares
+[01:18:54] mucha gente me dice, ¿soy rentable? ¿con cuánto?
+[01:19:00] con 100 mil dólares, perfecto, ¿tu rentabilidad
+[01:19:02] tú crees que puedas
+[01:19:03] replicarlo a 10 millones de dólares?
+[01:19:07] y muchos dicen, no, pero si
+[01:19:09] son porcentajes nomás
+[01:19:11] ¿por qué un trader
+[01:19:16] no busca más
+[01:19:18] capital allá afuera si es bueno?
+[01:19:23] y ahí es donde yo voy en este
+[01:19:24] mundo señores, si tú
+[01:19:26] quieres realmente ver muchos
+[01:19:28] halagamos, ¿no? JP Morgan
+[01:19:30] Soros, Drag
+[01:19:32] Miller, Ray Dalio
+[01:19:34] Todos esos tipos hicieron algo diferente, señores. Si ustedes realmente quieren hacer plata en este mercado, ¿ya? Tienen que iniciar a demostrar su habilidad y salir allá afuera a demostrar su habilidad.
+[01:19:53] La rentabilidad mensual neta verificada, esto más o menos es lo que hice hasta julio, ya, esto es lo que hice hasta julio, miren, febrero, marzo, abril, mayo, y miren cómo subió los swing, miren cómo llegó los swing, y esto miren los riesgos que tuvo la PAM.
+[01:20:22] O sea, señores, miren, para llegar a un 16% bruto, como máximo tuvo de riesgo la cuenta, un 2%, señores. Un 2%. O sea, si ustedes se dan cuenta, ya, la idea de una tendencia, ya, por eso aquí dice, esto es en bruto y esto es ya montado a los swaps.
+[01:20:58] cuatro meses
+[01:21:04] negativos antes de dos positivos
+[01:21:07] un verificador no certifica que gane
+[01:21:09] siempre, certifica que el número
+[01:21:11] es real señores
+[01:21:13] y pues en este caso
+[01:21:15] estoy verificado por Alpha Performance
+[01:21:17] Verification, es el que verifica
+[01:21:20] IBKR
+[01:21:21] Interactive Broker
+[01:21:23] el broker más
+[01:21:25] grande de Estados Unidos para el que no
+[01:21:27] sepa, es el auditor
+[01:21:30] de ellos y él es mi auditor
+[01:21:32] Yo el próximo año estando ya en Interdictive Broker, lo que va a llevar mi nivel de gestor va a ser otro nivel, señores.
+[01:21:43] Porque ahí sí no va a haber problema que me digan, ¡Ay, el broker manipula!
+[01:21:51] No. Y con un certificado CFA, ya, ya es otro nivel.
+[01:22:02] ¿cuánto me llevó eso?
+[01:22:04] me llevó años
+[01:22:06] de estar estudiando
+[01:22:07] y este es un mundo aburrido
+[01:22:10] señores, no es un mundo
+[01:22:12] de divertimiento, de diversión
+[01:22:15] este es un mundo
+[01:22:16] donde tienes que entender para hacer dinero
+[01:22:18] tienes que
+[01:22:20] estudiar, si ustedes
+[01:22:24] quieren hacer dinero rápido, mejor
+[01:22:25] vayan a timbiar al casino
+[01:22:28] señores, es más divertido
+[01:22:29] te dan cafecito
+[01:22:32] te dan comidita
+[01:22:33] es mucho más divertido
+[01:22:36] ¿entienden?
+[01:22:42] pero si realmente quieren hacer
+[01:22:43] trading con un nivel
+[01:22:46] a un largo plazo de gestionar
+[01:22:47] portafolios tan grandes
+[01:22:48] inician a ser más
+[01:22:50] más estratégicos
+[01:22:53] ¿ya?
+[01:22:56] más estratégicos
+[01:22:58] en sus cuentas
+[01:22:59] señores
+[01:23:00] entonces esto es un poco
+[01:23:03] lo que tengo yo en mis perfiles
+[01:23:05] ¿Cómo piensa el dinero grande?
+[01:23:11] En este caso, pues
+[01:23:12] ¿Cómo piensa el hedge fund, los family office, los holding?
+[01:23:16] Y ahí nuestra postura
+[01:23:17] ¿Dónde vive el capital de terceros?
+[01:23:21] ¿Qué es una PAM? ¿Qué es una MAM?
+[01:23:23] Para los que no sepan
+[01:23:24] La cuenta del gestor es un broker
+[01:23:26] A que le suman inversionistas
+[01:23:28] El gestor opera, pero no retira
+[01:23:30] ¿Quién pone el dinero?
+[01:23:33] Las personas, con cuentas propias
+[01:23:35] No lo depositan a nosotros
+[01:23:37] ¿Cómo gana el gestor?
+[01:23:39] El gestor gana porcentaje de las ganancias.
+[01:23:42] Por ende, tienes que hacer dinero para que puedas ganar.
+[01:23:47] ¿Cómo gana un fondo mutuo o un ETF?
+[01:23:50] Puesto lo que vimos el día de ayer.
+[01:23:51] Es un fondo regulado para el público con liquidez diaria.
+[01:23:56] ¿Quién pone el dinero?
+[01:23:57] Cualquier inversionista.
+[01:23:58] ¿Cómo gana el gestor?
+[01:23:59] Comisión anual fija sobre el capital.
+[01:24:03] ¿Cómo trabaja un hedge fund?
+[01:24:05] Un hedge fund, fondo privado,
+[01:24:06] que puede ir corto, apalancarse y usar derivados.
+[01:24:10] O sea, Ray Dalio.
+[01:24:13] Ray Dalio, ¿cómo trabaja?
+[01:24:15] Con inversionistas calificados en instituciones.
+[01:24:18] Si tú quieres poner, por ejemplo, tu dinero en el fondo de Ray Dalio,
+[01:24:21] mínimo debes tener 5 millones de dólares de ingreso.
+[01:24:26] Y por no decir en el fondo de Warren Buffett,
+[01:24:29] creo que es mínimo 8 millones de dólares y tienes que venir recomendado.
+[01:24:33] imagínense ese nivel
+[01:24:38] imagínense ese nivel donde llegues
+[01:24:41] Gregory, ¿puedo poner mi dinero
+[01:24:43] en la PAM?
+[01:24:45] ¿quién te recomienda?
+[01:24:47] mínimo un millón de dólares
+[01:24:49] eso está chévere
+[01:24:54] esos son niveles
+[01:24:58] ¿cómo gana el gestor?
+[01:25:00] comisión de gestión
+[01:25:01] más comisión de desempeño
+[01:25:03] son dos tipos de comisiones
+[01:25:05] family office
+[01:25:08] como trabajan los family office
+[01:25:10] estructura que administra el patrimonio de una familia
+[01:25:13] o de varias, es donde yo fui
+[01:25:14] donde me invitaron para llevar
+[01:25:16] mi estrategia ahí
+[01:25:19] quien pone el dinero
+[01:25:20] la propia familia, como gana el gestor
+[01:25:23] asigna capital a gestores
+[01:25:24] externos, en este caso
+[01:25:26] pues
+[01:25:27] un holding
+[01:25:31] holding quien es
+[01:25:32] por ejemplo
+[01:25:33] el fondo de Warren Buffett
+[01:25:36] es un holding
+[01:25:37] ¿Ya? Empresa dueña de otras empresas y activos, capital permanente, compra acciones, ¿ya? De muchas empresas, ¿no? ¿Quién pone el dinero? Accionistas. ¿Cómo gana el gestor? Dividendos, valor de sus participaciones.
+[01:25:56] Clean
+[01:25:57] Clean
+[01:25:59] El dinero existe y sigue creciendo
+[01:26:07] Ya
+[01:26:08] En este caso por ejemplo
+[01:26:10] 5.6 billones
+[01:26:12] Ya de dólares
+[01:26:14] En este caso
+[01:26:15] Capital global en el hedge fund
+[01:26:17] Ya el récord del cierre
+[01:26:19] De este 2026
+[01:26:21] La estrategia macro
+[01:26:24] Miren
+[01:26:25] 897 mil millones
+[01:26:28] La categoría que más creció
+[01:26:30] En el tercer trimestre
+[01:26:31] en el tercer trimestre de 2026
+[01:26:36] los fondos grandes rindieron más que los chicos
+[01:26:38] el capital va a quien ya demostró
+[01:26:42] quien puede manejarlo
+[01:26:44] rotación de dinero señores
+[01:26:48] rotación de dinero
+[01:26:50] eso es muy puntual para poder entender
+[01:26:54] los filtros de capital grande
+[01:26:59] como un inversionista
+[01:27:02] o alguien que se te pueda acercar para darte dinero
+[01:27:04] que es lo que tú tienes que presentarle
+[01:27:06] un historial auditado
+[01:27:07] yo sigo auditando, por eso
+[01:27:10] voy a mantener mi PAM, de 3 a 5
+[01:27:12] años ya, y pide
+[01:27:14] presentar 5 años de desempeño, imagínense
+[01:27:16] 5 años de desempeño
+[01:27:18] ya vamos a estar a otro nivel en ese momento
+[01:27:20] a mí por ejemplo, en este último que fui
+[01:27:24] con los family office, me pidieron
+[01:27:26] 5 años
+[01:27:27] yo tuve que buscar
+[01:27:29] todo, porque yo
+[01:27:32] antes trabajaba como gestor de portafolios
+[01:27:34] ya yo no tenía
+[01:27:37] mi nombre, las cuentas
+[01:27:39] yo iba y gestionaba
+[01:27:41] la cuenta de los brokers
+[01:27:43] o de otros gestores
+[01:27:44] entonces cuando yo sacaba
+[01:27:47] el statement no salía
+[01:27:49] mi nombre, salía el nombre
+[01:27:51] o lo del broker o
+[01:27:52] del gestor del portafolio
+[01:27:55] presenté todo eso
+[01:27:59] con los emails respondientes
+[01:28:01] y es por eso este año
+[01:28:03] yo decidí abrir a mi nombre
+[01:28:05] ¿para qué? porque es lo importante
+[01:28:08] que ciertas cosas estén a tu nombre
+[01:28:09] ¿no?
+[01:28:11] entonces, ¿dónde va a estar el dinero?
+[01:28:14] ¿qué broker, qué seguridad
+[01:28:15] va a tener todo eso?
+[01:28:17] una tesis escrita, es muy importante
+[01:28:19] que tengas una tesis cuando vas a iniciar
+[01:28:21] a ponerlo a un inversionista
+[01:28:23] que pueden cuestionar y que explique cada posición
+[01:28:25] ¿qué quiere decir? que tú a un inversionista
+[01:28:27] le dices, yo en mi siguiente tesis
+[01:28:29] voy a tener esto, esto, esto, esto
+[01:28:31] para portafolio, ¿ya?
+[01:28:35] Siempre vas a tener una reunión cara a cara con esas personas
+[01:28:37] y capacidad que la estrategia aguante más capital sin romperse, señores.
+[01:28:43] Tú inicias con 100.000, tu estrategia tiene que funcionar con 10.000,
+[01:28:47] con 100.000, con un millón, con 10 millones.
+[01:28:51] Tu estrategia tiene que seguir funcionando, ¿ya?
+[01:28:55] Entonces, por eso es muy importante, muy importante, señores,
+[01:29:00] pues poder gestionar capital de terceros.
+[01:29:06] La meta, que es en la gran mayoría, es justo lo que yo les decía a un inicio,
+[01:29:11] es ganarle a la inflación.
+[01:29:13] Si tu inversionista está en Perú, es buscar estar por arriba de esto.
+[01:29:18] Si tu inversionista está en Colombia, es buscar estar por arriba de esto.
+[01:29:22] Si tu inversionista está en México, tratar de darle por arriba de esto.
+[01:29:27] De Chile, por arriba de esto.
+[01:29:28] Un inversionista de Argentina, pues el gestor lo tiene difícil.
+[01:29:36] No quiero inversionistas de Argentina.
+[01:29:41] Entonces, la pregunta de un inversionista no es cuánto ganaste,
+[01:29:46] es si le ganaste a su costo de vida con un riesgo que pueda dormir tranquilo, señores.
+[01:29:53] Por eso les digo, es muy importante que creen su track record.
+[01:29:59] Por ello, señores, ¿cómo ustedes pueden ir por esa capital que ustedes pueden buscar hacia un inversionista?
+[01:30:11] Uno, no tienes que prometer una renta fija, porque esta es una renta variable.
+[01:30:18] Es una renta variable.
+[01:30:21] Primero, el capital. Cada perfil tiene el riesgo objetivo escrito.
+[01:30:26] ¿Cuánto pueden arriesgar los inversionistas?
+[01:30:29] Ya.
+[01:30:30] verificación por terceros no capturas de pantallas ya tiene que tener una tesis ya y ganamos con el
+[01:30:40] inversionista gana la comisión principal es sobre las ganancias señores sin tesis no hay inversionista
+[01:30:52] porque un trader necesita aprender macroeconomía señores porque por la liquidez entrada o sale
+[01:31:05] dinero del sistema entender esto
+[01:31:07] entender las tasas y curva cuánto
+[01:31:10] cuesta el dinero hoy y que anticipa la
+[01:31:13] curva la inflación y el empleo el banco
+[01:31:16] central tiene espacio para ayudar o no
+[01:31:18] beneficios las empresas ganan más o
+[01:31:22] menos de lo esperado posicionamiento
+[01:31:24] quién está apalancado y dónde se fue
+[01:31:27] dónde se fuerzan las ventas
+[01:31:30] y el activo y tamaño señores que compro
+[01:31:33] cuándo, cuánto
+[01:31:35] y qué me saca de la operación
+[01:31:37] ese es puntual
+[01:31:40] para poder entender
+[01:31:41] tu capa de tus entradas
+[01:31:43] para armar una tesis
+[01:31:45] ¿cómo armas tu tesis?
+[01:31:48] armas
+[01:31:48] primero tu régimen, puntual
+[01:31:51] en qué fase del ciclo estoy
+[01:31:53] y qué dato lo va a confirmar
+[01:31:55] ¿cómo armas tu tesis?
+[01:31:57] ¿qué espero que pase?
+[01:31:59] en una frase
+[01:32:00] ¿qué la invalida?
+[01:32:02] y eso es lo que yo le muestro día a día
+[01:32:04] en el VIP o no
+[01:32:06] le digo
+[01:32:08] esto se va a quebrar si esto pasa
+[01:32:10] y estamos esperando
+[01:32:12] el día de hoy, hoy ya vimos una aceleración
+[01:32:14] muy fuerte entre XRP y XLA
+[01:32:16] muy fuerte
+[01:32:18] ¿no?
+[01:32:22] instrumento, ¿por qué este activo y no otro?
+[01:32:26] riesgo y tamaño
+[01:32:27] ¿cuánto de la cartera
+[01:32:29] riesgo y por qué vas a arriesgar
+[01:32:31] esa cantidad?
+[01:32:31] ¿Y el horizonte? ¿Cuánto tiempo le doy y cuándo la reviso?
+[01:32:37] Es muy importante armar esto, no solamente para un inversionista, sino también para ti, señores.
+[01:32:46] El intradía minorista pierde en todos los mercados que se han medido.
+[01:32:54] El plazo largo baja costos y ruidos, mejora las probabilidades, no las garantiza.
+[01:33:01] El cerebro prefiere el corto plazo, tu cuenta lo demuestra, señores.
+[01:33:07] La cuenta de fondeo tiene techo, el historial auditado no tiene techo.
+[01:33:14] El capital grande compra procesos y tesis, no capturas de pantalla, señores.
+[01:33:25] Entonces, ¿qué es lo que yo les invito para el próximo año?
+[01:33:29] Que auditen su cuenta si no tienen auditado.
+[01:33:34] Y es algo que vamos a llevar en el VIP, por ejemplo.
+[01:33:37] lo que vamos a llevar en el VIP
+[01:33:39] el próximo año, es vamos a armar una
+[01:33:41] pestaña, donde me gustaría
+[01:33:43] auditar a traders de todo el mundo
+[01:33:45] todo el mundo
+[01:33:46] o sea, inicia con
+[01:33:49] mil dólares, lo que tú tengas, yo te voy a
+[01:33:51] decir cuánto dinero de tu
+[01:33:53] cuenta
+[01:33:53] no vas a necesitar este año, y
+[01:33:57] olvídate de ese dinero, ponlo cuando lo hayas
+[01:33:59] perdido, ese dinero
+[01:34:01] lo vas a poner
+[01:34:02] y ese dinero, yo les voy
+[01:34:05] a decir en esa
+[01:34:06] en ese grupo les voy a dar
+[01:34:09] pautas, pautas de
+[01:34:11] que les voy a decir, miren señores
+[01:34:13] no es
+[01:34:15] una recomendación
+[01:34:16] pero es algo que yo
+[01:34:19] les diría que hagan
+[01:34:21] les voy a decir, miren
+[01:34:22] esto, esto, esto, si eres intraday
+[01:34:25] trata de hacer esto, esto, esto
+[01:34:27] si vas a migrar a hacer swing
+[01:34:29] migra haciendo esto y esto
+[01:34:31] lo que tienen que aprender
+[01:34:35] es armar su
+[01:34:37] tesis, ya, puntualmente
+[01:34:40] el método macroeconómico
+[01:34:42] de Dreamers Academy
+[01:34:43] ver liquidez, tasas, ciclo
+[01:34:46] y activos
+[01:34:47] ya, y eso es muy
+[01:34:49] importante para todos los que
+[01:34:51] quieren entrar por ejemplo en el VIP
+[01:34:53] ya, eso es muy importante
+[01:34:56] para todos los que quieran
+[01:34:58] pues acceder al VIP
+[01:35:00] ¿de dónde salen estos números?
+[01:35:04] ahí ustedes pueden ver señores
+[01:35:05] de todo esto hemos sacado
+[01:35:08] Los números no son números tirados al aire, son números puntuales que hemos podido revisar, así que pueden hacer sus preguntas, señores, de toda esta presentación que hemos tenido el día de hoy.
+[01:35:28] pueden hacer sus preguntas
+[01:35:31] para poderles responder
+[01:35:32] qué preguntas tienen
+[01:35:35] si tienen alguna duda
+[01:35:36] algo que quisieran que toque
+[01:35:39] el 2027
+[01:35:52] Walter
+[01:35:52] el 2027
+[01:35:54] voy a entrar al mercado de opciones
+[01:35:57] pero más que opciones CTF
+[01:35:58] en opciones muy probablemente
+[01:36:01] entre pero suave
+[01:36:02] por eso estoy practicando bastante
+[01:36:05] pero muy probablemente
+[01:36:07] entre muy suave
+[01:36:08] y guitarra
+[01:36:12] quedó grabado
+[01:36:14] acaba de ingresar, si, queda grabado
+[01:36:16] va a estar ahí en la parte del VIP
+[01:36:18] en la parte del masterclass
+[01:36:20] para que lo puedan volver a ver
+[01:36:21] estoy estudiando macro
+[01:36:24] y cuánto, perfecto
+[01:36:25] el combo perfecto
+[01:36:30] sabes que muchos continuarán
+[01:36:32] en el mundo intraday, que consideras
+[01:36:34] que podría mejorar un poco más la probabilidad
+[01:36:36] y no morir intentando
+[01:36:37] una regla
+[01:36:40] que siempre les he dictado a muchas personas
+[01:36:42] y les he dicho, mantengan estas reglas
+[01:36:44] y estoy seguro que se van a mantener
+[01:36:46] si es
+[01:36:48] cuenta de fondeo, a mí personalmente
+[01:36:50] no me gusta
+[01:36:51] pero yo tenía una regla
+[01:36:54] cuando operaba cuentas de fondeo
+[01:36:55] y también cuentas en intraday
+[01:36:58] ¿no? normal
+[01:36:59] 0.33% de riesgo
+[01:37:02] por día
+[01:37:03] un trade, nada más
+[01:37:06] un trade por día
+[01:37:08] un trade por día
+[01:37:12] nada más
+[01:37:13] aparte de IBKR conoces DarwinX
+[01:37:17] es que DarwinX trabaja con IBKR
+[01:37:19] el broker que usa DarwinX
+[01:37:21] es IBKR
+[01:37:22] si no sabías
+[01:37:24] están anexados a IBKR
+[01:37:28] entré a sacar la carrera de economista
+[01:37:34] ingeniería financiera
+[01:37:35] o lo que dices del certificado CFA
+[01:37:37] ¿cuál vale más la pena?
+[01:37:39] me imagino el certificado, no
+[01:37:40] hermano, si estás estudiando tu carrera de economista
+[01:37:44] ya
+[01:37:44] o ingeniería financiera
+[01:37:46] de lujo hermano
+[01:37:48] Ingeniería financiera a mí me parece, yo se lo juro, si yo me quedo en Colombia a vivir, que muy probablemente que sí, primero de eso me tengo que conocer mi paisa para quedarme.
+[01:38:03] me han hablado muy bien de la universidad
+[01:38:08] de aquí, me han hablado muy bien
+[01:38:10] de la carrera de
+[01:38:12] ingeniería financiera
+[01:38:14] me han hablado
+[01:38:16] muy bien, entonces
+[01:38:17] yo quisiera entrar
+[01:38:20] a la universidad
+[01:38:21] aunque no lo crean, si me gustaría
+[01:38:24] como se llama
+[01:38:25] si me gustaría
+[01:38:27] ir a la universidad aquí
+[01:38:29] he tenido unas muy buenas
+[01:38:32] referencias de la universidad
+[01:38:33] entonces si me gustaría
+[01:38:36] estudiar ingeniería financiera
+[01:38:38] no hay
+[01:38:40] educación que reste señores
+[01:38:42] no hay educación que reste
+[01:38:43] la educación siempre
+[01:38:46] es buena
+[01:38:47] siempre y ya si de ahí
+[01:38:50] ya le sacas tu CFA a mi querido
+[01:38:52] iPhone que no sé cuál es tu nombre
+[01:38:53] golazo
+[01:38:55] golazo
+[01:38:56] como en la auditoría en Dreamers
+[01:39:04] no ya no lo hacemos ya
+[01:39:06] En realidad ya colgué los chimpones de Fundendreamer, estamos pensando en activarlo en el 2027, pero ya ser más puntual, porque en realidad para mí fue, no digo pérdida de tiempo, pero pues me di cuenta que el trader que es rentable no va a venir a auditar, se viene directamente y te dice, mira, estos son mis números y necesito capital.
+[01:39:29] y eso ya lo he podido
+[01:39:33] ver en estos últimos
+[01:39:34] meses que he estado un poco
+[01:39:37] ya más conociendo a más personas
+[01:39:38] a ver
+[01:39:42] ¿Crees que el ciclo
+[01:39:45] ¿Crees que este ciclo si la FED ve una
+[01:39:47] corrección más fuerte, tiemblan más
+[01:39:49] los mercados de la FED entre Inge y
+[01:39:51] Talik y estamos sabiendo que la inflación puede subir
+[01:39:53] por ello? No, eso no es una clase
+[01:39:55] de inflación
+[01:39:57] mi querido, eso es mañana
+[01:39:58] ¿Habéis cuentas con Ibecarre y
+[01:40:02] tener una cuenta vital en 2027 con
+[01:40:04] los swing que tomemos este año va a ser
+[01:40:06] una maravilla, claro Ryan
+[01:40:08] 2027 vamos a estar de lujo
+[01:40:10] vamos a organizar
+[01:40:12] ya literalmente estos días como estoy
+[01:40:14] ya un poco más libre, estoy
+[01:40:16] organizando todo para el VIP para que
+[01:40:18] pueda tener más cosas, a mí no
+[01:40:20] Ryan dice, Gregory me falta un año
+[01:40:26] para terminar mi bachillerato en finanzas
+[01:40:28] con concentración en economía y contabilidad
+[01:40:30] gracias por la inspiración, hermano
+[01:40:32] felicidades, a mí me encanta
+[01:40:34] cuando me dicen, estoy terminando
+[01:40:36] la universidad y eso es perfecto porque
+[01:40:38] todo suma
+[01:40:39] gracias John, gracias
+[01:40:43] porcentaje para considerar un
+[01:40:47] buen rendimiento anual y ser considerado
+[01:40:50] para un gestor de portafolio, ya te lo
+[01:40:51] mencioné mi querido Sebastián
+[01:40:53] has estado desde el inicio, ya te dije
+[01:40:55] que las personas con
+[01:40:57] mucho poder adquisitivo buscan de estar
+[01:40:59] por arriba de la inflación
+[01:41:01] y eso ya es un buen margen
+[01:41:03] o sea si tu país tiene una inflación de 5%
+[01:41:05] y tú le haces un 10%
+[01:41:06] hiciste el doble
+[01:41:09] O sea, le ganaste a la devaluación del dinero y encima le hiciste 5% más.
+[01:41:16] ¿Tú explicaste cómo sacar el certificado CFA?
+[01:41:19] Sí, le puedo, le puedo, le puedo.
+[01:41:21] O sea, en realidad el certificado CFA entras en Google,
+[01:41:25] certificado de CFA es en inglés y tienes que ver un poco el temario,
+[01:41:32] estudiarlo y rendir el examen.
+[01:41:38] ¿Cuál sería mejor, economía o ingeniería financiera?
+[01:41:42] A mí me gusta la ingeniería financiera porque te ayudan a modular y entra bastante matemáticas.
+[01:41:49] Greg, la clase que le hiciste con Floppy nos sirve para comenzar a aprender macroeconomía.
+[01:41:53] Yo le pedí a la IA que les ordenara y junto con el libro de macroeconomía de Gregorio lo completara
+[01:41:58] y estoy siguiendo esa ruta para comenzar.
+[01:42:00] ¿Qué piensan? No está mal, no está mal.
+[01:42:03] Justo ya yo les mandé en el grupo que justo armé unos 5 PDFs y justo hablamos con Floppy para ver si podemos hacer un bootcamp o algo.
+[01:42:20] Y ya, depende de Floppy nomás.
+[01:42:25] ¿Cuándo sería ese bootcamp?
+[01:42:27] Sería, podemos hacer un bootcamp en enero.
+[01:42:33] Por enero, dice. Por enero.
+[01:42:35] de unos seis días
+[01:42:38] de bootcamp
+[01:42:39] pues ahí podríamos verlo
+[01:42:42] ¿qué recomienda para comenzar a entender
+[01:42:46] la macroeconomía aplicada al trading?
+[01:42:48] o sea que estudiar así con libros
+[01:42:50] búscate Política Monetaria de Gregorio
+[01:42:52] te va a ayudar bastante
+[01:42:53] es de un economista chileno
+[01:42:57] claro, usuario de Zoom, claro
+[01:43:03] la universidad es duro
+[01:43:06] pero quiero llegar a internados
+[01:43:08] del NICE y con bachillerato
+[01:43:10] tengo oportunidad, hermano. Ese es
+[01:43:12] duro. Yo le voy a
+[01:43:14] recuérdenme mañana
+[01:43:15] en el VIP, ya, de pasarles
+[01:43:18] he conocido unos chicos de
+[01:43:20] Oxford, ya, y de Harvard
+[01:43:22] son argentinos
+[01:43:24] ya
+[01:43:25] muy tesos, señores,
+[01:43:28] muy duros
+[01:43:29] y uno de ellos
+[01:43:32] que estaba en Harvard me inició a seguir
+[01:43:34] y ahí iniciamos a
+[01:43:36] hablar. Eso es lo bonito, señores, eso es
+[01:43:38] lo bonito. Eso, a mí lo que me gusta
+[01:43:40] de las redes sociales es eso, que puedes
+[01:43:42] conectar con gente que
+[01:43:44] que puedes admirar
+[01:43:46] por ejemplo yo admiro bastante
+[01:43:48] a Yosewi también
+[01:43:49] muy duro, muy duro ese tipo
+[01:43:51] lleva 10 años
+[01:43:54] en el mercado, o sea para mí ese
+[01:43:56] tipo
+[01:43:56] la tiene clara, a mí
+[01:44:01] me sorprende
+[01:44:03] y yo cuando, yo veo cuando
+[01:44:06] rimamos juntos los movimientos
+[01:44:08] son duros, hace
+[01:44:10] dos días ese tipo estaba en ventas
+[01:44:12] y yo también me posicioné en ventas
+[01:44:14] mucha gente
+[01:44:16] me escribe al interno y me dice
+[01:44:17] Gregory, pero tú estás sin compras y él está en
+[01:44:19] ventas, y yo le digo
+[01:44:21] y a la gente le digo, pero
+[01:44:22] mis compras están en breakeven porque
+[01:44:25] los movimientos que está dando ese
+[01:44:27] ese Nasdaq y ese
+[01:44:29] CP500 están bárbaros
+[01:44:31] acá en el Dow Jones, bien o mal, lo conozco
+[01:44:33] y dicho
+[01:44:35] hecho, cuando rompieron esos
+[01:44:37] me llegaron a breakeven
+[01:44:39] y vi que se estaban posicionando
+[01:44:41] y hoy, estos son cortos
+[01:44:43] netos, cortos
+[01:44:45] y desde hace 3 días estuvimos
+[01:44:47] en vista de cortos
+[01:44:49] ¿se acuerdan o no? los del VIP
+[01:44:51] chicos, los del VIP
+[01:44:53] hace 3 días que estamos viendo
+[01:44:55] ventas o no
+[01:44:56] estábamos posicionándoles desde ya
+[01:44:59] 20 ventas y hoy en la mañana le dije
+[01:45:01] señores, hay gama negativa
+[01:45:03] y si aceleran
+[01:45:05] para abajo, para arriba
+[01:45:07] va a acelerar duro
+[01:45:08] y ahí vimos eso
+[01:45:10] bueno señores
+[01:45:19] nada
+[01:45:20] muchas gracias
+[01:45:21] nos estamos viendo
+[01:45:23] gracias por conectarse
+[01:45:24] voy a subir esta clase mañana
+[01:45:26] en el grupo señores
+[01:45:28] mañana tenemos el gran masterclass
+[01:45:31] más esperado del mes señores
+[01:45:34] ya lo tengo
+[01:45:36] mañana literalmente
+[01:45:38] es un gran masterclass
+[01:45:40] si les gustó el ETF
+[01:45:42] les gustó esto
+[01:45:43] mañana, literalmente
+[01:45:45] mañana es un gran
+[01:45:46] masterclass que vamos a tener
+[01:45:48] mañana
+[01:45:49] 7 de la noche en el
+[01:45:52] VIP, señores
+[01:45:54] mañana vamos a romper
+[01:45:56] cabezas, literal así
+[01:45:58] el masterclass del ciclo estuvo
+[01:46:03] duro o no
+[01:46:04] ¿se acuerdan o no el masterclass del
+[01:46:07] ciclo que hablamos la semana
+[01:46:09] pasada? no, no, o creo que
+[01:46:11] esa masterclass cuando lo vimos, pero
+[01:46:13] esa masterclass estaba
+[01:46:14] lo que estamos viendo ahorita
+[01:46:17] es todo lo que está pasando, literal
+[01:46:19] esta masterclass
+[01:46:21] está dura señores
+[01:46:23] vimos todo lo que
+[01:46:27] estamos viendo en los mercados
+[01:46:28] y se acuerdan esto
+[01:46:30] ven, por aquí
+[01:46:33] lo vimos, la rotación
+[01:46:35] fix
+[01:46:39] por aquí estaba
+[01:46:41] por aquí estaba el SP
+[01:46:52] ahí estaba
+[01:46:56] veíamos la amplitud débil
+[01:46:59] ya, los defensivos
+[01:47:02] que estaban todavía
+[01:47:04] sin unidad brusca, pero hoy hemos visto
+[01:47:06] eso, lo macro todavía está en
+[01:47:08] expansión, los bonos sin estrés y el
+[01:47:10] apalancamiento señores
+[01:47:11] y aquí les dije
+[01:47:14] miren, aquí estaba
+[01:47:15] el líder ciclo
+[01:47:19] los semiconductores, si el SOX
+[01:47:21] cierra por debajo de 10.450
+[01:47:24] 10.500
+[01:47:25] que cambia el escenario, y se acuerdan
+[01:47:27] que rompió señores
+[01:47:28] se acuerdan
+[01:47:32] que rompió
+[01:47:34] y yo le dije, no, ya
+[01:47:35] ahí en tecnología
+[01:47:37] ya lo veo para abajo
+[01:47:40] le dije, ya
+[01:47:41] y literalmente era lo que vimos
+[01:47:43] en la tesis, y eso por eso las masterclass
+[01:47:46] vienen
+[01:47:46] a mí me gustan las masterclass
+[01:47:49] porque literalmente es mi repaso
+[01:47:51] es mi repaso
+[01:47:53] y te acuerdas Floppy
+[01:48:01] que vimos una clase
+[01:48:03] que la economía
+[01:48:06] puede crecer pero por la inflación
+[01:48:08] que también está creciendo
+[01:48:09] y la inflación
+[01:48:11] vale señores
+[01:48:16] entonces nada
+[01:48:18] mañana nos vemos
+[01:48:20] en la gran masterclass señores
+[01:48:22] si nos vemos para los que están en el VIP
+[01:48:23] nos vemos en el VIP el día de hoy
+[01:48:26] listo
+[01:48:27] un abrazo y si tienen
+[01:48:30] recuerden todo
+[01:48:31] si tienen problemas con el disco
+[01:48:34] recuerden siempre al whatsapp
+[01:48:36] para eso hay personas que se les paga
+[01:48:39] listo señores
+
+[FIN]

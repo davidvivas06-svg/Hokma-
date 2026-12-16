@@ -92,3 +92,43 @@ Parametros nuevos en el JSON (grupo `zonas_tarea225`): `TOQUE_VARIANTE` (rango |
 ## Sin probar
 - Revision de Vera. Tasa de falsos positivos de ACUM contra zonas dibujadas por DAVID (sin lista A). 2 y 5 min contra NinjaTrader (heredado). El efecto del roll en ATR. Variante V3 (ACUM en 60 min): el codigo acepta `tf_acum=60` pero no se corrio.
 - Control negativo solo cubre swings (S60, S4H); no hay uno para ACUM ni ON (ON se fija a las 9:30 y la prueba de truncado la cubre).
+
+---
+# Tarea 229 (E2-5): modulo de patron (maquina de estados 1/2/5 min x EMA 9/20, embudo)
+
+Sin simulacion de operaciones ni stops (eso es de `motor.py`, tarea 226). Dice si cada evento llega a entrada, cuando y en que estado termina.
+
+## Como correrlo
+    python -I generar_patron.py [V1]     # ~35 s: senales_patron.csv, senales_patron_decision.csv, embudo_patron.csv, senales_patron_meta.json (+ _V1)
+    python -I pruebas_patron.py          # 25 pruebas (unitarias sinteticas + CA3, CA7, CA8 sobre los archivos reales, con control negativo)
+    python -I verificacion_patron.py     # recalcula 30 eventos (10 por timeframe) desde el CSV crudo con otro codigo; escribe traza_patron_verificacion_a_mano.md
+    python -I conteos_supuestos.py       # conteos de la compuerta R10 y de los 4 supuestos de DAVID con la ventana del JSON; escribe conteos_supuestos_ENTRY_END.md
+
+| Archivo | Que hace |
+|---|---|
+| `patron.py` | `cargar_parametros` (JSON congelado + SHA-256), `SerieTF`, `correr_evento` (la maquina), `correr_tabla`, `embudo`, `verificar_ca3/ca7/ca8` |
+| `generar_patron.py`, `pruebas_patron.py`, `verificacion_patron.py`, `conteos_supuestos.py` | salidas y pruebas |
+
+Salida `senales_patron.csv` (una fila por evento x tf x ema sobre `eventos_zona.csv`, ventana P = llegadas hasta ENTRY_END del JSON): `event_id, tf, ema, direction, source, segment, confirm_bar_time, final_state` (acordado con Hokma; `confirm_bar_time` = apertura de la barra TF de confirmacion, solo en filas ENTRADA) y ademas `conjunto, zona_id, lado_zona, n_llegada, hora_llegada, recuperada, etapa_max, fin_ventana, hora_agotamiento, hora_fin_acumulacion, hora_cruce, hora_retesteo, hora_confirmacion, entry_time, stop_swing_px`. `entry_time` = apertura de la barra TF siguiente a C. `senales_patron_decision.csv`: lo mismo sobre el conjunto de decision R9b (event_id = el del ancla; `source` = lista de fuentes; franja de la fuente de mayor prioridad). `senales_patron_V1.csv` y `_decision_V1.csv`: ventana 14:30. Archivos `_V1` y de P no se mezclan. **El motor debe usar solo `n_llegada` 1 y 2 (principal) y 3 (aparte); 4 o mas = solo conteo (R14)**; el patron tambien los corre para que el embudo cuadre.
+
+## Cambios en archivos de la tarea 225 / 224 (por el re-congelado del JSON: ENTRY_END 13:00)
+- `parametros.py`: `cargar` ya no falla con las claves `_nota` internas del JSON congelado ni con un nombre repetido de igual valor (antes lanzaba `parametro sin 'valor'`).
+- `salidas.py`: las etiquetas de ventana salen de `ENTRY_END` y `ENTRY_END_V1` del JSON. La columna `hasta_1330` conserva su nombre historico (significa "hasta ENTRY_END base"; el calculo ya venia del calendario, que lee el JSON). Renombrarla rompe `motor.py`.
+- `pruebas_base.py`: espera `ENTRY_END == 13:00`, estado `CONGELADO_*`, y compara con el valor del JSON.
+
+## [SUPUESTO] que tome (la spec no cierra; todos sin parametros nuevos)
+1. **TTL contra SIN_***: la ventana de un evento es min(llegada + EV_TTL_MIN, EntryEnd). Si la ventana se acaba por el reloj de 180 min -> `TTL`; si por EntryEnd/plano -> `SIN_<etapa en que estaba>`. Por eso las llegadas de la manana temprana terminan casi siempre en TTL y no en SIN_*. La etapa mas lejana alcanzada queda en `etapa_max` (0 llegada ... 6 entrada), asi que el embudo acumulado (`pasa_*`) no depende de esta eleccion. Alternativa: SIN_<etapa> tambien cuando vence el reloj (TTL quedaria vacio); se recalcula desde `etapa_max` y `fin_ventana`. Diego decide.
+2. "Tras el agotamiento / tras la acumulacion / tras el cruce" = barras estrictamente posteriores; cada barra hace como maximo una transicion. El retesteo no puede ser la barra del cruce.
+3. Tras recuperar una rota la barra de recuperacion no cuenta como primera barra de acumulacion; reanudar en ACUMULACION da el agotamiento por cumplido (`etapa_max` >= 1).
+4. Un evento que termina dentro de ROTA_ESPERA por fin de ventana = `ROTA`. La rota se comprueba en cualquier etapa, tambien antes del agotamiento.
+5. Agotamiento (b): la ultima barra falla si (c - l) <= 20 % de su rango (largo; espejo con h - c); una barra sin rango falla.
+6. ATR(30m) = ATR Wilder NT8 (ZB_ATR_N) de la ultima barra de 30 min ya cerrada al cierre de la barra TF. Barras TF con huecos (`n1` < T) se usan tal cual.
+7. Stop valido = hay swing confirmado (fuerza 3, k+3) y esta del lado protector del cierre de la barra C (R8 etapa 1). Solo se comprueba validez; `stop_swing_px` es informativo.
+8. FUERA_DE_VENTANA: la entrada (apertura de la barra siguiente a C = cierre de C) cae en o despues de EntryEnd.
+9. El patron se niega a correr si `ZONA_ARMADA`, `CLASIF_EVENTO_FUNDIDO`, `ACUM_SOLAPE_DENOMINADOR` o `TOQUE_VARIANTE` del JSON difieren de los valores con que se construyo `eventos_zona.csv` (esos cuatro solo estan implementados en su valor por defecto; no estan conmutados en el codigo de zonas).
+
+## Sin probar
+- Revision de Vera. Salidas (stop, cruce contrario, plano) de los eventos con ENTRADA: son del motor, no de aqui.
+- La verificacion a mano usa la misma lectura de la spec que el codigo: prueba la implementacion, no la interpretacion (supuestos de arriba).
+- 2 y 5 min contra NinjaTrader (heredado). Control negativo de "mirar al futuro" solo sobre la maquina (barras sinteticas), no sobre la construccion de zonas (eso es la prueba de truncado de la tarea 225, repetida con 13:00).
+- Prueba de truncado a nivel de senales con datos reales (CA2): no hecha para el patron.
